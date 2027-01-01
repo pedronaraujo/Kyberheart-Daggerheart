@@ -2,7 +2,7 @@
  "_id": "SFMUhOl0WQYh0dsK",
  "name": "Heist",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1200,
  "system": {
@@ -49,7 +49,7 @@
    "name": "The Plan",
    "type": "feature",
    "_id": "hfnG5dut8ciqnsHr",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
    "system": {
     "description": "<p>Before the job, each player describes one obstacle they expect and how their PC prepares for it, such as casing the site, buying access codes, or bribing a guard, then makes an action roll. On a success, they get the intel or tool they wanted. On a success with Fear, it comes with a catch: the codes work, but only until the next shift change.</p><section class=\"secret\" id=\"secret-QiJpwbggytiyp8qe\"><p><em>Who’s the inside contact? What does everyone assume will go wrong?</em></p></section>",
     "resource": null,
@@ -69,7 +69,7 @@
    "name": "The Job",
    "type": "feature",
    "_id": "Mqm9Pheg6gpDnPzP",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
    "system": {
     "description": "<p>Name the target and start linked countdowns: Score (progress, 12) and Discovery (consequence, 10). Rolls made to pull off the job advance both. If Score reaches 0 first, use Getaway. If Discovery reaches 0 first, gain <strong>1d4</strong> Fear and use Alarm.</p><section class=\"secret\" id=\"secret-9gwcjHwvluFYigeL\"><p><em>What’s the target, and who owns it? What happens to the crew if they’re caught?</em></p></section>",
     "resource": null,
@@ -89,7 +89,7 @@
    "name": "I Planned for That",
    "type": "feature",
    "_id": "pUZ94NblH2al6sUg",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
    "system": {
     "description": "<p>Once per session, a PC can <strong>spend a Hope</strong> to reveal how they prepared for this exact moment: a password, a hidden route, a stolen uniform, or a common consumable stashed in a boot.</p><section class=\"secret\" id=\"secret-zQFmU4u8ROUDIpZE\"><p><em>How did they know? Who do they owe for it?</em></p></section>",
     "resource": null,
@@ -109,7 +109,7 @@
    "name": "Getaway",
    "type": "feature",
    "_id": "UWUB3YBDaJHJaoot",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
    "system": {
     "description": "<p>When Score reaches 0, the crew has the prize and must escape with a Group Action Roll. On a failure, each PC takes <strong>2d12</strong> direct physical damage and marks a Stress as they fight their way out.</p><section class=\"secret\" id=\"secret-kV5hX04wbEjG7eNd\"><p><em>What goes wrong on the way out? Is the getaway ship still waiting?</em></p></section>",
     "resource": null,
@@ -129,7 +129,7 @@
        "consumeOnSuccess": false
       },
       "name": "Use",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -224,7 +224,7 @@
    "name": "Alarm",
    "type": "feature",
    "_id": "doCnRugJRu0ACcii",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
    "system": {
     "description": "<p>When Discovery reaches 0, the crew is spotted and the site goes on High Alert. Bring in one Tier 2 adversary per PC and spotlight one of them immediately. While the site is on High Alert, every adversary here gains a +1 bonus to its Difficulty. If your table tracks Heat, mark 1 Heat.</p><section class=\"secret\" id=\"secret-a1AxwCNFzo7RfxbN\"><p><em>Who raised the alarm? What do the guards know about this place that the crew doesn’t?</em></p></section>",
     "resource": null,
@@ -248,10 +248,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -274,7 +274,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp"
    }
   },
   "appendNumber": false,

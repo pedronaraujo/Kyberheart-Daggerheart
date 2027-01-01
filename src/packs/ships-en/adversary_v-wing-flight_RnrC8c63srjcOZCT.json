@@ -2,7 +2,7 @@
  "_id": "RnrC8c63srjcOZCT",
  "name": "V-wing Flight",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/v-wing-flight.webp",
  "folder": "iRHXX4MrUXNllFf4",
  "sort": 1200,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Laser Cannons",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/v-wing-flight.webp",
    "_id": "fdE43oFbGvAZPoNY",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Minion (6)",
    "type": "feature",
    "_id": "HGkm39M75xSfv6Ec",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/v-wing-flight.webp",
    "system": {
     "description": "<p>The V-wing is defeated when it takes any damage. For every 6 damage a PC deals to the V-wing, defeat an additional Minion within range the attack would succeed against.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Group Attack",
    "type": "feature",
    "_id": "7MRzalFbsTz2zAak",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/v-wing-flight.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all V-wing Flights within Close range of them. Those Minions move within Very Close range of the target and make one shared attack roll. On a success, they deal 4 physical damage each. Combine this damage.</p>",
     "resource": null,
@@ -167,7 +167,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/v-wing-flight.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -248,10 +248,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/v-wing-flight.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -266,7 +266,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -274,7 +274,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/v-wing-flight.webp"
    }
   },
   "appendNumber": false,

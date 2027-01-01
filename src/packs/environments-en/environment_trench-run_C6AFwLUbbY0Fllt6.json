@@ -2,7 +2,7 @@
  "_id": "C6AFwLUbbY0Fllt6",
  "name": "Trench Run",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
  "folder": "yCYOskAWLaP2LDRE",
  "sort": 2100,
  "system": {
@@ -34,7 +34,7 @@
    "name": "Narrow Channel",
    "type": "feature",
    "_id": "aNyzPwV14t9qKbhQ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
    "system": {
     "description": "<p>Ships in the trench can only be within Melee or Very Close range of each other.</p><section class=\"secret\" id=\"secret-wvFC7gSeEAgLULZf\"><p><em>How tight is the trench? Who’s flying wingman?</em></p></section>",
     "resource": null,
@@ -54,7 +54,7 @@
    "name": "Run the Gauntlet",
    "type": "feature",
    "_id": "dvdXkA92d3KjbahK",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
    "system": {
     "description": "<p>Start a progress countdown (6). Successful maneuvers and attacks advance it. At 0, the run is complete and the target is in sight.</p><section class=\"secret\" id=\"secret-hEYpzd5I2Ycdplwt\"><p><em>What’s the target? How small is it?</em></p></section>",
     "resource": null,
@@ -74,7 +74,7 @@
        "consumeOnSuccess": false
       },
       "name": "Start Countdown",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -87,7 +87,7 @@
         "name": "Run the Gauntlet",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -115,7 +115,7 @@
    "name": "Pursuit",
    "type": "feature",
    "_id": "FP3djhtE6SzX2FOz",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
    "system": {
     "description": "<p>When the run begins, start a consequence countdown (4). It advances each time you gain a Fear. At 0, a TIE Advanced x1 Ace arrives behind the PCs.</p><section class=\"secret\" id=\"secret-goLf4XUuMtdiJvS9\"><p><em>Who’s flying it? Who could still come to the rescue?</em></p></section>",
     "resource": null,
@@ -135,7 +135,7 @@
        "consumeOnSuccess": false
       },
       "name": "Start Countdown",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -148,7 +148,7 @@
         "name": "Pursuit",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -176,7 +176,7 @@
    "name": "Turret Batteries",
    "type": "feature",
    "_id": "lTqlEaHUHmKpGWDz",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong>. Each ship in the trench must succeed on an Agility Reaction Roll or take <strong>2d6+3</strong> physical damage.</p><section class=\"secret\" id=\"secret-jeEMYwRMNsL0inyU\"><p><em>Which turret has the PCs’ range? What happens when the fire stops?</em></p></section>",
     "resource": null,
@@ -205,7 +205,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -285,10 +285,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -311,7 +311,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp"
    }
   },
   "appendNumber": false,

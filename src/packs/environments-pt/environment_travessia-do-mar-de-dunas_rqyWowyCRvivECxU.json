@@ -2,7 +2,7 @@
  "_id": "rqyWowyCRvivECxU",
  "name": "Travessia do Mar de Dunas",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 200,
  "system": {
@@ -40,7 +40,7 @@
    "name": "Suprimento de Água",
    "type": "feature",
    "_id": "dK6ihI5jkqB3Rhrn",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
    "system": {
     "description": "<p>Quando a travessia começar, coloque neste bloco de estatísticas uma quantidade de marcadores igual a 1 + o número de PJs. Remova um ao fim de cada descanso e sempre que um PJ falhar em um teste para se orientar nas dunas. Quando um marcador precisar ser removido e não restar nenhum, cada PJ marca um Ponto de Vida e um Estresse. Um PJ pode usar um movimento de descanso para procurar água (uma fazenda de umidade, uma cisterna, um vaporizador) e adiciona um marcador em um sucesso num Teste de Instinto ou Conhecimento.</p><section class=\"secret\" id=\"secret-eCUVoujfhddq75vP\"><p><em>Quem está carregando a água? O que essa pessoa trocaria por mais um cantil?</em></p></section>",
     "resource": null,
@@ -60,7 +60,7 @@
    "name": "Dunas Móveis",
    "type": "feature",
    "_id": "zLGVjAeGrPDzApSO",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
    "system": {
     "description": "<p>Orientar-se nas dunas exige um Teste de Instinto ou Conhecimento. Em uma falha, o grupo se perde e a jornada demora muito mais.</p><section class=\"secret\" id=\"secret-s0CMlNRENT0FbwQk\"><p><em>Que marco eles usam para se guiar? Que silhueta familiar no horizonte se revela errada?</em></p></section>",
     "resource": null,
@@ -80,7 +80,7 @@
    "name": "Destroços na Areia",
    "type": "feature",
    "_id": "UxH6xA3wjHzjwjfn",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
    "system": {
     "description": "<p>Um PJ que vasculhe um destroço semienterrado com um sucesso num Teste de Instinto ou Conhecimento encontra material aproveitável: role na tabela de Espólios na raridade Comum.</p><section class=\"secret\" id=\"secret-qTOZ3fpcsw0NQX8I\"><p><em>Que nave era esta? O que mais está abrigado lá dentro?</em></p></section>",
     "resource": null,
@@ -100,7 +100,7 @@
    "name": "Saqueadores na Crista",
    "type": "feature",
    "_id": "NGh3GNBUyQeOOwr1",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
    "system": {
     "description": "<p>Revele o Povo da Areia observando o grupo de uma crista em alcance Distante.</p><section class=\"secret\" id=\"secret-meImCLgRFdADzoGy\"><p><em>O que eles querem? Que sinal mostra aos PJs que eles foram avistados?</em></p></section>",
     "resource": null,
@@ -120,7 +120,7 @@
    "name": "Tempestade de Areia",
    "type": "feature",
    "_id": "HaAOKa755wHtvCF7",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong>. Ataques à distância além do alcance Próximo têm desvantagem, e cada PJ pego em campo aberto precisa ter sucesso em um Teste de Reação de Agilidade ou Força ou sofrer <strong>1d6+2</strong> de dano físico.</p><section class=\"secret\" id=\"secret-xrenSjLDQaHbz38Y\"><p><em>Onde o grupo pode se abrigar? O que a tempestade revela quando passa?</em></p></section>",
     "resource": null,
@@ -149,7 +149,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -229,10 +229,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -255,7 +255,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp"
    }
   },
   "appendNumber": false,

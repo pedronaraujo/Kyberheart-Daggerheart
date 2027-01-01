@@ -2,7 +2,7 @@
  "_id": "ezz1MfTm014Ghb6q",
  "name": "Volcanic Duel",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1800,
  "system": {
@@ -41,7 +41,7 @@
    "name": "Rivers of Fire",
    "type": "feature",
    "_id": "3FPex3YNc1LwITRu",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
    "system": {
     "description": "<p>A creature that ends its movement at the edge of the lava marks a Stress. A creature that falls in must succeed on an Agility Reaction Roll or take <strong>4d10+10</strong> physical damage.</p><section class=\"secret\" id=\"secret-IK08ZhK395GSmm2n\"><p><em>How close is the edge?</em></p></section>",
     "resource": null,
@@ -61,7 +61,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reaction Roll",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -137,7 +137,7 @@
    "name": "Heat Shimmer",
    "type": "feature",
    "_id": "XUfRIhlulR1f3RqC",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
    "system": {
     "description": "<p>Ranged attacks beyond Close range have disadvantage.</p><section class=\"secret\" id=\"secret-bwJ0zbNrbZmyErCO\"><p><em>What’s hidden in the haze?</em></p></section>",
     "resource": null,
@@ -157,7 +157,7 @@
    "name": "High Ground",
    "type": "feature",
    "_id": "BubrPZVaGVp2iHnx",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
    "system": {
     "description": "<p>A creature on higher ground has advantage on attack rolls against a creature below it.</p><section class=\"secret\" id=\"secret-tb3AUp3BajufCZNi\"><p><em>Who reaches the high ground first?</em></p></section>",
     "resource": null,
@@ -177,7 +177,7 @@
    "name": "Collapsing Platforms",
    "type": "feature",
    "_id": "Dby9bsNhzxzO57Au",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong>. Each creature on a breaking platform must succeed on an Agility Reaction Roll or be carried to a point within Far range and mark a Stress.</p><section class=\"secret\" id=\"secret-LtZbD6YCQJNazbfU\"><p><em>Where does the platform drift? Who’s left on it?</em></p></section>",
     "resource": null,
@@ -206,7 +206,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -279,7 +279,7 @@
    "name": "Final Words",
    "type": "feature",
    "_id": "RQkAlXvAIfeydRif",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
    "system": {
     "description": "<p>When a duel here reaches its end, with a PC or major adversary marking their last Hit Point, both sides can speak one last time before the outcome is decided.</p><section class=\"secret\" id=\"secret-GNtkda2Keumzv4vG\"><p><em>What’s left unsaid between them? Can they still turn back?</em></p></section>",
     "resource": null,
@@ -303,10 +303,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -329,7 +329,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp"
    }
   },
   "appendNumber": false,

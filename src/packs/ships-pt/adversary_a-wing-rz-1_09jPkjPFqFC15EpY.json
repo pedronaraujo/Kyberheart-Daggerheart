@@ -2,7 +2,7 @@
  "_id": "09jPkjPFqFC15EpY",
  "name": "A-wing RZ-1",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/rz-1-a-wing.webp",
  "folder": "iRHXX4MrUXNllFf4",
  "sort": 800,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Canhões Laser",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/rz-1-a-wing.webp",
    "_id": "joH27qOchtwgmK9l",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Ágil",
    "type": "feature",
    "_id": "PNfOaPrcSUrzMOIh",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/rz-1-a-wing.webp",
    "system": {
     "description": "<p>Ataques contra o A-wing a partir do alcance Distante ou além têm desvantagem.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Mísseis de Concussão",
    "type": "feature",
    "_id": "IrB0I71eeZQnTnmC",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/rz-1-a-wing.webp",
    "system": {
     "description": "<p><strong>Marque um Estresse</strong> para fazer um ataque contra uma nave em alcance Distante. Em um sucesso, cause <strong>1d10+4</strong> de dano físico.</p>",
     "resource": null,
@@ -167,7 +167,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/rz-1-a-wing.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -243,7 +243,7 @@
    "name": "Ultrapassar",
    "type": "feature",
    "_id": "BSujTf2mZGFulTos",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/rz-1-a-wing.webp",
    "system": {
     "description": "<p>Quando uma nave em alcance Distante se afastar do A-wing, <strong>marque um Estresse</strong> para se mover até o alcance Próximo dela.</p>",
     "resource": null,
@@ -272,7 +272,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/rz-1-a-wing.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -306,10 +306,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/rz-1-a-wing.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -324,7 +324,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -332,7 +332,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/rz-1-a-wing.webp"
    }
   },
   "appendNumber": false,

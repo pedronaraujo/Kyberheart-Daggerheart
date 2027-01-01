@@ -5,7 +5,7 @@
 .application.kh-craft .window-header{position:absolute;inset:0 0 auto;z-index:5;background:linear-gradient(#000b,#0000);border:0;color:#fff;text-shadow:0 1px 3px #000}.application.kh-craft .window-title{visibility:hidden}
 .application.kh-craft .window-content{padding:0;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);overflow:hidden}
 .kh-c-head{position:relative;flex:0 0 220px;background:linear-gradient(#0000 40%,var(--bg)),linear-gradient(90deg,#000a,#0000 60%),var(--art) 50% 35%/cover;display:flex;align-items:flex-end;padding:0 18px 10px}
-.kh-c-head .ttl{flex:1}.kh-c-head input[name=name]{height:auto;background:none;border:0;box-shadow:none;outline:0;color:#fff;font:400 38px/1.1 "KH Title",serif;text-shadow:0 2px 10px #000,0 0 2px #000;padding:0}
+.kh-c-head .ttl{flex:1;min-width:0}.kh-c-head input[name=name]{width:100%;height:auto;background:none;border:0;box-shadow:none;outline:0;color:#fff;font:400 38px/1.1 "KH Title",serif;text-shadow:0 2px 10px #000,0 0 2px #000;padding:0}
 .kh-craft.kh-light .kh-c-head{background:linear-gradient(#0000 55%,var(--bg)),linear-gradient(90deg,#000a,#0000 60%),var(--art) 50% 35%/cover}
 .kh-c-head .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.kh-c-head .chip{background:#05070be6;color:#f3c56d;border:1px solid var(--gd);padding:2px 10px;font:600 14px "KH Label",sans-serif;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}.kh-c-head .chip i{margin-right:6px;font-size:12px}
 .kh-c-head .pic{position:absolute;right:14px;bottom:16px;width:34px;height:34px;padding:0;background:#05070bcc;color:#f3c56d;border:1px solid var(--gd);border-radius:0;opacity:.6}.kh-c-head .pic:hover{opacity:1}

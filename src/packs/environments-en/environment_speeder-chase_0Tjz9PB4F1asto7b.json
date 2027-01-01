@@ -2,7 +2,7 @@
  "_id": "0Tjz9PB4F1asto7b",
  "name": "Speeder Chase",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 800,
  "system": {
@@ -35,7 +35,7 @@
    "name": "The Chase Is On",
    "type": "feature",
    "_id": "rDVSIfTVZhvuNlIU",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
    "system": {
     "description": "<p>Start linked countdowns: Escape (progress, 6) and Caught (consequence, 4). Rolls to drive, dodge, or fight back advance both.</p><section class=\"secret\" id=\"secret-SPlSkssggFLi4xDz\"><p><em>Where are the PCs trying to reach? What happens if they’re caught?</em></p></section>",
     "resource": null,
@@ -55,7 +55,7 @@
    "name": "Narrow Gap",
    "type": "feature",
    "_id": "chezRN55i1Ap4LOp",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
    "system": {
     "description": "<p>A PC who threads a tight opening with an Agility Roll made with disadvantage advances the Escape countdown by 2 more on a success.</p><section class=\"secret\" id=\"secret-tNhqsYyFUTZxU0WS\"><p><em>What lies on the other side? Who’s crazy enough to follow?</em></p></section>",
     "resource": null,
@@ -75,7 +75,7 @@
    "name": "Run Them Off the Road",
    "type": "feature",
    "_id": "a9DoqAfhZH3ykh2n",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
    "system": {
     "description": "<p>A PC within Very Close range of a pursuer can make a Strength or Agility Roll to ram them. On a success, the pursuer crashes out of the chase.</p><section class=\"secret\" id=\"secret-kmvtDgjSk9qFit2t\"><p><em>What do they crash into? Do they get back up?</em></p></section>",
     "resource": null,
@@ -95,7 +95,7 @@
    "name": "Obstacle Field",
    "type": "feature",
    "_id": "f5XgXAMAaVILQVa3",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
    "system": {
     "description": "<p>Each driver must succeed on an Agility Reaction Roll or take <strong>2d6+3</strong> physical damage.</p><section class=\"secret\" id=\"secret-AKvTTESokuWLCmDb\"><p><em>What did they hit? Is the vehicle still running?</em></p></section>",
     "resource": null,
@@ -115,7 +115,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reaction Roll",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -191,7 +191,7 @@
    "name": "More Riders",
    "type": "feature",
    "_id": "wJtmSVNiyMIxDSK5",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to bring two more Scout Troopers or STAP Battle Droids into the chase at Far range.</p><section class=\"secret\" id=\"secret-EOnlgQfOxs7ohcdU\"><p><em>Who called them? Are they faster than the PCs?</em></p></section>",
     "resource": null,
@@ -220,7 +220,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -255,10 +255,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -281,7 +281,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp"
    }
   },
   "appendNumber": false,

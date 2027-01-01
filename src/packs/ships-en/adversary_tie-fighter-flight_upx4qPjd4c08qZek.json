@@ -2,7 +2,7 @@
  "_id": "upx4qPjd4c08qZek",
  "name": "TIE Fighter Flight",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-fighter-flight.webp",
  "folder": "iRHXX4MrUXNllFf4",
  "sort": 0,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Laser Cannons",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-fighter-flight.webp",
    "_id": "fvilOCRV33Q6hCgk",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Minion (4)",
    "type": "feature",
    "_id": "EYiYP1C8qPWWP9Qb",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-fighter-flight.webp",
    "system": {
     "description": "<p>The TIE is defeated when it takes any damage. For every 4 damage a PC deals to the TIE, defeat an additional Minion within range the attack would succeed against.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Group Attack",
    "type": "feature",
    "_id": "7Fs3tNYI99N3tBo5",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-fighter-flight.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all TIE Fighter Flights within Close range of them. Those Minions move within Very Close range of the target and make one shared attack roll. On a success, they deal 2 physical damage each. Combine this damage.</p>",
     "resource": null,
@@ -167,7 +167,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-fighter-flight.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -248,10 +248,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/tie-fighter-flight.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -266,7 +266,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -274,7 +274,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/tie-fighter-flight.webp"
    }
   },
   "appendNumber": false,

@@ -2,7 +2,7 @@
  "_id": "C6AFwLUbbY0Fllt6",
  "name": "Corrida na Trincheira",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
  "folder": "yCYOskAWLaP2LDRE",
  "sort": 2100,
  "system": {
@@ -34,7 +34,7 @@
    "name": "Canal Estreito",
    "type": "feature",
    "_id": "aNyzPwV14t9qKbhQ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
    "system": {
     "description": "<p>Naves na trincheira só podem estar em alcance Adjacente ou Muito Próximo umas das outras.</p><section class=\"secret\" id=\"secret-wvFC7gSeEAgLULZf\"><p><em>Quão apertada é a trincheira? Quem está voando como ala?</em></p></section>",
     "resource": null,
@@ -54,7 +54,7 @@
    "name": "Atravessar o Corredor da Morte",
    "type": "feature",
    "_id": "dvdXkA92d3KjbahK",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
    "system": {
     "description": "<p>Inicie uma contagem regressiva de progresso (6). Manobras e ataques bem-sucedidos a avançam. Em 0, a investida está completa e o alvo está na mira.</p><section class=\"secret\" id=\"secret-hEYpzd5I2Ycdplwt\"><p><em>Qual é o alvo? Quão pequeno ele é?</em></p></section>",
     "resource": null,
@@ -74,7 +74,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -87,7 +87,7 @@
         "name": "Atravessar o Corredor da Morte",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -115,7 +115,7 @@
    "name": "Caçada",
    "type": "feature",
    "_id": "FP3djhtE6SzX2FOz",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
    "system": {
     "description": "<p>Quando a investida começar, inicie uma contagem regressiva de consequência (4). Ela avança cada vez que você ganha um Medo. Em 0, um Ás do TIE Advanced x1 surge atrás dos PJs.</p><section class=\"secret\" id=\"secret-goLf4XUuMtdiJvS9\"><p><em>Quem está pilotando? Quem ainda poderia vir ao resgate?</em></p></section>",
     "resource": null,
@@ -135,7 +135,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -148,7 +148,7 @@
         "name": "Caçada",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -176,7 +176,7 @@
    "name": "Baterias de Torretas",
    "type": "feature",
    "_id": "lTqlEaHUHmKpGWDz",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong>. Cada nave na trincheira precisa ter sucesso em um Teste de Reação de Agilidade ou sofrer <strong>2d6+3</strong> de dano físico.</p><section class=\"secret\" id=\"secret-jeEMYwRMNsL0inyU\"><p><em>Qual torreta está com os PJs na mira? O que acontece quando os disparos param?</em></p></section>",
     "resource": null,
@@ -205,7 +205,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -285,10 +285,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -311,7 +311,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/trench-run.webp"
    }
   },
   "appendNumber": false,

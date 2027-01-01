@@ -478,7 +478,7 @@
    "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",

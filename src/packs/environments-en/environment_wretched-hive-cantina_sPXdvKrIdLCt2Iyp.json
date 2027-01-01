@@ -2,7 +2,7 @@
  "_id": "sPXdvKrIdLCt2Iyp",
  "name": "Wretched Hive Cantina",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 0,
  "system": {
@@ -41,7 +41,7 @@
    "name": "What’s the Word?",
    "type": "feature",
    "_id": "kFpBlVxnMVVtPB4m",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
    "system": {
     "description": "<p>A PC can ask the bartender or patrons about local news, rumors, and work with a Presence Roll. On a success, they choose two of the details below, or three on a critical success. On a failure, they choose one and mark a Stress.</p><ul><li>A rumor connected to a PC’s background</li><li>A job involving a nearby threat or opportunity</li><li>A ship or pilot for hire</li><li>A warning about who else is in town <em>Who knows what? What do the regulars start saying about the PCs?</em></li></ul>",
     "resource": null,
@@ -61,7 +61,7 @@
    "name": "High-Stakes Gambling",
    "type": "feature",
    "_id": "HgVuJ5yxscalmdPb",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
    "system": {
     "description": "<p>A PC can join a game of cards or dice with a Presence or Instinct Roll. On a success, they win <strong>1d4</strong> handfuls of credits (<strong>2d4</strong> on a critical success). On a failure, they lose a handful of credits or mark a Stress.</p><section class=\"secret\" id=\"secret-cjRL3gGPbjSjD2Pq\"><p><em>Who’s at the table? Who’s cheating, and who notices?</em></p></section>",
     "resource": null,
@@ -81,7 +81,7 @@
    "name": "No Droids",
    "type": "feature",
    "_id": "F6VUUhEyW5OdxqKj",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
    "system": {
     "description": "<p>The bartender refuses to serve droids. Droid PCs and companions have disadvantage on Presence Rolls with the staff.</p><section class=\"secret\" id=\"secret-t510Z93Tb7RSXeO5\"><p><em>Why does the bartender hate droids? Who agrees with him?</em></p></section>",
     "resource": null,
@@ -101,7 +101,7 @@
    "name": "Hooded Stranger",
    "type": "feature",
    "_id": "3jxuBNDimhYkLCdj",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
    "system": {
     "description": "<p>Reveal a stranger watching the PCs from a shadowed corner booth.</p><section class=\"secret\" id=\"secret-JsmeKrwM3hb2IRYz\"><p><em>What do they want? How long have they been following the party?</em></p></section>",
     "resource": null,
@@ -121,7 +121,7 @@
    "name": "Blasters Drawn",
    "type": "feature",
    "_id": "hDmcZ6ENabAi60Nd",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to start a brawl or shootout. While it lasts, a PC who moves through the room must succeed on an Agility or Presence Roll or take <strong>1d6+2</strong> physical damage. A PC can trigger this feature by provoking the wrong patron.</p><section class=\"secret\" id=\"secret-JWhqG3CuDEJtVDIq\"><p><em>Who fired first? What will it take to stop it before the authorities arrive?</em></p></section>",
     "resource": null,
@@ -150,7 +150,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -230,10 +230,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -256,7 +256,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp"
    }
   },
   "appendNumber": false,

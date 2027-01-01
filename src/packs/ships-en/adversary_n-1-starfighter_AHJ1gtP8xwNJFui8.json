@@ -2,7 +2,7 @@
  "_id": "AHJ1gtP8xwNJFui8",
  "name": "N-1 Starfighter",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/n-1-starfighter.webp",
  "folder": "iRHXX4MrUXNllFf4",
  "sort": 600,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Twin Blaster Cannons",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/n-1-starfighter.webp",
    "_id": "6HcVa7z22uOjhe2a",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Deflector Shield",
    "type": "feature",
    "_id": "77DkEhC5Q2mwGCDi",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/n-1-starfighter.webp",
    "system": {
     "description": "<p>The first time each scene the N-1 would mark Hit Points, reduce the severity by one threshold.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Proton Torpedoes",
    "type": "feature",
    "_id": "qpYuL0dzt2sn3ad3",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/n-1-starfighter.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong>. Make an attack against a ship within Far range. On a success, deal <strong>1d12+4</strong> physical damage.</p>",
     "resource": null,
@@ -167,7 +167,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/n-1-starfighter.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -247,10 +247,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/n-1-starfighter.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -265,7 +265,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -273,7 +273,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/n-1-starfighter.webp"
    }
   },
   "appendNumber": false,

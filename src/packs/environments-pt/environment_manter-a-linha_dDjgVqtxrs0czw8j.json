@@ -2,7 +2,7 @@
  "_id": "dDjgVqtxrs0czw8j",
  "name": "Manter a Linha",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/hold-the-line.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 600,
  "system": {
@@ -40,7 +40,7 @@
    "name": "Proteger o Protegido",
    "type": "feature",
    "_id": "a17PStjhmgA3Vxk0",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/hold-the-line.webp",
    "system": {
     "description": "<p>A tripulação precisa proteger um PNJ, o Protegido, por tempo suficiente para que ele termine uma tarefa. Quando a cena começar, inicie uma contagem regressiva de progresso igual ao número de PJs. Ela avança em 1 cada vez que a tripulação derrota uma onda. Em 0, o Protegido termina a tarefa.</p><section class=\"secret\" id=\"secret-YLiJXF0V2MpXBs4W\"><p><em>Quem é o Protegido, e o que está tentando fazer? O que acontece se não conseguir terminar?</em></p></section>",
     "resource": null,
@@ -60,7 +60,7 @@
    "name": "Não Vou Falhar",
    "type": "feature",
    "_id": "I9fWbpVVh2CLKJDh",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/hold-the-line.webp",
    "system": {
     "description": "<p>Quando a primeira onda aparecer, inicie uma contagem regressiva de consequência de Determinação igual ao número de PJs. Ataques contra o Protegido têm sucesso automaticamente e a avançam em 1. Em 0, o Protegido foge, cai ou é tirado da luta.</p><section class=\"secret\" id=\"secret-y6vFNhSGKGjGusbr\"><p><em>Por que essa tarefa importa tanto para o Protegido? O que poderia abalar seus nervos?</em></p></section>",
     "resource": null,
@@ -80,7 +80,7 @@
    "name": "Multidões em Enxame",
    "type": "feature",
    "_id": "LGyFIInfcvq4W8xw",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/hold-the-line.webp",
    "system": {
     "description": "<p>Todo adversário nesta cena ganha Implacável (2).</p><section class=\"secret\" id=\"secret-nTvXWsN3ErEUHcTd\"><p><em>De onde estão vindo todos eles? A tripulação consegue cortar o fluxo?</em></p></section>",
     "resource": null,
@@ -100,7 +100,7 @@
    "name": "Ondas sobre Ondas",
    "type": "feature",
    "_id": "qZODbwxMRzjo9JvB",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/hold-the-line.webp",
    "system": {
     "description": "<p>Quando não houver adversários na cena, uma nova onda chega em alcance Distante do Protegido: dois Lacaios do patamar do grupo para cada PJ.</p><section class=\"secret\" id=\"secret-e8yDwgk8WXZi11lb\"><p><em>O que cada nova onda traz que a anterior não trazia?</em></p></section>",
     "resource": null,
@@ -124,10 +124,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/hold-the-line.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -150,7 +150,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/hold-the-line.webp"
    }
   },
   "appendNumber": false,

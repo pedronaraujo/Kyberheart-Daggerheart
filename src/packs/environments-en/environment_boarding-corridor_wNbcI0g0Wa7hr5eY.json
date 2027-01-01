@@ -2,7 +2,7 @@
  "_id": "wNbcI0g0Wa7hr5eY",
  "name": "Boarding Corridor",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 500,
  "system": {
@@ -26,8 +26,8 @@
     "label": "Defenders",
     "adversaries": [
      "Compendium.kyberheart-daggerheart.adversaries-en.Actor.rULBAtbtLoKghp2T",
-     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.vAfWaw3lk5kjBRiW",
-     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.uEbPcfff0G9GPsOr"
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.uEbPcfff0G9GPsOr",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.vAfWaw3lk5kjBRiW"
     ]
    }
   },
@@ -50,7 +50,7 @@
    "name": "Cramped",
    "type": "feature",
    "_id": "GqiTURF8S6sUW4sQ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
    "system": {
     "description": "<p>Ranged attacks can’t target anything beyond Close range.</p><section class=\"secret\" id=\"secret-5DgXKjOqmN1lsyZm\"><p><em>What’s blocking the corridor? Who has the better cover?</em></p></section>",
     "resource": null,
@@ -70,7 +70,7 @@
    "name": "Breach Point",
    "type": "feature",
    "_id": "aFPrND6zXCWWAmcR",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
    "system": {
     "description": "<p>The boarders cut or blast through a hatch. <strong>Spend a Fear</strong> to bring a Stormtrooper Squad or a group of B1 Battle Droids (one Minion per PC) through the breach at Close range.</p><section class=\"secret\" id=\"secret-tnkdqvHpqjdm16NW\"><p><em>Where did they come through? Can the hatch be sealed again?</em></p></section>",
     "resource": null,
@@ -99,7 +99,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements: Stormtrooper Squad",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -138,7 +138,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements: B1 Battle Droid",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -169,7 +169,7 @@
    "name": "Hull Breach",
    "type": "feature",
    "_id": "MaP80SagCPTHmjgQ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong>. A section decompresses: each character within Close range of the breach must succeed on a Strength Reaction Roll or be pulled toward it and mark a Stress. The section is in vacuum until it’s sealed (see Vacuum).</p><section class=\"secret\" id=\"secret-d7WMJurMwcjUkGwQ\"><p><em>What gets sucked out into space? Who reaches the emergency bulkhead control?</em></p></section>",
     "resource": null,
@@ -198,7 +198,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -275,10 +275,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -301,7 +301,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp"
    }
   },
   "appendNumber": false,

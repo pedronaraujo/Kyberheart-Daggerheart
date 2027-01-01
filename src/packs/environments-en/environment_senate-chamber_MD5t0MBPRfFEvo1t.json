@@ -2,7 +2,7 @@
  "_id": "MD5t0MBPRfFEvo1t",
  "name": "Senate Chamber",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1500,
  "system": {
@@ -46,7 +46,7 @@
    "name": "Floor Debate",
    "type": "feature",
    "_id": "3HFSe0yLtlvNaOWc",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
    "system": {
     "description": "<p>Swaying the chamber uses linked countdowns: Win the Vote (progress, 6) and The Vote Fails (consequence, 4). Presence and Knowledge Rolls during the debate advance both.</p><section class=\"secret\" id=\"secret-Z5NtCJOPAOr2caHV\"><p><em>What’s being voted on? Who controls the swing votes?</em></p></section>",
     "resource": null,
@@ -66,7 +66,7 @@
    "name": "Backroom Deals",
    "type": "feature",
    "_id": "Q4G18sZTmeeqRlqT",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
    "system": {
     "description": "<p>Outside the chamber, a PC can make a Presence Roll to strike a deal. On a success, they gain advantage on one roll during the debate, and a favor is now owed.</p><section class=\"secret\" id=\"secret-RvW4QhO8C0Y12gD1\"><p><em>What’s the price of that support?</em></p></section>",
     "resource": null,
@@ -86,7 +86,7 @@
    "name": "Holocams Everywhere",
    "type": "feature",
    "_id": "NGHQPq0smcap6ozK",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
    "system": {
     "description": "<p>Anything dramatic here is broadcast across the galaxy, and a PC’s public reputation shifts with what they do. If your table tracks Heat, anything done here against the Pursuer is done in the open: mark 2 Heat instead of 1.</p><section class=\"secret\" id=\"secret-z8tJCDDdbdeGG29B\"><p><em>Who’s watching the broadcast?</em></p></section>",
     "resource": null,
@@ -106,7 +106,7 @@
    "name": "Procedural Delay",
    "type": "feature",
    "_id": "MoMGBYUtNEONW3QG",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
    "system": {
     "description": "<p>A rival senator calls for a committee review, stalling the vote while the opposition regroups.</p><section class=\"secret\" id=\"secret-WC0KlSZlU0N2S3w6\"><p><em>Who benefits from the delay?</em></p></section>",
     "resource": null,
@@ -126,7 +126,7 @@
    "name": "Assassin in the Gallery",
    "type": "feature",
    "_id": "N2gyh4ZQwyE5bapS",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to reveal an Assassin taking aim from the gallery.</p><section class=\"secret\" id=\"secret-NJIcVmZoJ0PLZYHr\"><p><em>Who’s the target? Who hired them?</em></p></section>",
     "resource": null,
@@ -155,7 +155,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -189,10 +189,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -215,7 +215,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp"
    }
   },
   "appendNumber": false,

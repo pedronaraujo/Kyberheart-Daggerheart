@@ -2,7 +2,7 @@
  "_id": "j9BZDYsaonUJehQZ",
  "name": "Spaceport Docking Bay",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 100,
  "system": {
@@ -50,7 +50,7 @@
    "name": "Papers, Please",
    "type": "feature",
    "_id": "cmEfvP1ebLVWWBlr",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
    "system": {
     "description": "<p>Arriving or departing with cargo means the ship and its hold pass inspection: a Presence Roll to bribe or bluff the inspector, or a Finesse Roll to present forged documents. On a failure, choose one: the officials find something they shouldn’t, the crew pays a fine of <strong>1d4</strong> handfuls of credits, or the ship is held until the next day.</p><section class=\"secret\" id=\"secret-BVhJyRogjpWx2zc6\"><p><em>What’s hidden in the cargo hold? Who on the dock is paying attention?</em></p></section>",
     "resource": null,
@@ -70,7 +70,7 @@
    "name": "Parts and Labor",
    "type": "feature",
    "_id": "RB9FOfrozJXPKffs",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
    "system": {
     "description": "<p>During a rest here, the crew can use the Patch Up and Overhaul downtime moves without a Tool Kit, and drydock repair prices apply.</p><section class=\"secret\" id=\"secret-tAU2zhQbRtLLK8Mk\"><p><em>Who runs the repair shop? What do they charge for asking no questions?</em></p></section>",
     "resource": null,
@@ -90,7 +90,7 @@
    "name": "Someone’s Watching the Ship",
    "type": "feature",
    "_id": "mV8k8y32LRVC6K2j",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
    "system": {
     "description": "<p>Reveal a droid or stranger scanning the ship’s registry.</p><section class=\"secret\" id=\"secret-wfQEBZZfEeEcrCh6\"><p><em>Who sent them? What happens if the PCs confront them?</em></p></section>",
     "resource": null,
@@ -110,7 +110,7 @@
    "name": "Lockdown",
    "type": "feature",
    "_id": "vctVZiVUx94Xaq3N",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to lock down the spaceport. A tractor field holds every ship in its bay. Start a consequence countdown (4); at 0, a Stormtrooper Squad (one Minion per PC) begins searching the bays.</p><section class=\"secret\" id=\"secret-7Lbd7x6X0dmoWfjv\"><p><em>What triggered the lockdown? Who else is desperate to leave?</em></p></section>",
     "resource": null,
@@ -139,7 +139,7 @@
        "consumeOnSuccess": false
       },
       "name": "Start Countdown",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -152,7 +152,7 @@
         "name": "Lockdown",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -184,10 +184,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -210,7 +210,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp"
    }
   },
   "appendNumber": false,

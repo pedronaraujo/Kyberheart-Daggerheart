@@ -2,7 +2,7 @@
  "_id": "91RnCTnYa8exCaTX",
  "name": "Campo de Batalha Congelado",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1000,
  "system": {
@@ -42,7 +42,7 @@
    "name": "Frio Cortante",
    "type": "feature",
    "_id": "x0trihs938ySAxxW",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
    "system": {
     "description": "<p>Cada PJ que passar uma cena ao ar livre sem equipamento de clima frio precisa ter sucesso em um Teste de Reação de Força ou marcar um Estresse.</p><section class=\"secret\" id=\"secret-rRmjKpHDgms6ClsK\"><p><em>Quem trouxe o casaco errado?</em></p></section>",
     "resource": null,
@@ -62,7 +62,7 @@
        "consumeOnSuccess": false
       },
       "name": "Teste de Reação",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -135,7 +135,7 @@
    "name": "Linha de Trincheiras",
    "type": "feature",
    "_id": "Tr31IJ2bM24CnluF",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
    "system": {
     "description": "<p>Ataques contra uma criatura nas trincheiras feitos de além do alcance Próximo têm desvantagem.</p><section class=\"secret\" id=\"secret-8bqblUmXakDMhu1V\"><p><em>Onde a linha de trincheiras se rompe?</em></p></section>",
     "resource": null,
@@ -155,7 +155,7 @@
    "name": "Avanço dos Caminhantes",
    "type": "feature",
    "_id": "AwDWD4Jj3d1RdU3C",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong>. Inicie uma contagem regressiva de consequência (5); em 0, os caminhantes alcançam o gerador de escudo e o destroem.</p><section class=\"secret\" id=\"secret-pVMGDGkgnVQs3kOo\"><p><em>O que pode parar um caminhante? Quem tem os cabos, os explosivos ou a coragem?</em></p></section>",
     "resource": null,
@@ -184,7 +184,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -197,7 +197,7 @@
         "name": "Avanço dos Caminhantes",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -225,7 +225,7 @@
    "name": "Ataque de Artilharia",
    "type": "feature",
    "_id": "huXnLPQHmPksIYib",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong>. Cada criatura em alcance Muito Próximo de um ponto em alcance Distante precisa fazer um Teste de Reação de Agilidade. Em uma falha, sofre <strong>2d10+2</strong> de dano físico; em um sucesso, sofre metade do dano.</p><section class=\"secret\" id=\"secret-RT1n0xaSuPikVC53\"><p><em>Quem está soterrado na neve?</em></p></section>",
     "resource": null,
@@ -254,7 +254,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
       "range": "veryClose",
       "target": {
        "type": "any",
@@ -334,10 +334,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -360,7 +360,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp"
    }
   },
   "appendNumber": false,

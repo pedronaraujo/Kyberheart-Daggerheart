@@ -2,7 +2,7 @@
  "_id": "iHZnYtAVOLaLBuD8",
  "name": "Tempestade de Íons",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/ion-storm.webp",
  "folder": "yCYOskAWLaP2LDRE",
  "sort": 2000,
  "system": {
@@ -47,7 +47,7 @@
    "name": "Interferência Estática",
    "type": "feature",
    "_id": "ThoSh9WbANVyHp9u",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/ion-storm.webp",
    "system": {
     "description": "<p>Ataques feitos de alcance Distante ou além têm desvantagem.</p><section class=\"secret\" id=\"secret-VJlkHEDkyu7x6SFt\"><p><em>O que os sensores mostram? O que deixam passar?</em></p></section>",
     "resource": null,
@@ -67,7 +67,7 @@
    "name": "Nave Abandonada à Deriva",
    "type": "feature",
    "_id": "AOtWpU7pA8YYhc2i",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/ion-storm.webp",
    "system": {
     "description": "<p>Uma nave morta flutua à deriva na tempestade. Uma tripulação que atraque e a vasculhe com um sucesso num Teste de Instinto ou Conhecimento encontra material aproveitável: role na tabela de Espólios na raridade Comum ou recupere o diário de bordo com uma pista.</p><section class=\"secret\" id=\"secret-e5VCOHVtMnvLMrQd\"><p><em>O que matou esta nave? Ainda há alguém, ou alguma coisa, a bordo?</em></p></section>",
     "resource": null,
@@ -87,7 +87,7 @@
    "name": "Surto de Íons",
    "type": "feature",
    "_id": "zViYu2uowpbnZ5E1",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/ion-storm.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong>. Cada nave precisa ter sucesso em um Teste de Reação de Conhecimento ou marcar um Estresse.</p><section class=\"secret\" id=\"secret-VztX5XBbZ0F6jtIV\"><p><em>Quais sistemas começam a falhar primeiro? Quem fica voando às cegas?</em></p></section>",
     "resource": null,
@@ -116,7 +116,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/ion-storm.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -193,10 +193,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/ion-storm.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -219,7 +219,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/ion-storm.webp"
    }
   },
   "appendNumber": false,

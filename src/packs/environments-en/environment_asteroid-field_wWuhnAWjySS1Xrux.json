@@ -2,7 +2,7 @@
  "_id": "wWuhnAWjySS1Xrux",
  "name": "Asteroid Field",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
  "folder": "yCYOskAWLaP2LDRE",
  "sort": 1900,
  "system": {
@@ -53,7 +53,7 @@
    "name": "Tumbling Rocks",
    "type": "feature",
    "_id": "aKF5fDlDHmJle4m7",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
    "system": {
     "description": "<p>A ship that moves farther than Very Close range through the field must succeed on an Agility Reaction Roll or mark a Stress.</p><section class=\"secret\" id=\"secret-1jp2ePlps6L2f4nq\"><p><em>Who’s flying, and how good are the odds?</em></p></section>",
     "resource": null,
@@ -73,7 +73,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reaction Roll",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -146,7 +146,7 @@
    "name": "Cover",
    "type": "feature",
    "_id": "QNvlBjP3lnOnBEpJ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
    "system": {
     "description": "<p>A ship that flies close to the larger rocks can become Hidden.</p><section class=\"secret\" id=\"secret-Mbc0cYHAXpvu7OFn\"><p><em>Which rock is big enough to hide a ship? Is it really a rock?</em></p></section>",
     "resource": null,
@@ -166,7 +166,7 @@
    "name": "Collision Course",
    "type": "feature",
    "_id": "c538XGlpntckkGyK",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to send a massive asteroid tumbling through the fight. Each ship within Close range of it must succeed on an Agility Reaction Roll or take <strong>1d8+3</strong> physical damage.</p><section class=\"secret\" id=\"secret-D03Q2HleGi7cLUJ0\"><p><em>What knocked it loose? Can the PCs steer a pursuer into it?</em></p></section>",
     "resource": null,
@@ -195,7 +195,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -275,10 +275,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -301,7 +301,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp"
    }
   },
   "appendNumber": false,

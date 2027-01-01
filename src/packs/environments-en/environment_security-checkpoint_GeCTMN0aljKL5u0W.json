@@ -2,7 +2,7 @@
  "_id": "GeCTMN0aljKL5u0W",
  "name": "Security Checkpoint",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 300,
  "system": {
@@ -54,7 +54,7 @@
    "name": "Scan and Search",
    "type": "feature",
    "_id": "29f1yIjHqaUqUOq8",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
    "system": {
     "description": "<p>Getting the crew through takes a Group Action Roll. The leader rolls Presence to bluff or show credentials, or Finesse to use forged ones, while the others make Reaction Rolls to keep their cover. On a success with Fear, the GM picks one PC to be pulled aside for a second inspection. On a failure, the scanners find something, and the crew must talk their way out, run, or fight.</p><section class=\"secret\" id=\"secret-uhqy7uNaKd0v2dzv\"><p><em>What are the guards looking for today? What do the PCs have that they shouldn’t?</em></p></section>",
     "resource": null,
@@ -74,7 +74,7 @@
    "name": "Crowded Queue",
    "type": "feature",
    "_id": "QRuMOYjf3txQp37Q",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
    "system": {
     "description": "<p>PCs have advantage on rolls to blend into the crowd, but any violence here injures bystanders.</p><section class=\"secret\" id=\"secret-ulooDaFa37WNHd6f\"><p><em>Who in line needs help? Who would report the PCs for a reward?</em></p></section>",
     "resource": null,
@@ -94,7 +94,7 @@
    "name": "Raise the Alarm",
    "type": "feature",
    "_id": "iMh1dgKtSIZPWTyJ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong>. Start a consequence countdown (3); at 0, the barricade seals and the checkpoint goes on High Alert: every adversary here gains a +1 bonus to its Difficulty until the PCs get clear.</p><section class=\"secret\" id=\"secret-xSvsss3p1xCU9vQ4\"><p><em>Where can the PCs run? Who sounded the alarm?</em></p></section>",
     "resource": null,
@@ -123,7 +123,7 @@
        "consumeOnSuccess": false
       },
       "name": "Start Countdown",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -136,7 +136,7 @@
         "name": "Raise the Alarm",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -164,7 +164,7 @@
    "name": "Wanted Bulletin",
    "type": "feature",
    "_id": "H6EP70zOXacgR8kE",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
    "system": {
     "description": "<p>When a PC with a known bounty or record approaches, you can <strong>spend a Fear</strong> to have the officer recognize them. If your table tracks Heat and this checkpoint serves the Pursuer, a Wanted party (Heat 3+) is recognized without spending Fear.</p><section class=\"secret\" id=\"secret-nipFWnUGkW13fiaK\"><p><em>What crime is on the bulletin? Is the picture even accurate?</em></p></section>",
     "resource": null,
@@ -193,7 +193,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -227,10 +227,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -253,7 +253,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp"
    }
   },
   "appendNumber": false,

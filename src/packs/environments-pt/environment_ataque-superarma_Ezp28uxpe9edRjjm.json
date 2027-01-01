@@ -2,7 +2,7 @@
  "_id": "Ezp28uxpe9edRjjm",
  "name": "Ataque à Superarma",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
  "folder": "yCYOskAWLaP2LDRE",
  "sort": 2400,
  "system": {
@@ -37,7 +37,7 @@
    "name": "Superlaser Recarregando",
    "type": "feature",
    "_id": "w8d9i2Wb34MgsEfC",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
    "system": {
     "description": "<p>Inicie uma contagem regressiva de consequência (4) que avança uma vez a cada turno do Mestre. Em 0, o superlaser dispara, destruindo uma nave capital aliada ou o mundo que é seu alvo, e a contagem reinicia.</p><section class=\"secret\" id=\"secret-GOytSZqRymKDgeSi\"><p><em>Qual é o próximo alvo? Quantos estão a bordo?</em></p></section>",
     "resource": null,
@@ -57,7 +57,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -70,7 +70,7 @@
         "name": "Superlaser Recarregando",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -98,7 +98,7 @@
    "name": "Escudo da Estação",
    "type": "feature",
    "_id": "DMIhwaGnSa54R0eR",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
    "system": {
     "description": "<p>Enquanto o escudo da estação estiver ativo, as naves não conseguem alcançar a superfície. Uma equipe de solo precisa primeiro derrubar o gerador de escudo.</p><section class=\"secret\" id=\"secret-gouYWlS1jwNfEk3X\"><p><em>Quem está na equipe de solo, e de quanto tempo ela precisa?</em></p></section>",
     "resource": null,
@@ -118,7 +118,7 @@
    "name": "Torretas de Superfície",
    "type": "feature",
    "_id": "l5TalDlwC27L9NtR",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
    "system": {
     "description": "<p>Quando uma nave se mover para o alcance Próximo da superfície da estação, ela precisa fazer um Teste de Reação de Agilidade. Em uma falha, sofre <strong>4d8+3</strong> de dano físico; em um sucesso, sofre metade do dano.</p><section class=\"secret\" id=\"secret-EhmFWJeENNIjnQ3a\"><p><em>Quão intenso é o fogo? Quem ainda está voando?</em></p></section>",
     "resource": null,
@@ -138,7 +138,7 @@
        "consumeOnSuccess": false
       },
       "name": "Teste de Reação",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -214,7 +214,7 @@
    "name": "Para Dentro da Superestrutura",
    "type": "feature",
    "_id": "Qolc5pNxrRFPxoZx",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
    "system": {
     "description": "<p>Alcançar o reator ou o duto de exaustão usa uma contagem regressiva de progresso (6), avançada por manobras e ataques bem-sucedidos. Em 0, um PJ pode dar o tiro final: um teste de ataque (20). Em um sucesso, a estação começa a explodir.</p><section class=\"secret\" id=\"secret-rZboheuDohJ3AsW1\"><p><em>Quem dá o tiro? Em que essa pessoa confia: no computador de mira ou em si mesma?</em></p></section>",
     "resource": null,
@@ -234,7 +234,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -247,7 +247,7 @@
         "name": "Para Dentro da Superestrutura",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -275,7 +275,7 @@
    "name": "A Armadilha se Fecha",
    "type": "feature",
    "_id": "KHlB7whIa4hy5me1",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
    "system": {
     "description": "<p><strong>Gaste 2 de Medo</strong>. Uma frota imperial chega em alcance Distante: um Superdestróier Estelar classe Executor e um Destróier Estelar classe Imperial.</p><section class=\"secret\" id=\"secret-ztqXkluiPmyAULEy\"><p><em>Por quanto tempo a frota consegue resistir? Quem vai ficar para trás para que outros façam a investida?</em></p></section>",
     "resource": null,
@@ -304,7 +304,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -343,10 +343,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -369,7 +369,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp"
    }
   },
   "appendNumber": false,

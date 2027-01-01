@@ -2,7 +2,7 @@
  "_id": "CjS52TVMkKoCSgYo",
  "name": "Carro das Nuvens de Casco Duplo",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
  "folder": "iRHXX4MrUXNllFf4",
  "sort": 900,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Canhões Blaster",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
    "_id": "1hJq5KNrw9KMs7wZ",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Apenas em Atmosfera",
    "type": "feature",
    "_id": "yRSC3iXdbx8wuXIQ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
    "system": {
     "description": "<p>O carro das nuvens não tem hiperpropulsor e só voa dentro da atmosfera de um planeta.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Dois Pilotos",
    "type": "feature",
    "_id": "OzlAK3nAOUlVOasc",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
    "system": {
     "description": "<p>Na primeira vez em cada cena que o carro das nuvens for marcar um Estresse, ele não marca.</p>",
     "resource": null,
@@ -158,7 +158,7 @@
    "name": "Formação de Escolta",
    "type": "feature",
    "_id": "bcbj3gitDe2Ifuhe",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
    "system": {
     "description": "<p>Quando outro carro das nuvens em alcance Próximo for alvo de um ataque, <strong>marque um Estresse</strong> para impor desvantagem a esse ataque.</p>",
     "resource": null,
@@ -187,7 +187,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -221,10 +221,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/twin-pod-cloud-car.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -239,7 +239,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -247,7 +247,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/twin-pod-cloud-car.webp"
    }
   },
   "appendNumber": false,

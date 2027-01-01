@@ -2,7 +2,7 @@
  "_id": "185JT902GuS5uSH8",
  "name": "Dentro de um Destróier Estelar",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/inside-a-star-destroyer.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1400,
  "system": {
@@ -51,7 +51,7 @@
    "name": "Quilômetros de Corredores",
    "type": "feature",
    "_id": "s2vd40b42T4ltdWC",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/inside-a-star-destroyer.webp",
    "system": {
     "description": "<p>Encontrar um destino sem um mapa exige um Teste de Conhecimento. Em uma falha, os PJs vão parar no convés errado, de frente para uma patrulha.</p><section class=\"secret\" id=\"secret-iasCblSIWYo6mO48\"><p><em>O que o mapa roubado mostra de errado?</em></p></section>",
     "resource": null,
@@ -71,7 +71,7 @@
    "name": "Uniformes Emprestados",
    "type": "feature",
    "_id": "kd25QYQUoqeKOqqm",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/inside-a-star-destroyer.webp",
    "system": {
     "description": "<p>PJs com uniformes roubados têm vantagem em Testes de Presença para evitar suspeitas, até fazerem algo que nenhum tripulante faria.</p><section class=\"secret\" id=\"secret-VuOQWzOW9ccZbofy\"><p><em>De quem é este uniforme?</em></p></section>",
     "resource": null,
@@ -91,7 +91,7 @@
    "name": "Controles do Raio Trator",
    "type": "feature",
    "_id": "r5FvEFU3PbGhxwMZ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/inside-a-star-destroyer.webp",
    "system": {
     "description": "<p>Um PJ que alcance o terminal remoto pode desativar o raio trator com um Teste de Finesse ou Conhecimento, libertando todas as naves no hangar.</p><section class=\"secret\" id=\"secret-yrDQeLhqHKGiCTwV\"><p><em>Quão exposto está o terminal? Quanto tempo até alguém notar?</em></p></section>",
     "resource": null,
@@ -111,7 +111,7 @@
    "name": "Compactador de Lixo",
    "type": "feature",
    "_id": "auhhdMZTqU4V1Meo",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/inside-a-star-destroyer.webp",
    "system": {
     "description": "<p>Prenda os PJs em um compactador enquanto as paredes começam a se fechar. Inicie uma contagem regressiva de consequência (3); em 0, cada PJ que ainda estiver lá dentro sofre <strong>3d10+1</strong> de dano físico.</p><section class=\"secret\" id=\"secret-GVH9uOFyMKdiKlQU\"><p><em>Como eles fazem as paredes pararem? O que mais há na água?</em></p></section>",
     "resource": null,
@@ -131,7 +131,7 @@
        "consumeOnSuccess": false
       },
       "name": "Usar",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/inside-a-star-destroyer.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -206,7 +206,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/inside-a-star-destroyer.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -219,7 +219,7 @@
         "name": "Compactador de Lixo",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/inside-a-star-destroyer.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -247,7 +247,7 @@
    "name": "Alerta Total",
    "type": "feature",
    "_id": "r291YfingCeEJH22",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/inside-a-star-destroyer.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong>. Inicie uma contagem regressiva de consequência (4); em 0, as portas blindadas do hangar se fecham e o terminal do raio trator é bloqueado, de modo que Controles do Raio Trator não pode mais ser usada. Os PJs precisam de outro jeito de sair da nave: um hangar diferente, uma cápsula de fuga ou a própria ponte de comando.</p><section class=\"secret\" id=\"secret-l6KHsTxKt7icx5VL\"><p><em>Que saída ainda está aberta? Quem precisa ficar para trás para segurá-la?</em></p></section>",
     "resource": null,
@@ -276,7 +276,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/inside-a-star-destroyer.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -289,7 +289,7 @@
         "name": "Alerta Total",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/inside-a-star-destroyer.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -321,10 +321,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/inside-a-star-destroyer.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -347,7 +347,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/inside-a-star-destroyer.webp"
    }
   },
   "appendNumber": false,

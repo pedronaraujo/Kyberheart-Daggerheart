@@ -2,7 +2,7 @@
  "_id": "e1r0SArmtrjPGHy0",
  "name": "Enxame de Mynocks",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/mynock-swarm.webp",
  "folder": "phvZn34harWuKggN",
  "sort": 7400,
  "system": {
@@ -34,7 +34,7 @@
   "experiences": {},
   "attack": {
    "name": "Mordidas Sugadoras",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/mynock-swarm.webp",
    "_id": "rhpNHQdil54kQD4h",
    "baseAction": false,
    "systemPath": "attack",
@@ -122,7 +122,7 @@
    "name": "Horda (1d4+1)",
    "type": "feature",
    "_id": "JfYCNgJ2yR4XUOby",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/mynock-swarm.webp",
    "system": {
     "description": "<p>Quando o Enxame tiver marcado metade ou mais de seus PV, o ataque padrão dele passa a causar <strong>1d4+1</strong> de dano físico.</p>",
     "resource": null,
@@ -136,7 +136,7 @@
    "effects": [
     {
      "name": "Horda (1d4+1)",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/mynock-swarm.webp",
      "_id": "3YHXdyf0vGzLe1Cm",
      "type": "base",
      "system": {
@@ -201,7 +201,7 @@
    "name": "Voador",
    "type": "feature",
    "_id": "QKoOBQEs2fntBEHE",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/mynock-swarm.webp",
    "system": {
     "description": "<p>Enquanto estiver voando, o Enxame tem um bônus de +2 na Dificuldade.</p>",
     "resource": null,
@@ -215,7 +215,7 @@
    "effects": [
     {
      "name": "Voador",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/mynock-swarm.webp",
      "_id": "rlQbdMMmZmVRYtQi",
      "type": "base",
      "system": {
@@ -267,7 +267,7 @@
    "name": "Sugar Energia",
    "type": "feature",
    "_id": "c13fdsffenXhYWvR",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/mynock-swarm.webp",
    "system": {
     "description": "<p>O Enxame sobrevive no vácuo. Quando o Enxame fizer um ataque bem-sucedido contra uma nave ou veículo, ele se agarra ao alvo. O alvo marca um Estresse cada vez que o Enxame receber o holofote, até que alguém o derrube com um ataque bem-sucedido.</p>",
     "resource": null,
@@ -291,10 +291,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/mynock-swarm.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -309,7 +309,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -317,7 +317,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/mynock-swarm.webp"
    }
   },
   "appendNumber": false,

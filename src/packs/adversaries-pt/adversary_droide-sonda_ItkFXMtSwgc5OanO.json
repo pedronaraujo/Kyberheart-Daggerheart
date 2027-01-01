@@ -2,7 +2,7 @@
  "_id": "ItkFXMtSwgc5OanO",
  "name": "Droide Sonda",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
  "folder": "uFs5EwQFHECPku7F",
  "sort": 900,
  "system": {
@@ -36,7 +36,7 @@
   },
   "attack": {
    "name": "Blaster",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
    "_id": "OnqfIhTrFJ0dLWRv",
    "baseAction": false,
    "systemPath": "attack",
@@ -124,7 +124,7 @@
    "name": "Sensores Flutuantes",
    "type": "feature",
    "_id": "y6Y02YxBr74VXQEr",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
    "system": {
     "description": "<p>O Droide Sonda pode voar, e PJs em alcance Distante dele não podem ficar Escondidos dele.</p>",
     "resource": null,
@@ -144,7 +144,7 @@
    "name": "Transmitir",
    "type": "feature",
    "_id": "1p5gxsTEpsFiS8GC",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
    "system": {
     "description": "<p><strong>Marque um Estresse</strong> para enviar um relatório sobre a localização dos PJs. Inicie uma contagem regressiva de consequência (4); em 0, um Esquadrão de Stormtroopers, um Lacaio por PJ, chega em alcance Distante.</p>",
     "resource": null,
@@ -173,7 +173,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -186,7 +186,7 @@
         "name": "Transmitir",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -213,7 +213,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -244,7 +244,7 @@
    "name": "Autodestruição",
    "type": "feature",
    "_id": "d3cu5Ff7EP6Am7eK",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
    "system": {
     "description": "<p>Quando o Droide Sonda fosse marcar seu último Ponto de Vida, em vez disso ele explode. Cada criatura em alcance Muito Próximo precisa ter sucesso em um Teste de Reação de Agilidade (12) ou sofre <strong>1d8+2</strong> de dano físico, e nada do droide pode ser aproveitado.</p>",
     "resource": null,
@@ -264,7 +264,7 @@
        "consumeOnSuccess": false
       },
       "name": "Teste de Reação",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
       "range": "veryClose",
       "target": {
        "type": "any",
@@ -344,10 +344,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/probe-droid.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -362,7 +362,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -370,7 +370,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/probe-droid.webp"
    }
   },
   "appendNumber": false,

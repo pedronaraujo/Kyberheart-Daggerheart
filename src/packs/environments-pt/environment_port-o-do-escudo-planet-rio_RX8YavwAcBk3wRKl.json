@@ -2,7 +2,7 @@
  "_id": "RX8YavwAcBk3wRKl",
  "name": "Portão do Escudo Planetário",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/planetary-shield-gate.webp",
  "folder": "yCYOskAWLaP2LDRE",
  "sort": 2300,
  "system": {
@@ -35,7 +35,7 @@
    "name": "Escudo Planetário",
    "type": "feature",
    "_id": "OiyCwaXCtcjtLip1",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/planetary-shield-gate.webp",
    "system": {
     "description": "<p>Naves e transmissões não conseguem atravessar o escudo, exceto pelo portão enquanto ele está aberto.</p><section class=\"secret\" id=\"secret-lbKPZdXUOso9DmEX\"><p><em>O que há no planeta que valha a pena selá-lo?</em></p></section>",
     "resource": null,
@@ -55,7 +55,7 @@
    "name": "Códigos de Autorização",
    "type": "feature",
    "_id": "zkyShCg7EFmW1YJt",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/planetary-shield-gate.webp",
    "system": {
     "description": "<p>Uma nave pode pedir passagem com códigos roubados e um Teste de Presença (17). Em um sucesso com Medo, o portão a deixa passar, mas registra os códigos como suspeitos.</p><section class=\"secret\" id=\"secret-ZZLBTyMSeztvacXx\"><p><em>De onde vieram os códigos? Quão antigos eles são?</em></p></section>",
     "resource": null,
@@ -75,7 +75,7 @@
    "name": "Portão se Fechando",
    "type": "feature",
    "_id": "sAsbtDDLtrhPPi3K",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/planetary-shield-gate.webp",
    "system": {
     "description": "<p>Quando o alarme soar, inicie uma contagem regressiva de consequência (4). Em 0, o portão é selado. Quem ainda estiver lá embaixo fica preso, e qualquer coisa que esteja dentro do portão quando ele se fechar é destruída.</p><section class=\"secret\" id=\"secret-hAB5B8koS7oaCyqy\"><p><em>Quem ainda está na superfície? Eles conseguem mandar uma mensagem antes que o portão se feche?</em></p></section>",
     "resource": null,
@@ -95,7 +95,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/planetary-shield-gate.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -108,7 +108,7 @@
         "name": "Portão se Fechando",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/planetary-shield-gate.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -136,7 +136,7 @@
    "name": "Derrubar o Portão",
    "type": "feature",
    "_id": "kTcdKbossddGPhfO",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/planetary-shield-gate.webp",
    "system": {
     "description": "<p>A estação do portão tem Dificuldade 17, limiares 22/40 e 6 de Casco. Destruí-la, ou jogar contra ela uma nave capital avariada, derruba o escudo inteiro.</p><section class=\"secret\" id=\"secret-OquTUYkCSBpING0T\"><p><em>Quanto vai custar derrubá-lo? Quem está disposto a pagar esse preço?</em></p></section>",
     "resource": null,
@@ -156,7 +156,7 @@
    "name": "Defesas do Portão",
    "type": "feature",
    "_id": "kC6WZvbxA04eKcy6",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/planetary-shield-gate.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong>. Cada nave em alcance Próximo do portão precisa fazer um Teste de Reação de Agilidade. Em uma falha, sofre <strong>3d8+3</strong> de dano físico; em um sucesso, sofre metade do dano.</p><section class=\"secret\" id=\"secret-dFxNyw5e8IVgeZbX\"><p><em>Qual bateria está disparando? Dá para silenciá-la?</em></p></section>",
     "resource": null,
@@ -185,7 +185,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/planetary-shield-gate.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -265,10 +265,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/planetary-shield-gate.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -291,7 +291,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/planetary-shield-gate.webp"
    }
   },
   "appendNumber": false,

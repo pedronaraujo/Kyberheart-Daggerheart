@@ -2,7 +2,7 @@
  "_id": "cEnngmKzh5GG4WwR",
  "name": "Dragonsnake",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
  "folder": "phvZn34harWuKggN",
  "sort": 7600,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Bite",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
    "_id": "l9ifh060eMmHB19D",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Submerged",
    "type": "feature",
    "_id": "symiZQCPQg5eEKId",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
    "system": {
     "description": "<p>While in water, the Dragonsnake is Hidden until it makes an attack.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Can’t Stomach Metal",
    "type": "feature",
    "_id": "bWFLCJ3zbWoPcIeD",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
    "system": {
     "description": "<p>When the Dragonsnake would make a swallowed droid mark a Hit Point, it spits them out to anywhere within Far range instead, and they mark a Stress.</p>",
     "resource": null,
@@ -158,7 +158,7 @@
    "name": "Drag Under",
    "type": "feature",
    "_id": "hRspUbUXc1a2yCDL",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
    "system": {
     "description": "<p><strong>Mark a Stress</strong> to attack a target within Melee range. On a success, they’re pulled underwater and Restrained. While held, they mark a Stress each time the Dragonsnake is spotlighted, until they break free with a successful Strength Roll (14).</p>",
     "resource": null,
@@ -187,7 +187,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mark 1 Stress",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
       "range": "melee",
       "target": {
        "type": "any",
@@ -240,7 +240,7 @@
    "effects": [
     {
      "name": "Drag Under",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
      "_id": "x53ZNq6fvwGLKtd7",
      "type": "base",
      "system": {
@@ -286,7 +286,7 @@
    "name": "Swallow",
    "type": "feature",
    "_id": "ikq4apxdsRifypMC",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to swallow a creature it’s holding underwater. The first time the Dragonsnake is spotlighted on each later GM turn, they mark a Hit Point. It spits them out when it takes Major damage or greater.</p>",
     "resource": null,
@@ -315,7 +315,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -349,10 +349,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/dragonsnake.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -367,7 +367,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -375,7 +375,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/dragonsnake.webp"
    }
   },
   "appendNumber": false,

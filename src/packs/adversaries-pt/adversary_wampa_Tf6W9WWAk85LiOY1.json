@@ -2,7 +2,7 @@
  "_id": "Tf6W9WWAk85LiOY1",
  "name": "Wampa",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
  "folder": "phvZn34harWuKggN",
  "sort": 7900,
  "system": {
@@ -36,7 +36,7 @@
   },
   "attack": {
    "name": "Garras",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
    "_id": "p8zDoN9wUMycRnfe",
    "baseAction": false,
    "systemPath": "attack",
@@ -124,7 +124,7 @@
    "name": "Caçador da Neve",
    "type": "feature",
    "_id": "Bz8WmC7ItNLuspoe",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
    "system": {
     "description": "<p>Na neve, o Wampa fica Escondido até atacar.</p>",
     "resource": null,
@@ -144,7 +144,7 @@
    "name": "Aterrorizante",
    "type": "feature",
    "_id": "SSfGjQ9AXvzDv6cs",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
    "system": {
     "description": "<p>Quando o Wampa fizer um ataque bem-sucedido, todos os PJs em alcance Próximo perdem uma Esperança e você ganha um Medo.</p>",
     "resource": null,
@@ -164,7 +164,7 @@
        "consumeOnSuccess": false
       },
       "name": "Perder 1 Esperança",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -216,7 +216,7 @@
        "consumeOnSuccess": false
       },
       "name": "Ganhar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -284,7 +284,7 @@
    "name": "Arrastar para a Toca",
    "type": "feature",
    "_id": "CDCSmHzEbM8Y0P3m",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
    "system": {
     "description": "<p>Faça um ataque contra um alvo em alcance Adjacente. Em um sucesso, cause <strong>2d8+3</strong> de dano físico. O alvo fica Imobilizado até se soltar com um Teste de Força (14) bem-sucedido, e o Wampa se move até o alcance Distante levando-o consigo.</p>",
     "resource": null,
@@ -304,7 +304,7 @@
        "consumeOnSuccess": false
       },
       "name": "Atacar",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
       "range": "melee",
       "target": {
        "type": "any",
@@ -379,7 +379,7 @@
    "effects": [
     {
      "name": "Arrastar para a Toca",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
      "_id": "7x2tMgXOkmMyyG6P",
      "type": "base",
      "system": {
@@ -425,7 +425,7 @@
    "name": "Frenesi",
    "type": "feature",
    "_id": "MgulloTRQNAhIURb",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
    "system": {
     "description": "<p>Quando o Wampa marcar Pontos de Vida, <strong>marque um Estresse</strong> para fazer um ataque padrão contra o atacante, se ele estiver em alcance Adjacente.</p>",
     "resource": null,
@@ -454,7 +454,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
       "range": "melee",
       "target": {
        "type": "any",
@@ -534,10 +534,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/wampa.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -552,7 +552,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -560,7 +560,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/wampa.webp"
    }
   },
   "appendNumber": false,

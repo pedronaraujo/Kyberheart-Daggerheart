@@ -2,7 +2,7 @@
  "_id": "ezz1MfTm014Ghb6q",
  "name": "Duelo Vulcânico",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1800,
  "system": {
@@ -41,7 +41,7 @@
    "name": "Rios de Fogo",
    "type": "feature",
    "_id": "3FPex3YNc1LwITRu",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
    "system": {
     "description": "<p>Uma criatura que terminar seu movimento à beira da lava marca um Estresse. Uma criatura que cair nela precisa ter sucesso em um Teste de Reação de Agilidade ou sofrer <strong>4d10+10</strong> de dano físico.</p><section class=\"secret\" id=\"secret-IK08ZhK395GSmm2n\"><p><em>Quão perto está a beirada?</em></p></section>",
     "resource": null,
@@ -61,7 +61,7 @@
        "consumeOnSuccess": false
       },
       "name": "Teste de Reação",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -137,7 +137,7 @@
    "name": "Ondas de Calor",
    "type": "feature",
    "_id": "XUfRIhlulR1f3RqC",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
    "system": {
     "description": "<p>Ataques à distância além do alcance Próximo têm desvantagem.</p><section class=\"secret\" id=\"secret-bwJ0zbNrbZmyErCO\"><p><em>O que se esconde na névoa de calor?</em></p></section>",
     "resource": null,
@@ -157,7 +157,7 @@
    "name": "Terreno Elevado",
    "type": "feature",
    "_id": "BubrPZVaGVp2iHnx",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
    "system": {
     "description": "<p>Uma criatura em terreno mais alto tem vantagem em testes de ataque contra uma criatura abaixo dela.</p><section class=\"secret\" id=\"secret-tb3AUp3BajufCZNi\"><p><em>Quem chega primeiro ao terreno elevado?</em></p></section>",
     "resource": null,
@@ -177,7 +177,7 @@
    "name": "Plataformas em Colapso",
    "type": "feature",
    "_id": "Dby9bsNhzxzO57Au",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong>. Cada criatura em uma plataforma que se quebra precisa ter sucesso em um Teste de Reação de Agilidade ou será levada para um ponto em alcance Distante e marcará um Estresse.</p><section class=\"secret\" id=\"secret-LtZbD6YCQJNazbfU\"><p><em>Para onde a plataforma está indo à deriva? Quem ficou em cima dela?</em></p></section>",
     "resource": null,
@@ -206,7 +206,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -279,7 +279,7 @@
    "name": "Últimas Palavras",
    "type": "feature",
    "_id": "RQkAlXvAIfeydRif",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
    "system": {
     "description": "<p>Quando um duelo aqui chegar ao fim, com um PJ ou um adversário importante marcando seu último Ponto de Vida, os dois lados podem falar uma última vez antes que o desfecho seja decidido.</p><section class=\"secret\" id=\"secret-GNtkda2Keumzv4vG\"><p><em>O que ficou por dizer entre eles? Ainda é possível voltar atrás?</em></p></section>",
     "resource": null,
@@ -303,10 +303,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -329,7 +329,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp"
    }
   },
   "appendNumber": false,

@@ -2,7 +2,7 @@
  "_id": "H78HCaiGzjgWay2Q",
  "name": "Sargento Clone",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
  "folder": "wuZY62djJgM6zOma",
  "sort": 2800,
  "system": {
@@ -41,7 +41,7 @@
   },
   "attack": {
    "name": "Rifle Blaster DC-15A",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
    "_id": "Uab89QZDNBWfCmca",
    "baseAction": false,
    "systemPath": "attack",
@@ -129,7 +129,7 @@
    "name": "Avancem!",
    "type": "feature",
    "_id": "bhalrA3W6bx6GugN",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
    "system": {
     "description": "<p><strong>Gaste 2 Medos</strong> para dar o holofote ao Sargento e a até <strong>2d4</strong> aliados clones em alcance Distante. Cada um deles pode se mover em alcance Próximo antes de agir.</p>",
     "resource": null,
@@ -158,7 +158,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 2 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -188,7 +188,7 @@
    "name": "Pedir Reforços",
    "type": "feature",
    "_id": "XD5nSAIX5KWTBg0c",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
    "system": {
     "description": "<p><strong>Marque um Estresse</strong> para trazer à cena um Esquadrão de Soldados Clones, um Lacaio por PJ, em alcance Distante.</p>",
     "resource": null,
@@ -217,7 +217,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -248,7 +248,7 @@
    "name": "Ímpeto",
    "type": "feature",
    "_id": "3KRM9PLymlGK6aGW",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
    "system": {
     "description": "<p>Quando o Sargento tiver sucesso em um ataque contra um PJ, você ganha um Medo.</p>",
     "resource": null,
@@ -268,7 +268,7 @@
        "consumeOnSuccess": false
       },
       "name": "Ganhar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -340,10 +340,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/clone-sergeant.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -358,7 +358,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -366,7 +366,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/clone-sergeant.webp"
    }
   },
   "appendNumber": false,

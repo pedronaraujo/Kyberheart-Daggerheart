@@ -2,7 +2,7 @@
  "_id": "wWuhnAWjySS1Xrux",
  "name": "Campo de Asteroides",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
  "folder": "yCYOskAWLaP2LDRE",
  "sort": 1900,
  "system": {
@@ -53,7 +53,7 @@
    "name": "Rochas Rodopiantes",
    "type": "feature",
    "_id": "aKF5fDlDHmJle4m7",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
    "system": {
     "description": "<p>Uma nave que se mover além do alcance Muito Próximo pelo campo precisa ter sucesso em um Teste de Reação de Agilidade ou marcar um Estresse.</p><section class=\"secret\" id=\"secret-1jp2ePlps6L2f4nq\"><p><em>Quem está pilotando, e quão boas são as chances?</em></p></section>",
     "resource": null,
@@ -73,7 +73,7 @@
        "consumeOnSuccess": false
       },
       "name": "Teste de Reação",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -146,7 +146,7 @@
    "name": "Cobertura",
    "type": "feature",
    "_id": "QNvlBjP3lnOnBEpJ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
    "system": {
     "description": "<p>Uma nave que voar perto das rochas maiores pode ficar Escondida.</p><section class=\"secret\" id=\"secret-Mbc0cYHAXpvu7OFn\"><p><em>Qual rocha é grande o bastante para esconder uma nave? É mesmo uma rocha?</em></p></section>",
     "resource": null,
@@ -166,7 +166,7 @@
    "name": "Rota de Colisão",
    "type": "feature",
    "_id": "c538XGlpntckkGyK",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para lançar um asteroide enorme rodopiando pelo meio da luta. Cada nave em alcance Próximo dele precisa ter sucesso em um Teste de Reação de Agilidade ou sofrer <strong>1d8+3</strong> de dano físico.</p><section class=\"secret\" id=\"secret-D03Q2HleGi7cLUJ0\"><p><em>O que a soltou? Os PJs conseguem atrair um perseguidor para cima dela?</em></p></section>",
     "resource": null,
@@ -195,7 +195,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -275,10 +275,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -301,7 +301,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp"
    }
   },
   "appendNumber": false,

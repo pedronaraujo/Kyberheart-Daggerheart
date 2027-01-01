@@ -2,7 +2,7 @@
  "_id": "sPXdvKrIdLCt2Iyp",
  "name": "Cantina Antro de Escória",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 0,
  "system": {
@@ -41,7 +41,7 @@
    "name": "Quais São as Novidades?",
    "type": "feature",
    "_id": "kFpBlVxnMVVtPB4m",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
    "system": {
     "description": "<p>Um PJ pode perguntar ao barman ou aos clientes sobre notícias locais, boatos e trabalho com um Teste de Presença. Em um sucesso, ele escolhe dois dos detalhes abaixo, ou três em um sucesso crítico. Em uma falha, escolhe um e marca um Estresse.</p><ul><li>Um boato ligado ao antecedente de um PJ</li><li>Um serviço envolvendo uma ameaça ou oportunidade próxima</li><li>Uma nave ou um piloto para contratar</li><li>Um aviso sobre quem mais está na cidade <em>Quem sabe o quê? O que os frequentadores começam a dizer sobre os PJs?</em></li></ul>",
     "resource": null,
@@ -61,7 +61,7 @@
    "name": "Apostas Altas",
    "type": "feature",
    "_id": "HgVuJ5yxscalmdPb",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
    "system": {
     "description": "<p>Um PJ pode entrar num jogo de cartas ou dados com um Teste de Presença ou Instinto. Em um sucesso, ele ganha <strong>1d4</strong> punhados de créditos (<strong>2d4</strong> em um sucesso crítico). Em uma falha, perde um punhado de créditos ou marca um Estresse.</p><section class=\"secret\" id=\"secret-cjRL3gGPbjSjD2Pq\"><p><em>Quem está na mesa? Quem está trapaceando, e quem percebe?</em></p></section>",
     "resource": null,
@@ -81,7 +81,7 @@
    "name": "Nada de Droides",
    "type": "feature",
    "_id": "F6VUUhEyW5OdxqKj",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
    "system": {
     "description": "<p>O barman se recusa a servir droides. PJs e companheiros droides têm desvantagem em Testes de Presença com os funcionários.</p><section class=\"secret\" id=\"secret-t510Z93Tb7RSXeO5\"><p><em>Por que o barman odeia droides? Quem concorda com ele?</em></p></section>",
     "resource": null,
@@ -101,7 +101,7 @@
    "name": "Estranho Encapuzado",
    "type": "feature",
    "_id": "3jxuBNDimhYkLCdj",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
    "system": {
     "description": "<p>Revele um estranho observando os PJs de uma mesa reservada num canto escuro.</p><section class=\"secret\" id=\"secret-JsmeKrwM3hb2IRYz\"><p><em>O que querem? Há quanto tempo estão seguindo o grupo?</em></p></section>",
     "resource": null,
@@ -121,7 +121,7 @@
    "name": "Blasters em Punho",
    "type": "feature",
    "_id": "hDmcZ6ENabAi60Nd",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para iniciar uma briga ou um tiroteio. Enquanto durar, um PJ que se mover pelo salão deve ter sucesso em um Teste de Agilidade ou Presença ou receber <strong>1d6+2</strong> de dano físico. Um PJ pode ativar esta característica ao provocar o cliente errado.</p><section class=\"secret\" id=\"secret-JWhqG3CuDEJtVDIq\"><p><em>Quem atirou primeiro? O que será preciso para parar isso antes que as autoridades cheguem?</em></p></section>",
     "resource": null,
@@ -150,7 +150,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -230,10 +230,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -256,7 +256,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/wretched-hive-cantina.webp"
    }
   },
   "appendNumber": false,

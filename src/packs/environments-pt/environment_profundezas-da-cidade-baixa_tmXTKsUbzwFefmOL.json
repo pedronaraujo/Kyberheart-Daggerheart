@@ -2,7 +2,7 @@
  "_id": "tmXTKsUbzwFefmOL",
  "name": "Profundezas da Cidade Baixa",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 900,
  "system": {
@@ -52,7 +52,7 @@
    "name": "Níveis sem Fim",
    "type": "feature",
    "_id": "0FdHSvaiLfwtuOXV",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
    "system": {
     "description": "<p>Encontrar um lugar específico exige um Teste de Instinto ou Conhecimento. Em uma falha, os PJs se perdem, e o Mestre faz um movimento.</p><section class=\"secret\" id=\"secret-psDGqjBYMEgJWufA\"><p><em>Que ponto de referência os moradores usam para se orientar?</em></p></section>",
     "resource": null,
@@ -72,7 +72,7 @@
    "name": "Mercado Negro",
    "type": "feature",
    "_id": "tSxG61Z33hMvC6rl",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
    "system": {
     "description": "<p>Quase tudo está à venda aqui embaixo, inclusive mercadorias ilegais, pelo dobro do preço normal.</p><section class=\"secret\" id=\"secret-RVKp7FlAYum6aOVz\"><p><em>Quem manda no mercado? Quanto custa comprar o silêncio dessa gente?</em></p></section>",
     "resource": null,
@@ -92,7 +92,7 @@
    "name": "Queda de Destroços",
    "type": "feature",
    "_id": "IBHQMJxufPSmUXdK",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
    "system": {
     "description": "<p>Cada PJ embaixo dos destroços que caem precisa ter sucesso em um Teste de Reação de Agilidade ou sofrer <strong>2d8+2</strong> de dano físico.</p><section class=\"secret\" id=\"secret-sQGYe14mTzE5m4px\"><p><em>O que caiu, e foi mesmo um acidente?</em></p></section>",
     "resource": null,
@@ -112,7 +112,7 @@
        "consumeOnSuccess": false
       },
       "name": "Teste de Reação",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -188,7 +188,7 @@
    "name": "Território de Gangue",
    "type": "feature",
    "_id": "jv4RnWTGYqpzEB4O",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
    "system": {
     "description": "<p>Quando os PJs entrarem em território marcado, você pode <strong>gastar um Medo</strong> para que a gangue local exija um pedágio ou ataque com um grupo de Saqueadores Piratas por PJ (como membros da gangue).</p><section class=\"secret\" id=\"secret-ocaSQbnacrYX2HH4\"><p><em>Que símbolo marca o território deles? O que faria os PJs ganharem o respeito deles?</em></p></section>",
     "resource": null,
@@ -217,7 +217,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -251,10 +251,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -277,7 +277,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp"
    }
   },
   "appendNumber": false,

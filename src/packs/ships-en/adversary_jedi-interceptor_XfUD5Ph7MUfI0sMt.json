@@ -2,7 +2,7 @@
  "_id": "XfUD5Ph7MUfI0sMt",
  "name": "Jedi Interceptor",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/jedi-interceptor.webp",
  "folder": "iRHXX4MrUXNllFf4",
  "sort": 1400,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Laser Cannons",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/jedi-interceptor.webp",
    "_id": "2y4BpbK3sWgHwWaA",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Agile",
    "type": "feature",
    "_id": "iX2G7AXrWY4C0xIe",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/jedi-interceptor.webp",
    "system": {
     "description": "<p>Attacks against the Interceptor from Far range or beyond have disadvantage.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Force Reflexes",
    "type": "feature",
    "_id": "XSQqIwlReIC7OpcU",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/jedi-interceptor.webp",
    "system": {
     "description": "<p>When an attack would hit the Interceptor, <strong>mark a Stress</strong> to make the attacker reroll and use the lower result.</p>",
     "resource": null,
@@ -167,7 +167,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mark 1 Stress",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/jedi-interceptor.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -197,7 +197,7 @@
    "name": "Ion Cannons",
    "type": "feature",
    "_id": "zA6oJGmOuIrvQd3E",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/jedi-interceptor.webp",
    "system": {
     "description": "<p><strong>Mark a Stress</strong> to make an attack against a ship within Close range. On a success, deal <strong>2d8+3</strong> physical damage, and the target marks a Stress.</p>",
     "resource": null,
@@ -226,7 +226,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mark 1 Stress",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/jedi-interceptor.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -325,10 +325,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/jedi-interceptor.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -343,7 +343,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -351,7 +351,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/jedi-interceptor.webp"
    }
   },
   "appendNumber": false,

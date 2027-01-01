@@ -2,7 +2,7 @@
  "_id": "Tf6W9WWAk85LiOY1",
  "name": "Wampa",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
  "folder": "phvZn34harWuKggN",
  "sort": 7900,
  "system": {
@@ -36,7 +36,7 @@
   },
   "attack": {
    "name": "Claws",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
    "_id": "p8zDoN9wUMycRnfe",
    "baseAction": false,
    "systemPath": "attack",
@@ -124,7 +124,7 @@
    "name": "Snow Hunter",
    "type": "feature",
    "_id": "Bz8WmC7ItNLuspoe",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
    "system": {
     "description": "<p>In snow, the Wampa is Hidden until it attacks.</p>",
     "resource": null,
@@ -144,7 +144,7 @@
    "name": "Terrifying",
    "type": "feature",
    "_id": "SSfGjQ9AXvzDv6cs",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
    "system": {
     "description": "<p>When the Wampa makes a successful attack, all PCs within Close range lose a Hope and you gain a Fear.</p>",
     "resource": null,
@@ -164,7 +164,7 @@
        "consumeOnSuccess": false
       },
       "name": "Lose 1 Hope",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -216,7 +216,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gain 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -284,7 +284,7 @@
    "name": "Drag to the Lair",
    "type": "feature",
    "_id": "CDCSmHzEbM8Y0P3m",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
    "system": {
     "description": "<p>Make an attack against a target within Melee range. On a success, deal <strong>2d8+3</strong> physical damage. The target is Restrained until they break free with a successful Strength Roll (14), and the Wampa moves up to Far range away with them.</p>",
     "resource": null,
@@ -304,7 +304,7 @@
        "consumeOnSuccess": false
       },
       "name": "Attack",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
       "range": "melee",
       "target": {
        "type": "any",
@@ -379,7 +379,7 @@
    "effects": [
     {
      "name": "Drag to the Lair",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
      "_id": "7x2tMgXOkmMyyG6P",
      "type": "base",
      "system": {
@@ -425,7 +425,7 @@
    "name": "Frenzy",
    "type": "feature",
    "_id": "MgulloTRQNAhIURb",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
    "system": {
     "description": "<p>When the Wampa marks Hit Points, <strong>mark a Stress</strong> to make a standard attack against the attacker if they’re within Melee range.</p>",
     "resource": null,
@@ -454,7 +454,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mark 1 Stress",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
       "range": "melee",
       "target": {
        "type": "any",
@@ -534,10 +534,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/wampa.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -552,7 +552,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -560,7 +560,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/wampa.webp"
    }
   },
   "appendNumber": false,

@@ -2,7 +2,7 @@
  "_id": "luMBIuLbQV28ueWB",
  "name": "Caça Estelar ARC-170",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/arc-170-starfighter.webp",
  "folder": "iRHXX4MrUXNllFf4",
  "sort": 1300,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Canhões Laser Pesados",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/arc-170-starfighter.webp",
    "_id": "7fW8QHrilhAQHZtU",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Artilheiro de Cauda",
    "type": "feature",
    "_id": "OsKf4BjfP1BCr3Vl",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/arc-170-starfighter.webp",
    "system": {
     "description": "<p>Quando uma nave inimiga atacar o ARC-170 a partir do alcance Próximo, <strong>marque um Estresse</strong> para fazer um ataque padrão contra ela.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/arc-170-starfighter.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -223,7 +223,7 @@
    "name": "Torpedos de Prótons",
    "type": "feature",
    "_id": "EGaMyNa2bRDbAiVF",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/arc-170-starfighter.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para fazer um ataque contra uma nave em alcance Distante. Em um sucesso, cause <strong>2d10+5</strong> de dano físico. Este ataque ignora a penalidade de escala.</p>",
     "resource": null,
@@ -252,7 +252,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/arc-170-starfighter.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -332,10 +332,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/arc-170-starfighter.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -350,7 +350,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -358,7 +358,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/arc-170-starfighter.webp"
    }
   },
   "appendNumber": false,

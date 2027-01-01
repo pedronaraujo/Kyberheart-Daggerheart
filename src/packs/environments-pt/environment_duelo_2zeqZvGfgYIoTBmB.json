@@ -2,7 +2,7 @@
  "_id": "2zeqZvGfgYIoTBmB",
  "name": "Duelo",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/duel.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1300,
  "system": {
@@ -38,7 +38,7 @@
    "name": "Força Relativa",
    "type": "feature",
    "_id": "hn1IlaDvq27cn4h0",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/duel.webp",
    "system": {
     "description": "<p>A Dificuldade deste ambiente é igual à Dificuldade do desafiante.</p><section class=\"secret\" id=\"secret-QA8iFSUMaOKN7KoN\"><p><em>Quem lança o desafio, e pelo que está lutando?</em></p></section>",
     "resource": null,
@@ -58,7 +58,7 @@
    "name": "Desafio Aceito",
    "type": "feature",
    "_id": "UomNc20XTggu4ftZ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/duel.webp",
    "system": {
     "description": "<p>Quando um adversário desafiar um PJ para um combate singular, o PJ escolhe se aceita. Se recusar, ele marca um Estresse e você ganha um Medo. Se aceitar, inicie contagens regressivas vinculadas: Vitória (progresso, 6) e Derrota (consequência, 4), avançadas pelos testes do PJ desafiado. Se Vitória chegar a 0 primeiro, o PJ vence e cobra um favor ou uma concessão do desafiante. Se Derrota chegar a 0 primeiro, o desafiante vence e cobra um do PJ.</p><section class=\"secret\" id=\"secret-GQYtsFp4K9zdqiA2\"><p><em>O que cada lado pode ganhar? É até a morte ou até o primeiro sangue?</em></p></section>",
     "resource": null,
@@ -78,7 +78,7 @@
    "name": "Regras de Combate",
    "type": "feature",
    "_id": "v5RZ17ycOOYsPeNy",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/duel.webp",
    "system": {
     "description": "<p>Durante o duelo, apenas o PJ desafiado faz testes de ação. O resto da tripulação ajuda de fora: pode Ajudar um Aliado, fazer Testes de Reação no Teste de Ação em Grupo do PJ desafiado e usar características que não afetem diretamente o desafiante.</p><section class=\"secret\" id=\"secret-nRnTYg4jQZedlfpc\"><p><em>Onde o duelo acontece? Como a tripulação pode ajudar sem quebrar as regras?</em></p></section>",
     "resource": null,
@@ -98,7 +98,7 @@
    "name": "Truques Sujos",
    "type": "feature",
    "_id": "i9h7FDbDJXdukIxA",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/duel.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para que o desafiante ou um de seus aliados trapaceie: um blaster escondido, um empurrão com a Força em direção a um precipício, um atirador nas vigas. Um PJ que tenha sucesso em um Teste de Reação de Instinto percebe e pode responder na mesma moeda.</p><section class=\"secret\" id=\"secret-6NIy0bb01jId0H20\"><p><em>O que é proibido neste duelo? Quem está disposto a quebrar as regras para vencer?</em></p></section>",
     "resource": null,
@@ -127,7 +127,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/duel.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -185,10 +185,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/duel.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -211,7 +211,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/duel.webp"
    }
   },
   "appendNumber": false,

@@ -102,7 +102,7 @@ export async function act(actor, id, { crew, improvised = false, role } = {}) {
         if (id === 'ram') await gm('mark', { uuid: actor.uuid, key: 'hitPoints', value: 2 });
     }
     await say(`${name}: ${outcome(r)}`, `<p>${L(`Act.${id}.${r.ok ? 'text' : 'fail'}`)}</p>${extra}`, { actor: pc });
-    if (a.adv) onCraftRoll(actor, r);
+    if (a.adv && !(id === 'dock' && r.ok)) onCraftRoll(actor, r);
 }
 async function reroute(actor) {
     const c = craftOf(actor), down = Object.entries(c.down ?? {}).filter(([, v]) => v).map(([k]) => k), free = c.shields.value > 0;

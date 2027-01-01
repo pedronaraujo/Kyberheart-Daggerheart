@@ -13,10 +13,12 @@ def folderA(pack,key,names,parent=None,color=None,sort=0):
     i=folder(pack,key,names[LANG],parent,color,sort)
     next(x for x in PK[pack] if x['_id']==i)['type']='Actor'; return i
 def proto(name,img,size=1,disp=-1,link=False):
-    return {'name':name,'displayName':30 if link else 20,'actorLink':link,'width':size,'height':size,'texture':{'src':img,'anchorX':.5,'anchorY':.5,'fit':'cover','scaleX':1,'scaleY':1,'tint':'#ffffff','alphaThreshold':.75},
-     'disposition':disp,'displayBars':20,'bar1':{'attribute':'resources.hitPoints'},'bar2':{'attribute':'resources.stress'},'ring':{'enabled':True,'colors':{'ring':'#c8a24a','background':'#05070d'},'effects':1,'subject':{'scale':1,'texture':img}},'appendNumber':False,'prependAdjective':False,'lockRotation':False,'rotation':0,'alpha':1}
+    t=img.replace('/assets/art/','/assets/tokens/')
+    img=t if os.path.exists(t.replace(f'modules/{MOD}/','')) else img
+    return {'name':name,'displayName':30 if link else 20,'actorLink':link,'width':size,'height':size,'texture':{'src':img,'anchorX':.5,'anchorY':.5,'fit':'contain','scaleX':1,'scaleY':1,'tint':'#ffffff','alphaThreshold':.75},
+     'disposition':disp,'displayBars':20,'bar1':{'attribute':'resources.hitPoints'},'bar2':{'attribute':'resources.stress'},'ring':{'enabled':'/tokens/' not in img,'colors':{'ring':'#c8a24a','background':'#05070d'},'effects':1,'subject':{'scale':1,'texture':img}},'appendNumber':False,'prependAdjective':False,'lockRotation':False,'rotation':0,'alpha':1}
 LB={'en':{'fear':'Spend {n} Fear','stress':'Mark {n} Stress','count':'Start Countdown','summon':'Reinforcements','save':'Reaction Roll','gain':'Gain 1 Fear','lose':'Lose 1 Hope','spot':'Spotlight Again'},
-    'pt':{'fear':'Gastar {n} Medo','stress':'Marcar {n} Estresse','count':'Iniciar Contagem','summon':'Reforços','save':'Teste de Reação','gain':'Ganhar 1 Medo','lose':'Perder 1 Esperança','spot':'Mais um Foco'}}
+    'pt':{'fear':'Gastar {n} Medo','stress':'Marcar {n} Estresse','count':'Iniciar Contagem','summon':'Reforços','save':'Teste de Reação','gain':'Ganhar 1 Medo','lose':'Perder 1 Esperança','spot':'Mais um Holofote'}}
 ANAMES=sorted({r['name'] for k in('adversaries','ships') for r in AD[k]},key=len,reverse=True)
 def aid(n): return rid('adv:'+n)
 ISSHIP={r['name'] for r in AD['ships']}

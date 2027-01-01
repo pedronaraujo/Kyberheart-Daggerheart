@@ -2,7 +2,7 @@
  "_id": "dnfwxPUmLUua7m4k",
  "name": "Batalha de Frotas",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
  "folder": "yCYOskAWLaP2LDRE",
  "sort": 2200,
  "system": {
@@ -45,7 +45,7 @@
    "name": "Fogo Cruzado",
    "type": "feature",
    "_id": "86teKxdf0yyxPIuh",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
    "system": {
     "description": "<p>Uma nave que se mover entre duas naves capitais em alcance Distante uma da outra precisa fazer um Teste de Reação de Agilidade. Em uma falha, sofre <strong>3d8+3</strong> de dano físico; em um sucesso, sofre metade do dano.</p><section class=\"secret\" id=\"secret-Znk9iL0HpVJjP24Y\"><p><em>De quem são esses canhões? Alguém está atirando no próprio lado?</em></p></section>",
     "resource": null,
@@ -65,7 +65,7 @@
        "consumeOnSuccess": false
       },
       "name": "Teste de Reação",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -141,7 +141,7 @@
    "name": "Mirar na Nave Capitânia",
    "type": "feature",
    "_id": "BB0JY5GUGHvlZjAx",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
    "system": {
     "description": "<p>Inicie uma contagem regressiva de progresso (8). Ataques e missões contra a ponte, os geradores de escudo ou os motores da nave capitânia inimiga a avançam. Em 0, a nave capitânia fica incapacitada; todos os Lacaios inimigos recuam e o resto da frota cai em desordem.</p><section class=\"secret\" id=\"secret-ELe109IS7x3eFXis\"><p><em>Qual é o ponto fraco da nave capitânia? Quem precisa chegar perto o bastante para atingi-lo?</em></p></section>",
     "resource": null,
@@ -161,7 +161,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -174,7 +174,7 @@
         "name": "Mirar na Nave Capitânia",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -202,7 +202,7 @@
    "name": "Cortina de Caças",
    "type": "feature",
    "_id": "g6rlD0ceXDIKVgHQ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para trazer uma Esquadrilha de Caças TIE ou uma Esquadrilha de Droides Abutre (um Lacaio por PJ) para a cena em alcance Próximo da nave de um PJ.</p><section class=\"secret\" id=\"secret-tAbkgtjHCkMb9pPg\"><p><em>De onde eles decolaram? Quem está voando na liderança?</em></p></section>",
     "resource": null,
@@ -231,7 +231,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -262,7 +262,7 @@
    "name": "Nave Capital se Despedaça",
    "type": "feature",
    "_id": "f088pHSYwpAlcMmH",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
    "system": {
     "description": "<p>Uma nave capital atingida, inimiga ou aliada, se despedaça. Cada nave em alcance Próximo dela precisa fazer um Teste de Reação de Agilidade. Em uma falha, sofre <strong>3d10+1</strong> de dano físico; em um sucesso, sofre metade do dano.</p><section class=\"secret\" id=\"secret-G3BLyN4jUKjLhCu5\"><p><em>De quem era a nave? Quem ainda está a bordo?</em></p></section>",
     "resource": null,
@@ -282,7 +282,7 @@
        "consumeOnSuccess": false
       },
       "name": "Teste de Reação",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -358,7 +358,7 @@
    "name": "Saindo do Hiperespaço",
    "type": "feature",
    "_id": "cgpaVMeabHLYtH93",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
    "system": {
     "description": "<p><strong>Gaste 2 de Medo</strong> para trazer um Destróier Estelar classe Imperial ou um Destróier classe Providence para a cena em alcance Muito Distante.</p><section class=\"secret\" id=\"secret-V8ovWLiKf7N7n1oi\"><p><em>Quem deu o chamado? O que a chegada dela corta?</em></p></section>",
     "resource": null,
@@ -387,7 +387,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços: Destróier Estelar classe Imperial",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -426,7 +426,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços: Destróier classe Providence",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -461,10 +461,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -487,7 +487,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp"
    }
   },
   "appendNumber": false,

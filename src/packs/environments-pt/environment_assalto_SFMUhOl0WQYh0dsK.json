@@ -2,7 +2,7 @@
  "_id": "SFMUhOl0WQYh0dsK",
  "name": "Assalto",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1200,
  "system": {
@@ -49,7 +49,7 @@
    "name": "O Plano",
    "type": "feature",
    "_id": "hfnG5dut8ciqnsHr",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
    "system": {
     "description": "<p>Antes do serviço, cada jogador descreve um obstáculo que espera encontrar e como seu PJ se prepara para ele, como estudar o local, comprar códigos de acesso ou subornar um guarda, e então faz um teste de ação. Em um sucesso, consegue a informação ou ferramenta que queria. Em um sucesso com Medo, ela vem com um porém: os códigos funcionam, mas só até a próxima troca de turno.</p><section class=\"secret\" id=\"secret-QiJpwbggytiyp8qe\"><p><em>Quem é o contato lá dentro? O que todos presumem que vai dar errado?</em></p></section>",
     "resource": null,
@@ -69,7 +69,7 @@
    "name": "O Serviço",
    "type": "feature",
    "_id": "Mqm9Pheg6gpDnPzP",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
    "system": {
     "description": "<p>Nomeie o alvo e inicie contagens regressivas vinculadas: Golpe (progresso, 12) e Descoberta (consequência, 10). Testes feitos para executar o serviço avançam as duas. Se Golpe chegar a 0 primeiro, use Fuga. Se Descoberta chegar a 0 primeiro, ganhe <strong>1d4</strong> de Medo e use Alarme.</p><section class=\"secret\" id=\"secret-9gwcjHwvluFYigeL\"><p><em>Qual é o alvo, e a quem pertence? O que acontece com a tripulação se for pega?</em></p></section>",
     "resource": null,
@@ -89,7 +89,7 @@
    "name": "Eu Já Previa Isso",
    "type": "feature",
    "_id": "pUZ94NblH2al6sUg",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
    "system": {
     "description": "<p>Uma vez por sessão, um PJ pode <strong>gastar uma Esperança</strong> para revelar como se preparou para exatamente este momento: uma senha, uma rota escondida, um uniforme roubado ou um consumível comum guardado na bota.</p><section class=\"secret\" id=\"secret-zQFmU4u8ROUDIpZE\"><p><em>Como eles souberam? A quem ficaram devendo por isso?</em></p></section>",
     "resource": null,
@@ -109,7 +109,7 @@
    "name": "Fuga",
    "type": "feature",
    "_id": "UWUB3YBDaJHJaoot",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
    "system": {
     "description": "<p>Quando Golpe chegar a 0, a tripulação está com o prêmio e precisa escapar com um Teste de Ação em Grupo. Em uma falha, cada PJ sofre <strong>2d12</strong> de dano físico direto e marca um Estresse enquanto abre caminho lutando.</p><section class=\"secret\" id=\"secret-kV5hX04wbEjG7eNd\"><p><em>O que dá errado na saída? A nave de fuga ainda está esperando?</em></p></section>",
     "resource": null,
@@ -129,7 +129,7 @@
        "consumeOnSuccess": false
       },
       "name": "Usar",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -224,7 +224,7 @@
    "name": "Alarme",
    "type": "feature",
    "_id": "doCnRugJRu0ACcii",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
    "system": {
     "description": "<p>Quando Descoberta chegar a 0, a tripulação é avistada e o local entra em Alerta Máximo. Traga um adversário de patamar 2 por PJ e passe o holofote para um deles imediatamente. Enquanto o local estiver em Alerta Máximo, todo adversário aqui recebe um bônus de +1 na Dificuldade. Se a sua mesa usa Calor, marque 1 de Calor.</p><section class=\"secret\" id=\"secret-a1AxwCNFzo7RfxbN\"><p><em>Quem deu o alarme? O que os guardas sabem sobre este lugar que a tripulação não sabe?</em></p></section>",
     "resource": null,
@@ -248,10 +248,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -274,7 +274,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp"
    }
   },
   "appendNumber": false,

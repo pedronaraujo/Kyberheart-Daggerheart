@@ -2,7 +2,7 @@
  "_id": "MD5t0MBPRfFEvo1t",
  "name": "Câmara do Senado",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1500,
  "system": {
@@ -46,7 +46,7 @@
    "name": "Debate em Plenário",
    "type": "feature",
    "_id": "3HFSe0yLtlvNaOWc",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
    "system": {
     "description": "<p>Convencer a câmara usa contagens regressivas vinculadas: Vencer a Votação (progresso, 6) e A Votação Fracassa (consequência, 4). Testes de Presença e Conhecimento durante o debate avançam as duas.</p><section class=\"secret\" id=\"secret-Z5NtCJOPAOr2caHV\"><p><em>O que está sendo votado? Quem controla os votos decisivos?</em></p></section>",
     "resource": null,
@@ -66,7 +66,7 @@
    "name": "Acordos de Bastidores",
    "type": "feature",
    "_id": "Q4G18sZTmeeqRlqT",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
    "system": {
     "description": "<p>Fora da câmara, um PJ pode fazer um Teste de Presença para fechar um acordo. Em um sucesso, ele ganha vantagem em um teste durante o debate, e agora fica devendo um favor.</p><section class=\"secret\" id=\"secret-RvW4QhO8C0Y12gD1\"><p><em>Qual é o preço desse apoio?</em></p></section>",
     "resource": null,
@@ -86,7 +86,7 @@
    "name": "Holocâmeras por Toda Parte",
    "type": "feature",
    "_id": "NGHQPq0smcap6ozK",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
    "system": {
     "description": "<p>Qualquer coisa dramática aqui é transmitida para toda a galáxia, e a reputação pública de um PJ muda conforme o que ele faz. Se a sua mesa usa Calor, tudo o que for feito aqui contra o Perseguidor é feito às claras: marque 2 de Calor em vez de 1.</p><section class=\"secret\" id=\"secret-z8tJCDDdbdeGG29B\"><p><em>Quem está assistindo à transmissão?</em></p></section>",
     "resource": null,
@@ -106,7 +106,7 @@
    "name": "Manobra Protelatória",
    "type": "feature",
    "_id": "MoMGBYUtNEONW3QG",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
    "system": {
     "description": "<p>Um senador rival pede uma análise em comissão, travando a votação enquanto a oposição se reorganiza.</p><section class=\"secret\" id=\"secret-WC0KlSZlU0N2S3w6\"><p><em>Quem se beneficia com o atraso?</em></p></section>",
     "resource": null,
@@ -126,7 +126,7 @@
    "name": "Assassino na Galeria",
    "type": "feature",
    "_id": "N2gyh4ZQwyE5bapS",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para revelar um Assassino fazendo mira da galeria.</p><section class=\"secret\" id=\"secret-NJIcVmZoJ0PLZYHr\"><p><em>Quem é o alvo? Quem os contratou?</em></p></section>",
     "resource": null,
@@ -155,7 +155,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -189,10 +189,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -215,7 +215,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp"
    }
   },
   "appendNumber": false,

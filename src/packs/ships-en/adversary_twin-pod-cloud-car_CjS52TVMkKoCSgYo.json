@@ -2,7 +2,7 @@
  "_id": "CjS52TVMkKoCSgYo",
  "name": "Twin-Pod Cloud Car",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
  "folder": "iRHXX4MrUXNllFf4",
  "sort": 900,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Blaster Cannons",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
    "_id": "1hJq5KNrw9KMs7wZ",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Atmosphere Only",
    "type": "feature",
    "_id": "yRSC3iXdbx8wuXIQ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
    "system": {
     "description": "<p>The cloud car has no hyperdrive and only flies within a planet’s atmosphere.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Two Pilots",
    "type": "feature",
    "_id": "OzlAK3nAOUlVOasc",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
    "system": {
     "description": "<p>The first time each scene the cloud car would mark a Stress, it doesn’t.</p>",
     "resource": null,
@@ -158,7 +158,7 @@
    "name": "Escort Formation",
    "type": "feature",
    "_id": "bcbj3gitDe2Ifuhe",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
    "system": {
     "description": "<p>When another cloud car within Close range is targeted by an attack, <strong>mark a Stress</strong> to give that attack disadvantage.</p>",
     "resource": null,
@@ -187,7 +187,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mark 1 Stress",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -221,10 +221,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/twin-pod-cloud-car.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -239,7 +239,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -247,7 +247,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/twin-pod-cloud-car.webp"
    }
   },
   "appendNumber": false,

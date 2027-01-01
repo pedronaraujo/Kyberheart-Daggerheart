@@ -2,7 +2,7 @@
  "_id": "CFcKO3u6u6cpaojb",
  "name": "Núcleo da Superarma",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1700,
  "system": {
@@ -41,7 +41,7 @@
    "name": "Sequência de Disparo",
    "type": "feature",
    "_id": "eazs5z6FGekQSGJB",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
    "system": {
     "description": "<p>Quando os PJs chegarem, inicie uma contagem regressiva de consequência (8). Ela avança sempre que um PJ falhar em um teste ou rolar com Medo. Em 0, a arma dispara.</p><section class=\"secret\" id=\"secret-d2Ee9APfFqGy0Guo\"><p><em>Qual é o alvo? Quem vai morrer se ela disparar?</em></p></section>",
     "resource": null,
@@ -61,7 +61,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -74,7 +74,7 @@
         "name": "Sequência de Disparo",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -102,7 +102,7 @@
    "name": "Fraqueza Estrutural",
    "type": "feature",
    "_id": "4hY0Kl8KAssQplbW",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
    "system": {
     "description": "<p>Um PJ que tenha sucesso em um Teste de Conhecimento encontra o ponto fraco da estação. Inicie uma contagem regressiva de progresso (5); ataques bem-sucedidos contra o ponto fraco a avançam. Em 0, o núcleo começa a entrar em colapso.</p><section class=\"secret\" id=\"secret-9bd60neOmxu98ptU\"><p><em>Quanto tempo os PJs terão para escapar?</em></p></section>",
     "resource": null,
@@ -122,7 +122,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -135,7 +135,7 @@
         "name": "Fraqueza Estrutural",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -163,7 +163,7 @@
    "name": "Poço do Reator",
    "type": "feature",
    "_id": "wYxaqIsNPABEiYIq",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
    "system": {
     "description": "<p>Uma criatura derrubada em direção à beirada do poço precisa ter sucesso em um Teste de Reação de Agilidade ou cairá.</p><section class=\"secret\" id=\"secret-f4MgEENArG107grT\"><p><em>O que há lá no fundo?</em></p></section>",
     "resource": null,
@@ -183,7 +183,7 @@
        "consumeOnSuccess": false
       },
       "name": "Teste de Reação",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -237,7 +237,7 @@
    "name": "Surto de Energia",
    "type": "feature",
    "_id": "uboaTxB6dQlTFnBy",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong>. Cada criatura em alcance Próximo do núcleo precisa fazer um Teste de Reação de Agilidade. Em uma falha, sofre <strong>4d8+3</strong> de dano físico; em um sucesso, sofre metade do dano.</p><section class=\"secret\" id=\"secret-zkhwpYLhAzEUxqO7\"><p><em>O que o surto deixa fora de operação?</em></p></section>",
     "resource": null,
@@ -266,7 +266,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -346,10 +346,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -372,7 +372,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp"
    }
   },
   "appendNumber": false,

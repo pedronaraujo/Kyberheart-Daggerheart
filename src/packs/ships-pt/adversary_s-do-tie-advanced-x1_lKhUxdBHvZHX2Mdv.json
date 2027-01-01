@@ -2,7 +2,7 @@
  "_id": "lKhUxdBHvZHX2Mdv",
  "name": "Ás do TIE Advanced x1",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-advanced-x1-ace.webp",
  "folder": "iRHXX4MrUXNllFf4",
  "sort": 1000,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Canhões Laser",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-advanced-x1-ace.webp",
    "_id": "mCgHhtEBkSyvSI43",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Escudo Defletor",
    "type": "feature",
    "_id": "8yHpaPqhgrOnCLNg",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-advanced-x1-ace.webp",
    "system": {
     "description": "<p>Na primeira vez em cada cena que o Ás for marcar Pontos de Vida, reduza a gravidade em um limiar.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Travar a Mira",
    "type": "feature",
    "_id": "MJ5nCI3y3osC8YND",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-advanced-x1-ace.webp",
    "system": {
     "description": "<p><strong>Marque um Estresse</strong>. Uma nave em alcance Distante fica temporariamente Vulnerável.</p>",
     "resource": null,
@@ -167,7 +167,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-advanced-x1-ace.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -196,7 +196,7 @@
    "effects": [
     {
      "name": "Travar a Mira",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-advanced-x1-ace.webp",
      "_id": "6GjqlmgnWWLnTbwR",
      "type": "base",
      "system": {
@@ -242,7 +242,7 @@
    "name": "Alas",
    "type": "feature",
    "_id": "e1fGZnVVmJGp7yM4",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-advanced-x1-ace.webp",
    "system": {
     "description": "<p><strong>Gaste 2 de Medo</strong> para colocar o holofote no Ás e em até <strong>2d4</strong> naves aliadas em alcance Distante.</p>",
     "resource": null,
@@ -271,7 +271,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 2 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-advanced-x1-ace.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -301,7 +301,7 @@
    "name": "Ímpeto",
    "type": "feature",
    "_id": "CM6tz7Uew7n8hV3r",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-advanced-x1-ace.webp",
    "system": {
     "description": "<p>Quando o Ás fizer um ataque bem-sucedido contra a nave de um PJ, você ganha um Medo.</p>",
     "resource": null,
@@ -321,7 +321,7 @@
        "consumeOnSuccess": false
       },
       "name": "Ganhar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-advanced-x1-ace.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -393,10 +393,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/tie-advanced-x1-ace.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -411,7 +411,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -419,7 +419,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/tie-advanced-x1-ace.webp"
    }
   },
   "appendNumber": false,

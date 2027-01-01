@@ -2,7 +2,7 @@
  "_id": "LfrS6gxJqwqx1BjH",
  "name": "Caça Estelar N-1",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/n-1-starfighter.webp",
  "folder": "dhjPycZRtfXFFoi6",
  "sort": 800,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/n-1-starfighter.webp",
    "_id": "YD4622FFcZ1mjsA0",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Impulso dos Propulsores",
    "type": "feature",
    "_id": "JfAknmck6SIN2pVS",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/n-1-starfighter.webp",
    "sort": 0,
    "folder": null,
    "effects": [],
@@ -143,7 +143,7 @@
    "name": "Encaixe de Astromecânico",
    "type": "feature",
    "_id": "0FsZCP0T7Bz6vuBs",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/n-1-starfighter.webp",
    "sort": 100,
    "folder": null,
    "effects": [],
@@ -172,10 +172,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/n-1-starfighter.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -190,7 +190,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -198,7 +198,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/n-1-starfighter.webp"
    }
   },
   "appendNumber": false,

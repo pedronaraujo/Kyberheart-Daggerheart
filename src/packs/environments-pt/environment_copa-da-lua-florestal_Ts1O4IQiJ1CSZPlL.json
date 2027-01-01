@@ -2,7 +2,7 @@
  "_id": "Ts1O4IQiJ1CSZPlL",
  "name": "Copa da Lua Florestal",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 400,
  "system": {
@@ -40,7 +40,7 @@
    "name": "Árvores Imponentes",
    "type": "feature",
    "_id": "QdPove4AGLp4CWN8",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
    "system": {
     "description": "<p>Escalar as árvores exige um Teste de Agilidade. Uma criatura nos galhos altos pode ficar Escondida.</p><section class=\"secret\" id=\"secret-gj1ydeh3u8IcVA6a\"><p><em>O que vive no alto das copas?</em></p></section>",
     "resource": null,
@@ -60,7 +60,7 @@
    "name": "Olhos Vigilantes",
    "type": "feature",
    "_id": "ilc33XMCk70hlvFK",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
    "system": {
     "description": "<p>Um PJ que tenha sucesso em um Teste de Instinto percebe pequenas figuras observando em meio à vegetação.</p><section class=\"secret\" id=\"secret-fSvC2YOCGQwLaJoA\"><p><em>Eles são curiosos ou hostis? O que querem dos PJs?</em></p></section>",
     "resource": null,
@@ -80,7 +80,7 @@
    "name": "Aldeia nas Árvores",
    "type": "feature",
    "_id": "IG0eeSKc1oAtPWYp",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
    "system": {
     "description": "<p>Se os PJs se aproximarem em paz, um PJ pode fazer um Teste de Presença para conquistar boas-vindas. Em um sucesso, os aldeões oferecem um lugar seguro para um descanso longo e um guia pela floresta.</p><section class=\"secret\" id=\"secret-MBJowcnIWevRFlHr\"><p><em>Que presente ou história conquista a aldeia? O que pedem em troca?</em></p></section>",
     "resource": null,
@@ -100,7 +100,7 @@
    "name": "Armadilha de Laço",
    "type": "feature",
    "_id": "GFWRDn9NLxuwY33m",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
    "system": {
     "description": "<p>Um PJ dispara uma armadilha escondida. Ele precisa ter sucesso em um Teste de Reação de Agilidade ou ficará Imobilizado, pendurado em uma rede entre os galhos.</p><section class=\"secret\" id=\"secret-BGpmaQwVfF6O3u8Z\"><p><em>Quem armou a armadilha, e em quanto tempo virá verificá-la?</em></p></section>",
     "resource": null,
@@ -120,7 +120,7 @@
        "consumeOnSuccess": false
       },
       "name": "Teste de Reação",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -173,7 +173,7 @@
    "effects": [
     {
      "name": "Armadilha de Laço",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
      "_id": "BbVIabsUySaO8bHE",
      "type": "base",
      "system": {
@@ -219,7 +219,7 @@
    "name": "Patrulha de Speeders",
    "type": "feature",
    "_id": "XKl3hnWD15xESSe5",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
    "system": {
     "description": "<p>Revele dois Batedores Stormtroopers em motos speeder disparando por entre as árvores em alcance Distante.</p><section class=\"secret\" id=\"secret-fjbJUYi4ShvnCPHd\"><p><em>Eles estão caçando os PJs ou outra pessoa?</em></p></section>",
     "resource": null,
@@ -243,10 +243,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -269,7 +269,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp"
    }
   },
   "appendNumber": false,

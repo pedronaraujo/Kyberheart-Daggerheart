@@ -2,7 +2,7 @@
  "_id": "Ts1O4IQiJ1CSZPlL",
  "name": "Forest Moon Canopy",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 400,
  "system": {
@@ -40,7 +40,7 @@
    "name": "Towering Trees",
    "type": "feature",
    "_id": "QdPove4AGLp4CWN8",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
    "system": {
     "description": "<p>Climbing the trees requires an Agility Roll. A creature in the high branches can become Hidden.</p><section class=\"secret\" id=\"secret-gj1ydeh3u8IcVA6a\"><p><em>What lives in the upper canopy?</em></p></section>",
     "resource": null,
@@ -60,7 +60,7 @@
    "name": "Watchful Eyes",
    "type": "feature",
    "_id": "ilc33XMCk70hlvFK",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
    "system": {
     "description": "<p>A PC who succeeds on an Instinct Roll notices small figures watching from the undergrowth.</p><section class=\"secret\" id=\"secret-fSvC2YOCGQwLaJoA\"><p><em>Are they curious or hostile? What do they want from the PCs?</em></p></section>",
     "resource": null,
@@ -80,7 +80,7 @@
    "name": "Village in the Trees",
    "type": "feature",
    "_id": "IG0eeSKc1oAtPWYp",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
    "system": {
     "description": "<p>If the PCs approach peacefully, a PC can make a Presence Roll to win a welcome. On a success, the villagers offer a safe place for a long rest and a guide through the forest.</p><section class=\"secret\" id=\"secret-MBJowcnIWevRFlHr\"><p><em>What gift or story wins the village over? What do they ask in return?</em></p></section>",
     "resource": null,
@@ -100,7 +100,7 @@
    "name": "Snare Trap",
    "type": "feature",
    "_id": "GFWRDn9NLxuwY33m",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
    "system": {
     "description": "<p>A PC triggers a hidden trap. They must succeed on an Agility Reaction Roll or be Restrained, dangling from a net in the branches.</p><section class=\"secret\" id=\"secret-BGpmaQwVfF6O3u8Z\"><p><em>Who set the trap, and how soon will they come to check it?</em></p></section>",
     "resource": null,
@@ -120,7 +120,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reaction Roll",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -173,7 +173,7 @@
    "effects": [
     {
      "name": "Snare Trap",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
      "_id": "BbVIabsUySaO8bHE",
      "type": "base",
      "system": {
@@ -219,7 +219,7 @@
    "name": "Speeder Patrol",
    "type": "feature",
    "_id": "XKl3hnWD15xESSe5",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
    "system": {
     "description": "<p>Reveal two Scout Troopers on speeder bikes racing through the trees at Far range.</p><section class=\"secret\" id=\"secret-fjbJUYi4ShvnCPHd\"><p><em>Are they hunting the PCs, or someone else?</em></p></section>",
     "resource": null,
@@ -243,10 +243,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -269,7 +269,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp"
    }
   },
   "appendNumber": false,

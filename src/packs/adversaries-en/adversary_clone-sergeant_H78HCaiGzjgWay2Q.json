@@ -2,7 +2,7 @@
  "_id": "H78HCaiGzjgWay2Q",
  "name": "Clone Sergeant",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
  "folder": "wuZY62djJgM6zOma",
  "sort": 2800,
  "system": {
@@ -41,7 +41,7 @@
   },
   "attack": {
    "name": "DC-15A Blaster Rifle",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
    "_id": "Uab89QZDNBWfCmca",
    "baseAction": false,
    "systemPath": "attack",
@@ -129,7 +129,7 @@
    "name": "Move Up!",
    "type": "feature",
    "_id": "bhalrA3W6bx6GugN",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
    "system": {
     "description": "<p><strong>Spend 2 Fear</strong> to spotlight the Sergeant and up to <strong>2d4</strong> clone allies within Far range. Each of them can move within Close range before they act.</p>",
     "resource": null,
@@ -158,7 +158,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 2 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -188,7 +188,7 @@
    "name": "Call for Backup",
    "type": "feature",
    "_id": "XD5nSAIX5KWTBg0c",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
    "system": {
     "description": "<p><strong>Mark a Stress</strong> to bring a Clone Trooper Squad, one Minion per PC, into the scene at Far range.</p>",
     "resource": null,
@@ -217,7 +217,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -248,7 +248,7 @@
    "name": "Momentum",
    "type": "feature",
    "_id": "3KRM9PLymlGK6aGW",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
    "system": {
     "description": "<p>When the Sergeant makes a successful attack against a PC, you gain a Fear.</p>",
     "resource": null,
@@ -268,7 +268,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gain 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-sergeant.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -340,10 +340,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/clone-sergeant.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -358,7 +358,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -366,7 +366,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/clone-sergeant.webp"
    }
   },
   "appendNumber": false,

@@ -2,7 +2,7 @@
  "_id": "j9BZDYsaonUJehQZ",
  "name": "Baia de Atracação do Espaçoporto",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 100,
  "system": {
@@ -50,7 +50,7 @@
    "name": "Documentos, Por Favor",
    "type": "feature",
    "_id": "cmEfvP1ebLVWWBlr",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
    "system": {
     "description": "<p>Chegar ou partir com carga significa que a nave e seu porão passam por inspeção: um Teste de Presença para subornar ou blefar o inspetor, ou um Teste de Finesse para apresentar documentos falsificados. Em uma falha, escolha um: as autoridades encontram algo que não deviam, a tripulação paga uma multa de <strong>1d4</strong> punhados de créditos, ou a nave fica retida até o dia seguinte.</p><section class=\"secret\" id=\"secret-BVhJyRogjpWx2zc6\"><p><em>O que está escondido no porão de carga? Quem no cais está prestando atenção?</em></p></section>",
     "resource": null,
@@ -70,7 +70,7 @@
    "name": "Peças e Mão de Obra",
    "type": "feature",
    "_id": "RB9FOfrozJXPKffs",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
    "system": {
     "description": "<p>Durante um descanso aqui, a tripulação pode usar os movimentos de descanso Remendar e Revisão Geral sem um Kit de Ferramentas, e valem os preços de reparo em dique seco.</p><section class=\"secret\" id=\"secret-tAU2zhQbRtLLK8Mk\"><p><em>Quem administra a oficina de reparos? Quanto cobra para não fazer perguntas?</em></p></section>",
     "resource": null,
@@ -90,7 +90,7 @@
    "name": "Alguém Está de Olho na Nave",
    "type": "feature",
    "_id": "mV8k8y32LRVC6K2j",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
    "system": {
     "description": "<p>Revele um droide ou um estranho escaneando o registro da nave.</p><section class=\"secret\" id=\"secret-wfQEBZZfEeEcrCh6\"><p><em>Quem os enviou? O que acontece se os PJs os confrontarem?</em></p></section>",
     "resource": null,
@@ -110,7 +110,7 @@
    "name": "Confinamento",
    "type": "feature",
    "_id": "vctVZiVUx94Xaq3N",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para colocar o espaçoporto em confinamento. Um campo trator prende todas as naves em suas baias. Inicie uma contagem regressiva de consequência (4); em 0, um Esquadrão de Stormtroopers (um Lacaio por PJ) começa a vasculhar as baias.</p><section class=\"secret\" id=\"secret-7Lbd7x6X0dmoWfjv\"><p><em>O que provocou o confinamento? Quem mais está desesperado para ir embora?</em></p></section>",
     "resource": null,
@@ -139,7 +139,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -152,7 +152,7 @@
         "name": "Confinamento",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -184,10 +184,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -210,7 +210,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp"
    }
   },
   "appendNumber": false,

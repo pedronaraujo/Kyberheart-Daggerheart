@@ -2,7 +2,7 @@
  "_id": "0Tjz9PB4F1asto7b",
  "name": "Perseguição de Speeders",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 800,
  "system": {
@@ -35,7 +35,7 @@
    "name": "A Perseguição Começou",
    "type": "feature",
    "_id": "rDVSIfTVZhvuNlIU",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
    "system": {
     "description": "<p>Inicie contagens regressivas vinculadas: Escapar (progresso, 6) e Pego (consequência, 4). Testes para dirigir, desviar ou revidar avançam as duas.</p><section class=\"secret\" id=\"secret-SPlSkssggFLi4xDz\"><p><em>Aonde os PJs estão tentando chegar? O que acontece se forem pegos?</em></p></section>",
     "resource": null,
@@ -55,7 +55,7 @@
    "name": "Passagem Estreita",
    "type": "feature",
    "_id": "chezRN55i1Ap4LOp",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
    "system": {
     "description": "<p>Um PJ que atravesse uma abertura estreita com um Teste de Agilidade feito com desvantagem avança a contagem regressiva de Escapar em mais 2 em um sucesso.</p><section class=\"secret\" id=\"secret-tNhqsYyFUTZxU0WS\"><p><em>O que há do outro lado? Quem é louco o bastante para ir atrás?</em></p></section>",
     "resource": null,
@@ -75,7 +75,7 @@
    "name": "Jogar para Fora da Pista",
    "type": "feature",
    "_id": "a9DoqAfhZH3ykh2n",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
    "system": {
     "description": "<p>Um PJ em alcance Muito Próximo de um perseguidor pode fazer um Teste de Força ou Agilidade para abalroá-lo. Em um sucesso, o perseguidor se espatifa e sai da perseguição.</p><section class=\"secret\" id=\"secret-kmvtDgjSk9qFit2t\"><p><em>Em que eles batem? Conseguem se levantar?</em></p></section>",
     "resource": null,
@@ -95,7 +95,7 @@
    "name": "Campo de Obstáculos",
    "type": "feature",
    "_id": "f5XgXAMAaVILQVa3",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
    "system": {
     "description": "<p>Cada piloto precisa ter sucesso em um Teste de Reação de Agilidade ou sofrer <strong>2d6+3</strong> de dano físico.</p><section class=\"secret\" id=\"secret-AKvTTESokuWLCmDb\"><p><em>No que eles bateram? O veículo ainda está funcionando?</em></p></section>",
     "resource": null,
@@ -115,7 +115,7 @@
        "consumeOnSuccess": false
       },
       "name": "Teste de Reação",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -191,7 +191,7 @@
    "name": "Mais Perseguidores",
    "type": "feature",
    "_id": "wJtmSVNiyMIxDSK5",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para trazer mais dois Batedores Stormtroopers ou Droides de Batalha em STAP para a perseguição em alcance Distante.</p><section class=\"secret\" id=\"secret-EOnlgQfOxs7ohcdU\"><p><em>Quem os chamou? Eles são mais rápidos que os PJs?</em></p></section>",
     "resource": null,
@@ -220,7 +220,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -255,10 +255,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -281,7 +281,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp"
    }
   },
   "appendNumber": false,

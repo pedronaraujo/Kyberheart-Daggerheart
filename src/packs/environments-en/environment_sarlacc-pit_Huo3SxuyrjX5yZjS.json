@@ -2,7 +2,7 @@
  "_id": "Huo3SxuyrjX5yZjS",
  "name": "Sarlacc Pit",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1600,
  "system": {
@@ -48,7 +48,7 @@
    "name": "The Sentence",
    "type": "feature",
    "_id": "4bwPxWgmvOc9ujh1",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
    "system": {
     "description": "<p>When the execution begins, start a consequence countdown (4) that loops. It advances whenever a PC fails a roll or rolls with Fear. At 0, the guards force the next prisoner off the plank (see Over the Edge). The countdown ends when no guards are left to hold the prisoners.</p><section class=\"secret\" id=\"secret-dvgNHvxPrFelEMmL\"><p><em>Who goes first? What does the crime lord want to hear before the end?</em></p></section>",
     "resource": null,
@@ -68,7 +68,7 @@
        "consumeOnSuccess": false
       },
       "name": "Start Countdown",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -81,7 +81,7 @@
         "name": "The Sentence",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -109,7 +109,7 @@
    "name": "Over the Edge",
    "type": "feature",
    "_id": "DptKSdyEgnQox03U",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
    "system": {
     "description": "<p>A creature that’s knocked, thrown, or forced over the pit must succeed on an Agility Reaction Roll to catch hold of something. On a failure, they land unhurt in the sand within Close range of the sarlacc’s maw. Climbing out takes an Agility or Strength Roll, with advantage if someone at the top reaches down or drops a line.</p><section class=\"secret\" id=\"secret-cnXvdHrWt45kqUXb\"><p><em>What do they catch hold of? Who’s close enough to reach them?</em></p></section>",
     "resource": null,
@@ -129,7 +129,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reaction Roll",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -183,7 +183,7 @@
    "name": "Help on the Inside",
    "type": "feature",
    "_id": "BeVG5x5l7sY3MS62",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
    "system": {
     "description": "<p>Once per scene, a PC can <strong>spend a Hope</strong> to reveal help they arranged before they were caught: a friend among the guards, a loose binder, or a droid carrying their weapons.</p><section class=\"secret\" id=\"secret-mQGRj1L1PCQjNcDx\"><p><em>How long has the help been in place? What did it risk to get here?</em></p></section>",
     "resource": null,
@@ -203,7 +203,7 @@
    "name": "Deck Gun",
    "type": "feature",
    "_id": "J2ONHKitmDbS4L4K",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to fire the barge’s gun at a point within Far range of it. Each creature within Very Close range of that point must make an Agility Reaction Roll. On a failure, they take <strong>3d8+3</strong> physical damage and are knocked over the edge if they’re above the pit (see Over the Edge); on a success, they take half damage.</p><section class=\"secret\" id=\"secret-52uSUpHv8Wtfi2sG\"><p><em>Does the gunner care who else is standing there? What happens if a PC turns the gun on the barge?</em></p></section>",
     "resource": null,
@@ -232,7 +232,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -308,7 +308,7 @@
    "name": "Something Stirs",
    "type": "feature",
    "_id": "dxuse4fqKoBOvTSS",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> when a creature is in the sand. Tentacles break the surface: bring a Sarlacc into the scene at the bottom of the pit and spotlight it.</p><section class=\"secret\" id=\"secret-KgDUa4LjoYuS5Odx\"><p><em>How long since it was last fed? What if it never wanted to be fed this way?</em></p></section>",
     "resource": null,
@@ -337,7 +337,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -372,10 +372,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -398,7 +398,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp"
    }
   },
   "appendNumber": false,

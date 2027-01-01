@@ -2,7 +2,7 @@
  "_id": "yVCdUFdsRRiIrnSG",
  "name": "Rancor",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
  "folder": "phvZn34harWuKggN",
  "sort": 8000,
  "system": {
@@ -36,7 +36,7 @@
   },
   "attack": {
    "name": "Claws",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
    "_id": "D4TDcyneMqpRrR5i",
    "baseAction": false,
    "systemPath": "attack",
@@ -124,7 +124,7 @@
    "name": "Relentless (3)",
    "type": "feature",
    "_id": "d6jx38q6ZSaNksV4",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
    "system": {
     "description": "<p>The Rancor can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight it.</p>",
     "resource": null,
@@ -153,7 +153,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spotlight Again",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -183,7 +183,7 @@
    "name": "Thick Hide",
    "type": "feature",
    "_id": "r9zxfYWWrsnPdmXn",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
    "system": {
     "description": "<p>When the Rancor takes physical damage, reduce it by 3.</p>",
     "resource": null,
@@ -197,7 +197,7 @@
    "effects": [
     {
      "name": "Thick Hide",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
      "_id": "jNfXcYlS6JsgfSfS",
      "type": "base",
      "system": {
@@ -249,7 +249,7 @@
    "name": "Grab and Devour",
    "type": "feature",
    "_id": "k1BGtjMdge1Sr5EO",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
    "system": {
     "description": "<p>Make an attack against a target within Very Close range. On a success, the target is Restrained in its grip. The next time the Rancor is spotlighted on a later GM turn, it bites them: they mark 3 Hit Points and it drops them, unless they break free with a successful Strength Roll (17), wedge something in its jaws with a successful Finesse Roll (17), or the Rancor takes Severe damage first.</p>",
     "resource": null,
@@ -269,7 +269,7 @@
        "consumeOnSuccess": false
       },
       "name": "Attack",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
       "range": "veryClose",
       "target": {
        "type": "any",
@@ -322,7 +322,7 @@
    "effects": [
     {
      "name": "Grab and Devour",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
      "_id": "O0eGh32idEWWPxSC",
      "type": "base",
      "system": {
@@ -368,7 +368,7 @@
    "name": "Rampage",
    "type": "feature",
    "_id": "ujV2cseIbyl26O4Q",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to make an attack against all targets within Very Close range. Targets the Rancor succeeds against take <strong>3d10+4</strong> physical damage and are knocked back to Close range.</p>",
     "resource": null,
@@ -397,7 +397,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
       "range": "veryClose",
       "target": {
        "type": "any",
@@ -473,7 +473,7 @@
    "name": "Pit Gate",
    "type": "feature",
    "_id": "POUFWT9VrBKLnUbY",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
    "system": {
     "description": "<p>A heavy object, such as a pit gate, dropped onto the Rancor deals Severe damage.</p>",
     "resource": null,
@@ -497,10 +497,10 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/rancor.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -515,7 +515,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -523,7 +523,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/rancor.webp"
    }
   },
   "appendNumber": false,

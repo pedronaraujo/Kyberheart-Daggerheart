@@ -460,10 +460,10 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/t-47-airspeeder.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/t-47-airspeeder.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -478,7 +478,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -486,7 +486,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/t-47-airspeeder.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/t-47-airspeeder.webp"
    }
   },
   "appendNumber": false,

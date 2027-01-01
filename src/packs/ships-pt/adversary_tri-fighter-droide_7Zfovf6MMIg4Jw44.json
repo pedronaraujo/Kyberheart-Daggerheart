@@ -2,7 +2,7 @@
  "_id": "7Zfovf6MMIg4Jw44",
  "name": "Tri-Fighter Droide",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/droid-tri-fighter.webp",
  "folder": "iRHXX4MrUXNllFf4",
  "sort": 1100,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Canhões Triplos",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/droid-tri-fighter.webp",
    "_id": "csZaRfPL1zMKdnme",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Ágil",
    "type": "feature",
    "_id": "VEhwNaUTtaRubQ7z",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/droid-tri-fighter.webp",
    "system": {
     "description": "<p>Ataques contra o Tri-Fighter a partir do alcance Distante ou além têm desvantagem.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Míssil de Droides Zumbidores",
    "type": "feature",
    "_id": "eAqjDXcBV3UGRzZ1",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/droid-tri-fighter.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para fazer um ataque contra uma nave em alcance Distante. Em um sucesso, droides zumbidores se agarram a ela em vez de causar dano. Essa nave marca um Estresse no início de cada turno do Mestre depois deste, até que um Engenheiro tenha sucesso em Reparar Sistemas, um astromecânico a bordo receba ordem de eliminá-los ou um tripulante saia para derrubá-los.</p>",
     "resource": null,
@@ -167,7 +167,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/droid-tri-fighter.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -225,10 +225,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/droid-tri-fighter.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -243,7 +243,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -251,7 +251,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/droid-tri-fighter.webp"
    }
   },
   "appendNumber": false,

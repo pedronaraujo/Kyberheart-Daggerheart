@@ -2,7 +2,7 @@
  "_id": "cEnngmKzh5GG4WwR",
  "name": "Dragonsnake",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
  "folder": "phvZn34harWuKggN",
  "sort": 7600,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Mordida",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
    "_id": "l9ifh060eMmHB19D",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Submerso",
    "type": "feature",
    "_id": "symiZQCPQg5eEKId",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
    "system": {
     "description": "<p>Enquanto estiver na água, o Dragonsnake fica Escondido até fazer um ataque.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Não Digere Metal",
    "type": "feature",
    "_id": "bWFLCJ3zbWoPcIeD",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
    "system": {
     "description": "<p>Quando o Dragonsnake for fazer um droide engolido marcar um Ponto de Vida, em vez disso ele o cospe para qualquer ponto em alcance Distante, e o droide marca um Estresse.</p>",
     "resource": null,
@@ -158,7 +158,7 @@
    "name": "Arrastar para o Fundo",
    "type": "feature",
    "_id": "hRspUbUXc1a2yCDL",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
    "system": {
     "description": "<p><strong>Marque um Estresse</strong> para atacar um alvo em alcance Adjacente. Em um sucesso, o alvo é puxado para baixo d’água e fica Imobilizado. Enquanto estiver preso, marca um Estresse cada vez que o Dragonsnake receber o holofote, até se soltar com um Teste de Força (14) bem-sucedido.</p>",
     "resource": null,
@@ -187,7 +187,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
       "range": "melee",
       "target": {
        "type": "any",
@@ -240,7 +240,7 @@
    "effects": [
     {
      "name": "Arrastar para o Fundo",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
      "_id": "x53ZNq6fvwGLKtd7",
      "type": "base",
      "system": {
@@ -286,7 +286,7 @@
    "name": "Engolir",
    "type": "feature",
    "_id": "ikq4apxdsRifypMC",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para engolir uma criatura que esteja segurando debaixo d’água. Na primeira vez que o Dragonsnake receber o holofote em cada turno do Mestre posterior, ela marca um Ponto de Vida. Ele a cospe quando receber dano Maior ou superior.</p>",
     "resource": null,
@@ -315,7 +315,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -349,10 +349,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/dragonsnake.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -367,7 +367,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -375,7 +375,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/dragonsnake.webp"
    }
   },
   "appendNumber": false,

@@ -2,7 +2,7 @@
  "_id": "wNbcI0g0Wa7hr5eY",
  "name": "Corredor de Abordagem",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 500,
  "system": {
@@ -26,8 +26,8 @@
     "label": "Defensores",
     "adversaries": [
      "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.rULBAtbtLoKghp2T",
-     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.vAfWaw3lk5kjBRiW",
-     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uEbPcfff0G9GPsOr"
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uEbPcfff0G9GPsOr",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.vAfWaw3lk5kjBRiW"
     ]
    }
   },
@@ -50,7 +50,7 @@
    "name": "Apertado",
    "type": "feature",
    "_id": "GqiTURF8S6sUW4sQ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
    "system": {
     "description": "<p>Ataques à distância não podem mirar em nada além do alcance Próximo.</p><section class=\"secret\" id=\"secret-5DgXKjOqmN1lsyZm\"><p><em>O que está bloqueando o corredor? Quem tem a melhor cobertura?</em></p></section>",
     "resource": null,
@@ -70,7 +70,7 @@
    "name": "Ponto de Invasão",
    "type": "feature",
    "_id": "aFPrND6zXCWWAmcR",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
    "system": {
     "description": "<p>Os invasores cortam ou explodem uma escotilha. <strong>Gaste um Medo</strong> para trazer um Esquadrão de Stormtroopers ou um grupo de Droides de Batalha B1 (um Lacaio por PJ) pela brecha em alcance Próximo.</p><section class=\"secret\" id=\"secret-tnkdqvHpqjdm16NW\"><p><em>Por onde eles entraram? A escotilha pode ser selada de novo?</em></p></section>",
     "resource": null,
@@ -99,7 +99,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços: Esquadrão de Stormtroopers",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -138,7 +138,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços: Droide de Batalha B1",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -169,7 +169,7 @@
    "name": "Ruptura no Casco",
    "type": "feature",
    "_id": "MaP80SagCPTHmjgQ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong>. Uma seção sofre descompressão: cada personagem em alcance Próximo da brecha precisa ter sucesso em um Teste de Reação de Força ou será puxado na direção dela e marcará um Estresse. A seção fica no vácuo até ser selada (veja Vácuo).</p><section class=\"secret\" id=\"secret-d7WMJurMwcjUkGwQ\"><p><em>O que é sugado para o espaço? Quem alcança o controle do anteparo de emergência?</em></p></section>",
     "resource": null,
@@ -198,7 +198,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -275,10 +275,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -301,7 +301,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp"
    }
   },
   "appendNumber": false,

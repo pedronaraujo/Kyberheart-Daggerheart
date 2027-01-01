@@ -2,7 +2,7 @@
  "_id": "tmXTKsUbzwFefmOL",
  "name": "Undercity Depths",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 900,
  "system": {
@@ -52,7 +52,7 @@
    "name": "Endless Levels",
    "type": "feature",
    "_id": "0FdHSvaiLfwtuOXV",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
    "system": {
     "description": "<p>Finding a specific place requires an Instinct or Knowledge Roll. On a failure, the PCs get lost, and the GM makes a move.</p><section class=\"secret\" id=\"secret-psDGqjBYMEgJWufA\"><p><em>What landmark do locals use to find their way?</em></p></section>",
     "resource": null,
@@ -72,7 +72,7 @@
    "name": "Black Market",
    "type": "feature",
    "_id": "tSxG61Z33hMvC6rl",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
    "system": {
     "description": "<p>Almost anything is for sale down here, including illegal goods, at double the usual price.</p><section class=\"secret\" id=\"secret-RVKp7FlAYum6aOVz\"><p><em>Who runs the market? What does it cost to buy their silence?</em></p></section>",
     "resource": null,
@@ -92,7 +92,7 @@
    "name": "Falling Debris",
    "type": "feature",
    "_id": "IBHQMJxufPSmUXdK",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
    "system": {
     "description": "<p>Each PC beneath falling debris must succeed on an Agility Reaction Roll or take <strong>2d8+2</strong> physical damage.</p><section class=\"secret\" id=\"secret-sQGYe14mTzE5m4px\"><p><em>What fell, and was it an accident?</em></p></section>",
     "resource": null,
@@ -112,7 +112,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reaction Roll",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -188,7 +188,7 @@
    "name": "Gang Territory",
    "type": "feature",
    "_id": "jv4RnWTGYqpzEB4O",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
    "system": {
     "description": "<p>When the PCs cross into marked territory, you can <strong>spend a Fear</strong> to have the local gang demand a toll or attack with one Pirate Raiders group per PC (as gang members).</p><section class=\"secret\" id=\"secret-ocaSQbnacrYX2HH4\"><p><em>What symbol marks their turf? What would earn their respect?</em></p></section>",
     "resource": null,
@@ -217,7 +217,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -251,10 +251,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -277,7 +277,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/undercity-depths.webp"
    }
   },
   "appendNumber": false,

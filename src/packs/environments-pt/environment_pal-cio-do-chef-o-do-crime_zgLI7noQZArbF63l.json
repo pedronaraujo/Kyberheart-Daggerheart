@@ -2,7 +2,7 @@
  "_id": "zgLI7noQZArbF63l",
  "name": "Palácio do Chefão do Crime",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1100,
  "system": {
@@ -48,7 +48,7 @@
    "name": "Presentes para o Mestre",
    "type": "feature",
    "_id": "ILjpgUtlXYX8gK5g",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
    "system": {
     "description": "<p>Ninguém se aproxima do trono de mãos vazias. Um PJ que apresente um presente à altura, como uma bolsa de créditos, um item raro ou um droide valioso, tem vantagem no primeiro Teste de Presença com o chefão do crime. Um PJ que não leve nada tem desvantagem nesse teste.</p><section class=\"secret\" id=\"secret-sC4HNmg8nDmGJ9OA\"><p><em>O que o chefão do crime coleciona? Que presente seria um insulto?</em></p></section>",
     "resource": null,
@@ -68,7 +68,7 @@
    "name": "Intrigas da Corte",
    "type": "feature",
    "_id": "gNc75whYLgNuSMb6",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
    "system": {
     "description": "<p>Um PJ pode circular pelo salão com um Teste de Presença ou Instinto. Em um sucesso, descobre um dos detalhes abaixo, ou dois em um sucesso crítico. Em uma falha, alguém percebe que ele anda fazendo perguntas, e ele marca um Estresse.</p><ul><li>Quem está nas graças do chefão do crime e quem está prestes a perdê-las</li><li>O que o chefão do crime quer e não consegue ter</li><li>Quem na corte está tramando contra o trono</li><li>Onde o palácio guarda seus prisioneiros e seu tesouro <em>Quem na corte está disposto a falar? O que quer em troca?</em></li></ul>",
     "resource": null,
@@ -88,7 +88,7 @@
    "name": "Apresentação Obrigatória",
    "type": "feature",
    "_id": "QG5Kq9yguZKU3PqD",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
    "system": {
     "description": "<p>O chefão do crime exige entretenimento. Cada PJ pode participar com um teste de ação: uma canção, uma dança, uma proeza de força ou uma luta contra um guarda. Um PJ que tenha sucesso se torna um Convidado Favorecido. Uma vez antes de partir, um Convidado Favorecido pode pedir um favor ao chefão do crime e ser ouvido. Depois disso, a condição termina.</p><section class=\"secret\" id=\"secret-f0q6mlbtuyweE56I\"><p><em>O que o chefão do crime acha engraçado? O que acontece com os artistas que o entediam?</em></p></section>",
     "resource": null,
@@ -108,7 +108,7 @@
    "name": "O Alçapão",
    "type": "feature",
    "_id": "1Nb9n2ZI6sDiAMOy",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong>. Um PJ diante do trono precisa ter sucesso em um Teste de Reação de Agilidade ou cairá por um alçapão no fosso das feras abaixo, onde um Rancor o espera. Sair escalando exige um Teste de Força ou Agilidade. Se o grupo não estiver pronto para um Solo de patamar 3, ajuste o Rancor para o patamar 2 com Mudar o Patamar de um Adversário.</p><section class=\"secret\" id=\"secret-SYiLx25Uj1toTEYR\"><p><em>Como os outros vão tirá-lo de lá? O que mais o fosso já engoliu?</em></p></section>",
     "resource": null,
@@ -137,7 +137,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -190,7 +190,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -221,7 +221,7 @@
    "name": "Vendidos",
    "type": "feature",
    "_id": "2K8o5JpwFezdCcwJ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
    "system": {
     "description": "<p>Quando um PJ falhar com Medo em um teste para enganar a corte, um informante o entrega. Você ganha um Medo, e um Guarda Gamorreano por PJ avança para capturá-lo.</p><section class=\"secret\" id=\"secret-I52t29lJJrPkGUY5\"><p><em>Quem os entregou, e quanto recebeu por isso?</em></p></section>",
     "resource": null,
@@ -245,10 +245,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -271,7 +271,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp"
    }
   },
   "appendNumber": false,

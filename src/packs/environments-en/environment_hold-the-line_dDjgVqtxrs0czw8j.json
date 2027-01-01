@@ -2,7 +2,7 @@
  "_id": "dDjgVqtxrs0czw8j",
  "name": "Hold the Line",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/hold-the-line.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 600,
  "system": {
@@ -40,7 +40,7 @@
    "name": "Protect the Charge",
    "type": "feature",
    "_id": "a17PStjhmgA3Vxk0",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/hold-the-line.webp",
    "system": {
     "description": "<p>The crew must protect an NPC, the Charge, long enough for them to finish a task. When the scene begins, start a progress countdown equal to the number of PCs. It advances by 1 each time the crew defeats a wave. At 0, the Charge finishes the task.</p><section class=\"secret\" id=\"secret-YLiJXF0V2MpXBs4W\"><p><em>Who is the Charge, and what are they trying to do? What happens if they don’t finish?</em></p></section>",
     "resource": null,
@@ -60,7 +60,7 @@
    "name": "I Won’t Fail",
    "type": "feature",
    "_id": "I9fWbpVVh2CLKJDh",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/hold-the-line.webp",
    "system": {
     "description": "<p>When the first wave appears, start a Resolve consequence countdown equal to the number of PCs. Attacks against the Charge automatically succeed and advance it by 1. At 0, the Charge flees, falls, or is taken out of the fight.</p><section class=\"secret\" id=\"secret-y6vFNhSGKGjGusbr\"><p><em>Why does this task matter so much to the Charge? What could break their nerve?</em></p></section>",
     "resource": null,
@@ -80,7 +80,7 @@
    "name": "Swarming Multitudes",
    "type": "feature",
    "_id": "LGyFIInfcvq4W8xw",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/hold-the-line.webp",
    "system": {
     "description": "<p>Every adversary in this scene gains Relentless (2).</p><section class=\"secret\" id=\"secret-nTvXWsN3ErEUHcTd\"><p><em>Where are they all coming from? Can the crew cut off the flow?</em></p></section>",
     "resource": null,
@@ -100,7 +100,7 @@
    "name": "Waves upon Waves",
    "type": "feature",
    "_id": "qZODbwxMRzjo9JvB",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/hold-the-line.webp",
    "system": {
     "description": "<p>When there are no adversaries in the scene, a new wave arrives at Far range from the Charge: two Minions of the party’s tier for each PC.</p><section class=\"secret\" id=\"secret-e8yDwgk8WXZi11lb\"><p><em>What does each new wave bring that the last one didn’t?</em></p></section>",
     "resource": null,
@@ -124,10 +124,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/hold-the-line.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -150,7 +150,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/hold-the-line.webp"
    }
   },
   "appendNumber": false,

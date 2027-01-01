@@ -2,7 +2,7 @@
  "_id": "91RnCTnYa8exCaTX",
  "name": "Frozen Battlefield",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1000,
  "system": {
@@ -42,7 +42,7 @@
    "name": "Bitter Cold",
    "type": "feature",
    "_id": "x0trihs938ySAxxW",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
    "system": {
     "description": "<p>Each PC who spends a scene outside without cold-weather gear must succeed on a Strength Reaction Roll or mark a Stress.</p><section class=\"secret\" id=\"secret-rRmjKpHDgms6ClsK\"><p><em>Who brought the wrong coat?</em></p></section>",
     "resource": null,
@@ -62,7 +62,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reaction Roll",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -135,7 +135,7 @@
    "name": "Trench Line",
    "type": "feature",
    "_id": "Tr31IJ2bM24CnluF",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
    "system": {
     "description": "<p>Attacks against a creature in the trenches from beyond Close range have disadvantage.</p><section class=\"secret\" id=\"secret-8bqblUmXakDMhu1V\"><p><em>Where does the trench line break?</em></p></section>",
     "resource": null,
@@ -155,7 +155,7 @@
    "name": "Walkers Advance",
    "type": "feature",
    "_id": "AwDWD4Jj3d1RdU3C",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong>. Start a consequence countdown (5); at 0, the walkers reach the shield generator and destroy it.</p><section class=\"secret\" id=\"secret-pVMGDGkgnVQs3kOo\"><p><em>What can stop a walker? Who has the cables, the explosives, or the nerve?</em></p></section>",
     "resource": null,
@@ -184,7 +184,7 @@
        "consumeOnSuccess": false
       },
       "name": "Start Countdown",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -197,7 +197,7 @@
         "name": "Walkers Advance",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -225,7 +225,7 @@
    "name": "Artillery Strike",
    "type": "feature",
    "_id": "huXnLPQHmPksIYib",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong>. Each creature within Very Close range of a point within Far range must make an Agility Reaction Roll. On a failure, they take <strong>2d10+2</strong> physical damage; on a success, they take half damage.</p><section class=\"secret\" id=\"secret-RT1n0xaSuPikVC53\"><p><em>Who’s buried in the snow?</em></p></section>",
     "resource": null,
@@ -254,7 +254,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
       "range": "veryClose",
       "target": {
        "type": "any",
@@ -334,10 +334,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -360,7 +360,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp"
    }
   },
   "appendNumber": false,

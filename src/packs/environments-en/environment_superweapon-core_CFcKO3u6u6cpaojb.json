@@ -2,7 +2,7 @@
  "_id": "CFcKO3u6u6cpaojb",
  "name": "Superweapon Core",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1700,
  "system": {
@@ -41,7 +41,7 @@
    "name": "Firing Sequence",
    "type": "feature",
    "_id": "eazs5z6FGekQSGJB",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
    "system": {
     "description": "<p>When the PCs arrive, start a consequence countdown (8). It advances whenever a PC fails a roll or rolls with Fear. At 0, the weapon fires.</p><section class=\"secret\" id=\"secret-d2Ee9APfFqGy0Guo\"><p><em>What’s the target? Who will die if it fires?</em></p></section>",
     "resource": null,
@@ -61,7 +61,7 @@
        "consumeOnSuccess": false
       },
       "name": "Start Countdown",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -74,7 +74,7 @@
         "name": "Firing Sequence",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -102,7 +102,7 @@
    "name": "Structural Weakness",
    "type": "feature",
    "_id": "4hY0Kl8KAssQplbW",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
    "system": {
     "description": "<p>A PC who succeeds on a Knowledge Roll finds the station’s weak point. Start a progress countdown (5); successful attacks against the weak point advance it. At 0, the core begins to collapse.</p><section class=\"secret\" id=\"secret-9bd60neOmxu98ptU\"><p><em>How long will the PCs have to escape?</em></p></section>",
     "resource": null,
@@ -122,7 +122,7 @@
        "consumeOnSuccess": false
       },
       "name": "Start Countdown",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -135,7 +135,7 @@
         "name": "Structural Weakness",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -163,7 +163,7 @@
    "name": "Reactor Shaft",
    "type": "feature",
    "_id": "wYxaqIsNPABEiYIq",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
    "system": {
     "description": "<p>A creature knocked toward the edge of the shaft must succeed on an Agility Reaction Roll or fall.</p><section class=\"secret\" id=\"secret-f4MgEENArG107grT\"><p><em>What’s at the bottom?</em></p></section>",
     "resource": null,
@@ -183,7 +183,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reaction Roll",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -237,7 +237,7 @@
    "name": "Power Surge",
    "type": "feature",
    "_id": "uboaTxB6dQlTFnBy",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong>. Each creature within Close range of the core must make an Agility Reaction Roll. On a failure, they take <strong>4d8+3</strong> physical damage; on a success, they take half damage.</p><section class=\"secret\" id=\"secret-zkhwpYLhAzEUxqO7\"><p><em>What does the surge knock offline?</em></p></section>",
     "resource": null,
@@ -266,7 +266,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -346,10 +346,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -372,7 +372,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp"
    }
   },
   "appendNumber": false,

@@ -2,7 +2,7 @@
  "_id": "Huo3SxuyrjX5yZjS",
  "name": "Fosso do Sarlacc",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1600,
  "system": {
@@ -48,7 +48,7 @@
    "name": "A Sentença",
    "type": "feature",
    "_id": "4bwPxWgmvOc9ujh1",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
    "system": {
     "description": "<p>Quando a execução começar, inicie uma contagem regressiva de consequência (4) que se reinicia. Ela avança sempre que um PJ falhar em um teste ou rolar com Medo. Em 0, os guardas forçam o próximo prisioneiro para fora da prancha (veja Beira do Abismo). A contagem termina quando não restar nenhum guarda para segurar os prisioneiros.</p><section class=\"secret\" id=\"secret-dvgNHvxPrFelEMmL\"><p><em>Quem vai primeiro? O que o chefão do crime quer ouvir antes do fim?</em></p></section>",
     "resource": null,
@@ -68,7 +68,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -81,7 +81,7 @@
         "name": "A Sentença",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -109,7 +109,7 @@
    "name": "Beira do Abismo",
    "type": "feature",
    "_id": "DptKSdyEgnQox03U",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
    "system": {
     "description": "<p>Uma criatura que seja derrubada, arremessada ou forçada sobre o fosso precisa ter sucesso em um Teste de Reação de Agilidade para se agarrar a algo. Em uma falha, ela cai ilesa na areia em alcance Próximo da bocarra do sarlacc. Sair escalando exige um Teste de Agilidade ou Força, com vantagem se alguém no topo estender a mão ou jogar uma corda.</p><section class=\"secret\" id=\"secret-cnXvdHrWt45kqUXb\"><p><em>Em que eles se agarram? Quem está perto o bastante para alcançá-los?</em></p></section>",
     "resource": null,
@@ -129,7 +129,7 @@
        "consumeOnSuccess": false
       },
       "name": "Teste de Reação",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -183,7 +183,7 @@
    "name": "Ajuda de Dentro",
    "type": "feature",
    "_id": "BeVG5x5l7sY3MS62",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
    "system": {
     "description": "<p>Uma vez por cena, um PJ pode <strong>gastar uma Esperança</strong> para revelar uma ajuda que providenciou antes de ser capturado: um amigo entre os guardas, uma algema frouxa ou um droide carregando as armas deles.</p><section class=\"secret\" id=\"secret-mQGRj1L1PCQjNcDx\"><p><em>Há quanto tempo a ajuda está a postos? O que ela arriscou para chegar até aqui?</em></p></section>",
     "resource": null,
@@ -203,7 +203,7 @@
    "name": "Canhão de Convés",
    "type": "feature",
    "_id": "J2ONHKitmDbS4L4K",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para disparar o canhão da barcaça em um ponto em alcance Distante dela. Cada criatura em alcance Muito Próximo desse ponto precisa fazer um Teste de Reação de Agilidade. Em uma falha, sofre <strong>3d8+3</strong> de dano físico e é jogada pela beirada se estiver sobre o fosso (veja Beira do Abismo); em um sucesso, sofre metade do dano.</p><section class=\"secret\" id=\"secret-52uSUpHv8Wtfi2sG\"><p><em>O artilheiro se importa com quem mais está ali? O que acontece se um PJ virar o canhão contra a barcaça?</em></p></section>",
     "resource": null,
@@ -232,7 +232,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -308,7 +308,7 @@
    "name": "Algo se Agita",
    "type": "feature",
    "_id": "dxuse4fqKoBOvTSS",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> quando uma criatura estiver na areia. Tentáculos rompem a superfície: traga um Sarlacc para a cena no fundo do fosso e passe o holofote para ele.</p><section class=\"secret\" id=\"secret-KgDUa4LjoYuS5Odx\"><p><em>Há quanto tempo ele não é alimentado? E se ele nunca quis ser alimentado desse jeito?</em></p></section>",
     "resource": null,
@@ -337,7 +337,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -372,10 +372,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -398,7 +398,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp"
    }
   },
   "appendNumber": false,

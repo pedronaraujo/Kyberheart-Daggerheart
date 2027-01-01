@@ -2,7 +2,7 @@
  "_id": "xOp9To27NEAHpClF",
  "name": "Reek",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
  "folder": "phvZn34harWuKggN",
  "sort": 7800,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Chifres",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
    "_id": "l0AqcbICNgISXwwT",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Couro Grosso",
    "type": "feature",
    "_id": "hIzTnK33CVo75Jkv",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
    "system": {
     "description": "<p>Quando o Reek receber dano físico, reduza-o em 2.</p>",
     "resource": null,
@@ -132,7 +132,7 @@
    "effects": [
     {
      "name": "Couro Grosso",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
      "_id": "ZF1xPkJNOl5t8O8M",
      "type": "base",
      "system": {
@@ -184,7 +184,7 @@
    "name": "Pode Ser Montado",
    "type": "feature",
    "_id": "CrtrWWIXtRONyyq2",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
    "system": {
     "description": "<p>Um PJ que subir no Reek e tiver sucesso em um Teste de Instinto (15) o acalma e o monta até ele marcar o próximo Ponto de Vida. Enquanto estiver montado, pode usar uma ação para fazê-lo usar Carga com Chifres contra os alvos que escolher. Você rola os ataques dele.</p>",
     "resource": null,
@@ -204,7 +204,7 @@
    "name": "Carga com Chifres",
    "type": "feature",
    "_id": "PeBR0qgwjcAKrg50",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
    "system": {
     "description": "<p><strong>Marque um Estresse</strong> para investir em linha reta até um ponto em alcance Próximo, fazendo um ataque contra todos os alvos no caminho. Os alvos em que o Reek tiver sucesso recebem <strong>2d10+3</strong> de dano físico e são arremessados para o alcance Próximo.</p>",
     "resource": null,
@@ -233,7 +233,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -309,7 +309,7 @@
    "name": "Obcecado",
    "type": "feature",
    "_id": "hCzDxCCgz7yjb8QQ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
    "system": {
     "description": "<p>Quando um PJ causar dano ao Reek, ele pode escolher esse PJ como sua obsessão. Os ataques dele contra esse PJ têm vantagem até a obsessão mudar.</p>",
     "resource": null,
@@ -333,10 +333,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/reek.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -351,7 +351,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -359,7 +359,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/reek.webp"
    }
   },
   "appendNumber": false,

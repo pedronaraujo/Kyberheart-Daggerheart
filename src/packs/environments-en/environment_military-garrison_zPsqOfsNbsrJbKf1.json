@@ -2,7 +2,7 @@
  "_id": "zPsqOfsNbsrJbKf1",
  "name": "Military Garrison",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 700,
  "system": {
@@ -48,7 +48,7 @@
    "name": "Patrol Routes",
    "type": "feature",
    "_id": "NKts5WIxhmqpdjr8",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
    "system": {
     "description": "<p>Moving through the garrison unseen requires an Agility or Finesse Roll. On a failure, a patrol notices something is wrong.</p><section class=\"secret\" id=\"secret-uGGdIhALzmhXfY4Z\"><p><em>Where do the patrols cross? Who’s slacking off on duty?</em></p></section>",
     "resource": null,
@@ -68,7 +68,7 @@
    "name": "Security Terminals",
    "type": "feature",
    "_id": "AQmofzpjxj3jpJLk",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
    "system": {
     "description": "<p>A PC can slice a terminal with a Knowledge Roll. On a success, choose one, or two on a critical success: open a sealed door, loop the security cameras, or download the base’s layout and personnel files.</p><section class=\"secret\" id=\"secret-64HTWNs4YH4Auhze\"><p><em>What else is on the terminal that the PCs weren’t looking for?</em></p></section>",
     "resource": null,
@@ -88,7 +88,7 @@
    "name": "Blast Doors",
    "type": "feature",
    "_id": "c9xz2sXvrvbHxYFB",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
    "system": {
     "description": "<p>Slam a blast door shut, splitting the party or cutting off their exit.</p><section class=\"secret\" id=\"secret-WQiAtn6Qb8cdBErt\"><p><em>Who’s on the other side? How long until it can be forced open?</em></p></section>",
     "resource": null,
@@ -108,7 +108,7 @@
    "name": "Automated Turrets",
    "type": "feature",
    "_id": "fgeoVDWVZd51o5Ze",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong>. Each PC in an open area must succeed on an Agility Reaction Roll or take <strong>2d8+3</strong> physical damage.</p><section class=\"secret\" id=\"secret-7W5uH3xavZwzDs4c\"><p><em>Where’s the control panel? Can the turrets be turned against the troopers?</em></p></section>",
     "resource": null,
@@ -137,7 +137,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -213,7 +213,7 @@
    "name": "Lockdown Protocol",
    "type": "feature",
    "_id": "VNMM1k16DVg18LZh",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong>. Start a consequence countdown (4). Each time it advances, a Stormtrooper Squad or a group of B1 Battle Droids (one Minion per PC) enters the scene. At 0, every exit seals.</p><section class=\"secret\" id=\"secret-yTvoHsMYOjbaf7hr\"><p><em>What escape route hasn’t been sealed yet?</em></p></section>",
     "resource": null,
@@ -242,7 +242,7 @@
        "consumeOnSuccess": false
       },
       "name": "Start Countdown",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -255,7 +255,7 @@
         "name": "Lockdown Protocol",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -287,10 +287,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -313,7 +313,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp"
    }
   },
   "appendNumber": false,

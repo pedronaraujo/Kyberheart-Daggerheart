@@ -2,7 +2,7 @@
  "_id": "zgLI7noQZArbF63l",
  "name": "Crime Lord’s Palace",
  "type": "environment",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
  "folder": "378FjpiueNAuVaFA",
  "sort": 1100,
  "system": {
@@ -48,7 +48,7 @@
    "name": "Gifts for the Master",
    "type": "feature",
    "_id": "ILjpgUtlXYX8gK5g",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
    "system": {
     "description": "<p>No one approaches the throne empty-handed. A PC who presents a worthy gift, such as a bag of credits, a rare item, or a valuable droid, has advantage on their first Presence Roll with the crime lord. A PC who brings nothing has disadvantage on it.</p><section class=\"secret\" id=\"secret-sC4HNmg8nDmGJ9OA\"><p><em>What does the crime lord collect? What gift would insult them?</em></p></section>",
     "resource": null,
@@ -68,7 +68,7 @@
    "name": "Court Intrigue",
    "type": "feature",
    "_id": "gNc75whYLgNuSMb6",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
    "system": {
     "description": "<p>A PC can work the room with a Presence or Instinct Roll. On a success, they learn one of the details below, or two on a critical success. On a failure, someone notices them asking questions, and they mark a Stress.</p><ul><li>Who’s in the crime lord’s favor, and who’s about to fall out of it</li><li>What the crime lord wants and can’t get</li><li>Who in the court is plotting against the throne</li><li>Where the palace keeps its prisoners and its treasure <em>Who in the court is willing to talk? What do they want for it?</em></li></ul>",
     "resource": null,
@@ -88,7 +88,7 @@
    "name": "Command Performance",
    "type": "feature",
    "_id": "QG5Kq9yguZKU3PqD",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
    "system": {
     "description": "<p>The crime lord demands entertainment. Each PC can join in with an action roll: a song, a dance, a feat of strength, or a bout with a guard. A PC who succeeds becomes a Favored Guest. Once before they leave, a Favored Guest can ask the crime lord a favor and be heard out. Then the condition clears.</p><section class=\"secret\" id=\"secret-f0q6mlbtuyweE56I\"><p><em>What does the crime lord find funny? What happens to performers who bore them?</em></p></section>",
     "resource": null,
@@ -108,7 +108,7 @@
    "name": "The Trapdoor",
    "type": "feature",
    "_id": "1Nb9n2ZI6sDiAMOy",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong>. A PC standing before the throne must succeed on an Agility Reaction Roll or drop through a trapdoor into the beast pit below, where a Rancor waits. Climbing out takes a Strength or Agility Roll. If the party isn’t ready for a Tier 3 Solo, bring the Rancor to Tier 2 with Changing an Adversary’s Tier.</p><section class=\"secret\" id=\"secret-SYiLx25Uj1toTEYR\"><p><em>How do the others get them out? What else has the pit swallowed?</em></p></section>",
     "resource": null,
@@ -137,7 +137,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -190,7 +190,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -221,7 +221,7 @@
    "name": "Sold Out",
    "type": "feature",
    "_id": "2K8o5JpwFezdCcwJ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
    "system": {
     "description": "<p>When a PC fails with Fear on a roll to deceive the court, an informant sells them out. You gain a Fear, and one Gamorrean Guard per PC moves to seize them.</p><section class=\"secret\" id=\"secret-I52t29lJJrPkGUY5\"><p><em>Who sold them out, and what were they paid?</em></p></section>",
     "resource": null,
@@ -245,10 +245,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -271,7 +271,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp"
    }
   },
   "appendNumber": false,

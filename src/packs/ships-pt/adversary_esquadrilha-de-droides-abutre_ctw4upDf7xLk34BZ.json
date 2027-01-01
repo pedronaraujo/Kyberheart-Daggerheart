@@ -2,7 +2,7 @@
  "_id": "ctw4upDf7xLk34BZ",
  "name": "Esquadrilha de Droides Abutre",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/vulture-droid-flight.webp",
  "folder": "iRHXX4MrUXNllFf4",
  "sort": 400,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Canhões Blaster",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/vulture-droid-flight.webp",
    "_id": "7jx5cVXE7TgWSdgf",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Lacaio (4)",
    "type": "feature",
    "_id": "2e12KTWcZZJxhGaf",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/vulture-droid-flight.webp",
    "system": {
     "description": "<p>O Vulture é derrotado quando recebe qualquer dano. A cada 4 de dano que um PJ causar ao Vulture, derrote um Lacaio adicional ao alcance contra o qual o ataque teria sucesso.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Ataque em Grupo",
    "type": "feature",
    "_id": "80CDsB4lCQsWSezr",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/vulture-droid-flight.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para escolher um alvo e colocar o holofote em todas as Esquadrilhas de Droides Abutre em alcance Próximo dele. Esses Lacaios se movem para o alcance Muito Próximo do alvo e fazem um único teste de ataque compartilhado. Em um sucesso, cada um causa 2 de dano físico. Some esse dano.</p>",
     "resource": null,
@@ -167,7 +167,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/vulture-droid-flight.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -244,7 +244,7 @@
    "name": "Cérebros Droides Frágeis",
    "type": "feature",
    "_id": "zcLQ4NJ1HTqKMoyh",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/vulture-droid-flight.webp",
    "system": {
     "description": "<p>Quando um ataque de íons derrotar um Vulture, derrota um Lacaio adicional.</p>",
     "resource": null,
@@ -268,10 +268,10 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/vulture-droid-flight.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
-   "fit": "cover",
+   "fit": "contain",
    "scaleX": 1,
    "scaleY": 1,
    "tint": "#ffffff",
@@ -286,7 +286,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -294,7 +294,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/vulture-droid-flight.webp"
    }
   },
   "appendNumber": false,
