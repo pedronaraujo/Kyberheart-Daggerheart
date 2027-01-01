@@ -2,7 +2,7 @@
  "_id": "ltEppKZgTYnhSCrF",
  "name": "Consular-class Cruiser",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/consular-class-cruiser.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 2900,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Twin Turbolasers",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/consular-class-cruiser.webp",
    "_id": "rQv9oTz3gj2D78th",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Diplomatic Flag",
    "type": "feature",
    "_id": "w4pDbKf3t7CeYwb7",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/consular-class-cruiser.webp",
    "system": {
     "description": "<p>Attacking the cruiser openly has consequences: it carries envoys under Republic protection.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Salon Pod",
    "type": "feature",
    "_id": "fWis5kSC43hNHwA8",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/consular-class-cruiser.webp",
    "system": {
     "description": "<p>When the cruiser marks its last Hit Point, its salon pod detaches and flees to Very Far range with the envoys aboard.</p>",
     "resource": null,
@@ -162,7 +162,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/consular-class-cruiser.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -188,7 +188,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/consular-class-cruiser.webp"
    }
   },
   "appendNumber": false,

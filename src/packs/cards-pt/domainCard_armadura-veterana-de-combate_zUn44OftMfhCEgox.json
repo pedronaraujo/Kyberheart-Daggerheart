@@ -11,7 +11,37 @@
   "recallCost": 1,
   "level": 9,
   "type": "ability",
-  "actions": {},
+  "actions": {
+   "Raldvx0uOhg7nA5W": {
+    "type": "effect",
+    "_id": "Raldvx0uOhg7nA5W",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Rolar para Poupar o Espaço",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/battle-tested-armor.webp",
+    "range": "",
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
   "attribution": {
    "source": "Kyberheart",
    "page": 65,

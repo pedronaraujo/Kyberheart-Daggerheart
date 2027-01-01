@@ -959,6 +959,20 @@
         }
       }
     },
+    "Cards": {
+      "graze": "{t} marca um Estresse.",
+      "planSet": "O plano está pronto: 2 marcadores na carta.",
+      "planUse": "Gasta um marcador: vantagem numa rolagem sua ou de um aliado num posto da sua nave.",
+      "study": "Observa o alvo: {n} marcadores na carta.",
+      "studyAsk": "Marcadores a gastar",
+      "studyUse": "Gasta marcadores: +{n} na rolagem de ação contra a criatura observada.",
+      "bugged": "A escuta está em {t}. Você vê e ouve o que o alvo vê e ouve até usar outra Técnica ou descansar.",
+      "armorOk": "Um 6! Reduza a severidade em um limiar sem marcar Espaço de Armadura.",
+      "armorNo": "Nenhum 6. Marque o Espaço de Armadura normalmente.",
+      "noExp": "Nenhuma Experiência para aumentar.",
+      "ace": "Escolha duas Experiências para +2 em cada, ou só uma para +3.",
+      "aceDone": "+{n} nas Experiências escolhidas. A carta vai para o cofre."
+    },
     "Domain": {
       "blade": {
         "label": "Lâmina",

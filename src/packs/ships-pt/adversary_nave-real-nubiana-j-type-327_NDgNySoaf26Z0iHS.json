@@ -2,7 +2,7 @@
  "_id": "NDgNySoaf26Z0iHS",
  "name": "Nave Real Nubiana J-type 327",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/j-type-327-nubian-royal-starship.webp",
  "folder": "47AEMRAdOt7OSCnT",
  "sort": 1600,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/j-type-327-nubian-royal-starship.webp",
    "_id": "SJntlHKiHwS9sBVe",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Nave Diplomática",
    "type": "feature",
    "_id": "qAU2rjVuKitiCy6q",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/j-type-327-nubian-royal-starship.webp",
    "sort": 0,
    "folder": null,
    "effects": [],
@@ -143,7 +143,7 @@
    "name": "Blindagem Real",
    "type": "feature",
    "_id": "8Z1KsZROqjlupSMt",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/j-type-327-nubian-royal-starship.webp",
    "sort": 100,
    "folder": null,
    "effects": [],
@@ -172,7 +172,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/j-type-327-nubian-royal-starship.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -198,7 +198,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/j-type-327-nubian-royal-starship.webp"
    }
   },
   "appendNumber": false,

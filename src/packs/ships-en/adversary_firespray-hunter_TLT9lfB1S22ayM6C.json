@@ -2,7 +2,7 @@
  "_id": "TLT9lfB1S22ayM6C",
  "name": "Firespray Hunter",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 2600,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Laser Cannons",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp",
    "_id": "lQJ267W3QDTvZbxq",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Silent Running",
    "type": "feature",
    "_id": "pOAiz1TYdDWX3Tik",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp",
    "system": {
     "description": "<p>If the Firespray starts the scene beyond sensor range, it’s Hidden until it attacks.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Tracking Beacon",
    "type": "feature",
    "_id": "OzlIqIx5yRrffE4Q",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp",
    "system": {
     "description": "<p>A ship the Firespray has hit can’t escape it through hyperspace; it arrives at the same destination after one GM turn.</p>",
     "resource": null,
@@ -158,7 +158,7 @@
    "name": "Seismic Charge",
    "type": "feature",
    "_id": "jmerGxLaKT8gVt4D",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong>. Each ship within Close range behind the Firespray must succeed on an Agility Reaction Roll (14) or take <strong>2d10+4</strong> physical damage and mark a Stress.</p>",
     "resource": null,
@@ -187,7 +187,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -286,7 +286,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -312,7 +312,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp"
    }
   },
   "appendNumber": false,

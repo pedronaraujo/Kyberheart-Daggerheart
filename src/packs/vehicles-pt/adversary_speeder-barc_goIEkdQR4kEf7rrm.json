@@ -2,7 +2,7 @@
  "_id": "goIEkdQR4kEf7rrm",
  "name": "Speeder BARC",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/vehicles/barc-speeder.webp",
  "folder": "hLaEydUBYc4Z74Z9",
  "sort": 600,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/vehicles/barc-speeder.webp",
    "_id": "vPZhocu2ksrwJe3Y",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Artilheiro do Sidecar",
    "type": "feature",
    "_id": "tTKgGE0F3dZV2Whu",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/vehicles/barc-speeder.webp",
    "sort": 0,
    "folder": null,
    "effects": [],
@@ -147,7 +147,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/vehicles/barc-speeder.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -173,7 +173,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/vehicles/barc-speeder.webp"
    }
   },
   "appendNumber": false,

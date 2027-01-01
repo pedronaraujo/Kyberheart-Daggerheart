@@ -2,7 +2,7 @@
  "_id": "a97AA7AgmQiaRzI3",
  "name": "Lambda-class Shuttle",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp",
  "folder": "TyZy9BZcQUD0f9Vc",
  "sort": 1800,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Defensive Lasers",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp",
    "_id": "KN8lnNBKdS7UmQe9",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Boarding Craft",
    "type": "feature",
    "_id": "T9brmwuqrRG8A03W",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp",
    "system": {
     "description": "<p><strong>Mark a Stress</strong> to clamp a ship within Melee range and begin boarding it (see Boarding).</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mark 1 Stress",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp",
       "range": "melee",
       "target": {
        "type": "any",
@@ -177,7 +177,7 @@
    "name": "Call Escorts",
    "type": "feature",
    "_id": "uKxdw8azcICKQsCs",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to bring a TIE Fighter Flight into the scene at Far range.</p>",
     "resource": null,
@@ -206,7 +206,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -241,7 +241,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -267,7 +267,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp"
    }
   },
   "appendNumber": false,

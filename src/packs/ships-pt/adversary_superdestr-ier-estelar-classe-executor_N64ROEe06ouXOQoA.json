@@ -2,7 +2,7 @@
  "_id": "N64ROEe06ouXOQoA",
  "name": "Superdestróier Estelar classe Executor",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 3700,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Baterias de Turbolasers",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "_id": "A5SuEUSOYAYYQc5E",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Implacável (3)",
    "type": "feature",
    "_id": "B47EfnRRsBvLYBYf",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "system": {
     "description": "<p>O superdestróier pode receber o holofote até três vezes por turno do Mestre. Gaste Medo normalmente para colocar o holofote nele.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mais um Holofote",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -177,7 +177,7 @@
    "name": "Escudos da Ponte",
    "type": "feature",
    "_id": "jFPHqg7pjdtUnZXp",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "system": {
     "description": "<p>Ataques de naves de escala de Caça têm a gravidade reduzida em um limiar adicional até que os PJs destruam os domos geradores de escudo: uma contagem regressiva de progresso (4) que avança a cada ataque bem-sucedido contra eles.</p>",
     "resource": null,
@@ -197,7 +197,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -210,7 +210,7 @@
         "name": "Escudos da Ponte",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -238,7 +238,7 @@
    "name": "Baias de Lançamento",
    "type": "feature",
    "_id": "fnkhwdqBLgxj7Zyf",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para liberar três Esquadrilhas de Caças TIE em alcance Distante.</p>",
     "resource": null,
@@ -267,7 +267,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -297,7 +297,7 @@
    "name": "Salva de Bordo",
    "type": "feature",
    "_id": "kGYNQAcgShQXBUEx",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para fazer um ataque padrão contra todas as naves inimigas em alcance Distante.</p>",
     "resource": null,
@@ -326,7 +326,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -402,7 +402,7 @@
    "name": "Comando da Frota",
    "type": "feature",
    "_id": "tGKdhTFgtDPhg970",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "system": {
     "description": "<p><strong>Gaste 2 de Medo</strong> para colocar o holofote em até <strong>2d4</strong> naves aliadas em alcance Muito Distante.</p>",
     "resource": null,
@@ -431,7 +431,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 2 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
       "range": "veryFar",
       "target": {
        "type": "any",
@@ -461,7 +461,7 @@
    "name": "Ímpeto",
    "type": "feature",
    "_id": "sTTtTcbK3nuVkN6G",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "system": {
     "description": "<p>Quando o superdestróier fizer um ataque bem-sucedido contra a nave de um PJ, você ganha um Medo.</p>",
     "resource": null,
@@ -481,7 +481,7 @@
        "consumeOnSuccess": false
       },
       "name": "Ganhar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -553,7 +553,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -579,7 +579,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp"
    }
   },
   "appendNumber": false,

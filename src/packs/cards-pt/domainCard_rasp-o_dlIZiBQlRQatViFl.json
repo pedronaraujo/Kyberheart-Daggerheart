@@ -11,7 +11,37 @@
   "recallCost": 0,
   "level": 1,
   "type": "ability",
-  "actions": {},
+  "actions": {
+   "udLmiS4qDAhinWuE": {
+    "type": "effect",
+    "_id": "udLmiS4qDAhinWuE",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Alvo Marca um Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/graze.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
   "attribution": {
    "source": "Kyberheart",
    "page": 39,

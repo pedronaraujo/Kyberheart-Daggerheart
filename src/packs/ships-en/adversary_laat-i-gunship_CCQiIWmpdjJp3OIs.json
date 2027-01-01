@@ -2,7 +2,7 @@
  "_id": "CCQiIWmpdjJp3OIs",
  "name": "LAAT/i Gunship",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
  "folder": "TyZy9BZcQUD0f9Vc",
  "sort": 2300,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Ball Turrets",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
    "_id": "jNBe4DzLSSmxTe72",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Door Gunners",
    "type": "feature",
    "_id": "8fBvbPvDAINabkgY",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
    "system": {
     "description": "<p>When an enemy ship moves within Close range of the gunship, <strong>mark a Stress</strong> to make a standard attack against it.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mark 1 Stress",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -223,7 +223,7 @@
    "name": "Mass-Driver Missiles",
    "type": "feature",
    "_id": "ki3UI1s0RRKOUonj",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to make an attack against a ship within Far range. On a success, deal <strong>2d10+5</strong> physical damage.</p>",
     "resource": null,
@@ -252,7 +252,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -328,7 +328,7 @@
    "name": "Clone Drop",
    "type": "feature",
    "_id": "nwI92HOPRm5dfPen",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
    "system": {
     "description": "<p><strong>Mark a Stress</strong>. In a scene that spans air and ground, a Clone Trooper Squad, one Minion per PC, deploys within Close range of the PCs.</p>",
     "resource": null,
@@ -357,7 +357,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -392,7 +392,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -418,7 +418,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp"
    }
   },
   "appendNumber": false,

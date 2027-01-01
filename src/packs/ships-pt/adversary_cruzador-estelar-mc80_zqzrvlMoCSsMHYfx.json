@@ -2,7 +2,7 @@
  "_id": "zqzrvlMoCSsMHYfx",
  "name": "Cruzador Estelar MC80",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 3800,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Baterias de Turbolasers",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
    "_id": "bpNYFp40CasXy19z",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Escudos Redundantes",
    "type": "feature",
    "_id": "zAMvTqPkL8ohp0FI",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
    "system": {
     "description": "<p>Duas vezes por cena, quando o cruzador for marcar Pontos de Vida, reduza a gravidade em um limiar.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Comando da Frota",
    "type": "feature",
    "_id": "XtX5TGP0TpPGXeAn",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
    "system": {
     "description": "<p><strong>Gaste 2 de Medo</strong> para colocar o holofote no cruzador e em até três naves aliadas em alcance Muito Distante.</p>",
     "resource": null,
@@ -167,7 +167,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 2 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
       "range": "veryFar",
       "target": {
        "type": "any",
@@ -197,7 +197,7 @@
    "name": "Lançar Caças",
    "type": "feature",
    "_id": "ABRxZvaljHyFbui1",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
    "system": {
     "description": "<p>Uma vez por cena, <strong>gaste um Medo</strong> para trazer dois X-wings T-65B ou dois A-wings RZ-1 para a cena em alcance Distante.</p>",
     "resource": null,
@@ -226,7 +226,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços: X-wing T-65B",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -265,7 +265,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços: A-wing RZ-1",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -296,7 +296,7 @@
    "name": "Ímpeto",
    "type": "feature",
    "_id": "yHnZmsOhc3EfDJXS",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
    "system": {
     "description": "<p>Quando o cruzador fizer um ataque bem-sucedido contra a nave de um PJ, você ganha um Medo.</p>",
     "resource": null,
@@ -316,7 +316,7 @@
        "consumeOnSuccess": false
       },
       "name": "Ganhar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -388,7 +388,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -414,7 +414,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp"
    }
   },
   "appendNumber": false,

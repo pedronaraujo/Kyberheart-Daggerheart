@@ -2,7 +2,7 @@
  "_id": "3nVa4l6HeElzMniA",
  "name": "B-wing",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/b-wing.webp",
  "folder": "iRHXX4MrUXNllFf4",
  "sort": 1700,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Canhão Laser Pesado",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/b-wing.webp",
    "_id": "GQErpBmXxGUjUe8d",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Bateria de Íons",
    "type": "feature",
    "_id": "jarvsosBYGAmOzbn",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/b-wing.webp",
    "system": {
     "description": "<p><strong>Marque um Estresse</strong> para fazer um ataque contra uma nave em alcance Distante. Em um sucesso, cause <strong>2d10+4</strong> de dano físico, e o alvo marca um Estresse.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/b-wing.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -242,7 +242,7 @@
    "name": "Artilharia Pesada",
    "type": "feature",
    "_id": "mOJSuSArIS3tpys5",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/b-wing.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para fazer um ataque contra uma nave em alcance Distante. Em um sucesso, cause <strong>2d12+5</strong> de dano físico. Este ataque ignora a penalidade de escala.</p>",
     "resource": null,
@@ -271,7 +271,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/b-wing.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -351,7 +351,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/b-wing.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -377,7 +377,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/b-wing.webp"
    }
   },
   "appendNumber": false,

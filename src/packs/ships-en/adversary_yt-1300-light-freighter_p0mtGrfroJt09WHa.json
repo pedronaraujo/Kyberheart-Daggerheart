@@ -2,7 +2,7 @@
  "_id": "p0mtGrfroJt09WHa",
  "name": "YT-1300 Light Freighter",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/yt-1300-light-freighter.webp",
  "folder": "TyZy9BZcQUD0f9Vc",
  "sort": 2400,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Quad Laser Turret",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/yt-1300-light-freighter.webp",
    "_id": "DyDTF0vnKt4IDarQ",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Twin Turrets",
    "type": "feature",
    "_id": "htdRj4BmVfW8AxYG",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/yt-1300-light-freighter.webp",
    "system": {
     "description": "<p><strong>Mark a Stress</strong> to make a standard attack against two different ships within Far range.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mark 1 Stress",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/yt-1300-light-freighter.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -223,7 +223,7 @@
    "name": "Concussion Missiles",
    "type": "feature",
    "_id": "Rh06Tvvxq9NZyTxl",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/yt-1300-light-freighter.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to make an attack against a ship within Far range. On a success, deal <strong>2d10+4</strong> physical damage.</p>",
     "resource": null,
@@ -252,7 +252,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/yt-1300-light-freighter.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -332,7 +332,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/yt-1300-light-freighter.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -358,7 +358,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/yt-1300-light-freighter.webp"
    }
   },
   "appendNumber": false,

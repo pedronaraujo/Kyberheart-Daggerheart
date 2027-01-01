@@ -7,6 +7,7 @@ import * as Kyber from './kyber.mjs';
 import * as Play from './play.mjs';
 import * as Craft from './craft.mjs';
 import * as Ops from './ops.mjs';
+import * as Cards from './cards.mjs';
 import * as Droid from './droid.mjs';
 import { openAurebesh, showHolo, toAurebesh } from './aurebesh.mjs';
 import FEATURES from './features.mjs';
@@ -55,6 +56,7 @@ export function start(live = false) {
     Dark.installHooks(on);
     Kyber.installHooks(on);
     Craft.installHooks(on);
+    Cards.installHooks(on);
     Play.installCards(on);
     on('createItem', relinkCosts);
     on('renderCompendiumDirectory', Mode.filterDirectory);

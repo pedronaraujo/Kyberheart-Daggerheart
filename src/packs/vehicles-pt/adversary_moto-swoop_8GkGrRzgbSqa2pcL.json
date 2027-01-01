@@ -2,7 +2,7 @@
  "_id": "8GkGrRzgbSqa2pcL",
  "name": "Moto Swoop",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/vehicles/swoop-bike.webp",
  "folder": "hLaEydUBYc4Z74Z9",
  "sort": 100,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/vehicles/swoop-bike.webp",
    "_id": "4FDdbprkdbLpsOOQ",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Audacioso",
    "type": "feature",
    "_id": "JVVuBb5rLvpOuvHG",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/vehicles/swoop-bike.webp",
    "sort": 0,
    "folder": null,
    "effects": [],
@@ -147,7 +147,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/vehicles/swoop-bike.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -173,7 +173,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/vehicles/swoop-bike.webp"
    }
   },
   "appendNumber": false,

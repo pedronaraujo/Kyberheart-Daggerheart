@@ -2,7 +2,7 @@
  "_id": "eSyGGIdlb85aly0M",
  "name": "HMP Droid Gunship",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
  "folder": "TyZy9BZcQUD0f9Vc",
  "sort": 2200,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Laser Cannons",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
    "_id": "8K0GA4BxsR6W75Wm",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Missile Barrage",
    "type": "feature",
    "_id": "SFS2vwcbmmtdYCSk",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to make an attack against every ship, vehicle, and creature within Very Close range of a point within Far range. On a success, deal <strong>2d10+4</strong> physical damage.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
       "range": "veryClose",
       "target": {
        "type": "any",
@@ -223,7 +223,7 @@
    "name": "Droid Carrier",
    "type": "feature",
    "_id": "GNWHHG8vNGuq0JbO",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
    "system": {
     "description": "<p><strong>Mark a Stress</strong>. In a scene that spans air and ground, a group of B1 Battle Droids (one Minion per PC) deploys within Close range of the PCs.</p>",
     "resource": null,
@@ -252,7 +252,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -287,7 +287,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -313,7 +313,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp"
    }
   },
   "appendNumber": false,

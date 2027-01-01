@@ -2,7 +2,7 @@
  "_id": "OtcbeY0uUzrKD5os",
  "name": "Encouraçado classe Lucrehulk",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 3400,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Baterias de Lasers Quádruplos",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
    "_id": "coXZky1zYxNdGWbb",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Implacável (2)",
    "type": "feature",
    "_id": "602rzrY7iY5Rgjie",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
    "system": {
     "description": "<p>O encouraçado pode receber o holofote até duas vezes por turno do Mestre. Gaste Medo normalmente para colocar o holofote nele.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mais um Holofote",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -177,7 +177,7 @@
    "name": "Sinal de Controle dos Droides",
    "type": "feature",
    "_id": "ifYVIK1467ghlqIR",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
    "system": {
     "description": "<p>Se o encouraçado for uma nave de controle de droides, destruí-lo desliga de uma só vez todos os adversários droides Separatistas no sistema.</p>",
     "resource": null,
@@ -197,7 +197,7 @@
    "name": "Lançar Abutres",
    "type": "feature",
    "_id": "3UnDklcoxFGevGIx",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para trazer três Esquadrilhas de Droides Abutre para a cena em alcance Distante.</p>",
     "resource": null,
@@ -226,7 +226,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -257,7 +257,7 @@
    "name": "Ponto Fraco no Hangar",
    "type": "feature",
    "_id": "v0xEESTtgwvVpbgp",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
    "system": {
     "description": "<p>Uma nave dentro do hangar do encouraçado ignora a penalidade de escala contra ele, e seus ataques contra o reator causam dano Severo em qualquer sucesso.</p>",
     "resource": null,
@@ -281,7 +281,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -307,7 +307,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp"
    }
   },
   "appendNumber": false,

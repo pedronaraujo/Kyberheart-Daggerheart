@@ -2,7 +2,7 @@
  "_id": "7HRLA3yUk5OYcBeV",
  "name": "Nave de Desembarque classe Sentinel",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
  "folder": "47AEMRAdOt7OSCnT",
  "sort": 1500,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
    "_id": "ALcUT2E4y2a3qX5Q",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Transporte Blindado",
    "type": "feature",
    "_id": "eMrVetwmjvIcEI0X",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
    "sort": 0,
    "folder": null,
    "effects": [],
@@ -143,7 +143,7 @@
    "name": "Baia de Speeders",
    "type": "feature",
    "_id": "GvLBdS1YK2h9sv3B",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
    "sort": 100,
    "folder": null,
    "effects": [],
@@ -172,7 +172,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -198,7 +198,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp"
    }
   },
   "appendNumber": false,

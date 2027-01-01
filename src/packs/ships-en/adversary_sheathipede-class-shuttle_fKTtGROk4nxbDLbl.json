@@ -2,7 +2,7 @@
  "_id": "fKTtGROk4nxbDLbl",
  "name": "Sheathipede-class Shuttle",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/sheathipede-class-shuttle.webp",
  "folder": "TyZy9BZcQUD0f9Vc",
  "sort": 1900,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Twin Blasters",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/sheathipede-class-shuttle.webp",
    "_id": "vLX5xNcayODFF45S",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Diplomatic Passenger",
    "type": "feature",
    "_id": "MKJolAJ3Zb466g1C",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/sheathipede-class-shuttle.webp",
    "system": {
     "description": "<p>Someone important rides aboard. Capturing the shuttle can be worth more than destroying it.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Call the Escort",
    "type": "feature",
    "_id": "qzSN0X8Ivu8LJxQn",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/sheathipede-class-shuttle.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to bring a Vulture Droid Flight into the scene at Far range.</p>",
     "resource": null,
@@ -167,7 +167,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/sheathipede-class-shuttle.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -202,7 +202,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/sheathipede-class-shuttle.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -228,7 +228,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/sheathipede-class-shuttle.webp"
    }
   },
   "appendNumber": false,

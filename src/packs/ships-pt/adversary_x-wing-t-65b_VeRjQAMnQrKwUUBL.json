@@ -2,7 +2,7 @@
  "_id": "VeRjQAMnQrKwUUBL",
  "name": "X-wing T-65B",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
  "folder": "iRHXX4MrUXNllFf4",
  "sort": 1600,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Canhões Laser",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
    "_id": "ir7o70W3p1WS0q4B",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Reparos do Astromecânico",
    "type": "feature",
    "_id": "yxb5TIKCj1HtjZWA",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
    "system": {
     "description": "<p>Uma vez por cena, quando o X-wing marcar Pontos de Vida, <strong>marque um Estresse</strong> para recuperar 1 Ponto de Vida.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -215,7 +215,7 @@
    "name": "Torpedos de Prótons",
    "type": "feature",
    "_id": "MSBgRMAKa5yofrs8",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para fazer um ataque contra uma nave em alcance Distante. Em um sucesso, cause <strong>2d10+6</strong> de dano físico. Este ataque ignora a penalidade de escala.</p>",
     "resource": null,
@@ -244,7 +244,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -320,7 +320,7 @@
    "name": "Reportar ao Comando",
    "type": "feature",
    "_id": "mMSBVmI5Ug1ir3B6",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
    "system": {
     "description": "<p>Uma vez por cena, <strong>marque um Estresse</strong> para iniciar uma contagem regressiva de consequência (3). Em 0, outro X-wing T-65B chega em alcance Distante. Um X-wing que chegar assim não pode usar Reportar ao Comando.</p>",
     "resource": null,
@@ -349,7 +349,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -362,7 +362,7 @@
         "name": "Reportar ao Comando",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -394,7 +394,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -420,7 +420,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp"
    }
   },
   "appendNumber": false,

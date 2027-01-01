@@ -2,7 +2,7 @@
  "_id": "KlXniJqWoTxGyEJS",
  "name": "Punworcca 116-class Sloop",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/punworcca-116-class-sloop.webp",
  "folder": "47AEMRAdOt7OSCnT",
  "sort": 1800,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/punworcca-116-class-sloop.webp",
    "_id": "MVoIaZfqbFfycmTs",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Solar Sail",
    "type": "feature",
    "_id": "l0oeRpKxa4Mro5R0",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/punworcca-116-class-sloop.webp",
    "sort": 0,
    "folder": null,
    "effects": [],
@@ -143,7 +143,7 @@
    "name": "Graceful",
    "type": "feature",
    "_id": "CdwLYeldm8t404X6",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/punworcca-116-class-sloop.webp",
    "sort": 100,
    "folder": null,
    "effects": [],
@@ -172,7 +172,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/punworcca-116-class-sloop.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -198,7 +198,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/punworcca-116-class-sloop.webp"
    }
   },
   "appendNumber": false,

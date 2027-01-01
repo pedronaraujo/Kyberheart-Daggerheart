@@ -1,6 +1,7 @@
 /** Naves, veiculos e montarias: ficha, postos, armas, dano com escala, sistemas criticos e reparos. */
 import { MOD, L, path, isKH, get } from './const.mjs';
 import { TRAITS, esc, traitName, tierDC, focusTrait, say, show, gm, setEvasive, pickPC, target, roll, outcome, payHope, d, ask, confirm, registerAct, partyTier, fear } from './play.mjs';
+import { patchBonus } from './cards.mjs';
 import { onCraftRoll } from './ops.mjs';
 import { isForceUser } from './darkness.mjs';
 
@@ -279,7 +280,7 @@ export function installHooks(on) {
 const up = (a, o) => save(a, o);
 const REPAIR = {
     async patch(a) {
-        const c = craftOf(a), n = await d('1d4 + @t'.replace('@t', a.system.tier), L('Fix.patch.name'), a), s = a.system.resources.stress.value, down = Object.keys(c.down ?? {}).filter(k => c.down[k]);
+        const c = craftOf(a), crew = (await Promise.all(c.stations.map(x => (x.crew ? fromUuid(x.crew) : null)))).filter(Boolean), n = await d(`1d4 + ${a.system.tier + patchBonus(crew)}`, L('Fix.patch.name'), a), s = a.system.resources.stress.value, down = Object.keys(c.down ?? {}).filter(k => c.down[k]);
         const o = await ask(L('Fix.patch.name'), `<p>${L('Fix.patch.ask', { n })}</p><label>${L('Craft.stress')} <input type="number" name="s" min="0" max="${s}" value="${Math.min(n, s)}"></label><label>${L(c.kind === 'ship' ? 'Craft.shields' : 'Craft.armor')} <input type="number" name="h" min="0" max="${c.shields.value}" value="${Math.min(Math.max(0, n - s), c.shields.value)}"></label>${down.length ? `<label>${L('Fix.or')} <select name="k"><option value=""></option>${down.map(k => `<option value="${k}">${L(`Sys.${k}`)}</option>`).join('')}</select></label>` : ''}`, e => ({ s: Number(e.s.value), h: Number(e.h.value), k: e.k?.value }));
         if (!o) return;
         if (o.k) return up(a, { [`${P}.down.${o.k}`]: false });

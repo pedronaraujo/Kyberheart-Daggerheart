@@ -2,7 +2,7 @@
  "_id": "pwIVowmrIIEJhJA8",
  "name": "C-9979 Landing Craft",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 2500,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Laser Cannons",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
    "_id": "a3gJ0zHv1antfXUu",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Lumbering",
    "type": "feature",
    "_id": "9ZAzyzjlliAw4lcn",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
    "system": {
     "description": "<p>Attacks against the landing craft from Far range have advantage.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Unload the Army",
    "type": "feature",
    "_id": "17kOvs7EazHLpYLv",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to start a consequence countdown (3). At 0, the landing craft deploys an army on the ground below: a group of B1 Battle Droids (one Minion per PC), a Multi-Troop Transport, and an AAT Battle Tank.</p>",
     "resource": null,
@@ -167,7 +167,7 @@
        "consumeOnSuccess": false
       },
       "name": "Start Countdown",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -180,7 +180,7 @@
         "name": "Unload the Army",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -207,7 +207,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -246,7 +246,7 @@
    "name": "Punch It",
    "type": "feature",
    "_id": "1NRDf3hVmbd0WeUR",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
    "system": {
     "description": "<p>When the freighter marks Hit Points, <strong>spend a Fear</strong> to move to Very Far range. At the end of the next GM turn it jumps to hyperspace, unless it’s Restrained or caught in a gravity well.</p>",
     "resource": null,
@@ -275,7 +275,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -305,7 +305,7 @@
    "name": "Smuggling Compartments",
    "type": "feature",
    "_id": "Uk0T18ydkhfmZIGu",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
    "system": {
     "description": "<p>Cargo and passengers hidden aboard can’t be found by an ordinary search; finding them takes a Finesse or Instinct Roll (16).</p>",
     "resource": null,
@@ -329,7 +329,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -355,7 +355,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp"
    }
   },
   "appendNumber": false,

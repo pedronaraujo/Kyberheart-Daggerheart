@@ -2,7 +2,7 @@
  "_id": "xSo7CDtVGzZWte9T",
  "name": "Exogorth",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 3900,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Mandíbulas",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
    "_id": "UfaJISHYYE3sFzpE",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Implacável (3)",
    "type": "feature",
    "_id": "HoE54XkzGLTFbSn0",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
    "system": {
     "description": "<p>O Exogorth pode receber o holofote até três vezes por turno do Mestre. Gaste Medo normalmente para colocar o holofote nele.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mais um Holofote",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -177,7 +177,7 @@
    "name": "A Caverna",
    "type": "feature",
    "_id": "Ia1NGVDvZsPOC2cj",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
    "system": {
     "description": "<p>Uma nave que pousa dentro da boca do Exogorth acha que está numa caverna de asteroide. Quem tiver sucesso em um Teste de Instinto (16) percebe que o chão é macio e quente demais.</p>",
     "resource": null,
@@ -197,7 +197,7 @@
    "name": "Fechar as Mandíbulas",
    "type": "feature",
    "_id": "DJasG6QcCAEcB7xr",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong>. O piloto de cada nave dentro da boca dele deve ter sucesso em um Teste de Reação de Agilidade (20) para sair voando antes que os dentes se fechem. Em uma falha, a nave é engolida e recebe <strong>4d10+10</strong> de dano físico na primeira vez que o Exogorth receber o holofote em cada turno do Mestre posterior. Uma nave engolida escapa quando o piloto tiver sucesso em um Teste de Agilidade (20) em uma ação posterior.</p>",
     "resource": null,
@@ -226,7 +226,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -302,7 +302,7 @@
    "name": "Parasitas",
    "type": "feature",
    "_id": "nSTtSAdrpWJH4w17",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
    "system": {
     "description": "<p><strong>Marque um Estresse</strong> para liberar um Enxame de Mynocks dentro da boca ou sobre o corpo dele.</p>",
     "resource": null,
@@ -331,7 +331,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -365,7 +365,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -391,7 +391,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp"
    }
   },
   "appendNumber": false,

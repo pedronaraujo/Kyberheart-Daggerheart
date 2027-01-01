@@ -2,7 +2,7 @@
  "_id": "a97AA7AgmQiaRzI3",
  "name": "Ônibus Espacial classe Lambda",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp",
  "folder": "TyZy9BZcQUD0f9Vc",
  "sort": 1800,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Lasers Defensivos",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp",
    "_id": "KN8lnNBKdS7UmQe9",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Nave de Abordagem",
    "type": "feature",
    "_id": "T9brmwuqrRG8A03W",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp",
    "system": {
     "description": "<p><strong>Marque um Estresse</strong> para prender uma nave em alcance Adjacente e começar a abordá-la (veja Abordagem).</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp",
       "range": "melee",
       "target": {
        "type": "any",
@@ -177,7 +177,7 @@
    "name": "Chamar Escoltas",
    "type": "feature",
    "_id": "uKxdw8azcICKQsCs",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para trazer uma Esquadrilha de Caças TIE para a cena em alcance Distante.</p>",
     "resource": null,
@@ -206,7 +206,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -241,7 +241,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -267,7 +267,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-shuttle.webp"
    }
   },
   "appendNumber": false,

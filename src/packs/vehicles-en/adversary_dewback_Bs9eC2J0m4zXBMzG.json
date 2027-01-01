@@ -2,7 +2,7 @@
  "_id": "Bs9eC2J0m4zXBMzG",
  "name": "Dewback",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/mounts/dewback.webp",
  "folder": "43woyXVB2LvnIGxs",
  "sort": 100,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/mounts/dewback.webp",
    "_id": "6wDaccfFgxnoDMQS",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Mount",
    "type": "feature",
    "_id": "njLczusiJfdKaYrM",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/mounts/dewback.webp",
    "sort": 0,
    "folder": null,
    "effects": [],
@@ -147,7 +147,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/mounts/dewback.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -173,7 +173,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/mounts/dewback.webp"
    }
   },
   "appendNumber": false,

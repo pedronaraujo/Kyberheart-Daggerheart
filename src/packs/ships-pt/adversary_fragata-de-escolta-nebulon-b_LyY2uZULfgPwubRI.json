@@ -2,7 +2,7 @@
  "_id": "LyY2uZULfgPwubRI",
  "name": "Fragata de Escolta Nebulon-B",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 3600,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Turbolasers",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
    "_id": "hgHkCxBVaKbsZzun",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Cortina de Escolta",
    "type": "feature",
    "_id": "f4rGSSNde6EtpheS",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
    "system": {
     "description": "<p>Quando uma nave aliada em alcance Próximo for atacada, <strong>marque um Estresse</strong> para impor desvantagem ao ataque.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -177,7 +177,7 @@
    "name": "Complemento de Caças",
    "type": "feature",
    "_id": "0mgKEKuL8rXhCUDu",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
    "system": {
     "description": "<p>Uma vez por cena, <strong>gaste um Medo</strong> para trazer dois X-wings T-65B para a cena em alcance Distante.</p>",
     "resource": null,
@@ -206,7 +206,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -241,7 +241,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -267,7 +267,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp"
    }
   },
   "appendNumber": false,

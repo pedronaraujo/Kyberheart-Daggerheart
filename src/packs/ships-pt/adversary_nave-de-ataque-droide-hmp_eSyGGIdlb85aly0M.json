@@ -2,7 +2,7 @@
  "_id": "eSyGGIdlb85aly0M",
  "name": "Nave de Ataque Droide HMP",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
  "folder": "TyZy9BZcQUD0f9Vc",
  "sort": 2200,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Canhões Laser",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
    "_id": "8K0GA4BxsR6W75Wm",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Barragem de Mísseis",
    "type": "feature",
    "_id": "SFS2vwcbmmtdYCSk",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para fazer um ataque contra todas as naves, veículos e criaturas em alcance Muito Próximo de um ponto em alcance Distante. Em um sucesso, cause <strong>2d10+4</strong> de dano físico.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
       "range": "veryClose",
       "target": {
        "type": "any",
@@ -223,7 +223,7 @@
    "name": "Transportador de Droides",
    "type": "feature",
    "_id": "GNWHHG8vNGuq0JbO",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
    "system": {
     "description": "<p><strong>Marque um Estresse</strong>. Em uma cena que abranja ar e solo, um grupo de Droides de Batalha B1 (um Lacaio por PJ) se posiciona em alcance Próximo dos PJs.</p>",
     "resource": null,
@@ -252,7 +252,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -287,7 +287,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -313,7 +313,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp"
    }
   },
   "appendNumber": false,

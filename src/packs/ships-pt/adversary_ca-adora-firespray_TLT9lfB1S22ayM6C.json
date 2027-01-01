@@ -2,7 +2,7 @@
  "_id": "TLT9lfB1S22ayM6C",
  "name": "Caçadora Firespray",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 2600,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Canhões Laser",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp",
    "_id": "lQJ267W3QDTvZbxq",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Navegação Silenciosa",
    "type": "feature",
    "_id": "pOAiz1TYdDWX3Tik",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp",
    "system": {
     "description": "<p>Se a Firespray começar a cena além do alcance dos sensores, fica Escondida até atacar.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Farol de Rastreamento",
    "type": "feature",
    "_id": "OzlIqIx5yRrffE4Q",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp",
    "system": {
     "description": "<p>Uma nave que a Firespray tenha acertado não consegue escapar dela pelo hiperespaço; ela chega ao mesmo destino após um turno do Mestre.</p>",
     "resource": null,
@@ -158,7 +158,7 @@
    "name": "Carga Sísmica",
    "type": "feature",
    "_id": "jmerGxLaKT8gVt4D",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong>. Cada nave em alcance Próximo atrás da Firespray deve ter sucesso em um Teste de Reação de Agilidade (14) ou receber <strong>2d10+4</strong> de dano físico e marcar um Estresse.</p>",
     "resource": null,
@@ -187,7 +187,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -286,7 +286,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -312,7 +312,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/firespray-hunter.webp"
    }
   },
   "appendNumber": false,

@@ -2,7 +2,7 @@
  "_id": "xSo7CDtVGzZWte9T",
  "name": "Exogorth",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 3900,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Jaws",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
    "_id": "UfaJISHYYE3sFzpE",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Relentless (3)",
    "type": "feature",
    "_id": "HoE54XkzGLTFbSn0",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
    "system": {
     "description": "<p>The Exogorth can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight it.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spotlight Again",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -177,7 +177,7 @@
    "name": "The Cave",
    "type": "feature",
    "_id": "Ia1NGVDvZsPOC2cj",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
    "system": {
     "description": "<p>A ship that lands inside the Exogorth’s mouth thinks it’s inside an asteroid cave. Anyone who succeeds on an Instinct Roll (16) notices the ground is too soft and warm.</p>",
     "resource": null,
@@ -197,7 +197,7 @@
    "name": "Close the Jaws",
    "type": "feature",
    "_id": "DJasG6QcCAEcB7xr",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong>. The pilot of each ship inside its mouth must succeed on an Agility Reaction Roll (20) to fly out before the teeth close. On a failure, the ship is swallowed and takes <strong>4d10+10</strong> physical damage the first time the Exogorth is spotlighted on each later GM turn. A swallowed ship escapes when its pilot succeeds on an Agility Roll (20) on a later action.</p>",
     "resource": null,
@@ -226,7 +226,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -302,7 +302,7 @@
    "name": "Parasites",
    "type": "feature",
    "_id": "nSTtSAdrpWJH4w17",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
    "system": {
     "description": "<p><strong>Mark a Stress</strong> to release a Mynock Swarm inside its mouth or on its body.</p>",
     "resource": null,
@@ -331,7 +331,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mark 1 Stress",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -365,7 +365,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -391,7 +391,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/exogorth.webp"
    }
   },
   "appendNumber": false,

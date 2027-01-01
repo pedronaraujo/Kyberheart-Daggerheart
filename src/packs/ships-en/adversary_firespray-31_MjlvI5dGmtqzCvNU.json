@@ -2,7 +2,7 @@
  "_id": "MjlvI5dGmtqzCvNU",
  "name": "Firespray-31",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/firespray-31.webp",
  "folder": "47AEMRAdOt7OSCnT",
  "sort": 1100,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/firespray-31.webp",
    "_id": "U3BfiEeLmYtpv88K",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Prisoner Cells",
    "type": "feature",
    "_id": "ILMNRVcpvEFk7GQO",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/firespray-31.webp",
    "sort": 0,
    "folder": null,
    "effects": [],
@@ -147,7 +147,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/firespray-31.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -173,7 +173,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/firespray-31.webp"
    }
   },
   "appendNumber": false,

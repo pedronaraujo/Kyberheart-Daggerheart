@@ -2,7 +2,7 @@
  "_id": "qkTHvJOzYZnCndwS",
  "name": "Protocol Droid",
  "type": "companion",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/droids/protocol.webp",
  "folder": "AytS8gXMjeBf8N3t",
  "sort": 100,
  "system": {
@@ -30,7 +30,7 @@
   },
   "attack": {
    "name": "Distraction Zapper",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/droids/protocol.webp",
    "_id": "1X6E149AB1BkgBOi",
    "systemPath": "attack",
    "chatDisplay": false,
@@ -91,7 +91,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/droids/protocol.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -117,7 +117,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/droids/protocol.webp"
    }
   },
   "appendNumber": false,

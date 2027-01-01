@@ -2,7 +2,7 @@
  "_id": "bEjSHKmtYMn1QaAv",
  "name": "Corveta CR90",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/cr90-corvette.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 3100,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Turbolasers",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/cr90-corvette.webp",
    "_id": "a0khJBTKTqp0zZXs",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Fogo Incapacitante",
    "type": "feature",
    "_id": "eu2U3xQ8eZflh7VM",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/cr90-corvette.webp",
    "system": {
     "description": "<p><strong>Marque um Estresse</strong> para atirar nos motores de uma nave em alcance Próximo. Ela deve ter sucesso em um Teste de Reação de Agilidade (14) ou ficar temporariamente Imobilizada.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/cr90-corvette.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -200,7 +200,7 @@
    "effects": [
     {
      "name": "Fogo Incapacitante",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/ships/cr90-corvette.webp",
      "_id": "96b0AmAuDzqwc8cM",
      "type": "base",
      "system": {
@@ -246,7 +246,7 @@
    "name": "Frequências de Comando",
    "type": "feature",
    "_id": "9fy0Yi8CziNBmjby",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/cr90-corvette.webp",
    "system": {
     "description": "<p>Quando um caça Lacaio aliado em alcance Distante for derrotado, <strong>gaste um Medo</strong> para trazer outra Esquadrilha do mesmo tipo para a cena em alcance Distante.</p>",
     "resource": null,
@@ -275,7 +275,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/cr90-corvette.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -309,7 +309,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/cr90-corvette.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -335,7 +335,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/cr90-corvette.webp"
    }
   },
   "appendNumber": false,

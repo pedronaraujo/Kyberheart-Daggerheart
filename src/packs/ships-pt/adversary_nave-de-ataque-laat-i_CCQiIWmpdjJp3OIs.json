@@ -2,7 +2,7 @@
  "_id": "CCQiIWmpdjJp3OIs",
  "name": "Nave de Ataque LAAT/i",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
  "folder": "TyZy9BZcQUD0f9Vc",
  "sort": 2300,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Torretas Esféricas",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
    "_id": "jNBe4DzLSSmxTe72",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Artilheiros de Porta",
    "type": "feature",
    "_id": "8fBvbPvDAINabkgY",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
    "system": {
     "description": "<p>Quando uma nave inimiga entrar em alcance Próximo da nave de ataque, <strong>marque um Estresse</strong> para fazer um ataque padrão contra ela.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -223,7 +223,7 @@
    "name": "Mísseis de Aceleração de Massa",
    "type": "feature",
    "_id": "ki3UI1s0RRKOUonj",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para fazer um ataque contra uma nave em alcance Distante. Em um sucesso, cause <strong>2d10+5</strong> de dano físico.</p>",
     "resource": null,
@@ -252,7 +252,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -328,7 +328,7 @@
    "name": "Lançamento de Clones",
    "type": "feature",
    "_id": "nwI92HOPRm5dfPen",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
    "system": {
     "description": "<p><strong>Marque um Estresse</strong>. Em uma cena que abranja ar e solo, um Esquadrão de Soldados Clones, um Lacaio por PJ, se posiciona em alcance Próximo dos PJs.</p>",
     "resource": null,
@@ -357,7 +357,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -392,7 +392,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -418,7 +418,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/laat-i-gunship.webp"
    }
   },
   "appendNumber": false,

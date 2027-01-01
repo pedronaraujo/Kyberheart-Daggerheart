@@ -2,7 +2,7 @@
  "_id": "Y6UudfKetVBz9g26",
  "name": "Fragata classe Munificent",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/munificent-class-frigate.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 2700,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Baterias de Turbolasers",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/munificent-class-frigate.webp",
    "_id": "d0V8y82txEG6ZlN9",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Lançar Abutres",
    "type": "feature",
    "_id": "ruySWgsuYaUbHZSz",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/munificent-class-frigate.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para trazer duas Esquadrilhas de Droides Abutre para a cena em alcance Distante.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/munificent-class-frigate.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -178,7 +178,7 @@
    "name": "Raio Trator",
    "type": "feature",
    "_id": "azqSbmxHp249rF7e",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/munificent-class-frigate.webp",
    "system": {
     "description": "<p><strong>Marque um Estresse</strong>. Uma nave em alcance Próximo deve ter sucesso em um Teste de Reação de Agilidade (14) ou ficar temporariamente Imobilizada.</p>",
     "resource": null,
@@ -207,7 +207,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/munificent-class-frigate.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -260,7 +260,7 @@
    "effects": [
     {
      "name": "Raio Trator",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/ships/munificent-class-frigate.webp",
      "_id": "H4QobRT5InRHuULT",
      "type": "base",
      "system": {
@@ -306,7 +306,7 @@
    "name": "Coordenação da Frota",
    "type": "feature",
    "_id": "1YMZhpnQ1Vtoe4bC",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/munificent-class-frigate.webp",
    "system": {
     "description": "<p>Quando você colocar o holofote na fragata, <strong>marque um Estresse</strong> para colocar o holofote também em duas naves aliadas em alcance Distante.</p>",
     "resource": null,
@@ -335,7 +335,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/munificent-class-frigate.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -365,7 +365,7 @@
    "name": "Ímpeto",
    "type": "feature",
    "_id": "6zN0KBt6NtQ8ZH5q",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/munificent-class-frigate.webp",
    "system": {
     "description": "<p>Quando a fragata fizer um ataque bem-sucedido contra a nave de um PJ, você ganha um Medo.</p>",
     "resource": null,
@@ -385,7 +385,7 @@
        "consumeOnSuccess": false
       },
       "name": "Ganhar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/munificent-class-frigate.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -457,7 +457,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/munificent-class-frigate.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -483,7 +483,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/munificent-class-frigate.webp"
    }
   },
   "appendNumber": false,

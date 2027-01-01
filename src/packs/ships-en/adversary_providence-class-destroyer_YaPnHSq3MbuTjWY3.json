@@ -2,7 +2,7 @@
  "_id": "YaPnHSq3MbuTjWY3",
  "name": "Providence-class Destroyer",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/providence-class-destroyer.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 3300,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Heavy Turbolasers",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/providence-class-destroyer.webp",
    "_id": "xFAWRjis2D13XYqb",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Droid Hangars",
    "type": "feature",
    "_id": "qBZdO1zYsZNnffuS",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/providence-class-destroyer.webp",
    "system": {
     "description": "<p>Once per scene, <strong>spend a Fear</strong> to bring two Vulture Droid Flights and a Droid Tri-Fighter into the scene at Far range.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/providence-class-destroyer.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -182,7 +182,7 @@
    "name": "Fleet Coordination",
    "type": "feature",
    "_id": "kT3Z0QvbKoGbUlZN",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/providence-class-destroyer.webp",
    "system": {
     "description": "<p>When you spotlight the destroyer, <strong>mark a Stress</strong> to also spotlight two allied ships within Far range.</p>",
     "resource": null,
@@ -211,7 +211,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mark 1 Stress",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/providence-class-destroyer.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -241,7 +241,7 @@
    "name": "Tractor Beam",
    "type": "feature",
    "_id": "Ollo0cPXnvQfZhgi",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/providence-class-destroyer.webp",
    "system": {
     "description": "<p><strong>Mark a Stress</strong>. A ship within Close range must succeed on an Agility Reaction Roll (16) or become temporarily Restrained.</p>",
     "resource": null,
@@ -270,7 +270,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mark 1 Stress",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/providence-class-destroyer.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -323,7 +323,7 @@
    "effects": [
     {
      "name": "Tractor Beam",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/ships/providence-class-destroyer.webp",
      "_id": "qXzCHIgJNHbTNU7N",
      "type": "base",
      "system": {
@@ -369,7 +369,7 @@
    "name": "Momentum",
    "type": "feature",
    "_id": "rePiHo7bQyHbuqS6",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/providence-class-destroyer.webp",
    "system": {
     "description": "<p>When the destroyer makes a successful attack against a PC’s ship, you gain a Fear.</p>",
     "resource": null,
@@ -389,7 +389,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gain 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/providence-class-destroyer.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -461,7 +461,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/providence-class-destroyer.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -487,7 +487,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/providence-class-destroyer.webp"
    }
   },
   "appendNumber": false,

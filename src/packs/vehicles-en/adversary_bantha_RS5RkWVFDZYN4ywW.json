@@ -2,7 +2,7 @@
  "_id": "RS5RkWVFDZYN4ywW",
  "name": "Bantha",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/mounts/bantha.webp",
  "folder": "43woyXVB2LvnIGxs",
  "sort": 0,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/mounts/bantha.webp",
    "_id": "IWfw5BK6IRvV4DBc",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Mount",
    "type": "feature",
    "_id": "h4QW4YNul2mV4Gnd",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/mounts/bantha.webp",
    "sort": 0,
    "folder": null,
    "effects": [],
@@ -147,7 +147,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/mounts/bantha.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -173,7 +173,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/mounts/bantha.webp"
    }
   },
   "appendNumber": false,

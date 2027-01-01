@@ -2,7 +2,7 @@
  "_id": "VeRjQAMnQrKwUUBL",
  "name": "T-65B X-wing",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
  "folder": "iRHXX4MrUXNllFf4",
  "sort": 1600,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Laser Cannons",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
    "_id": "ir7o70W3p1WS0q4B",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Astromech Repairs",
    "type": "feature",
    "_id": "yxb5TIKCj1HtjZWA",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
    "system": {
     "description": "<p>Once per scene, when the X-wing marks Hit Points, <strong>mark a Stress</strong> to clear 1 Hit Point.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mark 1 Stress",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -215,7 +215,7 @@
    "name": "Proton Torpedoes",
    "type": "feature",
    "_id": "MSBgRMAKa5yofrs8",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to make an attack against a ship within Far range. On a success, deal <strong>2d10+6</strong> physical damage. This attack ignores the scale penalty.</p>",
     "resource": null,
@@ -244,7 +244,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -320,7 +320,7 @@
    "name": "Call It In",
    "type": "feature",
    "_id": "mMSBVmI5Ug1ir3B6",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
    "system": {
     "description": "<p>Once per scene, <strong>mark a Stress</strong> to start a consequence countdown (3). At 0, another T-65B X-wing arrives at Far range. An X-wing that arrives this way can’t use Call It In.</p>",
     "resource": null,
@@ -349,7 +349,7 @@
        "consumeOnSuccess": false
       },
       "name": "Start Countdown",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -362,7 +362,7 @@
         "name": "Call It In",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -394,7 +394,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -420,7 +420,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp"
    }
   },
   "appendNumber": false,

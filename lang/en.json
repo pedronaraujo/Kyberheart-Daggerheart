@@ -959,6 +959,20 @@
         }
       }
     },
+    "Cards": {
+      "graze": "{t} marks a Stress.",
+      "planSet": "The plan is set: 2 tokens on the card.",
+      "planUse": "Spends a token: advantage on a roll for you or an ally at one of your ship’s stations.",
+      "study": "Watches the target: {n} tokens on the card.",
+      "studyAsk": "Tokens to spend",
+      "studyUse": "Spends tokens: +{n} to the action roll against the studied creature.",
+      "bugged": "The bug is on {t}. You see and hear what they see and hear until you use another Technique or rest.",
+      "armorOk": "A 6! Reduce the severity by one threshold without marking an Armor Slot.",
+      "armorNo": "No 6. Mark the Armor Slot as usual.",
+      "noExp": "No Experiences to raise.",
+      "ace": "Choose two Experiences for +2 each, or a single one for +3.",
+      "aceDone": "+{n} to the chosen Experiences. The card goes to the vault."
+    },
     "Domain": {
       "blade": {
         "label": "Blade",

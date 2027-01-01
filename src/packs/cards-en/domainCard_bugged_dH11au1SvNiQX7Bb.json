@@ -11,7 +11,37 @@
   "recallCost": 1,
   "level": 4,
   "type": "spell",
-  "actions": {},
+  "actions": {
+   "aHVb4mMEHBg9sKBH": {
+    "type": "effect",
+    "_id": "aHVb4mMEHBg9sKBH",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Listen Through the Bug",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/bugged.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
   "attribution": {
    "source": "Kyberheart",
    "page": 61,

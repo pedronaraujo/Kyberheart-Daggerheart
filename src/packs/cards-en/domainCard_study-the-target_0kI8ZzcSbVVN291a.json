@@ -11,7 +11,37 @@
   "recallCost": 2,
   "level": 9,
   "type": "ability",
-  "actions": {},
+  "actions": {
+   "9uVzCNUYahcmT2EX": {
+    "type": "effect",
+    "_id": "9uVzCNUYahcmT2EX",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Place or Spend Tokens",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/study-the-target.webp",
+    "range": "",
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
   "attribution": {
    "source": "Kyberheart",
    "page": 53,

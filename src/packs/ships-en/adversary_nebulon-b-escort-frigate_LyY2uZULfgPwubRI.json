@@ -2,7 +2,7 @@
  "_id": "LyY2uZULfgPwubRI",
  "name": "Nebulon-B Escort Frigate",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 3600,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Turbolasers",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
    "_id": "hgHkCxBVaKbsZzun",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Escort Screen",
    "type": "feature",
    "_id": "f4rGSSNde6EtpheS",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
    "system": {
     "description": "<p>When an allied ship within Close range is attacked, <strong>mark a Stress</strong> to give the attack disadvantage.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mark 1 Stress",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -177,7 +177,7 @@
    "name": "Fighter Complement",
    "type": "feature",
    "_id": "0mgKEKuL8rXhCUDu",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
    "system": {
     "description": "<p>Once per scene, <strong>spend a Fear</strong> to bring two T-65B X-wings into the scene at Far range.</p>",
     "resource": null,
@@ -206,7 +206,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -241,7 +241,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -267,7 +267,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp"
    }
   },
   "appendNumber": false,

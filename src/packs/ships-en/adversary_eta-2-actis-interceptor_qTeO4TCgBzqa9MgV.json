@@ -2,7 +2,7 @@
  "_id": "qTeO4TCgBzqa9MgV",
  "name": "Eta-2 Actis Interceptor",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/eta-2-actis-interceptor.webp",
  "folder": "dhjPycZRtfXFFoi6",
  "sort": 700,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/eta-2-actis-interceptor.webp",
    "_id": "Bh0hf2cO6pmQD3K7",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Force-Responsive",
    "type": "feature",
    "_id": "xnrAWrpSQRfDQqhk",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/eta-2-actis-interceptor.webp",
    "sort": 0,
    "folder": null,
    "effects": [],
@@ -143,7 +143,7 @@
    "name": "Astromech Socket",
    "type": "feature",
    "_id": "Zv0uGuf4wcdNIBCC",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/eta-2-actis-interceptor.webp",
    "sort": 100,
    "folder": null,
    "effects": [],
@@ -168,7 +168,7 @@
    "name": "Docking Ring",
    "type": "feature",
    "_id": "cicIXEtkPki8HmP6",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/eta-2-actis-interceptor.webp",
    "sort": 200,
    "folder": null,
    "effects": [],
@@ -197,7 +197,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/eta-2-actis-interceptor.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -223,7 +223,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/eta-2-actis-interceptor.webp"
    }
   },
   "appendNumber": false,

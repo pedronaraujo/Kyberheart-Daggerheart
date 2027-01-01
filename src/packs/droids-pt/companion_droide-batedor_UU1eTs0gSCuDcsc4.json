@@ -2,7 +2,7 @@
  "_id": "UU1eTs0gSCuDcsc4",
  "name": "Droide Batedor",
  "type": "companion",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/droids/scout.webp",
  "folder": "AytS8gXMjeBf8N3t",
  "sort": 400,
  "system": {
@@ -30,7 +30,7 @@
   },
   "attack": {
    "name": "Choque de Distração",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/droids/scout.webp",
    "_id": "AJxVZtyXpPSmA1fl",
    "systemPath": "attack",
    "chatDisplay": false,
@@ -91,7 +91,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/droids/scout.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -117,7 +117,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/droids/scout.webp"
    }
   },
   "appendNumber": false,

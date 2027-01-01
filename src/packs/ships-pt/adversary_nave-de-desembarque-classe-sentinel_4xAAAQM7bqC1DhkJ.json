@@ -2,7 +2,7 @@
  "_id": "4xAAAQM7bqC1DhkJ",
  "name": "Nave de Desembarque classe Sentinel",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
  "folder": "TyZy9BZcQUD0f9Vc",
  "sort": 2100,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Canhões Laser",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
    "_id": "yBCxQLcDQfUuRaMe",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Desembarque de Tropas",
    "type": "feature",
    "_id": "QF79GjfxIeru00yO",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong>. Em uma cena que abranja órbita e superfície, um Sargento Stormtrooper e um Esquadrão de Stormtroopers, um Lacaio por PJ, se posicionam em alcance Próximo dos PJs.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -182,7 +182,7 @@
    "name": "Mísseis de Concussão",
    "type": "feature",
    "_id": "w4ATfZGCTMBTfGcQ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
    "system": {
     "description": "<p><strong>Marque um Estresse</strong> para fazer um ataque contra uma nave em alcance Distante. Em um sucesso, cause <strong>2d10+3</strong> de dano físico.</p>",
     "resource": null,
@@ -211,7 +211,7 @@
        "consumeOnSuccess": false
       },
       "name": "Marcar 1 Estresse",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -291,7 +291,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -317,7 +317,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp"
    }
   },
   "appendNumber": false,

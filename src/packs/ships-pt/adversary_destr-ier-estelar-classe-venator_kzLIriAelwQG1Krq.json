@@ -2,7 +2,7 @@
  "_id": "kzLIriAelwQG1Krq",
  "name": "Destróier Estelar classe Venator",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/venator-class-star-destroyer.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 3500,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Turbolasers Pesados",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/venator-class-star-destroyer.webp",
    "_id": "Cm4rxAqHgdSZkPc5",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Convés de Voo",
    "type": "feature",
    "_id": "w4HRircyJ6rq5SQH",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/venator-class-star-destroyer.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para trazer duas Esquadrilhas de V-wings para a cena em alcance Distante.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/venator-class-star-destroyer.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -178,7 +178,7 @@
    "name": "Salva de Bordo",
    "type": "feature",
    "_id": "wgqPuGvZSyCDHwAN",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/venator-class-star-destroyer.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para fazer um ataque padrão contra todas as naves inimigas em alcance Distante.</p>",
     "resource": null,
@@ -207,7 +207,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/venator-class-star-destroyer.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -283,7 +283,7 @@
    "name": "Ímpeto",
    "type": "feature",
    "_id": "BhftOe1E2maY0aOL",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/venator-class-star-destroyer.webp",
    "system": {
     "description": "<p>Quando o Venator fizer um ataque bem-sucedido contra a nave de um PJ, você ganha um Medo.</p>",
     "resource": null,
@@ -303,7 +303,7 @@
        "consumeOnSuccess": false
       },
       "name": "Ganhar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/venator-class-star-destroyer.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -375,7 +375,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/venator-class-star-destroyer.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -401,7 +401,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/venator-class-star-destroyer.webp"
    }
   },
   "appendNumber": false,

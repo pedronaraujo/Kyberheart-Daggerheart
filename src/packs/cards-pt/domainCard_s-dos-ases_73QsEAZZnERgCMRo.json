@@ -11,7 +11,37 @@
   "recallCost": 0,
   "level": 9,
   "type": "ability",
-  "actions": {},
+  "actions": {
+   "qJrRWKRg4zI309cV": {
+    "type": "effect",
+    "_id": "qJrRWKRg4zI309cV",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Aumentar Experiências",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/ace-of-aces.webp",
+    "range": "",
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
   "attribution": {
    "source": "Kyberheart",
    "page": 59,

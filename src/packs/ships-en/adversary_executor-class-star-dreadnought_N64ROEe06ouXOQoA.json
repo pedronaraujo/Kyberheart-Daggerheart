@@ -2,7 +2,7 @@
  "_id": "N64ROEe06ouXOQoA",
  "name": "Executor-class Star Dreadnought",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 3700,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Turbolaser Batteries",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "_id": "A5SuEUSOYAYYQc5E",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Relentless (3)",
    "type": "feature",
    "_id": "B47EfnRRsBvLYBYf",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "system": {
     "description": "<p>The dreadnought can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight it.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spotlight Again",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -177,7 +177,7 @@
    "name": "Bridge Shields",
    "type": "feature",
    "_id": "jFPHqg7pjdtUnZXp",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "system": {
     "description": "<p>Attacks from Fighter-scale ships reduce in severity by one additional threshold until the PCs destroy the shield generator domes: a progress countdown (4) that advances on each successful attack against them.</p>",
     "resource": null,
@@ -197,7 +197,7 @@
        "consumeOnSuccess": false
       },
       "name": "Start Countdown",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -210,7 +210,7 @@
         "name": "Bridge Shields",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -238,7 +238,7 @@
    "name": "Launch Bays",
    "type": "feature",
    "_id": "fnkhwdqBLgxj7Zyf",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to release three TIE Fighter Flights at Far range.</p>",
     "resource": null,
@@ -267,7 +267,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -297,7 +297,7 @@
    "name": "Broadside",
    "type": "feature",
    "_id": "kGYNQAcgShQXBUEx",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to make a standard attack against every enemy ship within Far range.</p>",
     "resource": null,
@@ -326,7 +326,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -402,7 +402,7 @@
    "name": "Fleet Command",
    "type": "feature",
    "_id": "tGKdhTFgtDPhg970",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "system": {
     "description": "<p><strong>Spend 2 Fear</strong> to spotlight up to <strong>2d4</strong> allied ships within Very Far range.</p>",
     "resource": null,
@@ -431,7 +431,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 2 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
       "range": "veryFar",
       "target": {
        "type": "any",
@@ -461,7 +461,7 @@
    "name": "Momentum",
    "type": "feature",
    "_id": "sTTtTcbK3nuVkN6G",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "system": {
     "description": "<p>When the dreadnought makes a successful attack against a PC’s ship, you gain a Fear.</p>",
     "resource": null,
@@ -481,7 +481,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gain 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -553,7 +553,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -579,7 +579,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp"
    }
   },
   "appendNumber": false,

@@ -2,7 +2,7 @@
  "_id": "YW3vYoHfDTkyMfjh",
  "name": "GR-75 Medium Transport",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/gr-75-medium-transport.webp",
  "folder": "TyZy9BZcQUD0f9Vc",
  "sort": 2000,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Point-Defense Lasers",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/gr-75-medium-transport.webp",
    "_id": "ORUf3tEgZlTNM7lt",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Precious Cargo",
    "type": "feature",
    "_id": "0YWVRV9OeNaxvWpl",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/gr-75-medium-transport.webp",
    "system": {
     "description": "<p>The transport carries something irreplaceable. Escorting it or capturing it makes a good objective.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Escort Fighters",
    "type": "feature",
    "_id": "5csLadmelffmQSIN",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/gr-75-medium-transport.webp",
    "system": {
     "description": "<p>Once per scene, <strong>spend a Fear</strong> to bring a Y-wing Bomber or an RZ-1 A-wing into the scene at Far range.</p>",
     "resource": null,
@@ -167,7 +167,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements: Y-wing Bomber",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/gr-75-medium-transport.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -206,7 +206,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements: RZ-1 A-wing",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/gr-75-medium-transport.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -241,7 +241,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/gr-75-medium-transport.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -267,7 +267,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/gr-75-medium-transport.webp"
    }
   },
   "appendNumber": false,

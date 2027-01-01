@@ -189,6 +189,10 @@ def over(key,img):
     U_=UI[LANG]; P=lambda e,p:p if LANG=='pt' else e
     self_={'type':'self','amount':None}
     def H(n,k,f='1',**kw): return action(f'{key}:o{n}',kw.pop('name'),'healing',img,target=self_,res={k:part(dv(mult='flat',formula=f),k)},**kw)
+    CX={'Graze':('Target Marks a Stress','Alvo Marca um Estresse'),'Flight Plan':('Place or Spend Token','Colocar ou Gastar Marcador'),'Study the Target':('Place or Spend Tokens','Colocar ou Gastar Marcadores'),'Fire Team':('Tag Team: d20 Hope Die (on/off)','Rolagem em Dupla: Dado de Esperança d20 (liga/desliga)'),'Bugged':('Listen Through the Bug','Ouvir pela Escuta'),'Battle-Tested Armor':('Roll to Save the Slot','Rolar para Poupar o Espaço'),'Ace of Aces':('Raise Experiences','Aumentar Experiências')}
+    if key[:2]=='c:' or key.startswith('card'):
+        n=key.split(':')[-1]
+        if n in CX: return [action(f'{key}:o0',P(*CX[n]),'effect',img,target=self_ if n in('Flight Plan','Study the Target','Fire Team','Battle-Tested Armor','Ace of Aces') else None)]
     if key=='feat:Droid:Self-Repair Protocols': return [H(0,'hitPoints',name=P('Clear 1 HP','Limpar 1 PV'),uses=(1,'shortRest')),H(1,'armor',name=P('Clear 1 Armor Slot','Limpar 1 Espaço de Armadura'),uses=(1,'shortRest')),action(f'{key}:o2',P('Hit by Ion','Atingido por Íon'),'effect',img,cost=[cost('stress')],target=self_,kind='reaction')]
     if key=='feat:Trandoshan:Regeneration': return [H(0,'hitPoints',name=P('Regenerate','Regenerar'),uses=(1,'shortRest'))]
     if key=='feat:Ithorian:Two Stomachs': return [H(0,'stress',name=P('Clear Stress','Limpar Estresse'),uses=(1,'shortRest'))]

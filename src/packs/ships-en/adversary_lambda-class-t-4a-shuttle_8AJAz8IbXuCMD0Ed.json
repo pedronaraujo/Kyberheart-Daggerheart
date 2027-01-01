@@ -2,7 +2,7 @@
  "_id": "8AJAz8IbXuCMD0Ed",
  "name": "Lambda-class T-4a Shuttle",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-t-4a-shuttle.webp",
  "folder": "47AEMRAdOt7OSCnT",
  "sort": 1400,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-t-4a-shuttle.webp",
    "_id": "RWPEgVV4RlvtucxR",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Imperial Codes",
    "type": "feature",
    "_id": "dMwOedRU4uiABrbQ",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-t-4a-shuttle.webp",
    "sort": 0,
    "folder": null,
    "effects": [],
@@ -143,7 +143,7 @@
    "name": "Troop Bay",
    "type": "feature",
    "_id": "8ot8eyZb51gUmhLB",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-t-4a-shuttle.webp",
    "sort": 100,
    "folder": null,
    "effects": [],
@@ -172,7 +172,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-t-4a-shuttle.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -198,7 +198,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/lambda-class-t-4a-shuttle.webp"
    }
   },
   "appendNumber": false,

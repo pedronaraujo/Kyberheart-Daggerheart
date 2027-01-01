@@ -2,7 +2,7 @@
  "_id": "oHAQTRcH9F2HFXhy",
  "name": "Imperial-class Star Destroyer",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/imperial-class-star-destroyer.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 3200,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Heavy Turbolasers",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/imperial-class-star-destroyer.webp",
    "_id": "OeJdwOkO9na7EpGE",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Relentless (2)",
    "type": "feature",
    "_id": "UE9TKq6PoyIh1AJu",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/imperial-class-star-destroyer.webp",
    "system": {
     "description": "<p>The Star Destroyer can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight it.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spotlight Again",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/imperial-class-star-destroyer.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -177,7 +177,7 @@
    "name": "Launch Bay",
    "type": "feature",
    "_id": "Mg0ZpDKlYnrGnD5G",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/imperial-class-star-destroyer.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to bring two TIE Fighter Flights into the scene at Far range.</p>",
     "resource": null,
@@ -206,7 +206,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reinforcements",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/imperial-class-star-destroyer.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -237,7 +237,7 @@
    "name": "Tractor Beam",
    "type": "feature",
    "_id": "cxJd26sElzV8txN8",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/imperial-class-star-destroyer.webp",
    "system": {
     "description": "<p><strong>Mark a Stress</strong>. A ship within Far range must succeed on an Agility Reaction Roll (17) or become temporarily Restrained.</p>",
     "resource": null,
@@ -266,7 +266,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mark 1 Stress",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/imperial-class-star-destroyer.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -319,7 +319,7 @@
    "effects": [
     {
      "name": "Tractor Beam",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/ships/imperial-class-star-destroyer.webp",
      "_id": "bfoDZ4vWfW011zvj",
      "type": "base",
      "system": {
@@ -365,7 +365,7 @@
    "name": "Broadside",
    "type": "feature",
    "_id": "DDVUMAYCjiMLOyfu",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/imperial-class-star-destroyer.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong> to make a standard attack against every enemy ship within Far range.</p>",
     "resource": null,
@@ -394,7 +394,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/imperial-class-star-destroyer.webp",
       "range": "far",
       "target": {
        "type": "any",
@@ -470,7 +470,7 @@
    "name": "Momentum",
    "type": "feature",
    "_id": "KaONeGax2zmkAc6F",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/imperial-class-star-destroyer.webp",
    "system": {
     "description": "<p>When the Star Destroyer makes a successful attack against a PC’s ship, you gain a Fear.</p>",
     "resource": null,
@@ -490,7 +490,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gain 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/imperial-class-star-destroyer.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -562,7 +562,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/imperial-class-star-destroyer.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -588,7 +588,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/imperial-class-star-destroyer.webp"
    }
   },
   "appendNumber": false,

@@ -2,7 +2,7 @@
  "_id": "pwIVowmrIIEJhJA8",
  "name": "Nave de Desembarque C-9979",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 2500,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Canhões Laser",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
    "_id": "a3gJ0zHv1antfXUu",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Vagaroso",
    "type": "feature",
    "_id": "9ZAzyzjlliAw4lcn",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
    "system": {
     "description": "<p>Ataques contra a nave de desembarque a partir do alcance Distante têm vantagem.</p>",
     "resource": null,
@@ -138,7 +138,7 @@
    "name": "Desembarcar o Exército",
    "type": "feature",
    "_id": "17kOvs7EazHLpYLv",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong> para iniciar uma contagem regressiva de consequência (3). Em 0, a nave de desembarque posiciona um exército no solo abaixo: um grupo de Droides de Batalha B1 (um Lacaio por PJ), um Transporte Multitropas e um Tanque de Batalha AAT.</p>",
     "resource": null,
@@ -167,7 +167,7 @@
        "consumeOnSuccess": false
       },
       "name": "Iniciar Contagem",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -180,7 +180,7 @@
         "name": "Desembarcar o Exército",
         "type": "encounter",
         "hidden": false,
-        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
         "progress": {
          "looping": "noLooping",
          "type": "custom",
@@ -207,7 +207,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -246,7 +246,7 @@
    "name": "Pisa Fundo",
    "type": "feature",
    "_id": "1NRDf3hVmbd0WeUR",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
    "system": {
     "description": "<p>Quando o cargueiro marcar Pontos de Vida, <strong>gaste um Medo</strong> para se mover até o alcance Muito Distante. No fim do próximo turno do Mestre, ele salta para o hiperespaço, a menos que esteja Imobilizado ou preso em um poço gravitacional.</p>",
     "resource": null,
@@ -275,7 +275,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -305,7 +305,7 @@
    "name": "Compartimentos de Contrabando",
    "type": "feature",
    "_id": "Uk0T18ydkhfmZIGu",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
    "system": {
     "description": "<p>Carga e passageiros escondidos a bordo não podem ser encontrados por uma busca comum; encontrá-los exige um Teste de Finesse ou de Instinto (16).</p>",
     "resource": null,
@@ -329,7 +329,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -355,7 +355,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/c-9979-landing-craft.webp"
    }
   },
   "appendNumber": false,

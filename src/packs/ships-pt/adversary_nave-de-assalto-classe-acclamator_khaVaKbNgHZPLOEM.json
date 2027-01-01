@@ -2,7 +2,7 @@
  "_id": "khaVaKbNgHZPLOEM",
  "name": "Nave de Assalto classe Acclamator",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/acclamator-class-assault-ship.webp",
  "folder": "HLc2ZJpEq8RAkTBS",
  "sort": 3000,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Turbolasers",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/acclamator-class-assault-ship.webp",
    "_id": "BlxNFRcOEPkG73bw",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Lançar Naves de Ataque",
    "type": "feature",
    "_id": "JXi5nkZntY6sJ53m",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/acclamator-class-assault-ship.webp",
    "system": {
     "description": "<p>Uma vez por cena, <strong>gaste um Medo</strong> para trazer duas Naves de Ataque LAAT/i para a cena em alcance Distante.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reforços",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/acclamator-class-assault-ship.webp",
       "range": "",
       "baseAction": false,
       "originItem": {
@@ -178,7 +178,7 @@
    "name": "Pouso Planetário",
    "type": "feature",
    "_id": "9qL3NWQ2EchifF7N",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/acclamator-class-assault-ship.webp",
    "system": {
     "description": "<p>A nave de assalto pode pousar e lutar na superfície de um planeta, onde os ataques contra ela de além do alcance Distante têm desvantagem.</p>",
     "resource": null,
@@ -202,7 +202,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "src": "modules/kyberheart-daggerheart/assets/art/ships/acclamator-class-assault-ship.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -228,7 +228,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/art/ships/acclamator-class-assault-ship.webp"
    }
   },
   "appendNumber": false,
