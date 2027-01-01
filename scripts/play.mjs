@@ -82,7 +82,12 @@ export async function payHope(pc, n = 1) {
     await pc.modifyResource([{ key: 'hope', value: -n }]);
     return true;
 }
-export const d = async (f, flavor, actor) => { const r = await new Roll(f).evaluate(); await r.toMessage({ flavor, speaker: actor ? ChatMessage.getSpeaker({ actor }) : { alias: 'Kyberheart' } }); return r.total; };
+export async function show(r, flavor, actor, { body = '', ...extra } = {}) {
+    if (game.dice3d) await game.dice3d.showForRoll(r, game.user, true);
+    await say(flavor, `<p class="kh-roll"><span>${esc(r.formula)}</span><b>${r.total}</b></p>${body}`, { actor, ...extra });
+    return r.total;
+}
+export const d = async (f, flavor, actor) => show(await new Roll(f).evaluate(), flavor, actor);
 
 const ACTS = {};
 export const registerAct = (k, f) => (ACTS[k] = f);

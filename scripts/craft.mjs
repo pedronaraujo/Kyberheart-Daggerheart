@@ -1,6 +1,6 @@
 /** Naves, veiculos e montarias: ficha, postos, armas, dano com escala, sistemas criticos e reparos. */
 import { MOD, L, path, isKH, get } from './const.mjs';
-import { TRAITS, esc, traitName, tierDC, focusTrait, say, gm, setEvasive, pickPC, target, roll, outcome, payHope, d, ask, confirm, registerAct, partyTier, fear } from './play.mjs';
+import { TRAITS, esc, traitName, tierDC, focusTrait, say, show, gm, setEvasive, pickPC, target, roll, outcome, payHope, d, ask, confirm, registerAct, partyTier, fear } from './play.mjs';
 import { onCraftRoll } from './ops.mjs';
 import { isForceUser } from './darkness.mjs';
 
@@ -204,7 +204,7 @@ export function installDamage() {
         const t = this.system.damageThresholds, types = Array.from(main?.options?.damageTypes ?? main?.damageTypes ?? ['physical']);
         const before = sev(total, t), by = known ? shift(from, to, { bomber: src?.item?.getFlag?.(MOD, 'bomber') }) : 0;
         let s = before ? Math.clamp(before + by, 0, 3) : 0;
-        const log = by ? [L(by === -9 ? 'Craft.tooSmall' : by > 0 ? 'Craft.scaleUp' : 'Craft.scaleDown', { a: L(`Sev.${before}`), b: L(`Sev.${s}`) })] : [];
+        const log = by && (by === -9 || s !== before) ? [L(by === -9 ? 'Craft.tooSmall' : by > 0 ? 'Craft.scaleUp' : 'Craft.scaleDown', { a: L(`Sev.${before}`), b: L(`Sev.${s}`) })] : [];
         if (c) {
             const free = c.shields.max - c.shields.value, kind = c.kind === 'ship' ? 'shield' : 'armor';
             if (s > 0 && free > 0 && !c.down?.shields && (await confirm(this.name, L(`Craft.ask.${kind}`, { s: L(`Sev.${s}`), t: L(`Sev.${s - 1}`), n: free })))) {
@@ -234,7 +234,7 @@ registerAct('wreck', async ({ uuid, k }) => {
         return;
     }
     const r = await new Roll('1d12[Hope] + 1d12[Fear]').evaluate(), [h, f] = r.dice.map(x => x.total);
-    await r.toMessage({ flavor: name, speaker: ChatMessage.getSpeaker({ actor: pc }) });
+    await show(r, name, pc);
     const res = h === f ? 'tie' : h > f ? 'ok' : 'fail', hp = actor.system.resources.hitPoints;
     if (res === 'tie') await save(actor, { 'system.resources.hitPoints.value': 0, 'system.resources.stress.value': 0 });
     if (res === 'ok') await save(actor, { 'system.resources.hitPoints.value': Math.max(0, hp.value - h) });

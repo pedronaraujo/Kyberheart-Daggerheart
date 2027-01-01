@@ -1,6 +1,6 @@
 /** Painel de operacoes: contagens ligadas, Calor, esquadrao, hiperespaco, trabalhos, kyber e tabelas. Estado unico da mesa, gravado pelo Mestre. */
 import { MOD, L } from './const.mjs';
-import { TRAITS, esc, traitName, say, gm, registerOp, registerAct, pickPC, roll, outcome, ADVANCE, d, ask, confirm, payHope, party, partyTier, tierDC, fear, focusTrait, target } from './play.mjs';
+import { TRAITS, esc, traitName, say, show, gm, registerOp, registerAct, pickPC, roll, outcome, ADVANCE, d, ask, confirm, payHope, party, partyTier, tierDC, fear, focusTrait, target } from './play.mjs';
 import { gain, isForceUser, darkness, fallen } from './darkness.mjs';
 import { attune } from './kyber.mjs';
 
@@ -27,7 +27,7 @@ async function advance(s, t, key, who = '') {
     await write(s);
     const line = `<p>${L(`Track.${t.kind}.a`)}: <b>${a0} → ${t.a}</b>${t.bmax ? ` · ${L(`Track.${t.kind}.b`)}: <b>${b0} → ${t.b}</b>` : ''}</p>`;
     const ends = [a0 && !t.a ? `<p class="good">${L(`Track.${t.kind}.aEnd`)}</p>` : '', b0 && !t.b && t.bmax ? `<p class="bad">${L(`Track.${t.kind}.bEnd`)}</p>` : ''].join('');
-    await say(t.title, `${who ? `<p>${esc(who)}: ${L(`Play.out.${key}`)}</p>` : ''}${line}${ends}`, { dark: b0 > 0 && !t.b && !!t.bmax });
+    await say(esc(t.title), `${who ? `<p>${esc(who)}: ${L(`Play.out.${key}`)}</p>` : ''}${line}${ends}`, { dark: b0 > 0 && !t.b && !!t.bmax });
 }
 registerOp('track', async o => {
     const s = state();
@@ -158,8 +158,8 @@ async function workProject(pc) {
 /* ------------------------------------------------ tabelas */
 const TABLES = { chase: 6, ground: 6, critical: 6, breakdown: 4, misjump: 6, smuggle: 6, bounty: 6, quirk: 10 };
 export async function table(t) {
-    const n = await d(`1d${TABLES[t]}`, L(`Tab.${t}.name`));
-    await say(L(`Tab.${t}.name`), `<p>${L(`Tab.${t}.${n}`)}</p>`);
+    const r = await new Roll(`1d${TABLES[t]}`).evaluate();
+    await show(r, L(`Tab.${t}.name`), null, { body: `<p>${L(`Tab.${t}.${r.total}`)}</p>` });
 }
 registerAct('table', ({ t }) => table(t));
 

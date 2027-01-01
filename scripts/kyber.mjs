@@ -1,4 +1,5 @@
 /** Cristais kyber: atributo sintonizado, cor e uso do sabre. */
+import { show } from './play.mjs';
 import { MOD, L } from './const.mjs';
 
 const TRAITS = ['agility', 'strength', 'finesse', 'instinct', 'presence', 'knowledge'];
@@ -19,7 +20,7 @@ export async function attune(item, color) {
     if (c === 'random') {
         const r = await new Roll('1d6').evaluate();
         c = ['blue', 'blue', 'green', 'green', 'yellow', 'purple'][r.total - 1];
-        await r.toMessage({ flavor: L('Kyber.reveal', { color: L('Kyber.' + c) }), speaker: ChatMessage.getSpeaker({ actor }) });
+        await show(r, L('Kyber.reveal', { color: L('Kyber.' + c) }), actor);
     }
     await item.update({ 'system.attack.roll.trait': res.t, [`flags.${MOD}.crystal`]: c, [`flags.${MOD}.tuned`]: true });
     ui.notifications.info(L('Kyber.done', { item: item.name, trait: traitLabel(res.t), color: L('Kyber.' + c) }));
