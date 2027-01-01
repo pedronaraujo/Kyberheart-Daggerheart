@@ -21,7 +21,7 @@ export function decorate(app) {
     el.style.setProperty('--kh-c1', DOMAINS[doms[0]] ?? '#1f6fc0');
     el.style.setProperty('--kh-c2', DOMAINS[doms[1] ?? doms[0]] ?? '#946400');
     const cover = actor.getFlag(MOD, 'cover') || get('cover') || path('assets/art/ui/sheet-cover.webp');
-    el.style.setProperty('--kh-cover', `url("${foundry.utils.getRoute(cover)}")`);
+    el.style.setProperty('--kh-cover', `url("${/^(https?:|data:|blob:)/.test(cover) ? cover : foundry.utils.getRoute(cover)}")`);
     // Balao dos atributos: nome e os tres verbos
     for (const t of el.querySelectorAll('.character-traits .trait')) {
         const raw = t.dataset.tooltip;
