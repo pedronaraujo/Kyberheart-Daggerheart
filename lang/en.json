@@ -873,7 +873,7 @@
       "alone": "Act alone",
       "aloneTip": "Once per rest, one action without a command roll.",
       "aloneText": "The droid takes one action on its own, as long as it fits its programming.",
-      "usedUp": "Already used. It comes back after a rest.",
+      "usedUp": "Already used since the last rest. Have you rested?",
       "help": "Help an Ally",
       "helpTip": "You spend 1 Hope; the droid rolls the advantage die.",
       "helpFrame": "d8 (its specialty)",

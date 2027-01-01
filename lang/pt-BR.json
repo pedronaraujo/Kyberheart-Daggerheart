@@ -873,7 +873,7 @@
       "alone": "Agir sozinho",
       "aloneTip": "Uma vez por descanso, uma ação sem rolagem de comando.",
       "aloneText": "O droide realiza uma ação por conta própria, desde que combine com a programação dele.",
-      "usedUp": "Já usado. Volta depois de um descanso.",
+      "usedUp": "Já usado desde o último descanso. Vocês descansaram?",
       "help": "Ajudar Aliado",
       "helpTip": "Você gasta 1 Esperança; o droide rola o dado de vantagem.",
       "helpFrame": "d8 (a especialidade dele)",

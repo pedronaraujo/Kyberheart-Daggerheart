@@ -1,6 +1,6 @@
 /** Companheiros droides: a ficha de companheiro do sistema com modelo, melhorias, peculiaridade e manutencao. */
 import { MOD, L, path, get } from './const.mjs';
-import { esc, d, say, ask, pickPC, payHope } from './play.mjs';
+import { esc, d, say, ask, confirm, pickPC, payHope } from './play.mjs';
 
 const UPG = { resilient: 3, evasive: 1, vicious: 3, armored: 1, programming: 3, partner: 1, maintenance: 1, emergency: 1, sensors: 1, tool: 1, utility: 1, medical: 1, thrusters: 1, deflector: 1, guardian: 1, intimidation: 1, loyalty: 1 };
 const DICE = ['d4', 'd6', 'd8', 'd10', 'd12'], RANGE = ['melee', 'veryClose', 'close', 'far', 'veryFar'];
@@ -42,7 +42,7 @@ const DO = {
         await a.update({ 'system.resources.stress.value': Math.max(0, st.value - n), ...(Number(long) ? { [`${P}.used`]: false } : {}) });
         if (st.value >= st.max) await say(a.name, `<p>${L('Droid.online')}</p>`, { actor: a });
     },
-    async alone(a) { if (data(a).used) return ui.notifications.warn(L('Droid.usedUp')); await a.update({ [`${P}.used`]: true }); await say(`${esc(a.name)}: ${L('Droid.alone')}`, `<p>${L('Droid.aloneText')}</p>`, { actor: a }); },
+    async alone(a) { if (data(a).used) return (await confirm(a.name, L('Droid.usedUp'))) ? DO.rest(a) : null; await a.update({ [`${P}.used`]: true }); await say(`${esc(a.name)}: ${L('Droid.alone')}`, `<p>${L('Droid.aloneText')}</p>`, { actor: a }); },
     async help(a) {
         const pc = a.system.partner?.isOwner ? a.system.partner : await pickPC();
         if (!pc || !(await payHope(pc, 1))) return;
