@@ -6,6 +6,10 @@ Módulo para o sistema **Daggerheart (Foundryborne)** que transforma a mesa em *
 - 10 domínios, 210 cartas, 11 classes, 22 subclasses, 18 ancestralidades, 17 comunidades
 - Armas, armaduras, saque, consumíveis e itens utilitários
 - Ficha própria, com moldura escura ou clara
+- 82 adversários, 40 naves inimigas e 25 ambientes com ações automáticas
+- Naves, veículos e montarias com ficha própria: postos da tripulação, manobras, armas, escudos, escala, sistemas críticos, reparos e melhorias
+- 8 droides companheiros com melhorias e peculiaridades
+- Painel de Operações: perseguição, salto, invasão de sistemas, caçada, abordagem, Calor, esquadrão, contrabando, dívidas, projetos kyber e tabelas
 - Lado sombrio e cristais kyber automatizados
 - Tradutor de Aurebesh: chat, journal e holograma
 
