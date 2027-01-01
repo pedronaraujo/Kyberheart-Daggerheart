@@ -386,6 +386,13 @@ export function createCraftSheet() {
             classes: ['kh-craft'], position: { width: 900, height: 780 }, window: { resizable: true },
             form: { submitOnChange: true, closeOnSubmit: false }, tag: 'form'
         };
+        constructor(...x) {
+            super(...x);
+            // a janela de caracteristica do sistema conta com esta lista, que so a ficha nativa de adversario preparava
+            const t = game.system.tagManager;
+            t?.registerActorTags?.('adversary', this.document);
+            t?.registerAllActorCategoryTags?.('adversary');
+        }
         tab = 'crew';
         open = null;
         get title() { return this.document.name; }
