@@ -54,3 +54,9 @@
 .kh-droid-panel{padding:10px 14px;display:grid;gap:8px}.kh-droid-panel h4{margin:6px 0 0;color:#d9a441;font:700 16px "KH Label",sans-serif;display:flex;gap:8px;align-items:center}.kh-droid-panel h4 button{width:28px;height:24px;padding:0}.kh-droid-panel article{background:#1a2230cc;border-left:4px solid #d9a441;padding:6px 10px;color:#fff}.kh-droid-panel article h4,.kh-droid-panel article p{margin:0}.kh-droid-panel .grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.kh-droid-panel .used{opacity:.5}.kh-droid-panel .off{background:#7d1620;color:#fff;padding:6px 10px;font-weight:700}
 .kh-droid-panel .ups{display:grid;gap:3px}.kh-droid-panel .ups>div{display:flex;align-items:center;gap:4px;background:#1a223066;padding:2px 8px}.kh-droid-panel .ups span{flex:1;font-weight:600}.kh-droid-panel .ups .on{background:#7d5a1c99}.kh-droid-panel .ups input{width:18px;height:18px;margin:0}
 .kh-card .kh-roll{display:flex;align-items:center;justify-content:space-between;background:#05070b;color:#a9b2c2;padding:4px 12px}.kh-card .kh-roll b{font:700 26px "KH Label",sans-serif;color:#f3c56d}
+.application.kh-craft .station h4,.application.kh-craft .feat b,.application.kh-craft .weapon b{color:var(--ink)}
+.application.sheet.daggerheart.actor.kh-npc .adversary-sidebar-sheet,.application.sheet.daggerheart.actor.kh-npc .adversary-sidebar-sheet :is(.status-value,.item-name,h3,h4,input,.label,.experience-name){color:#f3efe6}
+.application.sheet.daggerheart.actor.kh-npc .adversary-sidebar-sheet{background:#07090ee6}
+.application.sheet.daggerheart.actor.kh-npc.kh-light .tabs a{color:#7a5210}
+.application.sheet.daggerheart.actor.kh-npc.kh-light.kh-droid .window-content :is(h1,h2,h3,input,select,.item-name,.experience-name,label,small){color:var(--ni)}
+.application.kh-npc.kh-light .kh-droid-panel .ups>div{background:#ebe5d8}.application.kh-npc.kh-light .kh-droid-panel .ups .on{background:#f0d9a6}
