@@ -1,11 +1,18 @@
 /** Ficha de personagem do Kyberheart: a ficha do sistema com pele, retrato, capa e lado sombrio. */
 import { MOD, DOMAINS, path, get, isKH, L } from './const.mjs';
+import { coverOf, pickCover } from './covers.mjs';
 import { darknessBar } from './darkness.mjs';
 
 export function createSheet() {
     const Base = game.system.api.applications.sheets.actors.Character;
     return class KyberheartCharacterSheet extends Base {
-        static DEFAULT_OPTIONS = { classes: ['kh'], position: { width: 900, height: 900 } };
+        static DEFAULT_OPTIONS = { classes: ['kh'], position: { width: 900, height: 900 }, actions: { khCover() { pickCover(this.document); } } };
+
+        _getHeaderControls() {
+            const l = super._getHeaderControls();
+            if (this.document.isOwner && !l.some(c => c.action === 'khCover')) l.push({ icon: 'fa-solid fa-panorama', label: 'KH.Cover.title', action: 'khCover' });
+            return l;
+        }
 
         async _onRender(context, options) {
             await super._onRender(context, options);
@@ -20,8 +27,7 @@ export function decorate(app) {
     const doms = (actor.system.class?.value?.system?.domains ?? []).map(d => d.replace(/^kh-/, '')).filter(d => DOMAINS[d]);
     el.style.setProperty('--kh-c1', DOMAINS[doms[0]] ?? '#1f6fc0');
     el.style.setProperty('--kh-c2', DOMAINS[doms[1] ?? doms[0]] ?? '#946400');
-    const cover = actor.getFlag(MOD, 'cover') || get('cover') || path('assets/art/ui/sheet-cover.webp');
-    el.style.setProperty('--kh-cover', `url("${/^(https?:|data:|blob:)/.test(cover) ? cover : foundry.utils.getRoute(cover)}")`);
+    el.style.setProperty('--kh-cover', `url("${coverOf(actor)}")`);
     // Balao dos atributos: nome e os tres verbos
     for (const t of el.querySelectorAll('.character-traits .trait')) {
         const raw = t.dataset.tooltip;

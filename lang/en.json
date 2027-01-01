@@ -982,6 +982,24 @@
       "fail": "The pictures couldn’t be saved on the server.",
       "unknown": "{f} isn’t one of the two posters."
     },
+    "Cover": {
+      "title": "Sheet background",
+      "setting": "Character sheet background",
+      "hint": "Your default. Each character can have its own: open the sheet’s ⋮ menu and choose Sheet background.",
+      "default": "My default",
+      "custom": "Custom image",
+      "file": "Another image",
+      "close": "Close",
+      "outpost": "Outpost under the rings",
+      "hyperspace": "Hyperspace",
+      "desert": "Desert",
+      "undercity": "Undercity",
+      "ice": "Frozen world",
+      "forest": "Forest and ruins",
+      "crystal": "Crystal cave",
+      "lava": "Volcanic world",
+      "fleet": "Fleet in orbit"
+    },
     "Domain": {
       "blade": {
         "label": "Blade",

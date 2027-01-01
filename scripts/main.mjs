@@ -9,6 +9,7 @@ import * as Craft from './craft.mjs';
 import * as Ops from './ops.mjs';
 import * as Cards from './cards.mjs';
 import * as Art from './artpack.mjs';
+import { registerCoverSetting } from './covers.mjs';
 import { installGuide } from './guide.mjs';
 import * as Droid from './droid.mjs';
 import { openAurebesh, showHolo, toAurebesh } from './aurebesh.mjs';
@@ -27,6 +28,7 @@ function settings() {
         name: 'KH.Settings.frame.name', hint: 'KH.Settings.frame.hint', scope: 'client', config: true, type: String, default: 'dark',
         choices: { dark: 'KH.Settings.frame.dark', light: 'KH.Settings.frame.light' }, onChange: refreshSheets
     });
+    registerCoverSetting(refreshSheets);
     Ops.registerOpsSetting();
     Art.registerArtSetting();
     reg('cover', { name: 'KH.Settings.cover.name', hint: 'KH.Settings.cover.hint', scope: 'world', config: true, type: String, filePicker: 'image', default: '', onChange: refreshSheets });
