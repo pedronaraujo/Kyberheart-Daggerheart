@@ -1,0 +1,27 @@
+{
+ "_id": "2kdAPogOU4p6LSe5",
+ "name": "Operações Especiais",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "EXGnHLbHlVKitJBY",
+ "sort": 100,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 27,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Receba uma Experiência adicional com +2 que se aplica apenas a infiltração, demolições ou movimentação tática.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!2kdAPogOU4p6LSe5"
+}

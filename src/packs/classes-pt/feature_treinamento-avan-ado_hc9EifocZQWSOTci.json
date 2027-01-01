@@ -1,0 +1,27 @@
+{
+ "_id": "hc9EifocZQWSOTci",
+ "name": "Treinamento Avançado",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "Letb13knekjciqao",
+ "sort": 103,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 29,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Escolha duas melhorias adicionais para o seu droide.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!hc9EifocZQWSOTci"
+}

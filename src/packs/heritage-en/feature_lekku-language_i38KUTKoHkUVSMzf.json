@@ -1,0 +1,27 @@
+{
+ "_id": "i38KUTKoHkUVSMzf",
+ "name": "Lekku Language",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/twilek.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 151,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Your lekku convey emotion and simple messages through subtle movement. You can silently communicate with allies within Close range who can see you, and you have advantage on Instinct Rolls to read the emotions of anyone whose body language you can observe.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!i38KUTKoHkUVSMzf"
+}

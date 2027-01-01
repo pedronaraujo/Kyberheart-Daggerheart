@@ -1,0 +1,130 @@
+{
+ "_id": "sUpJETc6zR6sryP6",
+ "name": "Shockwave Slam",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 16000,
+ "system": {
+  "description": "<p><em>You hit the deck so hard the plating buckles.</em></p><p><strong>Spend 2 Hope</strong> to strike the ground where you stand and make a <strong>Strength Roll</strong> against all targets within Very Close range. Targets you succeed against are thrown back to Far range and must make a Reaction Roll (17). Targets who fail take <strong>4d10+8</strong> physical damage. Targets who succeed take half damage.</p>",
+  "domain": "kh-blade",
+  "recallCost": 2,
+  "level": 8,
+  "type": "ability",
+  "actions": {
+   "oCXNg3Ox9PCehiVm": {
+    "type": "attack",
+    "_id": "oCXNg3Ox9PCehiVm",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 2,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": {
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "flat",
+       "flatMultiplier": 4,
+       "dice": "d10",
+       "bonus": 8
+      },
+      "applyTo": "hitPoints",
+      "type": [
+       "physical"
+      ],
+      "base": false,
+      "resultBased": false,
+      "valueAlt": null,
+      "includeBase": false,
+      "direct": false,
+      "fullRestore": false,
+      "itemId": null
+     },
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": "strength",
+     "difficulty": 17,
+     "damageMod": "half"
+    },
+    "name": "Spend 2 Hope",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "range": "veryClose",
+    "areas": [
+     {
+      "name": "Shockwave Slam",
+      "type": "placed",
+      "shape": "emanation",
+      "size": "veryClose",
+      "effects": [],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 41,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "shockwave-slam"
+  }
+ },
+ "_key": "!items!sUpJETc6zR6sryP6"
+}

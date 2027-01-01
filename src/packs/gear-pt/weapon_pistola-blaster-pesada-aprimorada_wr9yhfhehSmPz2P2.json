@@ -1,0 +1,180 @@
+{
+ "_id": "wr9yhfhehSmPz2P2",
+ "name": "Pistola Blaster Pesada Aprimorada",
+ "type": "weapon",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "folder": "cPgmmcW9HcRE0iyE",
+ "sort": 7700,
+ "system": {
+  "description": "<p><em>DL-44</em></p>",
+  "actions": {},
+  "tier": 2,
+  "equipped": false,
+  "secondary": false,
+  "burden": "oneHanded",
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "_id": "OiLh1nFgDtoVEuYq",
+   "baseAction": true,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": "finesse",
+    "difficulty": null,
+    "bonus": null,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   },
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": []
+  },
+  "rules": {
+   "attack": {
+    "roll": {
+     "trait": null
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 93,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "piercing": {
+    "value": "piercing",
+    "effectIds": [
+     "zjCpUtNsTvJpIxMb"
+    ],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [
+  {
+   "name": "Perfurante",
+   "description": "",
+   "img": "icons/skills/melee/strike-dagger-arcane-pink.webp",
+   "system": {
+    "conditionals": [
+     {
+      "type": "weaponRestriction",
+      "weaponType": "sameWeapon"
+     }
+    ],
+    "changes": [
+     {
+      "key": "system.rules.attack.damage.modifyDamageThresholds.major",
+      "type": "subtract",
+      "value": 2,
+      "phase": "initial"
+     },
+     {
+      "key": "system.rules.attack.damage.modifyDamageThresholds.severe",
+      "type": "subtract",
+      "value": 2,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": []
+   },
+   "_id": "zjCpUtNsTvJpIxMb",
+   "type": "base",
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!wr9yhfhehSmPz2P2.zjCpUtNsTvJpIxMb"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "heavy-blaster-pistol"
+  }
+ },
+ "_key": "!items!wr9yhfhehSmPz2P2"
+}

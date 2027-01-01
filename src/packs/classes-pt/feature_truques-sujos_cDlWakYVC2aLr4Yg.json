@@ -1,0 +1,66 @@
+{
+ "_id": "cDlWakYVC2aLr4Yg",
+ "name": "Truques Sujos",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/scoundrel.webp",
+ "folder": "tKmqUlv9kG6gFOvp",
+ "sort": 11,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 22,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você tiver sucesso com Esperança em um teste de ação contra um adversário, pode <strong>marcar um Estresse</strong> para criar uma brecha. O próximo aliado a fazer um teste contra esse adversário ganha +2 de bônus.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "DdqcJj1APtSaVv6R": {
+    "type": "effect",
+    "_id": "DdqcJj1APtSaVv6R",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/scoundrel.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!cDlWakYVC2aLr4Yg"
+}

@@ -1,0 +1,125 @@
+{
+ "_id": "RwDbh88c9SHmiAdF",
+ "name": "Rede de Escudos",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "8xT4ReqrysmgqFQ1",
+ "sort": 188000,
+ "system": {
+  "description": "<p><em>Geradores interligados espalham cada impacto por toda a equipe.</em></p><p>Uma vez por descanso longo, <strong>gaste 5 Esperanças</strong> para conectar duas ou mais criaturas voluntárias a uma rede de escudos compartilhada. Até o seu próximo descanso, quando uma criatura da rede fosse marcar Estresse ou Pontos de Vida, as criaturas conectadas podem escolher quem os marca.</p>",
+  "domain": "kh-shield",
+  "recallCost": 1,
+  "level": 10,
+  "type": "spell",
+  "actions": {
+   "zSI1c9Lt1anlLHdR": {
+    "type": "effect",
+    "_id": "zSI1c9Lt1anlLHdR",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 5,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "5KfpNligBWM3WVny",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "friendly",
+     "amount": 2
+    },
+    "name": "Gastar 5 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 65,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Rede de Escudos",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "transfer": false,
+   "_id": "5KfpNligBWM3WVny",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "type": "shortRest",
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": {
+    "time": 0,
+    "combat": null,
+    "combatant": null,
+    "initiative": null,
+    "round": null,
+    "turn": null
+   },
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!RwDbh88c9SHmiAdF.5KfpNligBWM3WVny"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "shield-network"
+  }
+ },
+ "_key": "!items!RwDbh88c9SHmiAdF"
+}

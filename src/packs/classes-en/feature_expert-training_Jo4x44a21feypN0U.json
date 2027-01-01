@@ -1,0 +1,27 @@
+{
+ "_id": "Jo4x44a21feypN0U",
+ "name": "Expert Training",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "Letb13knekjciqao",
+ "sort": 101,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 29,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Choose an additional upgrade for your droid.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!Jo4x44a21feypN0U"
+}

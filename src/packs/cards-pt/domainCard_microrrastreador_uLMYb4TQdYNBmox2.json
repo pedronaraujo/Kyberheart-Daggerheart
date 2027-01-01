@@ -1,0 +1,75 @@
+{
+ "_id": "uLMYb4TQdYNBmox2",
+ "name": "Microrrastreador",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "5ZsNnxr1bbEddDFG",
+ "sort": 98000,
+ "system": {
+  "description": "<p><em>Um rastreador do tamanho de um grão de areia.</em></p><p><strong>Marque um Estresse</strong> para plantar um rastreador em uma criatura, nave ou veículo que você tocar, ou em um alvo contra o qual tenha sucesso com um ataque à distância. Até o seu próximo descanso longo, ele funciona como um Farol de Rastreio: você sabe onde o alvo está, mesmo depois que ele salta para o hiperespaço. Uma vez por descanso, quando você alcançar um alvo grampeado, você e cada aliado em alcance Próximo de você têm vantagem no primeiro teste de ação contra ele.</p>",
+  "domain": "kh-hunt",
+  "recallCost": 1,
+  "level": 7,
+  "type": "spell",
+  "actions": {
+   "xeheL0tjBRmjKrVk": {
+    "type": "effect",
+    "_id": "xeheL0tjBRmjKrVk",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 53,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "tracking-bug"
+  }
+ },
+ "_key": "!items!uLMYb4TQdYNBmox2"
+}

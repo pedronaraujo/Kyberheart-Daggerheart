@@ -1,0 +1,208 @@
+{
+ "_id": "eomWAWoJ4r64axii",
+ "name": "Sabre de Luz com Guarda Cruzada Avançado",
+ "type": "weapon",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "folder": "AbRJsvdgnAUBwDFQ",
+ "sort": 16200,
+ "system": {
+  "description": "",
+  "actions": {
+   "fSA5ldGi7V5EUfPU": {
+    "type": "effect",
+    "_id": "fSA5ldGi7V5EUfPU",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Sintonizar Cristal",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "tier": 3,
+  "equipped": false,
+  "secondary": false,
+  "burden": "twoHanded",
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "_id": "hV8xne5nG1xRtK9U",
+   "baseAction": true,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": "instinct",
+    "difficulty": null,
+    "bonus": null,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 9
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "magical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   },
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": []
+  },
+  "rules": {
+   "attack": {
+    "roll": {
+     "trait": null
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 93,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "powerful": {
+    "value": "powerful",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {}
+   },
+   "heavy": {
+    "value": "heavy",
+    "effectIds": [
+     "uiQiwWI8HKY3mSPa"
+    ],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [
+  {
+   "name": "Pesada",
+   "description": "",
+   "img": "icons/commodities/metal/ingot-worn-iron.webp",
+   "_id": "uiQiwWI8HKY3mSPa",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.evasion",
+      "type": "add",
+      "value": -1,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!eomWAWoJ4r64axii.uiQiwWI8HKY3mSPa"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "crossguard-lightsaber",
+   "attuned": true,
+   "attuneAction": "fSA5ldGi7V5EUfPU",
+   "lightsaber": true
+  }
+ },
+ "_key": "!items!eomWAWoJ4r64axii"
+}

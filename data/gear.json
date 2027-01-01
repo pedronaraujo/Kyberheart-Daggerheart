@@ -1,0 +1,5799 @@
+{
+ "weapons": [
+  {
+   "name": "Blaster Pistol",
+   "base": "Blaster Pistol",
+   "tier": 1,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 1,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "DH-17",
+   "secondary": false
+  },
+  {
+   "name": "Improved Blaster Pistol",
+   "base": "Blaster Pistol",
+   "tier": 2,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "DH-17",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Blaster Pistol",
+   "base": "Blaster Pistol",
+   "tier": 3,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 7,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "DH-17",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Blaster Pistol",
+   "base": "Blaster Pistol",
+   "tier": 4,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 10,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "DH-17",
+   "secondary": false
+  },
+  {
+   "name": "Blaster Rifle",
+   "base": "Blaster Rifle",
+   "tier": 1,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "A280",
+   "secondary": false
+  },
+  {
+   "name": "Improved Blaster Rifle",
+   "base": "Blaster Rifle",
+   "tier": 2,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 5,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "A280",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Blaster Rifle",
+   "base": "Blaster Rifle",
+   "tier": 3,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 8,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "A280",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Blaster Rifle",
+   "base": "Blaster Rifle",
+   "tier": 4,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 11,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "A280",
+   "secondary": false
+  },
+  {
+   "name": "Blaster Carbine",
+   "base": "Blaster Carbine",
+   "tier": 1,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "DC-15A",
+   "secondary": false
+  },
+  {
+   "name": "Improved Blaster Carbine",
+   "base": "Blaster Carbine",
+   "tier": 2,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "DC-15A",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Blaster Carbine",
+   "base": "Blaster Carbine",
+   "tier": 3,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "DC-15A",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Blaster Carbine",
+   "base": "Blaster Carbine",
+   "tier": 4,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "DC-15A",
+   "secondary": false
+  },
+  {
+   "name": "Assault Blaster Rifle",
+   "base": "Assault Blaster Rifle",
+   "tier": 1,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Cumbersome"
+   ],
+   "examples": "E-11",
+   "secondary": false
+  },
+  {
+   "name": "Improved Assault Blaster Rifle",
+   "base": "Assault Blaster Rifle",
+   "tier": 2,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Cumbersome"
+   ],
+   "examples": "E-11",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Assault Blaster Rifle",
+   "base": "Assault Blaster Rifle",
+   "tier": 3,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Cumbersome"
+   ],
+   "examples": "E-11",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Assault Blaster Rifle",
+   "base": "Assault Blaster Rifle",
+   "tier": 4,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Cumbersome"
+   ],
+   "examples": "E-11",
+   "secondary": false
+  },
+  {
+   "name": "Sniper Rifle",
+   "base": "Sniper Rifle",
+   "tier": 1,
+   "trait": "agility",
+   "range": "veryFar",
+   "dice": "d10",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Aimed"
+   ],
+   "examples": "Zam Wesell’s KiSteer 1284",
+   "secondary": false
+  },
+  {
+   "name": "Improved Sniper Rifle",
+   "base": "Sniper Rifle",
+   "tier": 2,
+   "trait": "agility",
+   "range": "veryFar",
+   "dice": "d10",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Aimed"
+   ],
+   "examples": "Zam Wesell’s KiSteer 1284",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Sniper Rifle",
+   "base": "Sniper Rifle",
+   "tier": 3,
+   "trait": "agility",
+   "range": "veryFar",
+   "dice": "d10",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Aimed"
+   ],
+   "examples": "Zam Wesell’s KiSteer 1284",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Sniper Rifle",
+   "base": "Sniper Rifle",
+   "tier": 4,
+   "trait": "agility",
+   "range": "veryFar",
+   "dice": "d10",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Aimed"
+   ],
+   "examples": "Zam Wesell’s KiSteer 1284",
+   "secondary": false
+  },
+  {
+   "name": "Vibrosword",
+   "base": "Vibrosword",
+   "tier": 1,
+   "trait": "agility",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Vibrosword",
+   "base": "Vibrosword",
+   "tier": 2,
+   "trait": "agility",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Vibrosword",
+   "base": "Vibrosword",
+   "tier": 3,
+   "trait": "agility",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Vibrosword",
+   "base": "Vibrosword",
+   "tier": 4,
+   "trait": "agility",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Vibroblade",
+   "base": "Vibroblade",
+   "tier": 1,
+   "trait": "agility",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Vibroblade",
+   "base": "Vibroblade",
+   "tier": 2,
+   "trait": "agility",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Vibroblade",
+   "base": "Vibroblade",
+   "tier": 3,
+   "trait": "agility",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Vibroblade",
+   "base": "Vibroblade",
+   "tier": 4,
+   "trait": "agility",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Heavy Blaster Rifle",
+   "base": "Heavy Blaster Rifle",
+   "tier": 1,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d10",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Heavy"
+   ],
+   "examples": "DLT-19",
+   "secondary": false
+  },
+  {
+   "name": "Improved Heavy Blaster Rifle",
+   "base": "Heavy Blaster Rifle",
+   "tier": 2,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d10",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Heavy"
+   ],
+   "examples": "DLT-19",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Heavy Blaster Rifle",
+   "base": "Heavy Blaster Rifle",
+   "tier": 3,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d10",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Heavy"
+   ],
+   "examples": "DLT-19",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Heavy Blaster Rifle",
+   "base": "Heavy Blaster Rifle",
+   "tier": 4,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d10",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Heavy"
+   ],
+   "examples": "DLT-19",
+   "secondary": false
+  },
+  {
+   "name": "Light Repeating Blaster",
+   "base": "Light Repeating Blaster",
+   "tier": 1,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Quick"
+   ],
+   "examples": "T-21",
+   "secondary": false
+  },
+  {
+   "name": "Improved Light Repeating Blaster",
+   "base": "Light Repeating Blaster",
+   "tier": 2,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Quick"
+   ],
+   "examples": "T-21",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Light Repeating Blaster",
+   "base": "Light Repeating Blaster",
+   "tier": 3,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Quick"
+   ],
+   "examples": "T-21",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Light Repeating Blaster",
+   "base": "Light Repeating Blaster",
+   "tier": 4,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Quick"
+   ],
+   "examples": "T-21",
+   "secondary": false
+  },
+  {
+   "name": "Scoped Heavy Blaster",
+   "base": "Scoped Heavy Blaster",
+   "tier": 1,
+   "trait": "strength",
+   "range": "veryFar",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Heavy"
+   ],
+   "examples": "RT-97C",
+   "secondary": false
+  },
+  {
+   "name": "Improved Scoped Heavy Blaster",
+   "base": "Scoped Heavy Blaster",
+   "tier": 2,
+   "trait": "strength",
+   "range": "veryFar",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Heavy"
+   ],
+   "examples": "RT-97C",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Scoped Heavy Blaster",
+   "base": "Scoped Heavy Blaster",
+   "tier": 3,
+   "trait": "strength",
+   "range": "veryFar",
+   "dice": "d8",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Heavy"
+   ],
+   "examples": "RT-97C",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Scoped Heavy Blaster",
+   "base": "Scoped Heavy Blaster",
+   "tier": 4,
+   "trait": "strength",
+   "range": "veryFar",
+   "dice": "d8",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Heavy"
+   ],
+   "examples": "RT-97C",
+   "secondary": false
+  },
+  {
+   "name": "Battle Rifle",
+   "base": "Battle Rifle",
+   "tier": 1,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d10",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Overheats"
+   ],
+   "examples": "E-5",
+   "secondary": false
+  },
+  {
+   "name": "Improved Battle Rifle",
+   "base": "Battle Rifle",
+   "tier": 2,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d10",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Overheats"
+   ],
+   "examples": "E-5",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Battle Rifle",
+   "base": "Battle Rifle",
+   "tier": 3,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d10",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Overheats"
+   ],
+   "examples": "E-5",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Battle Rifle",
+   "base": "Battle Rifle",
+   "tier": 4,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d10",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Overheats"
+   ],
+   "examples": "E-5",
+   "secondary": false
+  },
+  {
+   "name": "Grenade Launcher",
+   "base": "Grenade Launcher",
+   "tier": 1,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Splash"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Grenade Launcher",
+   "base": "Grenade Launcher",
+   "tier": 2,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Splash"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Grenade Launcher",
+   "base": "Grenade Launcher",
+   "tier": 3,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Splash"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Grenade Launcher",
+   "base": "Grenade Launcher",
+   "tier": 4,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Splash"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Bowcaster",
+   "base": "Bowcaster",
+   "tier": 1,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Brutal"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Bowcaster",
+   "base": "Bowcaster",
+   "tier": 2,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Brutal"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Bowcaster",
+   "base": "Bowcaster",
+   "tier": 3,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Brutal"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Bowcaster",
+   "base": "Bowcaster",
+   "tier": 4,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Brutal"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Scatterblaster",
+   "base": "Scatterblaster",
+   "tier": 1,
+   "trait": "strength",
+   "range": "veryClose",
+   "dice": "d10",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Cumbersome"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Scatterblaster",
+   "base": "Scatterblaster",
+   "tier": 2,
+   "trait": "strength",
+   "range": "veryClose",
+   "dice": "d10",
+   "bonus": 5,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Cumbersome"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Scatterblaster",
+   "base": "Scatterblaster",
+   "tier": 3,
+   "trait": "strength",
+   "range": "veryClose",
+   "dice": "d10",
+   "bonus": 8,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Cumbersome"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Scatterblaster",
+   "base": "Scatterblaster",
+   "tier": 4,
+   "trait": "strength",
+   "range": "veryClose",
+   "dice": "d10",
+   "bonus": 11,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Cumbersome"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Vibroaxe",
+   "base": "Vibroaxe",
+   "tier": 1,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Brutal",
+    "Heavy"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Vibroaxe",
+   "base": "Vibroaxe",
+   "tier": 2,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Brutal",
+    "Heavy"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Vibroaxe",
+   "base": "Vibroaxe",
+   "tier": 3,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Brutal",
+    "Heavy"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Vibroaxe",
+   "base": "Vibroaxe",
+   "tier": 4,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Brutal",
+    "Heavy"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Gaffi Stick",
+   "base": "Gaffi Stick",
+   "tier": 1,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d12",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Heavy"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Gaffi Stick",
+   "base": "Gaffi Stick",
+   "tier": 2,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d12",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Heavy"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Gaffi Stick",
+   "base": "Gaffi Stick",
+   "tier": 3,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d12",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Heavy"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Gaffi Stick",
+   "base": "Gaffi Stick",
+   "tier": 4,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d12",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Heavy"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Force Pike",
+   "base": "Force Pike",
+   "tier": 1,
+   "trait": "strength",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Force Pike",
+   "base": "Force Pike",
+   "tier": 2,
+   "trait": "strength",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Force Pike",
+   "base": "Force Pike",
+   "tier": 3,
+   "trait": "strength",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Force Pike",
+   "base": "Force Pike",
+   "tier": 4,
+   "trait": "strength",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Truncheon",
+   "base": "Truncheon",
+   "tier": 1,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 1,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "Jyn Erso’s truncheons",
+   "secondary": false
+  },
+  {
+   "name": "Improved Truncheon",
+   "base": "Truncheon",
+   "tier": 2,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "Jyn Erso’s truncheons",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Truncheon",
+   "base": "Truncheon",
+   "tier": 3,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 7,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "Jyn Erso’s truncheons",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Truncheon",
+   "base": "Truncheon",
+   "tier": 4,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 10,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "Jyn Erso’s truncheons",
+   "secondary": false
+  },
+  {
+   "name": "Repeating Blaster Pistol",
+   "base": "Repeating Blaster Pistol",
+   "tier": 1,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Quick"
+   ],
+   "examples": "SE-14r",
+   "secondary": false
+  },
+  {
+   "name": "Improved Repeating Blaster Pistol",
+   "base": "Repeating Blaster Pistol",
+   "tier": 2,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Quick"
+   ],
+   "examples": "SE-14r",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Repeating Blaster Pistol",
+   "base": "Repeating Blaster Pistol",
+   "tier": 3,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Quick"
+   ],
+   "examples": "SE-14r",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Repeating Blaster Pistol",
+   "base": "Repeating Blaster Pistol",
+   "tier": 4,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Quick"
+   ],
+   "examples": "SE-14r",
+   "secondary": false
+  },
+  {
+   "name": "Heavy Blaster Pistol",
+   "base": "Heavy Blaster Pistol",
+   "tier": 1,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Piercing"
+   ],
+   "examples": "DL-44",
+   "secondary": false
+  },
+  {
+   "name": "Improved Heavy Blaster Pistol",
+   "base": "Heavy Blaster Pistol",
+   "tier": 2,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Piercing"
+   ],
+   "examples": "DL-44",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Heavy Blaster Pistol",
+   "base": "Heavy Blaster Pistol",
+   "tier": 3,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Piercing"
+   ],
+   "examples": "DL-44",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Heavy Blaster Pistol",
+   "base": "Heavy Blaster Pistol",
+   "tier": 4,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Piercing"
+   ],
+   "examples": "DL-44",
+   "secondary": false
+  },
+  {
+   "name": "Ion Blaster Pistol",
+   "base": "Ion Blaster Pistol",
+   "tier": 1,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Ion"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Ion Blaster Pistol",
+   "base": "Ion Blaster Pistol",
+   "tier": 2,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Ion"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Ion Blaster Pistol",
+   "base": "Ion Blaster Pistol",
+   "tier": 3,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Ion"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Ion Blaster Pistol",
+   "base": "Ion Blaster Pistol",
+   "tier": 4,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Ion"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Cycler Rifle",
+   "base": "Cycler Rifle",
+   "tier": 1,
+   "trait": "finesse",
+   "range": "veryFar",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Cumbersome"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Cycler Rifle",
+   "base": "Cycler Rifle",
+   "tier": 2,
+   "trait": "finesse",
+   "range": "veryFar",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Cumbersome"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Cycler Rifle",
+   "base": "Cycler Rifle",
+   "tier": 3,
+   "trait": "finesse",
+   "range": "veryFar",
+   "dice": "d8",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Cumbersome"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Cycler Rifle",
+   "base": "Cycler Rifle",
+   "tier": 4,
+   "trait": "finesse",
+   "range": "veryFar",
+   "dice": "d8",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Cumbersome"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Vibrodagger",
+   "base": "Vibrodagger",
+   "tier": 1,
+   "trait": "finesse",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 1,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Vibrodagger",
+   "base": "Vibrodagger",
+   "tier": 2,
+   "trait": "finesse",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Vibrodagger",
+   "base": "Vibrodagger",
+   "tier": 3,
+   "trait": "finesse",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 7,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Vibrodagger",
+   "base": "Vibrodagger",
+   "tier": 4,
+   "trait": "finesse",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 10,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Spear",
+   "base": "Spear",
+   "tier": 1,
+   "trait": "finesse",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "Ewok spear",
+   "secondary": false
+  },
+  {
+   "name": "Improved Spear",
+   "base": "Spear",
+   "tier": 2,
+   "trait": "finesse",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "Ewok spear",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Spear",
+   "base": "Spear",
+   "tier": 3,
+   "trait": "finesse",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "Ewok spear",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Spear",
+   "base": "Spear",
+   "tier": 4,
+   "trait": "finesse",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "Ewok spear",
+   "secondary": false
+  },
+  {
+   "name": "Atlatl",
+   "base": "Atlatl",
+   "tier": 1,
+   "trait": "instinct",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Slinger"
+   ],
+   "examples": "Gungan atlatl",
+   "secondary": false
+  },
+  {
+   "name": "Improved Atlatl",
+   "base": "Atlatl",
+   "tier": 2,
+   "trait": "instinct",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Slinger"
+   ],
+   "examples": "Gungan atlatl",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Atlatl",
+   "base": "Atlatl",
+   "tier": 3,
+   "trait": "instinct",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Slinger"
+   ],
+   "examples": "Gungan atlatl",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Atlatl",
+   "base": "Atlatl",
+   "tier": 4,
+   "trait": "instinct",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Slinger"
+   ],
+   "examples": "Gungan atlatl",
+   "secondary": false
+  },
+  {
+   "name": "Hunting Carbine",
+   "base": "Hunting Carbine",
+   "tier": 1,
+   "trait": "instinct",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "EE-3",
+   "secondary": false
+  },
+  {
+   "name": "Improved Hunting Carbine",
+   "base": "Hunting Carbine",
+   "tier": 2,
+   "trait": "instinct",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "EE-3",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Hunting Carbine",
+   "base": "Hunting Carbine",
+   "tier": 3,
+   "trait": "instinct",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "EE-3",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Hunting Carbine",
+   "base": "Hunting Carbine",
+   "tier": 4,
+   "trait": "instinct",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [],
+   "examples": "EE-3",
+   "secondary": false
+  },
+  {
+   "name": "Bow",
+   "base": "Bow",
+   "tier": 1,
+   "trait": "instinct",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Quiet"
+   ],
+   "examples": "Ewok bow",
+   "secondary": false
+  },
+  {
+   "name": "Improved Bow",
+   "base": "Bow",
+   "tier": 2,
+   "trait": "instinct",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 5,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Quiet"
+   ],
+   "examples": "Ewok bow",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Bow",
+   "base": "Bow",
+   "tier": 3,
+   "trait": "instinct",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 8,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Quiet"
+   ],
+   "examples": "Ewok bow",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Bow",
+   "base": "Bow",
+   "tier": 4,
+   "trait": "instinct",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 11,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Quiet"
+   ],
+   "examples": "Ewok bow",
+   "secondary": false
+  },
+  {
+   "name": "Electrostaff",
+   "base": "Electrostaff",
+   "tier": 1,
+   "trait": "instinct",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Deflecting"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Electrostaff",
+   "base": "Electrostaff",
+   "tier": 2,
+   "trait": "instinct",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Deflecting"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Electrostaff",
+   "base": "Electrostaff",
+   "tier": 3,
+   "trait": "instinct",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Deflecting"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Electrostaff",
+   "base": "Electrostaff",
+   "tier": 4,
+   "trait": "instinct",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Deflecting"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Vibro-Machete",
+   "base": "Vibro-Machete",
+   "tier": 1,
+   "trait": "instinct",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 1,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Vibro-Machete",
+   "base": "Vibro-Machete",
+   "tier": 2,
+   "trait": "instinct",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Vibro-Machete",
+   "base": "Vibro-Machete",
+   "tier": 3,
+   "trait": "instinct",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 7,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Vibro-Machete",
+   "base": "Vibro-Machete",
+   "tier": 4,
+   "trait": "instinct",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 10,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Sporting Blaster Pistol",
+   "base": "Sporting Blaster Pistol",
+   "tier": 1,
+   "trait": "presence",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Concealed"
+   ],
+   "examples": "Defender; ELG-3A",
+   "secondary": false
+  },
+  {
+   "name": "Improved Sporting Blaster Pistol",
+   "base": "Sporting Blaster Pistol",
+   "tier": 2,
+   "trait": "presence",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Concealed"
+   ],
+   "examples": "Defender; ELG-3A",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Sporting Blaster Pistol",
+   "base": "Sporting Blaster Pistol",
+   "tier": 3,
+   "trait": "presence",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Concealed"
+   ],
+   "examples": "Defender; ELG-3A",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Sporting Blaster Pistol",
+   "base": "Sporting Blaster Pistol",
+   "tier": 4,
+   "trait": "presence",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Concealed"
+   ],
+   "examples": "Defender; ELG-3A",
+   "secondary": false
+  },
+  {
+   "name": "Vibrorapier",
+   "base": "Vibrorapier",
+   "tier": 1,
+   "trait": "presence",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Quick"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Vibrorapier",
+   "base": "Vibrorapier",
+   "tier": 2,
+   "trait": "presence",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Quick"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Vibrorapier",
+   "base": "Vibrorapier",
+   "tier": 3,
+   "trait": "presence",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Quick"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Vibrorapier",
+   "base": "Vibrorapier",
+   "tier": 4,
+   "trait": "presence",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Quick"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Vibrocutlass",
+   "base": "Vibrocutlass",
+   "tier": 1,
+   "trait": "presence",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 1,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Vibrocutlass",
+   "base": "Vibrocutlass",
+   "tier": 2,
+   "trait": "presence",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Vibrocutlass",
+   "base": "Vibrocutlass",
+   "tier": 3,
+   "trait": "presence",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 7,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Vibrocutlass",
+   "base": "Vibrocutlass",
+   "tier": 4,
+   "trait": "presence",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 10,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Electropole",
+   "base": "Electropole",
+   "tier": 1,
+   "trait": "presence",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "Gungan electropole",
+   "secondary": false
+  },
+  {
+   "name": "Improved Electropole",
+   "base": "Electropole",
+   "tier": 2,
+   "trait": "presence",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "Gungan electropole",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Electropole",
+   "base": "Electropole",
+   "tier": 3,
+   "trait": "presence",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "Gungan electropole",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Electropole",
+   "base": "Electropole",
+   "tier": 4,
+   "trait": "presence",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "Gungan electropole",
+   "secondary": false
+  },
+  {
+   "name": "Sonic Blaster",
+   "base": "Sonic Blaster",
+   "tier": 1,
+   "trait": "knowledge",
+   "range": "close",
+   "dice": "d8",
+   "bonus": 1,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Concussive"
+   ],
+   "examples": "Geonosian sonic blaster",
+   "secondary": false
+  },
+  {
+   "name": "Improved Sonic Blaster",
+   "base": "Sonic Blaster",
+   "tier": 2,
+   "trait": "knowledge",
+   "range": "close",
+   "dice": "d8",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Concussive"
+   ],
+   "examples": "Geonosian sonic blaster",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Sonic Blaster",
+   "base": "Sonic Blaster",
+   "tier": 3,
+   "trait": "knowledge",
+   "range": "close",
+   "dice": "d8",
+   "bonus": 7,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Concussive"
+   ],
+   "examples": "Geonosian sonic blaster",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Sonic Blaster",
+   "base": "Sonic Blaster",
+   "tier": 4,
+   "trait": "knowledge",
+   "range": "close",
+   "dice": "d8",
+   "bonus": 10,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Concussive"
+   ],
+   "examples": "Geonosian sonic blaster",
+   "secondary": false
+  },
+  {
+   "name": "Slugthrower Pistol",
+   "base": "Slugthrower Pistol",
+   "tier": 1,
+   "trait": "knowledge",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reloading"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Slugthrower Pistol",
+   "base": "Slugthrower Pistol",
+   "tier": 2,
+   "trait": "knowledge",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reloading"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Slugthrower Pistol",
+   "base": "Slugthrower Pistol",
+   "tier": 3,
+   "trait": "knowledge",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reloading"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Slugthrower Pistol",
+   "base": "Slugthrower Pistol",
+   "tier": 4,
+   "trait": "knowledge",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reloading"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Targeting Blaster",
+   "base": "Targeting Blaster",
+   "tier": 1,
+   "trait": "knowledge",
+   "range": "veryFar",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Powerful"
+   ],
+   "examples": "DLT-19x",
+   "secondary": false
+  },
+  {
+   "name": "Improved Targeting Blaster",
+   "base": "Targeting Blaster",
+   "tier": 2,
+   "trait": "knowledge",
+   "range": "veryFar",
+   "dice": "d6",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Powerful"
+   ],
+   "examples": "DLT-19x",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Targeting Blaster",
+   "base": "Targeting Blaster",
+   "tier": 3,
+   "trait": "knowledge",
+   "range": "veryFar",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Powerful"
+   ],
+   "examples": "DLT-19x",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Targeting Blaster",
+   "base": "Targeting Blaster",
+   "tier": 4,
+   "trait": "knowledge",
+   "range": "veryFar",
+   "dice": "d6",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Powerful"
+   ],
+   "examples": "DLT-19x",
+   "secondary": false
+  },
+  {
+   "name": "Fusioncutter",
+   "base": "Fusioncutter",
+   "tier": 1,
+   "trait": "knowledge",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Piercing"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Fusioncutter",
+   "base": "Fusioncutter",
+   "tier": 2,
+   "trait": "knowledge",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Piercing"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Fusioncutter",
+   "base": "Fusioncutter",
+   "tier": 3,
+   "trait": "knowledge",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Piercing"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Fusioncutter",
+   "base": "Fusioncutter",
+   "tier": 4,
+   "trait": "knowledge",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Piercing"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Lightsaber",
+   "base": "Lightsaber",
+   "tier": 1,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 1,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Parry"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Lightsaber",
+   "base": "Lightsaber",
+   "tier": 2,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 4,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Parry"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Lightsaber",
+   "base": "Lightsaber",
+   "tier": 3,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 7,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Parry"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Lightsaber",
+   "base": "Lightsaber",
+   "tier": 4,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 10,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Parry"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Curved-Hilt Lightsaber",
+   "base": "Curved-Hilt Lightsaber",
+   "tier": 1,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 0,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Curved-Hilt Lightsaber",
+   "base": "Curved-Hilt Lightsaber",
+   "tier": 2,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Curved-Hilt Lightsaber",
+   "base": "Curved-Hilt Lightsaber",
+   "tier": 3,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Curved-Hilt Lightsaber",
+   "base": "Curved-Hilt Lightsaber",
+   "tier": 4,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 9,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Shoto Lightsaber",
+   "base": "Shoto Lightsaber",
+   "tier": 1,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 1,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Flexible"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Shoto Lightsaber",
+   "base": "Shoto Lightsaber",
+   "tier": 2,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 4,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Flexible"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Shoto Lightsaber",
+   "base": "Shoto Lightsaber",
+   "tier": 3,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 7,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Flexible"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Shoto Lightsaber",
+   "base": "Shoto Lightsaber",
+   "tier": 4,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 10,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Flexible"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Crossguard Lightsaber",
+   "base": "Crossguard Lightsaber",
+   "tier": 1,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 3,
+   "type": "frc",
+   "hands": 2,
+   "features": [
+    "Powerful",
+    "Heavy"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Crossguard Lightsaber",
+   "base": "Crossguard Lightsaber",
+   "tier": 2,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 6,
+   "type": "frc",
+   "hands": 2,
+   "features": [
+    "Powerful",
+    "Heavy"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Crossguard Lightsaber",
+   "base": "Crossguard Lightsaber",
+   "tier": 3,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 9,
+   "type": "frc",
+   "hands": 2,
+   "features": [
+    "Powerful",
+    "Heavy"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Crossguard Lightsaber",
+   "base": "Crossguard Lightsaber",
+   "tier": 4,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 12,
+   "type": "frc",
+   "hands": 2,
+   "features": [
+    "Powerful",
+    "Heavy"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Double-Bladed Lightsaber",
+   "base": "Double-Bladed Lightsaber",
+   "tier": 1,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "frc",
+   "hands": 2,
+   "features": [
+    "Quick"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Double-Bladed Lightsaber",
+   "base": "Double-Bladed Lightsaber",
+   "tier": 2,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "frc",
+   "hands": 2,
+   "features": [
+    "Quick"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Double-Bladed Lightsaber",
+   "base": "Double-Bladed Lightsaber",
+   "tier": 3,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 9,
+   "type": "frc",
+   "hands": 2,
+   "features": [
+    "Quick"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Double-Bladed Lightsaber",
+   "base": "Double-Bladed Lightsaber",
+   "tier": 4,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 12,
+   "type": "frc",
+   "hands": 2,
+   "features": [
+    "Quick"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Lightwhip",
+   "base": "Lightwhip",
+   "tier": 1,
+   "trait": "attuned",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 0,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Hooked"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improved Lightwhip",
+   "base": "Lightwhip",
+   "tier": 2,
+   "trait": "attuned",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Hooked"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Advanced Lightwhip",
+   "base": "Lightwhip",
+   "tier": 3,
+   "trait": "attuned",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Hooked"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Legendary Lightwhip",
+   "base": "Lightwhip",
+   "tier": 4,
+   "trait": "attuned",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 9,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Hooked"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Training Lightsaber",
+   "base": "Training Lightsaber",
+   "tier": 1,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Low-Power"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Flamethrower",
+   "base": "Flamethrower",
+   "tier": 2,
+   "trait": "instinct",
+   "range": "close",
+   "dice": "d10",
+   "bonus": 5,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Burning"
+   ],
+   "examples": "BT X-42",
+   "secondary": false
+  },
+  {
+   "name": "Officer’s Blaster",
+   "base": "Officer’s Blaster",
+   "tier": 2,
+   "trait": "presence",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Commanding"
+   ],
+   "examples": "RK-3",
+   "secondary": false
+  },
+  {
+   "name": "Ion Rifle",
+   "base": "Ion Rifle",
+   "tier": 2,
+   "trait": "knowledge",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Ion"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Great War-Axe",
+   "base": "Great War-Axe",
+   "tier": 2,
+   "trait": "strength",
+   "range": "veryClose",
+   "dice": "d8",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Scary"
+   ],
+   "examples": "Gamorrean arg’garok",
+   "secondary": false
+  },
+  {
+   "name": "Throwing Spears",
+   "base": "Throwing Spears",
+   "tier": 2,
+   "trait": "agility",
+   "range": "veryClose",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Stockpiled"
+   ],
+   "examples": "Ewok wooden spears",
+   "secondary": false
+  },
+  {
+   "name": "Adjustable Lightsaber",
+   "base": "Adjustable Lightsaber",
+   "tier": 2,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 4,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Versatile (Attuned, Very Close, d6+4 frc)"
+   ],
+   "examples": "Darth Vader’s lightsaber",
+   "secondary": false
+  },
+  {
+   "name": "Bayonet Rifle",
+   "base": "Bayonet Rifle",
+   "tier": 3,
+   "trait": "agility",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 8,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Versatile (Agility, Melee, d10+5 phy)"
+   ],
+   "examples": "J-19 bo-rifle (Agent Kallus)",
+   "secondary": false
+  },
+  {
+   "name": "Electrohammer",
+   "base": "Electrohammer",
+   "tier": 3,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 7,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Devastating"
+   ],
+   "examples": "Purge troopers",
+   "secondary": false
+  },
+  {
+   "name": "Dueling Vibrosword",
+   "base": "Dueling Vibrosword",
+   "tier": 3,
+   "trait": "presence",
+   "range": "melee",
+   "dice": "d10",
+   "bonus": 5,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Dueling"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Lightsaber Pike",
+   "base": "Lightsaber Pike",
+   "tier": 3,
+   "trait": "attuned",
+   "range": "veryClose",
+   "dice": "d10",
+   "bonus": 5,
+   "type": "frc",
+   "hands": 2,
+   "features": [
+    "Braced"
+   ],
+   "examples": "Jedi Temple Guards",
+   "secondary": false
+  },
+  {
+   "name": "Rotary Blaster",
+   "base": "Rotary Blaster",
+   "tier": 4,
+   "trait": "strength",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 11,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Raking"
+   ],
+   "examples": "Z-6",
+   "secondary": false
+  },
+  {
+   "name": "Rocket Launcher",
+   "base": "Rocket Launcher",
+   "tier": 4,
+   "trait": "knowledge",
+   "range": "far",
+   "dice": "d8",
+   "bonus": 12,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Incendiary"
+   ],
+   "examples": "RPS-6",
+   "secondary": false
+  },
+  {
+   "name": "Royal Guard Pike",
+   "base": "Royal Guard Pike",
+   "tier": 4,
+   "trait": "presence",
+   "range": "veryClose",
+   "dice": "d10",
+   "bonus": 9,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Devastating"
+   ],
+   "examples": "Emperor’s Royal Guards",
+   "secondary": false
+  },
+  {
+   "name": "Heirloom Lightsaber",
+   "base": "Heirloom Lightsaber",
+   "tier": 4,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 10,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Bolstering"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Phrik-Hilted Lightsaber",
+   "base": "Phrik-Hilted Lightsaber",
+   "tier": 4,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 10,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Disturbing"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Utility Knife",
+   "base": "Utility Knife",
+   "tier": 1,
+   "trait": "finesse",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 1,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Wrench",
+   "base": "Wrench",
+   "tier": 1,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Heavy Tool Staff",
+   "base": "Heavy Tool Staff",
+   "tier": 1,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Heavy"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Electro-Prod",
+   "base": "Electro-Prod",
+   "tier": 1,
+   "trait": "finesse",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Improvised Blaster",
+   "base": "Improvised Blaster",
+   "tier": 1,
+   "trait": "finesse",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 2,
+   "features": [
+    "Unreliable"
+   ],
+   "examples": "",
+   "secondary": false
+  },
+  {
+   "name": "Vibroknife",
+   "base": "Vibroknife",
+   "tier": 1,
+   "trait": "finesse",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Paired (+2)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Improved Vibroknife",
+   "base": "Vibroknife",
+   "tier": 2,
+   "trait": "finesse",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Paired (+3)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Vibroknife",
+   "base": "Vibroknife",
+   "tier": 3,
+   "trait": "finesse",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Paired (+4)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Vibroknife",
+   "base": "Vibroknife",
+   "tier": 4,
+   "trait": "finesse",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Paired (+5)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Off-Hand Shoto",
+   "base": "Off-Hand Shoto",
+   "tier": 1,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 0,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Paired (+2)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Improved Off-Hand Shoto",
+   "base": "Off-Hand Shoto",
+   "tier": 2,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 2,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Paired (+3)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Off-Hand Shoto",
+   "base": "Off-Hand Shoto",
+   "tier": 3,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 4,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Paired (+4)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Off-Hand Shoto",
+   "base": "Off-Hand Shoto",
+   "tier": 4,
+   "trait": "attuned",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "frc",
+   "hands": 1,
+   "features": [
+    "Paired (+5)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Hold-Out Blaster",
+   "base": "Hold-Out Blaster",
+   "tier": 1,
+   "trait": "finesse",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Concealed"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Improved Hold-Out Blaster",
+   "base": "Hold-Out Blaster",
+   "tier": 2,
+   "trait": "finesse",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Concealed"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Hold-Out Blaster",
+   "base": "Hold-Out Blaster",
+   "tier": 3,
+   "trait": "finesse",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Concealed"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Hold-Out Blaster",
+   "base": "Hold-Out Blaster",
+   "tier": 4,
+   "trait": "finesse",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Concealed"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Wrist Blaster",
+   "base": "Wrist Blaster",
+   "tier": 1,
+   "trait": "finesse",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Improved Wrist Blaster",
+   "base": "Wrist Blaster",
+   "tier": 2,
+   "trait": "finesse",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Wrist Blaster",
+   "base": "Wrist Blaster",
+   "tier": 3,
+   "trait": "finesse",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Wrist Blaster",
+   "base": "Wrist Blaster",
+   "tier": 4,
+   "trait": "finesse",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Reliable"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Compact Blaster Pistol",
+   "base": "Compact Blaster Pistol",
+   "tier": 1,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 1,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "WESTAR-34",
+   "secondary": true
+  },
+  {
+   "name": "Improved Compact Blaster Pistol",
+   "base": "Compact Blaster Pistol",
+   "tier": 2,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 3,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "WESTAR-34",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Compact Blaster Pistol",
+   "base": "Compact Blaster Pistol",
+   "tier": 3,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 5,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "WESTAR-34",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Compact Blaster Pistol",
+   "base": "Compact Blaster Pistol",
+   "tier": 4,
+   "trait": "finesse",
+   "range": "far",
+   "dice": "d6",
+   "bonus": 7,
+   "type": "phy",
+   "hands": 1,
+   "features": [],
+   "examples": "WESTAR-34",
+   "secondary": true
+  },
+  {
+   "name": "Stun Baton",
+   "base": "Stun Baton",
+   "tier": 1,
+   "trait": "finesse",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Improved Stun Baton",
+   "base": "Stun Baton",
+   "tier": 2,
+   "trait": "finesse",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Stun Baton",
+   "base": "Stun Baton",
+   "tier": 3,
+   "trait": "finesse",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Stun Baton",
+   "base": "Stun Baton",
+   "tier": 4,
+   "trait": "finesse",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Electro-Whip",
+   "base": "Electro-Whip",
+   "tier": 1,
+   "trait": "presence",
+   "range": "veryClose",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Hooked"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Improved Electro-Whip",
+   "base": "Electro-Whip",
+   "tier": 2,
+   "trait": "presence",
+   "range": "veryClose",
+   "dice": "d6",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Hooked"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Electro-Whip",
+   "base": "Electro-Whip",
+   "tier": 3,
+   "trait": "presence",
+   "range": "veryClose",
+   "dice": "d6",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Hooked"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Electro-Whip",
+   "base": "Electro-Whip",
+   "tier": 4,
+   "trait": "presence",
+   "range": "veryClose",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Hooked"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Ascension Gun",
+   "base": "Ascension Gun",
+   "tier": 1,
+   "trait": "finesse",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Hooked"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Improved Ascension Gun",
+   "base": "Ascension Gun",
+   "tier": 2,
+   "trait": "finesse",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Hooked"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Ascension Gun",
+   "base": "Ascension Gun",
+   "tier": 3,
+   "trait": "finesse",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Hooked"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Ascension Gun",
+   "base": "Ascension Gun",
+   "tier": 4,
+   "trait": "finesse",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Hooked"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Riot Shield",
+   "base": "Riot Shield",
+   "tier": 1,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d4",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Protective (+1)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Improved Riot Shield",
+   "base": "Riot Shield",
+   "tier": 2,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d4",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Protective (+2)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Riot Shield",
+   "base": "Riot Shield",
+   "tier": 3,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d4",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Protective (+3)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Riot Shield",
+   "base": "Riot Shield",
+   "tier": 4,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d4",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Protective (+4)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Energy Shield",
+   "base": "Energy Shield",
+   "tier": 1,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Barrier (+2)"
+   ],
+   "examples": "Gungan personal energy shield",
+   "secondary": true
+  },
+  {
+   "name": "Improved Energy Shield",
+   "base": "Energy Shield",
+   "tier": 2,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Barrier (+3)"
+   ],
+   "examples": "Gungan personal energy shield",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Energy Shield",
+   "base": "Energy Shield",
+   "tier": 3,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Barrier (+4)"
+   ],
+   "examples": "Gungan personal energy shield",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Energy Shield",
+   "base": "Energy Shield",
+   "tier": 4,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Barrier (+5)"
+   ],
+   "examples": "Gungan personal energy shield",
+   "secondary": true
+  },
+  {
+   "name": "Vibroknuckler",
+   "base": "Vibroknuckler",
+   "tier": 1,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Paired (+2)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Improved Vibroknuckler",
+   "base": "Vibroknuckler",
+   "tier": 2,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Paired (+3)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Vibroknuckler",
+   "base": "Vibroknuckler",
+   "tier": 3,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Paired (+4)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Vibroknuckler",
+   "base": "Vibroknuckler",
+   "tier": 4,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Paired (+5)"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Ryyk Blade",
+   "base": "Ryyk Blade",
+   "tier": 1,
+   "trait": "agility",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Paired (+2)"
+   ],
+   "examples": "Wookiee ryyk blade",
+   "secondary": true
+  },
+  {
+   "name": "Improved Ryyk Blade",
+   "base": "Ryyk Blade",
+   "tier": 2,
+   "trait": "agility",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Paired (+3)"
+   ],
+   "examples": "Wookiee ryyk blade",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Ryyk Blade",
+   "base": "Ryyk Blade",
+   "tier": 3,
+   "trait": "agility",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Paired (+4)"
+   ],
+   "examples": "Wookiee ryyk blade",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Ryyk Blade",
+   "base": "Ryyk Blade",
+   "tier": 4,
+   "trait": "agility",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Paired (+5)"
+   ],
+   "examples": "Wookiee ryyk blade",
+   "secondary": true
+  },
+  {
+   "name": "Whipcord Launcher",
+   "base": "Whipcord Launcher",
+   "tier": 1,
+   "trait": "agility",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Snaring"
+   ],
+   "examples": "Jango and Boba Fett’s whipcord launchers",
+   "secondary": true
+  },
+  {
+   "name": "Improved Whipcord Launcher",
+   "base": "Whipcord Launcher",
+   "tier": 2,
+   "trait": "agility",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Snaring"
+   ],
+   "examples": "Jango and Boba Fett’s whipcord launchers",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Whipcord Launcher",
+   "base": "Whipcord Launcher",
+   "tier": 3,
+   "trait": "agility",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Snaring"
+   ],
+   "examples": "Jango and Boba Fett’s whipcord launchers",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Whipcord Launcher",
+   "base": "Whipcord Launcher",
+   "tier": 4,
+   "trait": "agility",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Snaring"
+   ],
+   "examples": "Jango and Boba Fett’s whipcord launchers",
+   "secondary": true
+  },
+  {
+   "name": "Wrist Flamethrower",
+   "base": "Wrist Flamethrower",
+   "tier": 1,
+   "trait": "instinct",
+   "range": "veryClose",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Burning"
+   ],
+   "examples": "Jango Fett’s wrist flamethrower",
+   "secondary": true
+  },
+  {
+   "name": "Improved Wrist Flamethrower",
+   "base": "Wrist Flamethrower",
+   "tier": 2,
+   "trait": "instinct",
+   "range": "veryClose",
+   "dice": "d6",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Burning"
+   ],
+   "examples": "Jango Fett’s wrist flamethrower",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Wrist Flamethrower",
+   "base": "Wrist Flamethrower",
+   "tier": 3,
+   "trait": "instinct",
+   "range": "veryClose",
+   "dice": "d6",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Burning"
+   ],
+   "examples": "Jango Fett’s wrist flamethrower",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Wrist Flamethrower",
+   "base": "Wrist Flamethrower",
+   "tier": 4,
+   "trait": "instinct",
+   "range": "veryClose",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Burning"
+   ],
+   "examples": "Jango Fett’s wrist flamethrower",
+   "secondary": true
+  },
+  {
+   "name": "Hydrospanner",
+   "base": "Hydrospanner",
+   "tier": 1,
+   "trait": "knowledge",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Improved Hydrospanner",
+   "base": "Hydrospanner",
+   "tier": 2,
+   "trait": "knowledge",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Hydrospanner",
+   "base": "Hydrospanner",
+   "tier": 3,
+   "trait": "knowledge",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Hydrospanner",
+   "base": "Hydrospanner",
+   "tier": 4,
+   "trait": "knowledge",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Stunning"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Armorweave Cloak",
+   "base": "Armorweave Cloak",
+   "tier": 1,
+   "trait": "presence",
+   "range": "melee",
+   "dice": "d4",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Padded (+2)"
+   ],
+   "examples": "Count Dooku’s cloak",
+   "secondary": true
+  },
+  {
+   "name": "Improved Armorweave Cloak",
+   "base": "Armorweave Cloak",
+   "tier": 2,
+   "trait": "presence",
+   "range": "melee",
+   "dice": "d4",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Padded (+3)"
+   ],
+   "examples": "Count Dooku’s cloak",
+   "secondary": true
+  },
+  {
+   "name": "Advanced Armorweave Cloak",
+   "base": "Armorweave Cloak",
+   "tier": 3,
+   "trait": "presence",
+   "range": "melee",
+   "dice": "d4",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Padded (+4)"
+   ],
+   "examples": "Count Dooku’s cloak",
+   "secondary": true
+  },
+  {
+   "name": "Legendary Armorweave Cloak",
+   "base": "Armorweave Cloak",
+   "tier": 4,
+   "trait": "presence",
+   "range": "melee",
+   "dice": "d4",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Padded (+5)"
+   ],
+   "examples": "Count Dooku’s cloak",
+   "secondary": true
+  },
+  {
+   "name": "Shock Shield",
+   "base": "Shock Shield",
+   "tier": 2,
+   "trait": "strength",
+   "range": "melee",
+   "dice": "d6",
+   "bonus": 2,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Double Duty"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Phrik Gauntlet",
+   "base": "Phrik Gauntlet",
+   "tier": 2,
+   "trait": "instinct",
+   "range": "melee",
+   "dice": "d8",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Deflecting"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Targeting Gauntlet",
+   "base": "Targeting Gauntlet",
+   "tier": 3,
+   "trait": "knowledge",
+   "range": "close",
+   "dice": "d6",
+   "bonus": 4,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Charged"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Shield Bracer",
+   "base": "Shield Bracer",
+   "tier": 4,
+   "trait": "agility",
+   "range": "melee",
+   "dice": "d4",
+   "bonus": 6,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Sheltering"
+   ],
+   "examples": "",
+   "secondary": true
+  },
+  {
+   "name": "Target Designator",
+   "base": "Target Designator",
+   "tier": 4,
+   "trait": "instinct",
+   "range": "veryClose",
+   "dice": "d4",
+   "bonus": 0,
+   "type": "phy",
+   "hands": 1,
+   "features": [
+    "Locked On"
+   ],
+   "examples": "",
+   "secondary": true
+  }
+ ],
+ "armors": [
+  {
+   "name": "Flight Suit",
+   "base": "Flight Suit",
+   "tier": 1,
+   "major": 5,
+   "severe": 11,
+   "score": 3,
+   "feature": "Flexible",
+   "examples": ""
+  },
+  {
+   "name": "Improved Flight Suit",
+   "base": "Flight Suit",
+   "tier": 2,
+   "major": 7,
+   "severe": 16,
+   "score": 4,
+   "feature": "Flexible",
+   "examples": ""
+  },
+  {
+   "name": "Advanced Flight Suit",
+   "base": "Flight Suit",
+   "tier": 3,
+   "major": 9,
+   "severe": 23,
+   "score": 5,
+   "feature": "Flexible",
+   "examples": ""
+  },
+  {
+   "name": "Legendary Flight Suit",
+   "base": "Flight Suit",
+   "tier": 4,
+   "major": 11,
+   "severe": 32,
+   "score": 6,
+   "feature": "Flexible",
+   "examples": ""
+  },
+  {
+   "name": "Jedi Robes",
+   "base": "Jedi Robes",
+   "tier": 1,
+   "major": 5,
+   "severe": 11,
+   "score": 3,
+   "feature": "Channeling",
+   "examples": ""
+  },
+  {
+   "name": "Improved Jedi Robes",
+   "base": "Jedi Robes",
+   "tier": 2,
+   "major": 7,
+   "severe": 16,
+   "score": 4,
+   "feature": "Channeling",
+   "examples": ""
+  },
+  {
+   "name": "Advanced Jedi Robes",
+   "base": "Jedi Robes",
+   "tier": 3,
+   "major": 9,
+   "severe": 23,
+   "score": 5,
+   "feature": "Channeling",
+   "examples": ""
+  },
+  {
+   "name": "Legendary Jedi Robes",
+   "base": "Jedi Robes",
+   "tier": 4,
+   "major": 11,
+   "severe": 32,
+   "score": 6,
+   "feature": "Channeling",
+   "examples": ""
+  },
+  {
+   "name": "Scout Armor",
+   "base": "Scout Armor",
+   "tier": 1,
+   "major": 6,
+   "severe": 13,
+   "score": 3,
+   "feature": "Recon",
+   "examples": "Scout trooper armor"
+  },
+  {
+   "name": "Improved Scout Armor",
+   "base": "Scout Armor",
+   "tier": 2,
+   "major": 9,
+   "severe": 20,
+   "score": 4,
+   "feature": "Recon",
+   "examples": "Scout trooper armor"
+  },
+  {
+   "name": "Advanced Scout Armor",
+   "base": "Scout Armor",
+   "tier": 3,
+   "major": 11,
+   "severe": 27,
+   "score": 5,
+   "feature": "Recon",
+   "examples": "Scout trooper armor"
+  },
+  {
+   "name": "Legendary Scout Armor",
+   "base": "Scout Armor",
+   "tier": 4,
+   "major": 13,
+   "severe": 36,
+   "score": 6,
+   "feature": "Recon",
+   "examples": "Scout trooper armor"
+  },
+  {
+   "name": "Spacer’s Jacket",
+   "base": "Spacer’s Jacket",
+   "tier": 1,
+   "major": 5,
+   "severe": 12,
+   "score": 3,
+   "feature": "Hidden Pockets",
+   "examples": ""
+  },
+  {
+   "name": "Improved Spacer’s Jacket",
+   "base": "Spacer’s Jacket",
+   "tier": 2,
+   "major": 8,
+   "severe": 18,
+   "score": 4,
+   "feature": "Hidden Pockets",
+   "examples": ""
+  },
+  {
+   "name": "Advanced Spacer’s Jacket",
+   "base": "Spacer’s Jacket",
+   "tier": 3,
+   "major": 10,
+   "severe": 25,
+   "score": 5,
+   "feature": "Hidden Pockets",
+   "examples": ""
+  },
+  {
+   "name": "Legendary Spacer’s Jacket",
+   "base": "Spacer’s Jacket",
+   "tier": 4,
+   "major": 12,
+   "severe": 34,
+   "score": 6,
+   "feature": "Hidden Pockets",
+   "examples": ""
+  },
+  {
+   "name": "Weather Poncho",
+   "base": "Weather Poncho",
+   "tier": 1,
+   "major": 5,
+   "severe": 12,
+   "score": 3,
+   "feature": "Weathered",
+   "examples": ""
+  },
+  {
+   "name": "Improved Weather Poncho",
+   "base": "Weather Poncho",
+   "tier": 2,
+   "major": 8,
+   "severe": 18,
+   "score": 4,
+   "feature": "Weathered",
+   "examples": ""
+  },
+  {
+   "name": "Advanced Weather Poncho",
+   "base": "Weather Poncho",
+   "tier": 3,
+   "major": 10,
+   "severe": 25,
+   "score": 5,
+   "feature": "Weathered",
+   "examples": ""
+  },
+  {
+   "name": "Legendary Weather Poncho",
+   "base": "Weather Poncho",
+   "tier": 4,
+   "major": 12,
+   "severe": 34,
+   "score": 6,
+   "feature": "Weathered",
+   "examples": ""
+  },
+  {
+   "name": "Camouflage Poncho",
+   "base": "Camouflage Poncho",
+   "tier": 1,
+   "major": 5,
+   "severe": 12,
+   "score": 3,
+   "feature": "Camouflaged",
+   "examples": ""
+  },
+  {
+   "name": "Improved Camouflage Poncho",
+   "base": "Camouflage Poncho",
+   "tier": 2,
+   "major": 8,
+   "severe": 18,
+   "score": 4,
+   "feature": "Camouflaged",
+   "examples": ""
+  },
+  {
+   "name": "Advanced Camouflage Poncho",
+   "base": "Camouflage Poncho",
+   "tier": 3,
+   "major": 10,
+   "severe": 25,
+   "score": 5,
+   "feature": "Camouflaged",
+   "examples": ""
+  },
+  {
+   "name": "Legendary Camouflage Poncho",
+   "base": "Camouflage Poncho",
+   "tier": 4,
+   "major": 12,
+   "severe": 34,
+   "score": 6,
+   "feature": "Camouflaged",
+   "examples": ""
+  },
+  {
+   "name": "Blast Vest",
+   "base": "Blast Vest",
+   "tier": 1,
+   "major": 6,
+   "severe": 13,
+   "score": 3,
+   "feature": "Resilient",
+   "examples": "Rebel fleet trooper vest"
+  },
+  {
+   "name": "Improved Blast Vest",
+   "base": "Blast Vest",
+   "tier": 2,
+   "major": 9,
+   "severe": 21,
+   "score": 4,
+   "feature": "Resilient",
+   "examples": "Rebel fleet trooper vest"
+  },
+  {
+   "name": "Advanced Blast Vest",
+   "base": "Blast Vest",
+   "tier": 3,
+   "major": 11,
+   "severe": 27,
+   "score": 5,
+   "feature": "Resilient",
+   "examples": "Rebel fleet trooper vest"
+  },
+  {
+   "name": "Legendary Blast Vest",
+   "base": "Blast Vest",
+   "tier": 4,
+   "major": 13,
+   "severe": 36,
+   "score": 6,
+   "feature": "Resilient",
+   "examples": "Rebel fleet trooper vest"
+  },
+  {
+   "name": "Field Armor",
+   "base": "Field Armor",
+   "tier": 1,
+   "major": 7,
+   "severe": 14,
+   "score": 3,
+   "feature": "Cumbersome",
+   "examples": ""
+  },
+  {
+   "name": "Improved Field Armor",
+   "base": "Field Armor",
+   "tier": 2,
+   "major": 11,
+   "severe": 23,
+   "score": 4,
+   "feature": "Cumbersome",
+   "examples": ""
+  },
+  {
+   "name": "Advanced Field Armor",
+   "base": "Field Armor",
+   "tier": 3,
+   "major": 13,
+   "severe": 30,
+   "score": 5,
+   "feature": "Cumbersome",
+   "examples": ""
+  },
+  {
+   "name": "Legendary Field Armor",
+   "base": "Field Armor",
+   "tier": 4,
+   "major": 15,
+   "severe": 39,
+   "score": 6,
+   "feature": "Cumbersome",
+   "examples": ""
+  },
+  {
+   "name": "Padded Jacket",
+   "base": "Padded Jacket",
+   "tier": 1,
+   "major": 5,
+   "severe": 12,
+   "score": 3,
+   "feature": "Insulated",
+   "examples": ""
+  },
+  {
+   "name": "Improved Padded Jacket",
+   "base": "Padded Jacket",
+   "tier": 2,
+   "major": 8,
+   "severe": 18,
+   "score": 4,
+   "feature": "Insulated",
+   "examples": ""
+  },
+  {
+   "name": "Advanced Padded Jacket",
+   "base": "Padded Jacket",
+   "tier": 3,
+   "major": 10,
+   "severe": 25,
+   "score": 5,
+   "feature": "Insulated",
+   "examples": ""
+  },
+  {
+   "name": "Legendary Padded Jacket",
+   "base": "Padded Jacket",
+   "tier": 4,
+   "major": 12,
+   "severe": 34,
+   "score": 6,
+   "feature": "Insulated",
+   "examples": ""
+  },
+  {
+   "name": "Plastoid Armor",
+   "base": "Plastoid Armor",
+   "tier": 1,
+   "major": 6,
+   "severe": 13,
+   "score": 3,
+   "feature": "Filtered",
+   "examples": "Stormtrooper armor"
+  },
+  {
+   "name": "Improved Plastoid Armor",
+   "base": "Plastoid Armor",
+   "tier": 2,
+   "major": 9,
+   "severe": 20,
+   "score": 4,
+   "feature": "Filtered",
+   "examples": "Stormtrooper armor"
+  },
+  {
+   "name": "Advanced Plastoid Armor",
+   "base": "Plastoid Armor",
+   "tier": 3,
+   "major": 11,
+   "severe": 27,
+   "score": 5,
+   "feature": "Filtered",
+   "examples": "Stormtrooper armor"
+  },
+  {
+   "name": "Legendary Plastoid Armor",
+   "base": "Plastoid Armor",
+   "tier": 4,
+   "major": 13,
+   "severe": 36,
+   "score": 6,
+   "feature": "Filtered",
+   "examples": "Stormtrooper armor"
+  },
+  {
+   "name": "Heavy Plastoid Armor",
+   "base": "Heavy Plastoid Armor",
+   "tier": 1,
+   "major": 7,
+   "severe": 15,
+   "score": 4,
+   "feature": "Heavy",
+   "examples": "Clone trooper armor"
+  },
+  {
+   "name": "Improved Heavy Plastoid Armor",
+   "base": "Heavy Plastoid Armor",
+   "tier": 2,
+   "major": 11,
+   "severe": 24,
+   "score": 5,
+   "feature": "Heavy",
+   "examples": "Clone trooper armor"
+  },
+  {
+   "name": "Advanced Heavy Plastoid Armor",
+   "base": "Heavy Plastoid Armor",
+   "tier": 3,
+   "major": 13,
+   "severe": 31,
+   "score": 6,
+   "feature": "Heavy",
+   "examples": "Clone trooper armor"
+  },
+  {
+   "name": "Legendary Heavy Plastoid Armor",
+   "base": "Heavy Plastoid Armor",
+   "tier": 4,
+   "major": 15,
+   "severe": 40,
+   "score": 7,
+   "feature": "Heavy",
+   "examples": "Clone trooper armor"
+  },
+  {
+   "name": "Heavy Assault Armor",
+   "base": "Heavy Assault Armor",
+   "tier": 1,
+   "major": 8,
+   "severe": 17,
+   "score": 4,
+   "feature": "Very Heavy",
+   "examples": ""
+  },
+  {
+   "name": "Improved Heavy Assault Armor",
+   "base": "Heavy Assault Armor",
+   "tier": 2,
+   "major": 13,
+   "severe": 28,
+   "score": 5,
+   "feature": "Very Heavy",
+   "examples": ""
+  },
+  {
+   "name": "Advanced Heavy Assault Armor",
+   "base": "Heavy Assault Armor",
+   "tier": 3,
+   "major": 15,
+   "severe": 35,
+   "score": 6,
+   "feature": "Very Heavy",
+   "examples": ""
+  },
+  {
+   "name": "Legendary Heavy Assault Armor",
+   "base": "Heavy Assault Armor",
+   "tier": 4,
+   "major": 17,
+   "severe": 44,
+   "score": 7,
+   "feature": "Very Heavy",
+   "examples": ""
+  },
+  {
+   "name": "Pressure Suit",
+   "base": "Pressure Suit",
+   "tier": 2,
+   "major": 9,
+   "severe": 20,
+   "score": 4,
+   "feature": "Sealed",
+   "examples": "TIE pilot flight suit"
+  },
+  {
+   "name": "Advanced Pressure Suit",
+   "base": "Pressure Suit",
+   "tier": 3,
+   "major": 11,
+   "severe": 27,
+   "score": 5,
+   "feature": "Sealed",
+   "examples": "TIE pilot flight suit"
+  },
+  {
+   "name": "Legendary Pressure Suit",
+   "base": "Pressure Suit",
+   "tier": 4,
+   "major": 13,
+   "severe": 36,
+   "score": 6,
+   "feature": "Sealed",
+   "examples": "TIE pilot flight suit"
+  },
+  {
+   "name": "Stealth Suit",
+   "base": "Stealth Suit",
+   "tier": 2,
+   "major": 9,
+   "severe": 20,
+   "score": 4,
+   "feature": "Shifting",
+   "examples": ""
+  },
+  {
+   "name": "Advanced Stealth Suit",
+   "base": "Stealth Suit",
+   "tier": 3,
+   "major": 11,
+   "severe": 27,
+   "score": 5,
+   "feature": "Shifting",
+   "examples": ""
+  },
+  {
+   "name": "Legendary Stealth Suit",
+   "base": "Stealth Suit",
+   "tier": 4,
+   "major": 13,
+   "severe": 36,
+   "score": 6,
+   "feature": "Shifting",
+   "examples": ""
+  },
+  {
+   "name": "Honor Guard Armor",
+   "base": "Honor Guard Armor",
+   "tier": 2,
+   "major": 9,
+   "severe": 20,
+   "score": 4,
+   "feature": "Reinforced",
+   "examples": "Royal Guard armor; Senate Guard armor"
+  },
+  {
+   "name": "Advanced Honor Guard Armor",
+   "base": "Honor Guard Armor",
+   "tier": 3,
+   "major": 11,
+   "severe": 27,
+   "score": 5,
+   "feature": "Reinforced",
+   "examples": "Royal Guard armor; Senate Guard armor"
+  },
+  {
+   "name": "Legendary Honor Guard Armor",
+   "base": "Honor Guard Armor",
+   "tier": 4,
+   "major": 13,
+   "severe": 36,
+   "score": 6,
+   "feature": "Reinforced",
+   "examples": "Royal Guard armor; Senate Guard armor"
+  },
+  {
+   "name": "Mandalorian Armor",
+   "base": "Mandalorian Armor",
+   "tier": 2,
+   "major": 11,
+   "severe": 23,
+   "score": 4,
+   "feature": "Warded",
+   "examples": "Boba Fett’s armor"
+  },
+  {
+   "name": "Advanced Mandalorian Armor",
+   "base": "Mandalorian Armor",
+   "tier": 3,
+   "major": 13,
+   "severe": 30,
+   "score": 5,
+   "feature": "Warded",
+   "examples": "Boba Fett’s armor"
+  },
+  {
+   "name": "Legendary Mandalorian Armor",
+   "base": "Mandalorian Armor",
+   "tier": 4,
+   "major": 15,
+   "severe": 39,
+   "score": 6,
+   "feature": "Warded",
+   "examples": "Boba Fett’s armor"
+  },
+  {
+   "name": "Tailored Coat",
+   "base": "Tailored Coat",
+   "tier": 3,
+   "major": 11,
+   "severe": 27,
+   "score": 5,
+   "feature": "Gilded",
+   "examples": ""
+  },
+  {
+   "name": "Legendary Tailored Coat",
+   "base": "Tailored Coat",
+   "tier": 4,
+   "major": 13,
+   "severe": 36,
+   "score": 6,
+   "feature": "Gilded",
+   "examples": ""
+  },
+  {
+   "name": "Armorweave Suit",
+   "base": "Armorweave Suit",
+   "tier": 2,
+   "major": 9,
+   "severe": 21,
+   "score": 4,
+   "feature": "Warded",
+   "examples": "Jedi Temple Guard armor"
+  },
+  {
+   "name": "Reflec Suit",
+   "base": "Reflec Suit",
+   "tier": 2,
+   "major": 8,
+   "severe": 18,
+   "score": 5,
+   "feature": "Muffled",
+   "examples": "Death trooper armor"
+  },
+  {
+   "name": "Commando Armor",
+   "base": "Commando Armor",
+   "tier": 2,
+   "major": 10,
+   "severe": 21,
+   "score": 5,
+   "feature": "Quick-Striding",
+   "examples": "Clone commando armor"
+  },
+  {
+   "name": "Veteran’s Armor",
+   "base": "Veteran’s Armor",
+   "tier": 2,
+   "major": 11,
+   "severe": 23,
+   "score": 5,
+   "feature": "Hopeful",
+   "examples": "Captain Rex’s armor"
+  },
+  {
+   "name": "Heavy Battle Armor",
+   "base": "Heavy Battle Armor",
+   "tier": 4,
+   "major": 18,
+   "severe": 48,
+   "score": 8,
+   "feature": "Difficult",
+   "examples": ""
+  }
+ ],
+ "loot": [
+  {
+   "name": "Thermal Bedroll",
+   "roll": 1,
+   "effect": "During downtime, you automatically clear a Stress.",
+   "table": "loot"
+  },
+  {
+   "name": "Distress Beacon",
+   "roll": 2,
+   "effect": "When you activate this beacon, any comlink within a 1-mile radius picks up its signal.",
+   "table": "loot"
+  },
+  {
+   "name": "Overcharged Power Cell",
+   "roll": 3,
+   "effect": "When you succeed on an attack with a blaster powered by this cell, gain a bonus to the damage roll equal to your current tier.",
+   "table": "loot"
+  },
+  {
+   "name": "Floodlight Glow Rod",
+   "roll": 4,
+   "effect": "You can turn on this glow rod at will. Its light can fill a cave as bright as day.",
+   "table": "loot"
+  },
+  {
+   "name": "Hypercomm Pair",
+   "roll": 5,
+   "effect": "This pair of linked comlinks lets anyone holding them communicate across any distance.",
+   "table": "loot"
+  },
+  {
+   "name": "Binders",
+   "roll": 6,
+   "effect": "A pair of locking restraints, with a key.",
+   "table": "loot"
+  },
+  {
+   "name": "Optical Camouflage System",
+   "roll": 7,
+   "effect": "Whoever wears it can adjust the color, texture, and size of its camouflage at will.",
+   "table": "loot"
+  },
+  {
+   "name": "Stun Net",
+   "roll": 8,
+   "effect": "Make a Finesse Roll to throw this net and trap a small creature. A trapped target can break free with a successful attack roll (16).",
+   "table": "loot"
+  },
+  {
+   "name": "Fire Paste",
+   "roll": 9,
+   "effect": "Spread a cube and pull its igniter tab to start a fire at once. The tin holds enough for one fire each long rest.",
+   "table": "loot"
+  },
+  {
+   "name": "Gravity Lock",
+   "roll": 10,
+   "effect": "When activated, this hovering device locks in place in midair. Until deactivated, it can’t move and ignores gravity.",
+   "table": "loot"
+  },
+  {
+   "name": "Holographic Disguise Matrix",
+   "roll": 11,
+   "effect": "Record the appearance of someone you can see. Spend a Hope to project that guise over yourself as a hologram.",
+   "table": "loot"
+  },
+  {
+   "name": "Smuggler’s Crate",
+   "roll": 12,
+   "effect": "This crate looks empty. When you enter a specific code or perform a specific action and open it, you can see the items hidden inside.",
+   "table": "loot"
+  },
+  {
+   "name": "Stasis Pod",
+   "roll": 13,
+   "effect": "Holds a small animal or droid companion. While it’s inside, the companion and pod are immune to all damage and harmful effects.",
+   "table": "loot"
+  },
+  {
+   "name": "Armor-Piercing Cells",
+   "roll": 14,
+   "effect": "Three times per rest, when you succeed on an attack with a blaster loaded with these cells, you can add your Proficiency to the damage roll.",
+   "table": "loot"
+  },
+  {
+   "name": "Shock-Dampening Plating (mod)",
+   "roll": 15,
+   "effect": "Armor gains Resilient: Before you mark your last Armor Slot, roll a d6. On a 6, reduce the severity by one threshold without marking an Armor Slot.",
+   "table": "loot"
+  },
+  {
+   "name": "Electronic Lock Breaker",
+   "roll": 16,
+   "effect": "When you use this device to open a locked door, you gain advantage on the Finesse Roll.",
+   "table": "loot"
+  },
+  {
+   "name": "Signal Booster Relay",
+   "roll": 17,
+   "effect": "Set down and activate this relay. Allies within Close range of it gain a +1 bonus to Focus Rolls. It can’t be moved while active, and once deactivated, it can’t be used again until your next long rest.",
+   "table": "loot"
+  },
+  {
+   "name": "Stim Formula",
+   "roll": 18,
+   "effect": "Craft a Stamina Stim using a dose of medical chemicals.",
+   "table": "loot"
+  },
+  {
+   "name": "Bacta Formula",
+   "roll": 19,
+   "effect": "Craft a Bacta Patch using a vial of bacta gel.",
+   "table": "loot"
+  },
+  {
+   "name": "Paired Tracking Fobs",
+   "roll": 20,
+   "effect": "These two fobs always point toward each other, no matter how far apart.",
+   "table": "loot"
+  },
+  {
+   "name": "Tactical Earpiece",
+   "roll": 21,
+   "effect": "Once per short rest, you can gain advantage on an attack roll.",
+   "table": "loot"
+  },
+  {
+   "name": "Climbing Gloves",
+   "roll": 22,
+   "effect": "You can climb sheer walls.",
+   "table": "loot"
+  },
+  {
+   "name": "Threat Assessment Datapad",
+   "roll": 23,
+   "effect": "Store details of up to three hostile creatures. You gain a +1 bonus to action rolls against them.",
+   "table": "loot"
+  },
+  {
+   "name": "Smoke Bomb Formula",
+   "roll": 24,
+   "effect": "Mark a Stress to craft a Smoke Bomb.",
+   "table": "loot"
+  },
+  {
+   "name": "Overcharger (mod)",
+   "roll": 25,
+   "effect": "A weapon gains Brutal.",
+   "table": "loot"
+  },
+  {
+   "name": "Focusing Lens or Amplified Barrel (mod)",
+   "roll": 26,
+   "effect": "A Force weapon (lens) or a ranged weapon (barrel) gains Powerful.",
+   "table": "loot"
+  },
+  {
+   "name": "Hover-Ejector",
+   "roll": 27,
+   "effect": "While falling, mark a Stress to glide safely to the ground.",
+   "table": "loot"
+  },
+  {
+   "name": "Personal Sound Dampener",
+   "roll": 28,
+   "effect": "Spend a Hope to make your footsteps silent until your next rest.",
+   "table": "loot"
+  },
+  {
+   "name": "Japor Snippet",
+   "roll": 29,
+   "effect": "When you would mark your last Stress, roll a d6. On a 5 or higher, don’t mark it.",
+   "table": "loot"
+  },
+  {
+   "name": "Dual-Chamber Flask",
+   "roll": 30,
+   "effect": "Holds two different liquids; flip a switch to swap between them.",
+   "table": "loot"
+  },
+  {
+   "name": "Pocket Sand Pouch",
+   "roll": 31,
+   "effect": "On a successful Finesse Roll (10), throw grit in a target’s face to make them temporarily Vulnerable.",
+   "table": "loot"
+  },
+  {
+   "name": "Personal Deflector",
+   "roll": 32,
+   "effect": "Once per long rest, after a successful attack against you, activate this to halve the damage.",
+   "table": "loot"
+  },
+  {
+   "name": "Old Pilot’s Medal",
+   "roll": 33,
+   "effect": "If you carry this when you fall unconscious, gain a +1 bonus to the roll to see whether you gain a scar.",
+   "table": "loot"
+  },
+  {
+   "name": "Mystery Supply Crate",
+   "roll": 34,
+   "effect": "Once per long rest, roll a d12. On 1–6, it’s empty. On 7–10, it holds one random common consumable. On 11–12, it holds two.",
+   "table": "loot"
+  },
+  {
+   "name": "Sonic Emitter",
+   "roll": 35,
+   "effect": "Attach to a Melee weapon. Three times per rest, activate it to attack a target within Close range.",
+   "table": "loot"
+  },
+  {
+   "name": "Hyperspace Beacon Set",
+   "roll": 36,
+   "effect": "Plant one of these small hyperwave beacons. Your ship’s navicomputer can follow its signal, so your ship can jump to any location with one of your beacons without a Plot a Course roll. A beacon is destroyed by any damage.",
+   "table": "loot"
+  },
+  {
+   "name": "Oath Token",
+   "roll": 37,
+   "effect": "As a downtime move, meditate on a principle you hold dear. Once per long rest, spend a Hope to roll a d20 as your Hope Die for rolls that directly align with it.",
+   "table": "loot"
+  },
+  {
+   "name": "Stealth Field Generator",
+   "roll": 38,
+   "effect": "Once per long rest, become Hidden until you move. You stay unseen even if an adversary moves to where they would normally see you.",
+   "table": "loot"
+  },
+  {
+   "name": "Starbird Pin",
+   "roll": 39,
+   "effect": "During a long rest, if you have 6 Hope, spend a Hope to charge this pin. When you have 0 Hope, use it to gain a Hope. Recharge it before using it again.",
+   "table": "loot"
+  },
+  {
+   "name": "Hoversled",
+   "roll": 40,
+   "effect": "Holds up to a small room’s worth of gear and floats along beside you. Retrieve any item at any time.",
+   "table": "loot"
+  },
+  {
+   "name": "Reflex Implant",
+   "roll": 41,
+   "effect": "+1 to Agility. Counts as your one implant.",
+   "table": "loot"
+  },
+  {
+   "name": "Muscle-Weave Implant",
+   "roll": 42,
+   "effect": "+1 to Strength. Counts as your one implant.",
+   "table": "loot"
+  },
+  {
+   "name": "Stabilizer Implant",
+   "roll": 43,
+   "effect": "+1 to Finesse. Counts as your one implant.",
+   "table": "loot"
+  },
+  {
+   "name": "Sensory Implant",
+   "roll": 44,
+   "effect": "+1 to Instinct. Counts as your one implant.",
+   "table": "loot"
+  },
+  {
+   "name": "Vocal Modulator Implant",
+   "roll": 45,
+   "effect": "+1 to Presence. Counts as your one implant.",
+   "table": "loot"
+  },
+  {
+   "name": "Cyber-Memory Implant",
+   "roll": 46,
+   "effect": "+1 to Knowledge. Counts as your one implant.",
+   "table": "loot"
+  },
+  {
+   "name": "Cyborg Construct",
+   "roll": 47,
+   "effect": "+1 to an Experience of your choice. Counts as your one implant.",
+   "table": "loot"
+  },
+  {
+   "name": "Vibro-Extension",
+   "roll": 48,
+   "effect": "Your Melee weapons that deal physical damage can attack targets within Very Close range.",
+   "table": "loot"
+  },
+  {
+   "name": "Hover Boots",
+   "roll": 49,
+   "effect": "You can walk across water as if it were soft ground.",
+   "table": "loot"
+  },
+  {
+   "name": "Mini-Droid",
+   "roll": 50,
+   "effect": "Reconfigure this tiny droid into the shape of a small animal, and it behaves as that animal. It keeps its memory and personality in every form.",
+   "table": "loot"
+  },
+  {
+   "name": "Diatium Cell Formula",
+   "roll": 51,
+   "effect": "Use a handful of credits’ worth of parts to craft a High-Output Diatium Cell.",
+   "table": "loot"
+  },
+  {
+   "name": "Memory Core",
+   "roll": 52,
+   "effect": "Once per long rest, spend 2 Hope to recall a card from your vault without paying its Recall Cost.",
+   "table": "loot"
+  },
+  {
+   "name": "Calibrated Grip (Agility)",
+   "roll": 53,
+   "effect": "Attach to a weapon. You can attack with it using Agility.",
+   "table": "loot"
+  },
+  {
+   "name": "Calibrated Grip (Strength)",
+   "roll": 54,
+   "effect": "Attach to a weapon. You can attack with it using Strength.",
+   "table": "loot"
+  },
+  {
+   "name": "Calibrated Grip (Finesse)",
+   "roll": 55,
+   "effect": "Attach to a weapon. You can attack with it using Finesse.",
+   "table": "loot"
+  },
+  {
+   "name": "Calibrated Grip (Instinct)",
+   "roll": 56,
+   "effect": "Attach to a weapon. You can attack with it using Instinct.",
+   "table": "loot"
+  },
+  {
+   "name": "Calibrated Grip (Presence)",
+   "roll": 57,
+   "effect": "Attach to a weapon. You can attack with it using Presence.",
+   "table": "loot"
+  },
+  {
+   "name": "Calibrated Grip (Knowledge)",
+   "roll": 58,
+   "effect": "Attach to a weapon. You can attack with it using Knowledge.",
+   "table": "loot"
+  },
+  {
+   "name": "Commander’s Signet",
+   "roll": 59,
+   "effect": "Once per session, when the GM spends a Fear, spend 4 Hope to cancel the effects of that Fear.",
+   "table": "loot"
+  },
+  {
+   "name": "Tac Comlink",
+   "roll": 60,
+   "effect": "Once per session, spend 5 Hope to lead a Tag Team Roll with three PCs instead of two.",
+   "table": "loot"
+  },
+  {
+   "name": "Weighted Chance Cube",
+   "roll": 1,
+   "effect": "Choose what it rolls with a Finesse Roll (14). If you roll with Fear, anyone watching knows it’s weighted.",
+   "table": "more"
+  },
+  {
+   "name": "Speech Scrambler",
+   "roll": 2,
+   "effect": "Your voice comes out as a stranger’s, or as a machine’s. You have advantage on rolls to pass as a stranger while you wear it.",
+   "table": "more"
+  },
+  {
+   "name": "Signal Jammer",
+   "roll": 3,
+   "effect": "Once per long rest, switch it on: comlinks within Close range can’t send or receive until the end of the scene, your own included.",
+   "table": "more"
+  },
+  {
+   "name": "Listening Device",
+   "roll": 4,
+   "effect": "Hide it, and you hear everything within Very Close range of it from anywhere on the same world. Someone who searches finds it with an Instinct Roll (15).",
+   "table": "more"
+  },
+  {
+   "name": "Training Remote",
+   "roll": 5,
+   "effect": "During a long rest, practice against it. Once before your next long rest, gain a +2 bonus to your Evasion against a ranged attack.",
+   "table": "more"
+  },
+  {
+   "name": "Rangefinder",
+   "roll": 6,
+   "effect": "Once per rest, make an attack with a ranged weapon at one range farther than normal, up to Very Far.",
+   "table": "more"
+  },
+  {
+   "name": "Blaster Holster",
+   "roll": 7,
+   "effect": "Holds one One-Handed inventory weapon. You don’t mark a Stress to swap to it.",
+   "table": "more"
+  },
+  {
+   "name": "Bandolier",
+   "roll": 8,
+   "effect": "When you would mark a Stress to reload or vent a weapon, you don’t mark it.",
+   "table": "more"
+  },
+  {
+   "name": "Droid Caller",
+   "roll": 9,
+   "effect": "Press it, and a droid fitted with your restraining bolt stops and comes to you, from anywhere within Very Far range.",
+   "table": "more"
+  },
+  {
+   "name": "Cam Droid",
+   "roll": 10,
+   "effect": "Once per long rest, it films one scene from above. You can replay the recording until your next long rest.",
+   "table": "more"
+  },
+  {
+   "name": "Cybernetic Eye",
+   "roll": 1,
+   "effect": "You can see in the dark, and you have advantage on rolls to spot or identify something in the distance, as with macrobinoculars. Counts as your one implant.",
+   "table": "moreRare"
+  },
+  {
+   "name": "Lucky Dice",
+   "roll": 2,
+   "effect": "Once per rest, flip a coin. On heads, gain a +1 bonus to attack rolls until your next successful attack. On tails, gain a +1 bonus to your Evasion until an attack against you fails.",
+   "table": "moreRare"
+  },
+  {
+   "name": "Stim Dispenser",
+   "roll": 3,
+   "effect": "When you take a rest without clearing Hit Points or Stress, gain a +2 bonus to attack and damage rolls until your next rest.",
+   "table": "moreRare"
+  },
+  {
+   "name": "Commander’s Pauldron",
+   "roll": 4,
+   "effect": "When you critically succeed on an attack, all allies within Close range gain a Hope.",
+   "table": "moreRare"
+  },
+  {
+   "name": "Paired Earpieces",
+   "roll": 5,
+   "effect": "Two characters each wear one. Once per session, the wearers can make a Tag Team Roll together without spending Hope, and it doesn’t count against their limit.",
+   "table": "moreRare"
+  },
+  {
+   "name": "Personal Shield Belt",
+   "roll": 6,
+   "effect": "Once per rest, flip a coin. On heads, you’re immune to the next physical damage you take. On tails, you’re immune to the next Force damage you take.",
+   "table": "moreRare"
+  }
+ ],
+ "consumables": [
+  {
+   "name": "Bacta Patch",
+   "roll": 1,
+   "rarity": "common",
+   "effect": "Clear 1d4 Hit Points."
+  },
+  {
+   "name": "Stamina Stim",
+   "roll": 2,
+   "rarity": "common",
+   "effect": "Clear 1d4 Stress."
+  },
+  {
+   "name": "Blue Milk",
+   "roll": 3,
+   "rarity": "common",
+   "effect": "Drink it during a rest. When you Clear Stress during that rest, clear 1 additional Stress."
+  },
+  {
+   "name": "Trait Stim",
+   "roll": 4,
+   "rarity": "common",
+   "effect": "Roll a d6 to pick a trait (Agility, Strength, Finesse, Instinct, Presence, Knowledge). Gain a +1 bonus to your next roll with that trait."
+  },
+  {
+   "name": "Weapon Charge Pack",
+   "roll": 5,
+   "rarity": "common",
+   "effect": "Add a d6 to your next damage roll with a physical weapon."
+  },
+  {
+   "name": "Ration Pack",
+   "roll": 6,
+   "rarity": "common",
+   "effect": "Eat it during a rest. When you clear Hit Points during that rest, clear 1 additional Hit Point."
+  },
+  {
+   "name": "Night-Vision Goggles",
+   "roll": 7,
+   "rarity": "common",
+   "effect": "See in total darkness until your next rest, when their power cell runs out."
+  },
+  {
+   "name": "Spice Dose",
+   "roll": 8,
+   "rarity": "common",
+   "effect": "Gain 2 Hope. After your next rest, mark a Stress. Illegal."
+  },
+  {
+   "name": "Death Sticks",
+   "roll": 9,
+   "rarity": "common",
+   "effect": "Gain advantage on your next action roll. After your next rest, mark 2 Stress. Illegal."
+  },
+  {
+   "name": "Power Converter",
+   "roll": 10,
+   "rarity": "common",
+   "effect": "During a moment of calm, install this spare part to clear 1d4 Stress on a ship or vehicle."
+  },
+  {
+   "name": "Smoke Grenade",
+   "roll": 11,
+   "rarity": "common",
+   "effect": "Fill an area within Close range with thick smoke. Attacks targeting creatures inside it have disadvantage."
+  },
+  {
+   "name": "Flash Grenade",
+   "roll": 12,
+   "rarity": "common",
+   "effect": "Targets within Very Close range of a point within Close range must succeed on an Instinct Reaction Roll (12) or have disadvantage on their next roll."
+  },
+  {
+   "name": "Bacta Canister",
+   "roll": 13,
+   "rarity": "uncommon",
+   "effect": "Clear 1d6 Hit Points."
+  },
+  {
+   "name": "Concussion Grenade",
+   "roll": 14,
+   "rarity": "uncommon",
+   "effect": "Choose a point within Far range. Each target within Very Close range of it must succeed on an Agility Reaction Roll (14) or take 1d12 physical damage and be knocked back to Close range."
+  },
+  {
+   "name": "Combat Adrenaline",
+   "roll": 15,
+   "rarity": "uncommon",
+   "effect": "Clear 1d6 Stress."
+  },
+  {
+   "name": "Booma",
+   "roll": 16,
+   "rarity": "uncommon",
+   "effect": "Choose a point within Far range. Each target within Very Close range of it must succeed on an Agility Reaction Roll (14) or be caught in the blast: living targets take 1d8 physical damage, and droids mark 2 Stress instead."
+  },
+  {
+   "name": "Kamino Saberdart",
+   "roll": 17,
+   "rarity": "uncommon",
+   "effect": "Make a Finesse attack against a target within Close range. On a success, deal 1d8 physical damage, and a living target marks 2 Stress from the toxin. The dart’s Kaminoan make can also be traced, as Obi-Wan Kenobi traced one to Kamino."
+  },
+  {
+   "name": "Glop Grenade",
+   "roll": 18,
+   "rarity": "uncommon",
+   "effect": "Choose a point within Far range. Each target within Very Close range of it must succeed on an Agility Reaction Roll (14) or be temporarily Restrained by hardening foam."
+  },
+  {
+   "name": "Homing Beacon",
+   "roll": 19,
+   "rarity": "uncommon",
+   "effect": "Secretly attach it to a ship, vehicle, or creature within Melee range. Until someone finds it (an Instinct Roll (15) to search) or you switch it off, you know where the target is, even after it jumps to hyperspace."
+  },
+  {
+   "name": "Hyperdrive Motivator",
+   "roll": 20,
+   "rarity": "uncommon",
+   "effect": "During a moment of calm, replace a ship’s failed Hyperdrive Critical System. It works again with no roll."
+  },
+  {
+   "name": "Ion Grenade",
+   "roll": 21,
+   "rarity": "uncommon",
+   "effect": "Choose a point within Far range. Each target within Very Close range of it must succeed on an Agility Reaction Roll (14) or take 1d12 physical damage. Droids, vehicles, and starships that fail also mark a Stress."
+  },
+  {
+   "name": "Instant Shelter",
+   "roll": 22,
+   "rarity": "uncommon",
+   "effect": "Unfolds into a sealed shelter that sleeps six. It collapses at the end of your next long rest."
+  },
+  {
+   "name": "Fragmentation Grenade",
+   "roll": 23,
+   "rarity": "uncommon",
+   "effect": "Choose a point within Far range. Each target within Very Close range of it must succeed on an Agility Reaction Roll (14) or take 1d20 physical damage."
+  },
+  {
+   "name": "Armor Patch Kit",
+   "roll": 24,
+   "rarity": "uncommon",
+   "effect": "Spend any number of Hope to clear that many Armor Slots."
+  },
+  {
+   "name": "Proximity Mine",
+   "roll": 25,
+   "rarity": "uncommon",
+   "effect": "Set it within Melee range. When a creature comes within Very Close range of it, each target within Very Close range must succeed on an Agility Reaction Roll (14) or take 1d20 physical damage."
+  },
+  {
+   "name": "Corrosive Rounds",
+   "roll": 26,
+   "rarity": "uncommon",
+   "effect": "Your next successful attack with a ranged weapon deals an extra 1d8 physical damage, and the target temporarily has a −2 penalty to its damage thresholds."
+  },
+  {
+   "name": "Advanced Bacta",
+   "roll": 27,
+   "rarity": "rare",
+   "effect": "Clear 1d8 Hit Points."
+  },
+  {
+   "name": "Incendiary Rounds",
+   "roll": 28,
+   "rarity": "rare",
+   "effect": "Your next successful attack with a ranged weapon deals an extra 1d8 physical damage and temporarily Ignites the target. While Ignited, it takes 1d4 physical damage when it takes the spotlight."
+  },
+  {
+   "name": "Incendiary Grenade",
+   "roll": 29,
+   "rarity": "rare",
+   "effect": "Choose a point within Far range. Each target within Close range of it must succeed on an Agility Reaction Roll (16) or take 3d6 physical damage and be temporarily Ignited. While Ignited, a target takes 1d4 physical damage when it takes the spotlight."
+  },
+  {
+   "name": "CryoBan Grenade",
+   "roll": 30,
+   "rarity": "rare",
+   "effect": "Choose a point within Far range. Each target within Close range of it must succeed on an Agility Reaction Roll (16) or take 3d6 physical damage and be temporarily Restrained by ice."
+  },
+  {
+   "name": "Sonic Grenade",
+   "roll": 31,
+   "rarity": "rare",
+   "effect": "Choose a point within Far range. Each target within Close range of it must succeed on an Agility Reaction Roll (16) or take 3d6 physical damage and mark 1d4 Stress."
+  },
+  {
+   "name": "Bacta Bomb",
+   "roll": 32,
+   "rarity": "rare",
+   "effect": "Choose a point within Close range. You and each ally within Very Close range of it clear 1d4 Hit Points."
+  },
+  {
+   "name": "Advanced Stim",
+   "roll": 33,
+   "rarity": "rare",
+   "effect": "Clear 1d8 Stress."
+  },
+  {
+   "name": "Dioxis Grenade",
+   "roll": 34,
+   "rarity": "rare",
+   "effect": "Fills an area within Close range with poison gas until the end of the scene. A living creature that acts inside it without a breath mask, a rebreather, or armor with Filtered or Sealed marks a Stress."
+  },
+  {
+   "name": "Precision Stim",
+   "roll": 35,
+   "rarity": "rare",
+   "effect": "Gain a +1 bonus to your Proficiency on your next successful attack."
+  },
+  {
+   "name": "Reflex Stim",
+   "roll": 36,
+   "rarity": "rare",
+   "effect": "Gain a +1 bonus to your Evasion until you mark a Hit Point."
+  },
+  {
+   "name": "Breaching Charge",
+   "roll": 37,
+   "rarity": "rare",
+   "effect": "Stick it to a door, wall, or hull. It blows a hole a person can walk through. Everyone within Far range hears it."
+  },
+  {
+   "name": "Thermal Detonator",
+   "roll": 38,
+   "rarity": "rare",
+   "effect": "Choose a point within Far range. Each target within Very Close range of it must succeed on an Agility Reaction Roll (16) or take 2d20 physical damage."
+  },
+  {
+   "name": "Voice Sampler",
+   "roll": 39,
+   "rarity": "rare",
+   "effect": "Until the end of the scene, your comlink or helmet speaks in any voice you’ve recorded or heard."
+  },
+  {
+   "name": "Rally Flare",
+   "roll": 40,
+   "rarity": "rare",
+   "effect": "Until the end of the scene, when an ally within Close range spends a Hope, they roll a d6. On a 6, they gain the effect without spending it."
+  },
+  {
+   "name": "Hologram Decoy",
+   "roll": 41,
+   "rarity": "rare",
+   "effect": "Project two copies of yourself that you control. Each lasts until it takes damage or until your next rest."
+  },
+  {
+   "name": "Truth Serum",
+   "roll": 42,
+   "rarity": "rare",
+   "effect": "Give it to a Restrained or willing living creature within Melee range. It must succeed on an Instinct Reaction Roll (15) or mark 2 Stress and answer one question truthfully."
+  },
+  {
+   "name": "Bacta Tank Dose",
+   "roll": 51,
+   "rarity": "legendary",
+   "effect": "Clear all your Hit Points."
+  },
+  {
+   "name": "Thermal Imploder",
+   "roll": 52,
+   "rarity": "legendary",
+   "effect": "Choose a point within Far range. Each target within Close range of it must succeed on an Agility Reaction Roll (18) or take 4d20 physical damage."
+  },
+  {
+   "name": "Emergency Bacta Injector",
+   "roll": 53,
+   "rarity": "legendary",
+   "effect": "Wear it. When you mark your last Hit Point, it empties itself and clears all your Hit Points."
+  },
+  {
+   "name": "Smoke Bomb",
+   "roll": null,
+   "rarity": "uncommon",
+   "effect": "When an adversary attacks you, roll a number of d6s equal to your Agility and add the highest result to your Evasion against the attack."
+  },
+  {
+   "name": "High-Output Diatium Cell",
+   "roll": null,
+   "rarity": "rare",
+   "effect": "Add a d12 to your next damage roll with a Force weapon."
+  }
+ ],
+ "utility": [
+  {
+   "name": "Comlink",
+   "effect": "Communication",
+   "price": "1 handful"
+  },
+  {
+   "name": "Datapad",
+   "effect": "Information and storage",
+   "price": "1 handful"
+  },
+  {
+   "name": "Holoprojector",
+   "effect": "Holographic communication",
+   "price": "2 handfuls"
+  },
+  {
+   "name": "Holomap",
+   "effect": "Navigation",
+   "price": "2 handfuls"
+  },
+  {
+   "name": "Encryption Module",
+   "effect": "Secure computer access. See Slicing Tools in Kyberheart Mechanics.",
+   "price": "3 handfuls"
+  },
+  {
+   "name": "Macrobinoculars",
+   "effect": "You have advantage on rolls to spot or identify something in the distance.",
+   "price": "1 handful"
+  },
+  {
+   "name": "Electrobinoculars",
+   "effect": "As macrobinoculars, and you can see in the dark while you look through them.",
+   "price": "2 handfuls"
+  },
+  {
+   "name": "Glow Rod",
+   "effect": "Illumination",
+   "price": "Trivial"
+  },
+  {
+   "name": "Scanner",
+   "effect": "Once per scene, ask the GM one question about the lifeforms, atmosphere, or power sources within Far range.",
+   "price": "2 handfuls"
+  },
+  {
+   "name": "Thermal Scanner",
+   "effect": "You can see warm bodies through smoke, darkness, and thin walls within Close range.",
+   "price": "2 handfuls"
+  },
+  {
+   "name": "Breath Mask",
+   "effect": "You can breathe in smoke, toxic gas, or thin atmosphere.",
+   "price": "1 handful"
+  },
+  {
+   "name": "Rebreather",
+   "effect": "You can breathe underwater, or with no air at all.",
+   "price": "2 handfuls"
+  },
+  {
+   "name": "Survival Kit",
+   "effect": "Wilderness survival",
+   "price": "1 handful"
+  },
+  {
+   "name": "Utility Belt",
+   "effect": "Carry equipment",
+   "price": "1 handful"
+  },
+  {
+   "name": "Portable Power Cell",
+   "effect": "Power equipment",
+   "price": "1 handful"
+  },
+  {
+   "name": "Magnetic Grip Boots",
+   "effect": "You can walk on any magnetic surface, at any angle.",
+   "price": "2 handfuls"
+  },
+  {
+   "name": "Grappling Hook",
+   "effect": "You have advantage on rolls to climb sheer surfaces.",
+   "price": "1 handful"
+  },
+  {
+   "name": "Jetpack",
+   "effect": "Mark a Stress to fly to a point within Far range.",
+   "price": "1 bag"
+  },
+  {
+   "name": "Medpac",
+   "effect": "You have advantage on the roll to wake a knocked-out creature, and on other rolls to treat a living one.",
+   "price": "2 handfuls"
+  },
+  {
+   "name": "Tool Kit",
+   "effect": "Repairs. See Kyberheart Downtime Moves.",
+   "price": "1 handful"
+  },
+  {
+   "name": "Slicing Unit",
+   "effect": "Computer and security work. See Slicing Tools in Kyberheart Mechanics.",
+   "price": "3 handfuls"
+  },
+  {
+   "name": "Security Bypass Kit",
+   "effect": "Physical security",
+   "price": "3 handfuls"
+  },
+  {
+   "name": "Computer Spike",
+   "effect": "Electronic security. See Slicing Tools in Kyberheart Mechanics.",
+   "price": "3 handfuls"
+  },
+  {
+   "name": "Sensor Jammer",
+   "effect": "Once per short rest, sensors can’t detect your group until the end of the scene or until one of you attacks. Anyone can still see you.",
+   "price": "5 handfuls"
+  },
+  {
+   "name": "Squad Shield",
+   "effect": "Once per long rest, raise a barrier for yourself and allies within Very Close range. Ranged attacks against anyone behind it have disadvantage until you move or the scene ends.",
+   "price": "1 bag"
+  },
+  {
+   "name": "Restraints",
+   "effect": "Capturing prisoners",
+   "price": "1 handful"
+  },
+  {
+   "name": "Restraining Bolt",
+   "effect": "Control droids. See Slicing Tools in Kyberheart Mechanics.",
+   "price": "2 handfuls"
+  },
+  {
+   "name": "Tracking Fob",
+   "effect": "Locate a target. See Bounty Hunting in Kyberheart Mechanics.",
+   "price": "3 handfuls"
+  },
+  {
+   "name": "Kyber Crystal",
+   "effect": "Required to build or attune a lightsaber. Any character but a droid who attunes one can wield Force weapons. See Kyber Crystals and Lightsabers in Kyberheart Mechanics.",
+   "price": "",
+   "relic": "Force artifact"
+  },
+  {
+   "name": "Jedi Holocron",
+   "effect": "Contains Jedi teachings and knowledge. See Projects During Downtime to open one.",
+   "price": "",
+   "relic": "Force artifact"
+  },
+  {
+   "name": "Sith Holocron",
+   "effect": "Contains dangerous Force knowledge. See Projects During Downtime to open one.",
+   "price": "",
+   "relic": "Force artifact"
+  },
+  {
+   "name": "Carbonite Chamber",
+   "effect": "A creature frozen in it can’t act or be harmed, and doesn’t age. When thawed, it’s Vulnerable and can’t see until its next rest.",
+   "price": "",
+   "relic": "Equipment"
+  },
+  {
+   "name": "Death Star Plans",
+   "effect": "Critical intelligence.",
+   "price": "",
+   "relic": "Plot item"
+  },
+  {
+   "name": "Imperial Code Cylinder",
+   "effect": "Grants access to restricted facilities. See Slicing Tools in Kyberheart Mechanics.",
+   "price": "",
+   "relic": "Plot item"
+  },
+  {
+   "name": "Rebel Encryption Key",
+   "effect": "Accesses Rebel communications.",
+   "price": "",
+   "relic": "Plot item"
+  }
+ ],
+ "features": {
+  "weapon": {
+   "FEATURE": "EFFECT",
+   "Aimed": "Your attack has disadvantage if the target is within Very Close range of you, or within Melee range of one of your allies. You can mark a Stress to ignore this.",
+   "Barrier": "+X to Armor Score; −1 to Evasion.",
+   "Bolstering": "When you critically succeed on an attack, all PCs within Close range gain a Hope.",
+   "Braced": "When an adversary within this weapon’s range deals damage to you, you can mark 2 Stress to force them to mark a Hit Point.",
+   "Brutal": "When you roll the maximum value on a damage die, roll an additional damage die.",
+   "Burning": "When you roll the maximum value on a damage die, the target marks a Stress.",
+   "Charged": "Mark a Stress to gain a +1 bonus to your Proficiency on a primary weapon attack.",
+   "Commanding": "Before you make a Presence Roll, you can mark a Stress to gain a +2 bonus to the result.",
+   "Concealed": "You have advantage on rolls to hide this weapon, and a casual search won’t find it.",
+   "Concussive": "On a successful attack, you can spend a Hope to knock the target back to Far range.",
+   "Cumbersome": "−1 to Finesse.",
+   "Deflecting": "When an attack targets you, you can mark an Armor Slot to gain a bonus to your Evasion equal to your Armor Score against that attack.",
+   "Devastating": "Before you make an attack roll, you can mark a Stress to use a d20 as your damage die.",
+   "Disturbing": "When you defeat a creature with this weapon, all adversaries within Close range mark a Stress.",
+   "Double Duty": "+1 to Armor Score; +1 to primary weapon damage to targets within Melee range.",
+   "Dueling": "When there are no other creatures within Close range of the target, you have advantage on your attack roll against them.",
+   "Flexible": "+1 to Evasion.",
+   "Heavy": "−1 to Evasion.",
+   "Hooked": "On a successful attack, you can pull the target into Melee range.",
+   "Incendiary": "−1 to Agility; on a successful attack, all creatures within Very Close range of the target mark a Hit Point.",
+   "Ion": "On a successful attack, a droid, vehicle, or starship must mark a Stress. Anyone this weapon defeats is knocked out.",
+   "Locked On": "On a successful attack, your next attack against the same target with your primary weapon automatically succeeds.",
+   "Low-Power": "When a target would mark any number of Hit Points from an attack with this weapon, they mark that many Stress instead.",
+   "Overheats": "After you make an attack with this weapon, roll a d6. On a 1, you must mark a Stress to vent the weapon before you can fire it again.",
+   "Padded": "+X to damage thresholds.",
+   "Paired": "+X to primary weapon damage to targets within Melee range.",
+   "Parry": "When a ranged attack targets you, you can spend a Hope to gain a +2 bonus to your Evasion against it.",
+   "Piercing": "When this weapon deals damage, treat the target’s Major threshold as 2 lower.",
+   "Powerful": "On a successful attack, roll an additional damage die and discard the lowest result.",
+   "Protective": "+X to Armor Score.",
+   "Quick": "When you make an attack, you can mark a Stress to target another creature within range.",
+   "Quiet": "When you make an attack with this weapon while Hidden, you stay Hidden on a success with Hope.",
+   "Raking": "When you make an attack, you can mark any number of Stress to target that many additional creatures within range.",
+   "Reliable": "+1 to attack rolls.",
+   "Reloading": "After you make an attack with this weapon, roll a d6. On a 1, you must mark a Stress to reload the weapon before you can fire it again.",
+   "Scary": "On a successful attack, the target marks a Stress.",
+   "Sheltering": "When you mark an Armor Slot, it reduces damage for you and all allies within Melee range of you who took the same damage.",
+   "Slinger": "When you throw a consumable at a point within Far range, you can choose a point within Very Far range instead.",
+   "Snaring": "On a successful attack, you can spend a Hope to make the target temporarily Restrained.",
+   "Splash": "On a successful attack, you can mark a Stress to deal half the damage to each other adversary within Very Close range of the target.",
+   "Stockpiled": "You can throw this weapon at a target within Far range with an Agility Roll. You don’t need to retrieve it, as you always have another.",
+   "Stunning": "When you succeed with Hope on an attack, the target has disadvantage on its next attack roll.",
+   "Unreliable": "When you roll with Fear on an attack with this weapon, it jams: you have disadvantage on your next attack.",
+   "Versatile": "This weapon can also be used with the statistics listed in parentheses."
+  },
+  "armor": {
+   "FEATURE": "EFFECT",
+   "Camouflaged": "You gain a +2 bonus to rolls you make to hide or move unseen in forests, jungles, and brush.",
+   "Channeling": "+1 to Focus Rolls.",
+   "Cumbersome": "−1 to Finesse.",
+   "Difficult": "−1 to all character traits and Evasion.",
+   "Filtered": "You can breathe safely in smoke, toxic gas, or thin atmosphere while the helmet is on.",
+   "Flexible": "+1 to Evasion.",
+   "Gilded": "+1 to Presence.",
+   "Heavy": "−1 to Evasion.",
+   "Hidden Pockets": "You have advantage on rolls to hide a small item or a One-Handed weapon on your body, and a casual search won’t find it.",
+   "Hopeful": "When you would spend a Hope, you can mark an Armor Slot instead.",
+   "Insulated": "You have advantage on rolls to endure extreme cold, snow, and ice.",
+   "Muffled": "You gain a +2 bonus to rolls you make to move silently.",
+   "Quick-Striding": "You can’t be Restrained, and you can move up to Far range as part of an action roll.",
+   "Recon": "You gain a +2 bonus to rolls you make to scout ahead, spot an ambush, or track a target.",
+   "Reinforced": "When you mark your last Armor Slot, increase your damage thresholds by +2 until you clear at least 1 Armor Slot.",
+   "Resilient": "Before you mark your last Armor Slot, roll a d6. On a result of 6, reduce the severity by one threshold without marking an Armor Slot.",
+   "Sealed": "You can survive in vacuum or a hazardous atmosphere while the armor is intact.",
+   "Shifting": "When you are targeted for an attack, you can mark an Armor Slot to give the attack roll against you disadvantage.",
+   "Very Heavy": "−2 to Evasion; −1 to Agility.",
+   "Warded": "You reduce incoming Force damage by your Armor Score before you compare it to your damage thresholds.",
+   "Weathered": "You have advantage on rolls to endure scorching heat, driving rain, and sandstorms."
+  }
+ }
+}

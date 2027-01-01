@@ -1,0 +1,72 @@
+{
+ "_id": "UdschXYCXT2o2Sdn",
+ "name": "High Stamina",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/human.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 40,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Gain an additional Stress slot at character creation.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [
+  {
+   "name": "High Stamina",
+   "type": "base",
+   "_id": "oQ6xXMrRNC8KtgZo",
+   "img": "modules/kyberheart-daggerheart/assets/art/ancestries/human.webp",
+   "system": {
+    "changes": [
+     {
+      "key": "system.resources.stress.max",
+      "type": "add",
+      "value": 1,
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!UdschXYCXT2o2Sdn.oQ6xXMrRNC8KtgZo"
+  }
+ ],
+ "flags": {},
+ "_key": "!items!UdschXYCXT2o2Sdn"
+}

@@ -1,0 +1,26 @@
+{
+ "_id": "iz1Dyl4wy9frQszl",
+ "name": "Câmara de Carbonita",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "FIv0H5acXdU65r4o",
+ "sort": 3100,
+ "system": {
+  "description": "<p>Uma criatura congelada nela não pode agir nem ser ferida, e não envelhece. Ao ser descongelada, fica Vulnerável e não consegue enxergar até o próximo descanso dela.</p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {}
+ },
+ "_key": "!items!iz1Dyl4wy9frQszl"
+}

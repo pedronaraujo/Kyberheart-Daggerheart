@@ -1,0 +1,113 @@
+{
+ "_id": "uqcDRsTgogEQK5CP",
+ "name": "Primeiros Socorros",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 38000,
+ "system": {
+  "description": "<p><em>Pressão no ferimento, e uma voz calma mandando ficar acordado.</em></p><p>Uma vez por descanso longo, quando um aliado em alcance Adjacente escolher Evitar a Morte, você pode <strong>marcar 2 de Estresse</strong> para mantê-lo acordado. Ele não cai inconsciente, limpa um Ponto de Vida e não rola por uma cicatriz.</p>",
+  "domain": "kh-command",
+  "recallCost": 2,
+  "level": 9,
+  "type": "ability",
+  "actions": {
+   "aROpQfL55Py2FAPb": {
+    "type": "healing",
+    "_id": "aROpQfL55Py2FAPb",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 2,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 2 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "melee",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {
+      "hitPoints": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "hitPoints",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 44,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "first-aid"
+  }
+ },
+ "_key": "!items!uqcDRsTgogEQK5CP"
+}

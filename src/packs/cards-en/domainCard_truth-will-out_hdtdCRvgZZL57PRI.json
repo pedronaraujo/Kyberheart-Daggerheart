@@ -1,0 +1,146 @@
+{
+ "_id": "hdtdCRvgZZL57PRI",
+ "name": "Truth Will Out",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 109000,
+ "system": {
+  "description": "<p><em>Your questions leave no room for lies.</em></p><p>Make a <strong>Focus Roll</strong> against a target within Very Close range. On a success, your questioning pins them down: they can’t lie to you while they remain within Close range, but they are not compelled to speak. If you ask them a question and they refuse to answer, they must mark a Stress and the effect ends. The target typically doesn’t realize how cornered they are until the truth slips out.</p>",
+  "domain": "kh-influence",
+  "recallCost": 1,
+  "level": 2,
+  "type": "spell",
+  "actions": {
+   "hSKy6SuR8Yww85iK": {
+    "type": "attack",
+    "_id": "hSKy6SuR8Yww85iK",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "stress": {
+       "resultBased": false,
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "stress",
+       "base": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Focus Roll",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "close",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 54,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Truth Will Out",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "_id": "CeYIDfN6R7Fb5H3r",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!hdtdCRvgZZL57PRI.CeYIDfN6R7Fb5H3r"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "truth-will-out"
+  }
+ },
+ "_key": "!items!hdtdCRvgZZL57PRI"
+}

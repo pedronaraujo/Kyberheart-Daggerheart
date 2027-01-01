@@ -1,0 +1,40 @@
+{
+ "_id": "LjL1ZIafknbYWF4u",
+ "name": "Contrabandista",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "tKmqUlv9kG6gFOvp",
+ "sort": 1,
+ "system": {
+  "description": "<p>Jogue de Contrabandista se quiser um contato em cada porto e talento para levar as coisas aonde elas não deveriam ir.</p>",
+  "spellcastingTrait": "presence",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.Qnsc2ELGB8kHMXIZ"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.E5bxOPjyI9gaojur"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.9W36UVXsU4vrcubQ"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 23,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-pt.Item.Az0fErmRzgEFPbhB",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!LjL1ZIafknbYWF4u"
+}

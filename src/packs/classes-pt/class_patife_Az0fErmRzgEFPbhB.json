@@ -1,0 +1,89 @@
+{
+ "_id": "Az0fErmRzgEFPbhB",
+ "name": "Patife",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/scoundrel.webp",
+ "folder": "tKmqUlv9kG6gFOvp",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 22,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Jogue com esta classe se quiser escapar de encrencas na conversa, na trapaça e no tiro, sempre a um mau negócio de ter a cabeça a prêmio.</em></p><p>Patifes ganham a vida nos lugares onde a lei não consegue alcançar direito. Muitos são contrabandistas, apostadores, golpistas ou pistoleiros de aluguel, e se viram na base do charme, da ousadia e de um blaster rápido.</p><p>Os membros desta classe se sentem em casa nas cantinas e nos espaçoportos da Orla Exterior, onde cargas, créditos e boatos trocam de mãos todos os dias. Chefões do crime como os Hutts pagam bem por cargas transportadas na surdina, e poucos patifes passam muito tempo sem dever dinheiro a um deles.</p><p>Enquanto alguns só se importam com o próximo golpe, outros vivem segundo um código que jamais admitiriam ter, e não foram poucos os que voltaram para ajudar um amigo quando fugir teria sido mais fácil.</p><p><strong>Roupas:</strong> Uma camisa de colarinho aberto com colete, um casaco longo de espacial, um cinturão com coldre baixo, uma jaqueta de uniforme roubada, joias espalhafatosas</p><p><strong>Personalidade:</strong> Uma raposa, um trapaceiro das cartas, um gato de rua, um vendedor, um planeta errante</p><p><strong>Experiências:</strong> Deve Dinheiro a um Hutt, Fama de Pistoleiro, Passa na Lábia pela Alfândega, Fareja uma Armação, Desculpe pela Bagunça, A Culpa Não é Minha</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-influence",
+   "kh-gunplay"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.AliTFqsJU81z9Mrr",
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.1ecHjzbB0pppOUQl"
+  ],
+  "hitPoints": 6,
+  "evasion": 11,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.AkZ9GhqapjwcHPbJ"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.cDlWakYVC2aLr4Yg"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.KApiz0hgmIZQzOZ5"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.AliTFqsJU81z9Mrr",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.1ecHjzbB0pppOUQl"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 1,
+    "strength": -1,
+    "finesse": 2,
+    "instinct": 0,
+    "presence": 1,
+    "knowledge": 0
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.yRoxsFWfECaS9fPo",
+   "suggestedSecondaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.8q9QZ0IsQ7COIwyr",
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-pt.Item.cvsAQgEaKYPa8Dhk"
+  },
+  "backgroundQuestions": [
+   "A quem você deve, quanto, e quão perto essa pessoa está de cobrar?",
+   "Que carga você despejou ou perdeu que alguém poderoso ainda quer de volta?",
+   "Quem é a única pessoa que você jamais trairia, e por quê?"
+  ],
+  "connections": [
+   "Por que paguei sua fiança depois daquela briga na cantina?",
+   "O que eu ganhei de você num jogo de cartas, e você quer de volta?",
+   "Por que você confia em mim, mesmo sabendo que não deveria?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "scoundrel"
+  }
+ },
+ "effects": [],
+ "_key": "!items!Az0fErmRzgEFPbhB"
+}

@@ -1,0 +1,173 @@
+{
+ "_id": "Vw4stmNxaPrwCbWV",
+ "name": "Tiro Acrobático",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/trick-shot.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 65000,
+ "system": {
+  "description": "<p><em>O disparo ricocheteia em uma viga de sustentação e os pega por trás.</em></p><p>Faça um <strong>Teste de Foco</strong> contra um alvo em alcance Distante. Em um sucesso, <strong>gaste uma Esperança</strong> para ricochetear um disparo no ambiente, causando <strong>d8+2</strong> de dano físico usando sua Proficiência. O alvo fica temporariamente Vulnerável. Este teste ignora a desvantagem por cobertura.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 1,
+  "level": 1,
+  "type": "spell",
+  "actions": {
+   "c6eJs4EecHesGy6L": {
+    "type": "attack",
+    "_id": "c6eJs4EecHesGy6L",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "consumeOnSuccess": true,
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": {
+      "resultBased": false,
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "prof",
+       "dice": "d8",
+       "bonus": 2,
+       "flatMultiplier": 1
+      },
+      "applyTo": "hitPoints",
+      "type": [
+       "physical"
+      ],
+      "base": false,
+      "valueAlt": null,
+      "includeBase": false,
+      "direct": false,
+      "fullRestore": false,
+      "itemId": null
+     },
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "UlQnGa2LrXvpdSS7",
+      "onSave": false
+     }
+    ],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/trick-shot.webp",
+    "range": "far",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 48,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Tiro Acrobático",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/trick-shot.webp",
+   "transfer": false,
+   "_id": "UlQnGa2LrXvpdSS7",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "type": "temporary",
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [
+    "vulnerable"
+   ],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": {
+    "time": 0,
+    "combat": null,
+    "combatant": null,
+    "initiative": null,
+    "round": null,
+    "turn": null
+   },
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!Vw4stmNxaPrwCbWV.UlQnGa2LrXvpdSS7"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "trick-shot"
+  }
+ },
+ "_key": "!items!Vw4stmNxaPrwCbWV"
+}

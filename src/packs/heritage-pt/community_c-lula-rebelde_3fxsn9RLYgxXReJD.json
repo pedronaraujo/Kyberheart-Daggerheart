@@ -1,0 +1,29 @@
+{
+ "_id": "3fxsn9RLYgxXReJD",
+ "name": "Célula Rebelde",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/rebel-cell.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 3000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 34,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Fazer parte de uma Célula Rebelde significa que você cresceu na resistência: um grupo pequeno e isolado lutando nas sombras contra um poder muito maior. As células sobreviviam de sigilo e coragem, sabendo das outras células apenas o bastante para trabalhar com elas. Você aprendeu a atacar e desaparecer, a se virar com armas recuperadas e a parecer um civil comum quando as patrulhas passavam.</p><p>Rebeldes costumam ser desafiadores, esperançosos, idealistas, engenhosos, aguerridos e cautelosos.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.lEJxNFIIawO6NnvV"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "rebel-cell"
+  }
+ },
+ "effects": [],
+ "_key": "!items!3fxsn9RLYgxXReJD"
+}

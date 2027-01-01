@@ -1,0 +1,27 @@
+{
+ "_id": "KrKyDxsykNAbdKcm",
+ "name": "Terreno Comum",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "S2ewTxxoUZ52vUf5",
+ "sort": 101,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 15,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você descobrir o que a outra parte quer com Lábia de Prata, você ou um aliado que participe da conversa recupera um Dado de Determinação gasto. Se nenhum dos dois tiver gasto um, você tem vantagem no seu próximo Teste de Presença com essa parte.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!KrKyDxsykNAbdKcm"
+}

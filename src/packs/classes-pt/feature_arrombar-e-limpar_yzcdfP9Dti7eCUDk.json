@@ -1,0 +1,27 @@
+{
+ "_id": "yzcdfP9Dti7eCUDk",
+ "name": "Arrombar e Limpar",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "EXGnHLbHlVKitJBY",
+ "sort": 101,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 27,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando um combate começar com uma emboscada ou infiltração que você planejou, você e todos os aliados que seguiram o plano ganham vantagem no primeiro teste de ataque nesse combate.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!yzcdfP9Dti7eCUDk"
+}

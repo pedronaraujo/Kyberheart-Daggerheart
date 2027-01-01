@@ -1,0 +1,89 @@
+{
+ "_id": "PFo3sCdoaBzweWuU",
+ "name": "Agente",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/operative.webp",
+ "folder": "JOOoREMjHHJJfL2U",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 18,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Jogue com esta classe se você quer usar rostos emprestados, descobrir todos os segredos e atacar antes que alguém saiba que você esteve ali.</em></p><p>Agentes são espiões, sabotadores e assassinos que lutam uma guerra que a maioria das pessoas nunca vê. Todas as potências da galáxia guardam segredos e pagam para roubar os segredos alheios: o Império vigia os próprios cidadãos, chefes do crime mantêm informantes em todas as cidades, e a Rebelião sobrevive daquilo que seus agentes tiram das bases Imperiais. Espiões Rebeldes roubaram os planos da primeira Estrela da Morte, e muitos Bothans morreram para levar a notícia sobre a segunda.</p><p>Os membros desta classe vivem por trás de nomes e rostos emprestados, aprendendo a se misturar à multidão, a ouvir mais do que falam e a deixar um lugar exatamente como o encontraram.</p><p>Alguns servem a uma causa em que acreditam, enquanto outros vendem o que sabem a quem pagar mais. Muitos passam anos infiltrados, e alguns perdem a noção de quem eram antes.</p><p><strong>Roupas:</strong> Um uniforme de oficial que não é seu, uma jaqueta escura com capuz, um macacão simples de operário, um longo casaco cinza, um fone de comunicador</p><p><strong>Personalidade:</strong> Um camaleão, uma aranha, um contador, um fantasma, uma caixa trancada</p><p><strong>Experiências:</strong> Desertor do ISB, Agente Infiltrado, Venenos e Antídotos, O Uniforme Cai Bem, Pontos Mortos e Frases em Código, É um Código Antigo, Mas Confere</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-tech",
+   "kh-shadow"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.ehFblB3aWb6qZL2I",
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.hidkV7AyiEJ3joHv"
+  ],
+  "hitPoints": 5,
+  "evasion": 12,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.OMZBeJfRV8Zq25rJ"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.TZDUacNsnUYEn9uO"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.GABczoAQNUaS6yIW"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.ehFblB3aWb6qZL2I",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.hidkV7AyiEJ3joHv"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 1,
+    "strength": -1,
+    "finesse": 2,
+    "instinct": 1,
+    "presence": 0,
+    "knowledge": 0
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.qoeY7WmjHBcqawfa",
+   "suggestedSecondaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.8q9QZ0IsQ7COIwyr",
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-pt.Item.njQcxUHJWn7dkmK3"
+  },
+  "backgroundQuestions": [
+   "Quem recrutou você, e você ainda trabalha para essa gente?",
+   "Que identidade falsa você usou por tanto tempo que teme esquecer quem é de verdade?",
+   "O que você fez no cumprimento do dever que nunca poderá desfazer?"
+  ],
+  "connections": [
+   "Quanto do que eu contei a você sobre mim é verdade?",
+   "Que segredo seu eu conheço?",
+   "Por que escolhi você para cobrir minha retaguarda?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "operative"
+  }
+ },
+ "effects": [],
+ "_key": "!items!PFo3sCdoaBzweWuU"
+}

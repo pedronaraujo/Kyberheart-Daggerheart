@@ -1,0 +1,152 @@
+{
+ "_id": "biN1I98t2w4pEMSF",
+ "name": "Four Throats",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/ithorian.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 51,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Your deep, rumbling voice can become a deafening bellow. <strong>Mark a Stress</strong> and make a <strong>Strength or Presence Roll</strong> against all adversaries within Very Close range. Targets you succeed against must mark a Stress.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "0UMUJgYnoU4RZmy5": {
+    "type": "attack",
+    "_id": "0UMUJgYnoU4RZmy5",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Bellow (Strength)",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/ithorian.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "trait",
+     "trait": "strength",
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   },
+   "FFIcjgQE5RJxEZq5": {
+    "type": "attack",
+    "_id": "FFIcjgQE5RJxEZq5",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Bellow (Presence)",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/ithorian.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "trait",
+     "trait": "presence",
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!biN1I98t2w4pEMSF"
+}

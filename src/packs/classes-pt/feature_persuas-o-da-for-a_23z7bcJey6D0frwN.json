@@ -1,0 +1,27 @@
+{
+ "_id": "23z7bcJey6D0frwN",
+ "name": "Persuasão da Força",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "YAhXkjL5yAs5toFv",
+ "sort": 120,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 13,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você tem vantagem em Testes de Presença para intimidar ou persuadir.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!23z7bcJey6D0frwN"
+}

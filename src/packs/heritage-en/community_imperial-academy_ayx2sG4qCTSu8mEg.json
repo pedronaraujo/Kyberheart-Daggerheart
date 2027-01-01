@@ -1,0 +1,29 @@
+{
+ "_id": "ayx2sG4qCTSu8mEg",
+ "name": "Imperial Academy",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/imperial-academy.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 4000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 34,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Being part of an Imperial Academy means you were shaped by the officer schools and training programs of the Empire, or of another great galactic military. Every hour followed a schedule, every rank mattered, and every failure was recorded. You learned the regulations by heart, how to command and how to obey, and how to make a bureaucracy bend. Some graduates still believe in the order they were taught; others defected the moment they saw what it was for.</p><p>Imperials are often ambitious, disciplined, exacting, orderly, proud, and ruthless.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-en.Item.uqQkcuhoI2xDZEg8"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "imperial-academy"
+  }
+ },
+ "effects": [],
+ "_key": "!items!ayx2sG4qCTSu8mEg"
+}

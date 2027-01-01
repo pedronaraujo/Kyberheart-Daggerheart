@@ -1,0 +1,159 @@
+{
+ "_id": "xUhbIUrtFz7KxBbb",
+ "name": "Droide Sonda",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 153000,
+ "system": {
+  "description": "<p><em>Uma esfera negra surge flutuando sobre a crista do morro, com as antenas se contorcendo.</em></p><p><strong>Gaste uma Esperança</strong> para lançar um droide sonda que pode explorar, deslocar-se ou carregar coisas para você até o seu próximo descanso.</p><p>Você também pode enviá-lo contra um adversário para se autodestruir. Quando fizer isso, faça um <strong>Teste de Foco</strong> contra um alvo em alcance Muito Distante. Em um sucesso, o droide avança até o alcance Adjacente do alvo e explode. Role uma quantidade de <strong>d6</strong> igual ao seu atributo de Foco e cause essa quantidade de dano físico ao alvo. Você só pode ter um droide sonda por vez.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 1,
+  "level": 3,
+  "type": "spell",
+  "actions": {
+   "6hcDKVOYkMNh8ohW": {
+    "type": "effect",
+    "_id": "6hcDKVOYkMNh8ohW",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Enviar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "CmGANmEeFMkaSWet": {
+    "type": "attack",
+    "_id": "CmGANmEeFMkaSWet",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": {
+      "resultBased": false,
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "cast",
+       "dice": "d6",
+       "bonus": null,
+       "flatMultiplier": 1
+      },
+      "applyTo": "hitPoints",
+      "type": [
+       "magical"
+      ],
+      "base": false,
+      "valueAlt": null,
+      "includeBase": false,
+      "direct": false,
+      "fullRestore": false,
+      "itemId": null
+     },
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Autodestruir",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "veryFar",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 61,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "probe-droid"
+  }
+ },
+ "_key": "!items!xUhbIUrtFz7KxBbb"
+}

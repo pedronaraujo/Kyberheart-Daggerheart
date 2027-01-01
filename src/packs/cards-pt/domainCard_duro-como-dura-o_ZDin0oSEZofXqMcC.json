@@ -1,0 +1,113 @@
+{
+ "_id": "ZDin0oSEZofXqMcC",
+ "name": "Duro como Duraço",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/tough-as-durasteel.webp",
+ "folder": "8xT4ReqrysmgqFQ1",
+ "sort": 170000,
+ "system": {
+  "description": "<p><em>Remende, passe fita, siga em frente.</em></p><p>Uma vez por descanso, você pode remendar sua armadura no meio de uma luta: <strong>marque um Estresse</strong> para recuperar um Espaço de Armadura.</p>",
+  "domain": "kh-shield",
+  "recallCost": 1,
+  "level": 1,
+  "type": "ability",
+  "actions": {
+   "3KYj8MRrBoHINDcj": {
+    "type": "healing",
+    "_id": "3KYj8MRrBoHINDcj",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/tough-as-durasteel.webp",
+    "range": "",
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {
+      "armor": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "armor",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 63,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "tough-as-durasteel"
+  }
+ },
+ "_key": "!items!ZDin0oSEZofXqMcC"
+}

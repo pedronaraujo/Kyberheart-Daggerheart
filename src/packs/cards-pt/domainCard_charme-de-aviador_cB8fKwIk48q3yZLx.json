@@ -1,0 +1,90 @@
+{
+ "_id": "cB8fKwIk48q3yZLx",
+ "name": "Charme de Aviador",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 131000,
+ "system": {
+  "description": "<p><em>Você recita um código de autorização falso como se já tivesse feito isso cem vezes.</em></p><p>Uma vez por sessão, quando o controle de tráfego ou uma patrulha chamar sua nave, transmita uma identificação falsa e faça um <strong>Teste de Presença (13)</strong>. Em um sucesso, eles aceitam e deixam você passar sem varredura. Em um sucesso com Medo, deixam você passar, mas marcam a nave para uma verificação posterior.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 1,
+  "level": 3,
+  "type": "ability",
+  "actions": {
+   "TUb0K2PNViTfd6MM": {
+    "type": "attack",
+    "_id": "TUb0K2PNViTfd6MM",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "session",
+     "consumeOnSuccess": false
+    },
+    "name": "Teste de Presença",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "trait",
+     "trait": "presence",
+     "difficulty": 13,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 57,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "flyboy-charm"
+  }
+ },
+ "_key": "!items!cB8fKwIk48q3yZLx"
+}

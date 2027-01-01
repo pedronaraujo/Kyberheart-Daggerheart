@@ -1,0 +1,66 @@
+{
+ "_id": "fj8lMpwgKwDPohFE",
+ "name": "Manobra Impossível",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/pilot.webp",
+ "folder": "trsxwpjxFSgqZstk",
+ "sort": 10,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 20,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><strong>Gaste 3 Esperanças</strong> para ter sucesso automático em um Teste de Agilidade para manobrar, esteja você a pé ou pilotando um veículo. Você não rola dados e não gera Esperança nem Medo.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "tBkIccbWbkhOoday": {
+    "type": "effect",
+    "_id": "tBkIccbWbkhOoday",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 3,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 3 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/pilot.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!fj8lMpwgKwDPohFE"
+}

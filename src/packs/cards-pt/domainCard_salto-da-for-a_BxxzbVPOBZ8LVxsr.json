@@ -1,0 +1,75 @@
+{
+ "_id": "BxxzbVPOBZ8LVxsr",
+ "name": "Salto da Força",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/force-leap.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 42000,
+ "system": {
+  "description": "<p><em>A Força carrega você por cima do abismo até a passarela lá no alto.</em></p><p>Quando você se mover para um ponto em alcance Próximo, pode saltar até lá, inclusive para o alto de bordas elevadas ou sobre vãos, sem fazer um teste. Você pode <strong>gastar uma Esperança</strong> para saltar até um ponto que possa ver em alcance Distante. Se gastar a Esperança, cair em alcance Adjacente de um adversário e imediatamente fizer um ataque contra ele, ganhe um bônus de +1 no teste de ataque.</p>",
+  "domain": "kh-force",
+  "recallCost": 1,
+  "level": 1,
+  "type": "spell",
+  "actions": {
+   "v1pRjBdPc66Y9zpE": {
+    "type": "effect",
+    "_id": "v1pRjBdPc66Y9zpE",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/force-leap.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 45,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "force-leap"
+  }
+ },
+ "_key": "!items!BxxzbVPOBZ8LVxsr"
+}

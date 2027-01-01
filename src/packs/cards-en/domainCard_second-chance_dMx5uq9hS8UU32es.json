@@ -1,0 +1,99 @@
+{
+ "_id": "dMx5uq9hS8UU32es",
+ "name": "Second Chance",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 40000,
+ "system": {
+  "description": "<p><em>“Again. You can do this.”</em></p><p>When you or an ally within Close range has used a feature that has an exhaustion limit (such as once per rest or once per session), you can <strong>spend any number of Hope</strong> and roll that many <strong>d6s</strong>. If any roll a 6, the feature can be used again.</p>",
+  "domain": "kh-command",
+  "recallCost": 3,
+  "level": 10,
+  "type": "ability",
+  "actions": {
+   "Yi5pqPDWMOdTM8yU": {
+    "type": "attack",
+    "_id": "Yi5pqPDWMOdTM8yU",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": true,
+      "key": "hope",
+      "value": 1,
+      "step": 1,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "diceSet",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "scale",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": "equal",
+      "treshold": 6
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Spend X Hope",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 44,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "second-chance"
+  }
+ },
+ "_key": "!items!dMx5uq9hS8UU32es"
+}

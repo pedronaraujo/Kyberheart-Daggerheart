@@ -1,0 +1,66 @@
+{
+ "_id": "5ezBRjM1vlrqqHRb",
+ "name": "Consciência do Campo de Batalha",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/soldier.webp",
+ "folder": "EXGnHLbHlVKitJBY",
+ "sort": 12,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 26,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Uma vez por descanso, quando o Mestre fizer um movimento para emboscar ou surpreender você ou um aliado em alcance Próximo, você pode <strong>gastar uma Esperança</strong> para perceber a tempo. Descreva o que alertou você; a emboscada falha e o holofote passa para você.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "Ix4hqnQOeC5YcNfc": {
+    "type": "effect",
+    "_id": "Ix4hqnQOeC5YcNfc",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/soldier.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!5ezBRjM1vlrqqHRb"
+}

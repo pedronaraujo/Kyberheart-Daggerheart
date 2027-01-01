@@ -1,0 +1,90 @@
+{
+ "_id": "FPi5nzVIRCM3eJIC",
+ "name": "Disparo Duplo",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 82000,
+ "system": {
+  "description": "<p><em>Seu parceiro atira, e você atira logo em seguida.</em></p><p>Quando um aliado em alcance Próximo causar dano a um adversário, você pode fazer um <strong>Teste de Foco</strong> contra esse mesmo alvo. Em um sucesso, você causa ao alvo o mesmo dano que seu aliado causou. Se o seu Teste de Foco for um sucesso com Medo, coloque esta carta no seu cofre.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 1,
+  "level": 10,
+  "type": "spell",
+  "actions": {
+   "nlgKE312Ac1w83FM": {
+    "type": "attack",
+    "_id": "nlgKE312Ac1w83FM",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 50,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "double-tap"
+  }
+ },
+ "_key": "!items!FPi5nzVIRCM3eJIC"
+}

@@ -1,0 +1,145 @@
+{
+ "_id": "WB4Q3MhQ9nZHWd3D",
+ "name": "Golpe de Longo Prazo",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 123000,
+ "system": {
+  "description": "<p><em>Cada movimento que você faz prepara o golpe final.</em></p><p>Escolha um alvo em alcance Distante. Quando você tiver sucesso em um teste de ação contra ele que não resulte em uma rolagem de dano, coloque um marcador nesta carta. Quando causar dano a esse alvo, gaste qualquer quantidade de marcadores para adicionar um <strong>d12</strong> à rolagem de dano para cada marcador gasto. Você só pode aplicar o Golpe de Longo Prazo em uma criatura por vez.</p><p>Quando você escolher um novo alvo ou descansar, remova todos os marcadores não gastos.</p>",
+  "domain": "kh-influence",
+  "recallCost": 1,
+  "level": 9,
+  "type": "ability",
+  "actions": {
+   "zeDWi3FOsUZ1Iq9E": {
+    "type": "damage",
+    "_id": "zeDWi3FOsUZ1Iq9E",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "resource",
+      "itemId": "WB4Q3MhQ9nZHWd3D",
+      "value": 1,
+      "scalable": true,
+      "step": 1,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": {
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "scale",
+       "dice": "d12",
+       "bonus": null,
+       "flatMultiplier": 1
+      },
+      "applyTo": "hitPoints",
+      "type": [],
+      "base": false,
+      "resultBased": false,
+      "valueAlt": null,
+      "includeBase": false,
+      "direct": false,
+      "fullRestore": false,
+      "itemId": null
+     },
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "name": "Atacar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "far",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 56,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": {
+   "type": "simple",
+   "value": 0,
+   "recovery": "shortRest",
+   "max": "",
+   "icon": "",
+   "progression": "increasing",
+   "diceStates": {},
+   "dieFaces": "d4"
+  },
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Golpe de Longo Prazo",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+   "transfer": false,
+   "_id": "GsyDN4jzca3lKhb1",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!WB4Q3MhQ9nZHWd3D.GsyDN4jzca3lKhb1"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "long-con"
+  }
+ },
+ "_key": "!items!WB4Q3MhQ9nZHWd3D"
+}

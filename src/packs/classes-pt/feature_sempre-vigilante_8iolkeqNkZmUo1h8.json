@@ -1,0 +1,27 @@
+{
+ "_id": "8iolkeqNkZmUo1h8",
+ "name": "Sempre Vigilante",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "3vIhH3U5uMFOr30n",
+ "sort": 121,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 31,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você pode usar Protetor em um aliado em alcance Próximo em vez de Muito Próximo. Quando fizer isso, mova-se para o alcance Adjacente dele.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!8iolkeqNkZmUo1h8"
+}

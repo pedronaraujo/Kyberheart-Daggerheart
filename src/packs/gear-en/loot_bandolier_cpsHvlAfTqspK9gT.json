@@ -1,0 +1,68 @@
+{
+ "_id": "cpsHvlAfTqspK9gT",
+ "name": "Bandolier",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "awy7gvyLmGR3ceLP",
+ "sort": 6700,
+ "system": {
+  "description": "<p>When you would mark a Stress to reload or vent a weapon, you don’t mark it.</p>",
+  "quantity": 1,
+  "actions": {
+   "tyJqUPHyQxYIgAcp": {
+    "type": "effect",
+    "_id": "tyJqUPHyQxYIgAcp",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Mark 1 Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 8,
+   "table": "more"
+  }
+ },
+ "_key": "!items!cpsHvlAfTqspK9gT"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "nvl72OX9V4tUZ7X2",
+ "name": "Conversor de Energia",
+ "type": "consumable",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "folder": "E4pVMb7lECYvquS9",
+ "sort": 900,
+ "system": {
+  "description": "<p>Em um momento de calma, instale esta peça sobressalente para limpar 1d4 de Estresse em uma nave ou veículo.</p>",
+  "quantity": 1,
+  "actions": {
+   "YGerHxxdOiOkf9Up": {
+    "type": "healing",
+    "_id": "YGerHxxdOiOkf9Up",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "quantity",
+      "value": 1,
+      "step": null,
+      "itemId": "nvl72OX9V4tUZ7X2",
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Recuperar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "range": "",
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {
+      "stress": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1d4"
+        },
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "stress",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "consumeOnUse": true
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 10,
+   "rarity": "common"
+  }
+ },
+ "_key": "!items!nvl72OX9V4tUZ7X2"
+}

@@ -1,0 +1,89 @@
+{
+ "_id": "CahPDZ4eOUqvaqM9",
+ "name": "Caçador de Recompensas",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/bounty-hunter.webp",
+ "folder": "nKSgIZ70cKt5y7NH",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 10,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Jogue com esta classe se quiser aceitar o contrato, rastrear qualquer um na galáxia e entregá-lo pelo preço combinado.</em></p><p>Caçadores de recompensas rastreiam quem não quer ser encontrado e entregam essas pessoas por um preço. Chefes do crime os contratam para cobrar dívidas, governos os usam para capturar fugitivos, e até o Império recorre a eles quando as próprias forças voltam de mãos vazias. A reputação de um caçador importa: os clientes querem provas do último serviço antes de oferecer o próximo, e os rivais estão sempre atrás do mesmo prêmio. Os melhores são pacientes e estudam os hábitos, aliados e esconderijos do alvo até conseguirem prever para onde ele vai fugir.</p><p>Muitos trabalham sozinhos e não dividem a recompensa com ninguém, embora alguns mantenham uma pequena tripulação ou um único parceiro em quem podem confiar. Enquanto alguns caçadores seguem um código rígido sobre quais serviços aceitam e como os concluem, outros caçam qualquer um por créditos suficientes. A maioria dos caçadores de recompensas leva um contrato até o fim depois de aceitá-lo.</p><p><strong>Roupas:</strong> Um capacete com visor em T, uma capa gasta, um arnês de mochila a jato, um cinto de algemas e rastreadores de recompensa, um chapéu de aba larga</p><p><strong>Personalidade:</strong> Um cão farejador, um cobrador de impostos, um tubarão, um pistoleiro solitário, uma máquina</p><p><strong>Experiências:</strong> Membro da Guilda em Maus Lençóis, Rastreador de Caloteiros, Criado por um Caçador de Recompensas, Mantém um Arquivo sobre Todo Mundo, A Armadura Fala por Si, Morto Ele Não Me Serve de Nada</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-gunplay",
+   "kh-hunt"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.QCigzaCRcjRlaRdl",
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.ygvl3xdtSV4ebREh"
+  ],
+  "hitPoints": 6,
+  "evasion": 10,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.eygFHcUujmQiM4Xa"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.QF50SOIZmhTkVhWs"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.4uocHXqfk0ff81Ml"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.QCigzaCRcjRlaRdl",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.ygvl3xdtSV4ebREh"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 1,
+    "strength": 0,
+    "finesse": 1,
+    "instinct": 2,
+    "presence": -1,
+    "knowledge": 0
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.MVfyGKySfeDuGua3",
+   "suggestedSecondaryWeapon": null,
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-pt.Item.cvsAQgEaKYPa8Dhk"
+  },
+  "backgroundQuestions": [
+   "Que recompensa você se recusou a cobrar, e quem nunca perdoou você por isso?",
+   "Que código guia suas caçadas, e quando foi a última vez que você o quebrou?",
+   "Quem está caçando você neste momento?"
+  ],
+  "connections": [
+   "Você já foi minha Presa. Por que não entreguei você?",
+   "O que você faz que eu jurei nunca fazer?",
+   "Por que divido meus pagamentos com você?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "bounty-hunter"
+  }
+ },
+ "effects": [],
+ "_key": "!items!CahPDZ4eOUqvaqM9"
+}

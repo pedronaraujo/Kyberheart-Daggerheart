@@ -1,0 +1,28 @@
+{
+ "_id": "R1sGHUff30bgaSbM",
+ "name": "Utility Belt",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "FIv0H5acXdU65r4o",
+ "sort": 1300,
+ "system": {
+  "description": "<p>Carry equipment</p><p><em>1 handful</em></p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "price": "1 handful"
+  }
+ },
+ "_key": "!items!R1sGHUff30bgaSbM"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "T3ZxW8SmM2zJD8Fj",
+ "name": "Ímpeto Imparável",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "3vIhH3U5uMFOr30n",
+ "sort": 101,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 31,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você usar Guerreiro Implacável, pode escolher as duas opções.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!T3ZxW8SmM2zJD8Fj"
+}

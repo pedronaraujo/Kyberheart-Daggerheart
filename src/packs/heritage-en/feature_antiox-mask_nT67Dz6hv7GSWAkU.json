@@ -1,0 +1,27 @@
+{
+ "_id": "nT67Dz6hv7GSWAkU",
+ "name": "Antiox Mask",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/kel-dor.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 71,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>While you wear your mask and goggles, toxic gas and airborne poisons don’t affect you, and smoke, dust, and bright light never impose disadvantage on your rolls.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!nT67Dz6hv7GSWAkU"
+}

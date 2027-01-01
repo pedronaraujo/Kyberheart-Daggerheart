@@ -1,0 +1,210 @@
+{
+ "_id": "BM0EhMgeKBBjx1Ti",
+ "name": "Segurar a Posição",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 120000,
+ "system": {
+  "description": "<p><em>A câmara inteira se prende às suas palavras.</em></p><p>Faça um <strong>Teste de Foco</strong> contra todos os alvos em alcance Distante. Os alvos contra os quais você tiver sucesso ficam temporariamente Cativados. Enquanto um alvo está Cativado, a atenção dele se fixa em você, estreitando o campo de visão e abafando qualquer som que não seja a sua voz. <strong>Marque um Estresse</strong> para forçar todos os alvos Cativados a marcar um Estresse, encerrando esta Técnica.</p>",
+  "domain": "kh-influence",
+  "recallCost": 3,
+  "level": 8,
+  "type": "spell",
+  "actions": {
+   "6zRMdrNALQxNg70e": {
+    "type": "attack",
+    "_id": "6zRMdrNALQxNg70e",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "df4968BUtrKz1rJ7",
+      "onSave": false
+     }
+    ],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "far",
+    "areas": [
+     {
+      "name": "Segurar a Posição",
+      "type": "placed",
+      "shape": "emanation",
+      "size": "far",
+      "effects": [],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   },
+   "U4fSn7ttcpgyx4Hg": {
+    "type": "damage",
+    "_id": "U4fSn7ttcpgyx4Hg",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "stress": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "stress",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 56,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Segurar a Posição",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+   "transfer": false,
+   "_id": "df4968BUtrKz1rJ7",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "type": "temporary",
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": {
+    "time": 0,
+    "combat": null,
+    "combatant": null,
+    "initiative": null,
+    "round": null,
+    "turn": null
+   },
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!BM0EhMgeKBBjx1Ti.df4968BUtrKz1rJ7"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "hold-the-floor"
+  }
+ },
+ "_key": "!items!BM0EhMgeKBBjx1Ti"
+}

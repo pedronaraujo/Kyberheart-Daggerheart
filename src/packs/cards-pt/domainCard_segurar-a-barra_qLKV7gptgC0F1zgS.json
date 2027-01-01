@@ -1,0 +1,66 @@
+{
+ "_id": "qLKV7gptgC0F1zgS",
+ "name": "Segurar a Barra",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 117000,
+ "system": {
+  "description": "<p><em>Uma piada ruim e um plano pior ainda, e de algum jeito todo mundo se sente melhor.</em></p><p>Uma vez por descanso, tome para si o Estresse de uma criatura voluntária em alcance Adjacente. O alvo desabafa sobre o que realmente pesa sobre ele. Transfira para você qualquer quantidade de Estresse marcado dele e então ganhe uma Esperança para cada Estresse transferido.</p>",
+  "domain": "kh-influence",
+  "recallCost": 0,
+  "level": 6,
+  "type": "spell",
+  "actions": {
+   "FMpc9lQlwgFn1Jlw": {
+    "type": "effect",
+    "_id": "FMpc9lQlwgFn1Jlw",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 55,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "take-the-heat"
+  }
+ },
+ "_key": "!items!qLKV7gptgC0F1zgS"
+}

@@ -1,0 +1,37 @@
+{
+ "_id": "uEue4EQQhSzRH3po",
+ "name": "Zabrak",
+ "type": "ancestry",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/zabrak.webp",
+ "folder": "3gJifwpIbOtlY0lD",
+ "sort": 17000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quase-humanos de Iridonia e Dathomir, com coroas de chifres e dois corações.</p>",
+  "gmNotes": "",
+  "features": [
+   {
+    "type": "primary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.VpPB5Aw5nb59W9pG"
+   },
+   {
+    "type": "secondary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.NHBuJBKFgDenlaeW"
+   }
+  ],
+  "loreReference": null
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "ancestry": "zabrak"
+  }
+ },
+ "effects": [],
+ "_key": "!items!uEue4EQQhSzRH3po"
+}

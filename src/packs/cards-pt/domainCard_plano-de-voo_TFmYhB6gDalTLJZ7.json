@@ -1,0 +1,45 @@
+{
+ "_id": "TFmYhB6gDalTLJZ7",
+ "name": "Plano de Voo",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/flight-plan.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 127000,
+ "system": {
+  "description": "<p><em>Você traçou a rota de ataque antes mesmo de sair do hangar.</em></p><p>Quando descansar antes de um ataque de investida, uma perseguição ou um salto planejado, descreva seu plano e coloque 2 marcadores nesta carta. Durante a ação, você pode gastar um marcador para dar a você ou a um aliado em uma das estações da sua nave vantagem em um teste. No seu próximo descanso, remova todos os marcadores não gastos.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 1,
+  "level": 1,
+  "type": "ability",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 57,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": {
+   "type": "simple",
+   "value": 0,
+   "max": "2",
+   "icon": "fa-solid fa-circle-dot",
+   "recovery": null,
+   "progression": "decreasing",
+   "diceStates": {},
+   "dieFaces": "d4"
+  },
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "flight-plan"
+  }
+ },
+ "_key": "!items!TFmYhB6gDalTLJZ7"
+}

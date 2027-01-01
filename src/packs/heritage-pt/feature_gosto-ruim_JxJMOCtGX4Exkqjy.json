@@ -1,0 +1,66 @@
+{
+ "_id": "JxJMOCtGX4Exkqjy",
+ "name": "Gosto Ruim",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/duros.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 11,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Sob pressão, as bolsas ao longo das suas costelas se enchem de um óleo fétido e irritante. Quando uma criatura viva em alcance Adjacente fizer um ataque bem-sucedido contra você, você pode <strong>marcar um Estresse</strong> para fazê-la recuar. Ela solta você, caso o estivesse segurando, e tem desvantagem no próximo ataque contra você.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "q1chefBRyAoro2RR": {
+    "type": "effect",
+    "_id": "q1chefBRyAoro2RR",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/duros.webp",
+    "range": "melee",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!JxJMOCtGX4Exkqjy"
+}

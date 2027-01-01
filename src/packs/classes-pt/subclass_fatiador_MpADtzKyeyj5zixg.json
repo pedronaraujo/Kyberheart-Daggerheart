@@ -1,0 +1,40 @@
+{
+ "_id": "MpADtzKyeyj5zixg",
+ "name": "Fatiador",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "Letb13knekjciqao",
+ "sort": 2,
+ "system": {
+  "description": "<p>Jogue com o Fatiador se você quer invadir qualquer sistema da galáxia.</p>",
+  "spellcastingTrait": "knowledge",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.36maODSQnJrDWekB"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.fGNtX8VkyULg1C4X"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.5DZa8ovRUx48tE3g"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 29,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-pt.Item.j8cSjcdQleUcuIeC",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!MpADtzKyeyj5zixg"
+}

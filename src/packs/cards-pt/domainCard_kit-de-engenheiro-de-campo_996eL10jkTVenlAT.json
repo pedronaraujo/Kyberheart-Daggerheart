@@ -1,0 +1,340 @@
+{
+ "_id": "996eL10jkTVenlAT",
+ "name": "Kit de Engenheiro de Campo",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 189000,
+ "system": {
+  "description": "<p><em>Repulsores, blindagem e uma torreta que nunca dorme.</em></p><p><strong><em>Rajada Repulsora:</em></strong> Faça um <strong>Teste de Foco</strong> contra um alvo em alcance Adjacente. Em um sucesso, ele é arremessado para o alcance Distante e sofre <strong>d10+2</strong> de dano físico usando sua Proficiência.</p><p><strong><em>Blindagem de Energia:</em></strong> <strong>Gaste uma Esperança</strong> para conceder a uma criatura ou droide que você possa tocar um bônus de +1 no Valor de Armadura até o próximo descanso dele ou até você usar Blindagem de Energia novamente.</p><p><strong><em>Torreta Sentinela:</em></strong> Faça um <strong>Teste de Foco (12)</strong> para instalar uma pequena torreta automatizada em um ponto em alcance Próximo. Até o fim da cena, em vez de atacar com uma arma, você pode fazer a torreta disparar em um alvo em alcance Distante dela. Faça um <strong>Teste de Foco</strong> contra o alvo; em um sucesso, cause <strong>d6</strong> de dano físico usando sua Proficiência.</p>",
+  "domain": "kh-tech",
+  "recallCost": 2,
+  "level": 1,
+  "type": "grimoire",
+  "actions": {
+   "OWY5cbB9Ayf5r0yT": {
+    "type": "attack",
+    "_id": "OWY5cbB9Ayf5r0yT",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": {
+      "resultBased": false,
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "prof",
+       "dice": "d10",
+       "bonus": 2,
+       "flatMultiplier": 1
+      },
+      "applyTo": "hitPoints",
+      "type": [
+       "physical"
+      ],
+      "base": false,
+      "valueAlt": null,
+      "includeBase": false,
+      "direct": false,
+      "fullRestore": false,
+      "itemId": null
+     },
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Rajada Repulsora",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
+    "range": "melee",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "lIRDzc7CLQLCzgEm": {
+    "type": "effect",
+    "_id": "lIRDzc7CLQLCzgEm",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "tfhzJuoMVIg9KTQX",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "name": "Blindagem de Energia",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "9bz23Dej1jFyK5xq": {
+    "type": "attack",
+    "_id": "9bz23Dej1jFyK5xq",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 12,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Torreta Sentinela",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "nvFpKUkWn8NZweix": {
+    "type": "attack",
+    "_id": "nvFpKUkWn8NZweix",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": {
+      "resultBased": false,
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "prof",
+       "dice": "d6",
+       "bonus": null,
+       "flatMultiplier": 1
+      },
+      "applyTo": "hitPoints",
+      "type": [
+       "physical"
+      ],
+      "base": false,
+      "valueAlt": null,
+      "includeBase": false,
+      "direct": false,
+      "fullRestore": false,
+      "itemId": null
+     },
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Torreta Sentinela (2)",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 66,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Blindagem de Energia",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
+   "transfer": false,
+   "_id": "tfhzJuoMVIg9KTQX",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "type": "armor",
+      "phase": "initial",
+      "priority": 20,
+      "value": {
+       "max": "1",
+       "current": 0,
+       "damageThresholds": null,
+       "interaction": "none"
+      }
+     }
+    ],
+    "duration": {
+     "type": "shortRest",
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": {
+    "time": 0,
+    "combat": null,
+    "combatant": null,
+    "initiative": null,
+    "round": null,
+    "turn": null
+   },
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!996eL10jkTVenlAT.tfhzJuoMVIg9KTQX"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "field-engineers-kit"
+  }
+ },
+ "_key": "!items!996eL10jkTVenlAT"
+}

@@ -1,0 +1,66 @@
+{
+ "_id": "dc8ut4d6MdgITHpO",
+ "name": "Golpe Inspirador",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 31000,
+ "system": {
+  "description": "<p><em>Um grande golpe vira o rumo de toda a luta.</em></p><p>Uma vez por descanso, quando você tiver um sucesso crítico em um ataque, você e todos os aliados que consigam ver ou ouvir você podem limpar um Ponto de Vida ou <strong>1d4</strong> de Estresse.</p>",
+  "domain": "kh-command",
+  "recallCost": 1,
+  "level": 5,
+  "type": "ability",
+  "actions": {
+   "DVfn1A9HhVeb6XA7": {
+    "type": "effect",
+    "_id": "DVfn1A9HhVeb6XA7",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 43,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "rallying-strike"
+  }
+ },
+ "_key": "!items!dc8ut4d6MdgITHpO"
+}

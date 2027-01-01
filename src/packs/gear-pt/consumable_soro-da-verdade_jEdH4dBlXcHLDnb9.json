@@ -1,0 +1,101 @@
+{
+ "_id": "jEdH4dBlXcHLDnb9",
+ "name": "Soro da Verdade",
+ "type": "consumable",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "folder": "E4pVMb7lECYvquS9",
+ "sort": 4100,
+ "system": {
+  "description": "<p>Administre em uma criatura viva Imobilizada ou voluntária em alcance Adjacente. Ela deve ter sucesso em um Teste de Reação de Instinto (15) ou marcar 2 Estresses e responder a uma pergunta com a verdade.</p>",
+  "quantity": 1,
+  "actions": {
+   "tuApZx5rPaJnTATM": {
+    "type": "attack",
+    "_id": "tuApZx5rPaJnTATM",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 2,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     },
+     {
+      "scalable": false,
+      "key": "quantity",
+      "value": 1,
+      "step": null,
+      "itemId": "jEdH4dBlXcHLDnb9",
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 2 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "range": "melee",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": "instinct",
+     "difficulty": 15,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "consumeOnUse": true
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 42,
+   "rarity": "rare"
+  }
+ },
+ "_key": "!items!jEdH4dBlXcHLDnb9"
+}

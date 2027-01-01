@@ -1,0 +1,376 @@
+{
+ "_id": "RcQC7QhCspssSu3H",
+ "name": "Snare Line",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "5ZsNnxr1bbEddDFG",
+ "sort": 91000,
+ "system": {
+  "description": "<p><em>A weighted cable snaps out and coils tight.</em></p><p>Make a <strong>Focus Roll</strong> against a target within Close range and choose one of the following options:</p><p>You pull the target into Melee range or pull yourself into Melee range of them. You constrict the target and force them to mark 2 Stress. All adversaries between you and the target must succeed on a Reaction Roll (13) or be lashed by the cable, taking <strong>3d6+2</strong> physical damage.</p><p>On a success, the line wraps around the target, causing the chosen effect and temporarily Restraining them.</p>",
+  "domain": "kh-hunt",
+  "recallCost": 1,
+  "level": 4,
+  "type": "spell",
+  "actions": {
+   "cOwTy0Z4IVTWtLok": {
+    "type": "attack",
+    "_id": "cOwTy0Z4IVTWtLok",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "rvZO4jG09jYUDfDK",
+      "onSave": false
+     }
+    ],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Pull",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "close",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "ABrDNsybVHvlesHa": {
+    "type": "attack",
+    "_id": "ABrDNsybVHvlesHa",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "stress": {
+       "resultBased": false,
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "2"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "stress",
+       "base": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "gZSNdQr306txalG7",
+      "onSave": false
+     }
+    ],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Constrict",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "close",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "9BT7RkLJDImAa6ai": {
+    "type": "attack",
+    "_id": "9BT7RkLJDImAa6ai",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": {
+      "resultBased": false,
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "flat",
+       "flatMultiplier": 3,
+       "dice": "d6",
+       "bonus": 2
+      },
+      "applyTo": "hitPoints",
+      "type": [
+       "physical"
+      ],
+      "base": false,
+      "valueAlt": null,
+      "includeBase": false,
+      "direct": false,
+      "fullRestore": false,
+      "itemId": null
+     },
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "cczZVgLZWFq6hiKr",
+      "onSave": false
+     }
+    ],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Lash",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "",
+    "areas": [
+     {
+      "name": "Snare Line",
+      "type": "placed",
+      "shape": "line",
+      "size": "close",
+      "effects": [],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 52,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Snare Line",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "transfer": false,
+   "_id": "rvZO4jG09jYUDfDK",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [
+    "restrained"
+   ],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!RcQC7QhCspssSu3H.rvZO4jG09jYUDfDK"
+  },
+  {
+   "name": "Snare Line",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "transfer": false,
+   "_id": "gZSNdQr306txalG7",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [
+    "restrained"
+   ],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!RcQC7QhCspssSu3H.gZSNdQr306txalG7"
+  },
+  {
+   "name": "Snare Line",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "transfer": false,
+   "_id": "cczZVgLZWFq6hiKr",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [
+    "restrained"
+   ],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!RcQC7QhCspssSu3H.cczZVgLZWFq6hiKr"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "snare-line"
+  }
+ },
+ "_key": "!items!RcQC7QhCspssSu3H"
+}

@@ -1,0 +1,37 @@
+{
+ "_id": "mOw1GZPQkFg3anj6",
+ "name": "Sullustan",
+ "type": "ancestry",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/sullustan.webp",
+ "folder": "3gJifwpIbOtlY0lD",
+ "sort": 12000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Habitantes de cavernas de Sullust, de olhos grandes, bochechas caídas e orelhas grandes e aguçadas.</p>",
+  "gmNotes": "",
+  "features": [
+   {
+    "type": "primary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.Hs5Z3yFM4eozmgvg"
+   },
+   {
+    "type": "secondary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.ie1Vglo6B7iyeIu3"
+   }
+  ],
+  "loreReference": null
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "ancestry": "sullustan"
+  }
+ },
+ "effects": [],
+ "_key": "!items!mOw1GZPQkFg3anj6"
+}

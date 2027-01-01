@@ -1,0 +1,89 @@
+{
+ "_id": "JE8uMkecKP9kI8It",
+ "name": "Batedor",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
+ "folder": "idZOg6Yi9esgyu3x",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 24,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Jogue com esta classe se você quer entrar primeiro, conhecer os lugares selvagens melhor do que ninguém e ver o perigo antes que ele veja você.</em></p><p>Batedores são exploradores e rastreadores que seguem à frente de todos, aprendendo o terreno antes que o resto do grupo precise atravessá-lo. A maior parte da galáxia fica muito além do alcance de suas cidades, das florestas de Kashyyyk aos campos de gelo de Hoth, e poucos desses lugares são gentis com um viajante descuidado.</p><p>Alguns batedores cresceram em mundos de fronteira, e outros treinaram com unidades militares. De um jeito ou de outro, sabem ler o terreno, encontrar água e abrigo e perceber o perigo antes que ele chegue. Exércitos os enviam à frente da força principal, bases ocultas dependem de suas patrulhas, e colonos os contratam para achar um caminho seguro por território hostil. Muitos batedores confiam mais nos próprios sentidos do que em qualquer leitura de sensor, e alguns se dão melhor com animais do que com pessoas. Costumam ser os primeiros a entrar em um lugar perigoso.</p><p><strong>Roupas:</strong> Um poncho de camuflagem, uniforme de combate florestal, mantos do deserto desbotados pelo sol, uma parca para o frio, um capacete com o visor rachado</p><p><strong>Personalidade:</strong> Um gavião, um lobo, um guarda-florestal, uma bússola, uma sombra</p><p><strong>Experiências:</strong> Ex-Soldado Batedor, Patrulha da Base Echo, Observador Avançado, Dorme com um Olho Aberto, Andar em Fila para Esconder Quantos São, Por Fora Cheirava Mal</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-shadow",
+   "kh-hunt"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.KAd8szXbeqhqN9QZ",
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.YDjhxeC9HRPgmfGM"
+  ],
+  "hitPoints": 6,
+  "evasion": 12,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.nxXjcgJabDWyKFND"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.ZX5vNVsp21af1qL9"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.KBeju5Pj0CIISeLg"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.KAd8szXbeqhqN9QZ",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.YDjhxeC9HRPgmfGM"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 2,
+    "strength": 0,
+    "finesse": 1,
+    "instinct": 1,
+    "presence": -1,
+    "knowledge": 0
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.8PKe9ofRbf9P19Kp",
+   "suggestedSecondaryWeapon": null,
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-pt.Item.Zo10djwHfHuN976R"
+  },
+  "backgroundQuestions": [
+   "Que mundo ensinou você a sobreviver, e o que quase matou você lá?",
+   "Certa vez você guiou pessoas até a segurança através de território hostil. Quem não conseguiu chegar, e por quê?",
+   "O que você não para de procurar no horizonte, mesmo quando não há motivo?"
+  ],
+  "connections": [
+   "O que você percebeu em mim que mais ninguém percebeu?",
+   "Eu fiz a gente se perder uma vez. Por que você não me deixa esquecer isso?",
+   "O que eu ensinei a você sobre sobreviver lá fora?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "scout"
+  }
+ },
+ "effects": [],
+ "_key": "!items!JE8uMkecKP9kI8It"
+}

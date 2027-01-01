@@ -1,0 +1,36 @@
+{
+ "_id": "dH11au1SvNiQX7Bb",
+ "name": "Bugged",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 154000,
+ "system": {
+  "description": "<p><em>A friendly clap on the shoulder, and now you hear everything.</em></p><p>Choose a target within Very Far range who carries a bug you planted, or slip one onto a target within Melee range now. You can see and hear what they see and hear through the bug, switching freely between their senses and your own, until you use another Technique or until your next rest.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 1,
+  "level": 4,
+  "type": "spell",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 61,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "bugged"
+  }
+ },
+ "_key": "!items!dH11au1SvNiQX7Bb"
+}

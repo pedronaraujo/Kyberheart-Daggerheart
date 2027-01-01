@@ -1,0 +1,29 @@
+{
+ "_id": "EVG3csJhzAWyOIAA",
+ "name": "Jedi Order",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/jedi-order.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 34,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Being part of the Jedi Order means you were raised within one of its temples or outposts, whether the great Temple on Coruscant, a frontier enclave, or a hidden refuge after the Order’s fall. Life there revolved around discipline, meditation, study in the archives, and service to others. Younglings learned to set aside fear and attachment, to defend rather than attack, and to seek peaceful solutions first. Not everyone raised in an enclave becomes a Knight: many serve in the archives, the healing halls, or the agricultural and exploration corps. Since the Order’s fall, those raised in its halls often carry its lessons in secret.</p><p>Members of the Jedi Order are often calm, compassionate, disciplined, earnest, patient, and reserved.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-en.Item.In188MPxNPahNjGD"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "jedi-order"
+  }
+ },
+ "effects": [],
+ "_key": "!items!EVG3csJhzAWyOIAA"
+}

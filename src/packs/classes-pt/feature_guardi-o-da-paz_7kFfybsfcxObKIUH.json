@@ -1,0 +1,27 @@
+{
+ "_id": "7kFfybsfcxObKIUH",
+ "name": "Guardião da Paz",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "bz0oSGd0dKs4gfa7",
+ "sort": 103,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 17,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você tem vantagem em testes para convencer alguém a desistir de uma briga.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!7kFfybsfcxObKIUH"
+}

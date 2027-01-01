@@ -1,0 +1,57 @@
+{
+ "_id": "In188MPxNPahNjGD",
+ "name": "The Code",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/jedi-order.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 34,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Record three tenets of the Jedi Code or lessons your teachers instilled in you. Once per rest, when you describe how you’re embodying one of these principles through your current action, you can roll a <strong>d20</strong> as your Hope Die.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "X2braDfHExoGKFq8": {
+    "type": "effect",
+    "_id": "X2braDfHExoGKFq8",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Use",
+    "img": "modules/kyberheart-daggerheart/assets/art/communities/jedi-order.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!In188MPxNPahNjGD"
+}

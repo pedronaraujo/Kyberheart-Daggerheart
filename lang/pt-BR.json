@@ -1,0 +1,221 @@
+{
+  "KH": {
+    "Settings": {
+      "mode": {
+        "name": "Jogo desta mesa",
+        "hint": "Em Kyberheart, os jogadores só veem ancestralidades, classes, cartas e equipamentos do Kyberheart. Nada é apagado: você pode voltar quando quiser.",
+        "daggerheart": "Daggerheart",
+        "kyberheart": "Kyberheart"
+      },
+      "frame": {
+        "name": "Moldura da ficha",
+        "hint": "Cada jogador escolhe a sua.",
+        "dark": "Escura",
+        "light": "Clara"
+      },
+      "cover": {
+        "name": "Fundo das fichas",
+        "hint": "Imagem de fundo padrão das fichas de Kyberheart. Deixe vazio para usar o espaçoporto."
+      }
+    },
+    "Sheet": {
+      "character": "Ficha Kyberheart"
+    },
+    "Aurebesh": {
+      "title": "Tradutor de Aurebesh",
+      "input": "Escreva normalmente",
+      "placeholder": "Doca 7. Somente pessoal autorizado.",
+      "combined": "Letras combinadas (CH, SH, TH...)",
+      "reveal": "Mostrar a tradução embaixo",
+      "color": "Cor",
+      "gold": "Dourado",
+      "blue": "Azul",
+      "red": "Vermelho",
+      "green": "Verde",
+      "white": "Branco",
+      "holo": "Holograma para todos",
+      "chat": "Chat",
+      "journal": "Journal",
+      "copy": "Copiar",
+      "copied": "Copiado. Cole onde a fonte KH Aurebesh estiver em uso.",
+      "empty": "Escreva algo primeiro.",
+      "journalName": "Nome do journal",
+      "journalDefault": "Mensagem interceptada"
+    },
+    "Dark": {
+      "label": "Escuridão",
+      "fallen": "No lado sombrio",
+      "gainTip": "Ganhar um marcador de Escuridão e rolar para ver se cai",
+      "clearTip": "Remover um marcador",
+      "callTip": "Chamar o lado sombrio: vantagem no próximo Teste de Foco ou ataque com arma da Força e, depois, um marcador",
+      "fallTip": "Escolher cair",
+      "redeemTip": "Voltar à luz (exige 0 marcadores)",
+      "fallAsk": "Cair para o lado sombrio sem rolar? Depois, reescreva uma das suas Experiências.",
+      "gain": "Escuridão: {n} de 6",
+      "rollTitle": "Escuridão: {n} de 6",
+      "fell": "Dado de Medo {r}, igual ou menor que {n}: <strong>{name} cai para o lado sombrio.</strong> Reescreva uma das suas Experiências.",
+      "held": "Dado de Medo {r}, maior que {n}: {name} resiste.",
+      "choseFall": "{name} se entrega ao lado sombrio",
+      "clear": "Um marcador se dissipa. Escuridão: {n} de 6",
+      "redeem": "{name} volta à luz e ganha uma cicatriz",
+      "calling": "Chama o lado sombrio",
+      "callingHint": "Vantagem no próximo Teste de Foco ou ataque com arma da Força.",
+      "fromCall": "Chamou o lado sombrio",
+      "fromCard": "Usou {name}",
+      "noStress": "Um personagem caído precisa ter um Estresse para marcar."
+    },
+    "Kyber": {
+      "title": "Sintonizar Cristal Kyber",
+      "hint": "Ataques com esta arma usam o atributo sintonizado do cristal.",
+      "trait": "Atributo sintonizado",
+      "focus": "atributo de Foco",
+      "color": "Cor do cristal",
+      "random": "Deixar o cristal revelar (d6)",
+      "blue": "Azul",
+      "green": "Verde",
+      "yellow": "Amarelo",
+      "purple": "Roxo",
+      "red": "Vermelho (sangrado)",
+      "white": "Branco (curado)",
+      "ok": "Sintonizar",
+      "reveal": "O cristal brilha: {color}",
+      "done": "{item}: {trait}, cristal {color}."
+    },
+    "Domain": {
+      "blade": {
+        "label": "Lâmina",
+        "description": "Combate corpo a corpo: sabres de luz, vibrolâminas e armas pesadas."
+      },
+      "command": {
+        "label": "Comando",
+        "description": "Liderança e táticas que mantêm o grupo unido sob fogo."
+      },
+      "force": {
+        "label": "Força",
+        "description": "Para quem sente e usa a Força, como os Jedi e os Sith."
+      },
+      "gunplay": {
+        "label": "Tiroteio",
+        "description": "Blasters e explosivos, do tiro preciso ao fogo de cobertura."
+      },
+      "hunt": {
+        "label": "Caça",
+        "description": "Rastreio, armadilhas e sobrevivência."
+      },
+      "influence": {
+        "label": "Influência",
+        "description": "Palavras e reputação: persuasão, barganha e mentiras."
+      },
+      "navigation": {
+        "label": "Navegação",
+        "description": "Naves e veículos, nos controles e sob pressão."
+      },
+      "shadow": {
+        "label": "Sombra",
+        "description": "Furtividade, disfarce e sabotagem."
+      },
+      "shield": {
+        "label": "Escudo",
+        "description": "Proteção e resistência para você e seus aliados."
+      },
+      "tech": {
+        "label": "Tecnologia",
+        "description": "Máquinas, invasão de sistemas e medicina."
+      }
+    },
+    "Feature": {
+      "weapon": {
+        "khOverheats": {
+          "name": "Superaquece",
+          "text": "Depois de fazer um ataque com esta arma, role um d6. Em um 1, você precisa marcar um Estresse para ventilar a arma antes de poder dispará-la de novo."
+        },
+        "khSplash": {
+          "name": "Respingo",
+          "text": "Em um ataque bem-sucedido, você pode marcar um Estresse para causar metade do dano a cada outro adversário em alcance Muito Próximo do alvo."
+        },
+        "khStunning": {
+          "name": "Atordoante",
+          "text": "Quando você tiver um sucesso com Esperança em um ataque, o alvo tem desvantagem no próximo teste de ataque dele."
+        },
+        "khIon": {
+          "name": "Íon",
+          "text": "Em um ataque bem-sucedido, um droide, veículo ou nave deve marcar um Estresse. Quem for derrotado por esta arma fica Nocauteado."
+        },
+        "khSlinger": {
+          "name": "Fundeiro",
+          "text": "Quando arremessar um consumível em um ponto em alcance Distante, você pode escolher um ponto em alcance Muito Distante."
+        },
+        "khQuiet": {
+          "name": "Silenciosa",
+          "text": "Quando você fizer um ataque com esta arma enquanto estiver Escondido, continua Escondido em um sucesso com Esperança."
+        },
+        "khConcealed": {
+          "name": "Oculta",
+          "text": "Você tem vantagem em testes para esconder esta arma, e uma revista superficial não a encontra."
+        },
+        "khParry": {
+          "name": "Aparar",
+          "text": "Quando um ataque à distância tiver você como alvo, você pode gastar uma Esperança para ganhar +2 de bônus na Evasão contra ele."
+        },
+        "khFlexible": {
+          "name": "Flexível",
+          "text": "+1 em Evasão."
+        },
+        "khLowPower": {
+          "name": "Baixa Potência",
+          "text": "Quando um alvo fosse marcar qualquer quantidade de Pontos de Vida por causa de um ataque com esta arma, ele marca essa mesma quantidade de Estresse no lugar."
+        },
+        "khCommanding": {
+          "name": "Imponente",
+          "text": "Antes de fazer um Teste de Presença, você pode marcar um Estresse para ganhar +2 de bônus no resultado."
+        },
+        "khRaking": {
+          "name": "Varredura de Fogo",
+          "text": "Quando fizer um ataque, você pode marcar qualquer quantidade de Estresse para ter como alvo essa mesma quantidade de criaturas adicionais dentro do alcance."
+        },
+        "khUnreliable": {
+          "name": "Não Confiável",
+          "text": "Quando você rolar com Medo em um ataque com esta arma, ela emperra: você tem desvantagem no próximo ataque."
+        },
+        "khSnaring": {
+          "name": "Enlaçante",
+          "text": "Em um ataque bem-sucedido, você pode gastar uma Esperança para deixar o alvo temporariamente Imobilizado."
+        }
+      },
+      "armor": {
+        "khRecon": {
+          "name": "Reconhecimento",
+          "text": "Você recebe um bônus de +2 nos testes para bater o terreno à frente, perceber uma emboscada ou rastrear um alvo."
+        },
+        "khHiddenPockets": {
+          "name": "Bolsos Ocultos",
+          "text": "Você tem vantagem em testes para esconder no corpo um item pequeno ou uma arma de Uma Mão, e uma revista superficial não vai encontrá-lo."
+        },
+        "khWeathered": {
+          "name": "Curtido pelo Tempo",
+          "text": "Você tem vantagem em testes para suportar calor escaldante, chuva torrencial e tempestades de areia."
+        },
+        "khCamouflaged": {
+          "name": "Camuflado",
+          "text": "Você ganha +2 de bônus nos testes que fizer para se esconder ou se mover sem ser visto em florestas, selvas e matagais."
+        },
+        "khInsulated": {
+          "name": "Isolada",
+          "text": "Você tem vantagem em testes para suportar frio extremo, neve e gelo."
+        },
+        "khFiltered": {
+          "name": "Filtrada",
+          "text": "Você pode respirar com segurança em fumaça, gás tóxico ou atmosfera rarefeita enquanto estiver com o capacete."
+        },
+        "khSealed": {
+          "name": "Vedada",
+          "text": "Você consegue sobreviver no vácuo ou em uma atmosfera perigosa enquanto a armadura estiver intacta."
+        },
+        "khMuffled": {
+          "name": "Abafada",
+          "text": "Você ganha um bônus de +2 nos testes que fizer para se mover em silêncio."
+        }
+      }
+    }
+  }
+}

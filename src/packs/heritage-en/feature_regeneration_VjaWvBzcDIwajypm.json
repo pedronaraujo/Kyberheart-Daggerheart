@@ -1,0 +1,95 @@
+{
+ "_id": "VjaWvBzcDIwajypm",
+ "name": "Regeneration",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/trandoshan.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 140,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>At the end of a short rest, clear a Hit Point. Lost limbs regrow over time.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "EFxE8eb8lorxsSRM": {
+    "type": "healing",
+    "_id": "EFxE8eb8lorxsSRM",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Regenerate",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/trandoshan.webp",
+    "range": "",
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {
+      "hitPoints": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "hitPoints",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    }
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!VjaWvBzcDIwajypm"
+}

@@ -1,0 +1,23 @@
+{
+ "_id": "EclMrnYBYL0Q0B2M",
+ "name": "Um parafuso de contenção que você se recusa a usar",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "jqE38QKzaVZWM9me",
+ "system": {
+  "description": "",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 28,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!EclMrnYBYL0Q0B2M"
+}

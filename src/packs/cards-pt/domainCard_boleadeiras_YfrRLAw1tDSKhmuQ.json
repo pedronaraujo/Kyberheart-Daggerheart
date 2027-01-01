@@ -1,0 +1,150 @@
+{
+ "_id": "YfrRLAw1tDSKhmuQ",
+ "name": "Boleadeiras",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/bolas.webp",
+ "folder": "5ZsNnxr1bbEddDFG",
+ "sort": 84000,
+ "system": {
+  "description": "<p><em>Cordas com pesos assobiam no ar e se enrolam nas pernas do alvo.</em></p><p>Faça um <strong>Teste de Foco</strong> contra um alvo em alcance Distante. Em um sucesso, boleadeiras ou uma rede de laço arremessadas se enrolam nele, causando <strong>d8+1</strong> de dano físico e deixando o alvo temporariamente Imobilizado.</p><p>Além disso, em um sucesso, você pode <strong>gastar uma Esperança</strong> para Imobilizar temporariamente outro adversário em alcance Muito Próximo do seu alvo.</p>",
+  "domain": "kh-hunt",
+  "recallCost": 1,
+  "level": 1,
+  "type": "spell",
+  "actions": {
+   "9MLepCUebHfyfE8y": {
+    "type": "attack",
+    "_id": "9MLepCUebHfyfE8y",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/bolas.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": {
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "flat",
+       "flatMultiplier": 1,
+       "dice": "d8",
+       "bonus": 1
+      },
+      "applyTo": "hitPoints",
+      "base": false,
+      "resultBased": false,
+      "valueAlt": null,
+      "fullRestore": false,
+      "itemId": null,
+      "type": [
+       "physical"
+      ],
+      "includeBase": false,
+      "direct": false
+     },
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   },
+   "Yoh4aFrOjIwLO3sg": {
+    "type": "effect",
+    "_id": "Yoh4aFrOjIwLO3sg",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/bolas.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 51,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "bolas"
+  }
+ },
+ "_key": "!items!YfrRLAw1tDSKhmuQ"
+}

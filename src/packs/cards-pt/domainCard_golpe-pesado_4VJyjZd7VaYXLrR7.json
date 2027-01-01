@@ -1,0 +1,79 @@
+{
+ "_id": "4VJyjZd7VaYXLrR7",
+ "name": "Golpe Pesado",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 13000,
+ "system": {
+  "description": "<p><em>Até um golpe de raspão seu deixa marca funda.</em></p><p>Quando você falhar em um ataque com uma arma corpo a corpo, pode <strong>marcar um Estresse</strong> para causar o dano da arma usando metade da sua Proficiência.</p>",
+  "domain": "kh-blade",
+  "recallCost": 1,
+  "level": 7,
+  "type": "ability",
+  "actions": {
+   "Wy7k25bclTl6U0wc": {
+    "type": "damage",
+    "_id": "Wy7k25bclTl6U0wc",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 40,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "heavy-swing"
+  }
+ },
+ "_key": "!items!4VJyjZd7VaYXLrR7"
+}

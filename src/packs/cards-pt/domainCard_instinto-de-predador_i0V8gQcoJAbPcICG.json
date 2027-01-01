@@ -1,0 +1,75 @@
+{
+ "_id": "i0V8gQcoJAbPcICG",
+ "name": "Instinto de Predador",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "5ZsNnxr1bbEddDFG",
+ "sort": 87000,
+ "system": {
+  "description": "<p><em>Sangue na água aguça cada reflexo.</em></p><p>Quando você fizer um adversário marcar 1 ou mais Pontos de Vida, pode <strong>gastar 2 Esperanças</strong> para aumentar sua Evasão em um valor igual ao número de Pontos de Vida que ele marcou. Este bônus dura até depois do próximo ataque feito contra você.</p>",
+  "domain": "kh-hunt",
+  "recallCost": 2,
+  "level": 2,
+  "type": "ability",
+  "actions": {
+   "hRWBdp8wX58jNrye": {
+    "type": "effect",
+    "_id": "hRWBdp8wX58jNrye",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 2,
+      "itemId": null,
+      "step": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Gastar 2 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "",
+    "triggers": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 51,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "predators-instinct"
+  }
+ },
+ "_key": "!items!i0V8gQcoJAbPcICG"
+}

@@ -1,0 +1,203 @@
+{
+ "_id": "gFo7IMeNdCrrgbyq",
+ "name": "Kit de Infiltrador",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/infiltrators-kit.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 148000,
+ "system": {
+  "description": "<p><em>Luvas de choque, uma linha de gancho e fumaça suficiente para sumir dentro dela.</em></p><p><strong><em>Luvas de Choque:</em></strong> Faça um <strong>Teste de Foco</strong> contra até três adversários em alcance Adjacente. Os alvos contra os quais você tiver sucesso sofrem <strong>2d6</strong> de dano físico e precisam marcar um Estresse enquanto a corrente salta das suas mãos.</p><p><strong><em>Linha de Gancho:</em></strong> Dispare um cabo até um ponto que você possa ver em alcance Distante. Você pode puxar até você um objeto pequeno que não esteja sendo segurado, ou <strong>marcar um Estresse</strong> para se puxar até esse ponto.</p><p><strong><em>Granada de Fumaça:</em></strong> Faça um <strong>Teste de Foco (13)</strong> para encher uma área fixa em alcance Muito Próximo com uma fumaça densa temporária. Ataques feitos para dentro, para fora ou através da fumaça têm desvantagem.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 2,
+  "level": 1,
+  "type": "grimoire",
+  "actions": {
+   "sdcVC4ZAdCDEalQC": {
+    "type": "attack",
+    "_id": "sdcVC4ZAdCDEalQC",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Luvas de Choque",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/infiltrators-kit.webp",
+    "range": "melee",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": {
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "flat",
+       "flatMultiplier": 2,
+       "dice": "d6",
+       "bonus": null
+      },
+      "applyTo": "hitPoints",
+      "base": false,
+      "resultBased": false,
+      "valueAlt": null,
+      "fullRestore": false,
+      "itemId": null,
+      "type": [
+       "physical"
+      ],
+      "includeBase": false,
+      "direct": false
+     },
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   },
+   "nwNYAsdlT8c7DiNB": {
+    "type": "effect",
+    "_id": "nwNYAsdlT8c7DiNB",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Linha de Gancho",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/infiltrators-kit.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "eViMBv8EEGtMd4hb": {
+    "type": "attack",
+    "_id": "eViMBv8EEGtMd4hb",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Granada de Fumaça",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/infiltrators-kit.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 13,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 60,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "infiltrators-kit"
+  }
+ },
+ "_key": "!items!gFo7IMeNdCrrgbyq"
+}

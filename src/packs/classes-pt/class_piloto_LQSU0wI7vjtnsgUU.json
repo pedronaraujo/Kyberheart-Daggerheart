@@ -1,0 +1,89 @@
+{
+ "_id": "LQSU0wI7vjtnsgUU",
+ "name": "Piloto",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/pilot.webp",
+ "folder": "trsxwpjxFSgqZstk",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 20,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Jogue com esta classe se quiser pilotar qualquer coisa, em qualquer lugar, mais rápido do que alguém imagina ser possível.</em></p><p>Pilotos são aviadores e condutores de reflexos rápidos e nervos firmes. Ases de caça estelar e capitães de cargueiro, todos se sentem em casa em qualquer cabine. Alguns pilotos aprenderam o ofício na Academia Imperial, enquanto outros corriam de pod na Orla Exterior antes de terem altura para enxergar por cima dos controles.</p><p>A Rebelião recruta todo piloto que consegue encontrar, e contrabandistas pagam bem a quem consegue escapar de uma patrulha sem perguntar sobre a carga. Os instintos de um piloto também não desligam quando ele sai da cabine, e em terra ele se move pelo fogo de blasters como se fosse um combate aéreo. Muitos dão nome às suas naves, conversam com elas e choram por elas quando se perdem.</p><p><strong>Roupas:</strong> Um macacão de voo laranja, um capacete arranhado com pintura personalizada, uma jaqueta de couro sobre um macacão, um emblema de esquadrão, óculos de proteção erguidos na testa</p><p><strong>Personalidade:</strong> Um cometa, um temerário, um beija-flor, um narrador de corridas, um rojão</p><p><strong>Experiências:</strong> Piloto de TIE Desertor, Piloto de Evacuação, Correu no Beggar’s Canyon, Voo em Formação, Ela Vai Aguentar, Não é Como Pulverizar Plantações</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-gunplay",
+   "kh-navigation"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.jNu8LJR4rpuBticc",
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.RG5DVafBWYT2UvOQ"
+  ],
+  "hitPoints": 6,
+  "evasion": 11,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.fj8lMpwgKwDPohFE"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.WH8hObItsf5hOp1R"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.IXbBQt8fG2KQBu5i"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.jNu8LJR4rpuBticc",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.RG5DVafBWYT2UvOQ"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 2,
+    "strength": -1,
+    "finesse": 1,
+    "instinct": 1,
+    "presence": 0,
+    "knowledge": 0
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.0EbDmyOTgFP6ihrp",
+   "suggestedSecondaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.WobleCfvlbzPOTLe",
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-pt.Item.njQcxUHJWn7dkmK3"
+  },
+  "backgroundQuestions": [
+   "Que nave você chama de lar, ou qual você sonha em pilotar?",
+   "Quem ensinou você a voar, e o que essa pessoa disse para você nunca fazer?",
+   "Que manobra fez a sua fama, e quem ainda fala dela?"
+  ],
+  "connections": [
+   "Por que você só aceita voar comigo no assento de copiloto?",
+   "O que eu quebrei da última vez que você me deixou assumir os controles?",
+   "Quando foi que eu tirei a gente voando de uma situação que todos diziam não ter saída?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "pilot"
+  }
+ },
+ "effects": [],
+ "_key": "!items!LQSU0wI7vjtnsgUU"
+}

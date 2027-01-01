@@ -1,0 +1,122 @@
+{
+ "_id": "MhGkPLeT2cHcIAX3",
+ "name": "Bacta Mist",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 206000,
+ "system": {
+  "description": "<p><em>A spray of bacta sweeps across the line of wounded.</em></p><p>Make a <strong>Focus Roll (16)</strong>. On a success, <strong>mark any number of Stress</strong> to target a line of allies within Far range. You can clear Hit Points on the targets equal to the number of Stress marked, divided among them however you’d like.</p>",
+  "domain": "kh-tech",
+  "recallCost": 2,
+  "level": 9,
+  "type": "spell",
+  "actions": {
+   "HsO30cXfXkXfkEYS": {
+    "type": "healing",
+    "_id": "HsO30cXfXkXfkEYS",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "consumeOnSuccess": true,
+      "scalable": true,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "hitPoints": {
+       "resultBased": false,
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "@scale"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "hitPoints",
+       "base": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 16,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "name": "Mark X Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "far",
+    "areas": [
+     {
+      "name": "Bacta Mist",
+      "type": "placed",
+      "shape": "line",
+      "size": "far",
+      "effects": [],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 68,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "bacta-mist"
+  }
+ },
+ "_key": "!items!MhGkPLeT2cHcIAX3"
+}

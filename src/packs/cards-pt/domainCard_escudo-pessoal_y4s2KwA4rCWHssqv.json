@@ -1,0 +1,125 @@
+{
+ "_id": "y4s2KwA4rCWHssqv",
+ "name": "Escudo Pessoal",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "8xT4ReqrysmgqFQ1",
+ "sort": 184000,
+ "system": {
+  "description": "<p><em>Um gerador preso ao cinto envolve quem o usa em um campo cintilante.</em></p><p><strong>Marque um Estresse</strong> para ativar um escudo pessoal em um alvo em alcance Muito Próximo. Quando o alvo marca um Espaço de Armadura, ele reduz a severidade do ataque em um limiar adicional. Se esta carta fizer uma criatura que sofreria dano não marcar nenhum Ponto de Vida, o efeito termina.</p><p>Você só pode manter Escudo Pessoal em uma criatura por vez.</p>",
+  "domain": "kh-shield",
+  "recallCost": 2,
+  "level": 8,
+  "type": "spell",
+  "actions": {
+   "wxZZhRIhLJjBBW8y": {
+    "type": "effect",
+    "_id": "wxZZhRIhLJjBBW8y",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "6tYh61uQN7BB43hd",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 65,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Escudo Pessoal",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "transfer": false,
+   "_id": "6tYh61uQN7BB43hd",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.rules.damageReduction.increasePerArmorMark",
+      "type": "add",
+      "value": "+1",
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!y4s2KwA4rCWHssqv.6tYh61uQN7BB43hd"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "personal-shield"
+  }
+ },
+ "_key": "!items!y4s2KwA4rCWHssqv"
+}

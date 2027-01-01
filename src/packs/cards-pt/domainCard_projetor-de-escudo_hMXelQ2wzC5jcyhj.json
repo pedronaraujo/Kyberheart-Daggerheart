@@ -1,0 +1,156 @@
+{
+ "_id": "hMXelQ2wzC5jcyhj",
+ "name": "Projetor de Escudo",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "8xT4ReqrysmgqFQ1",
+ "sort": 179000,
+ "system": {
+  "description": "<p><em>A cúpula pisca mais forte a cada impacto que recebe.</em></p><p>Faça um <strong>Teste de Foco (16)</strong>. Uma vez por descanso longo, em um sucesso, escolha um ponto em alcance Distante e projete ali um escudo visível para todos os aliados em alcance Muito Próximo desse ponto. Quando fizer isso, coloque um <strong>d6</strong> sobre esta carta com o valor 1 voltado para cima. Quando um aliado nessa zona sofrer dano, ele reduz o dano pelo valor do dado. Depois, você aumenta o valor do dado em um. Quando o valor do dado passaria de 6, este efeito termina.</p>",
+  "domain": "kh-shield",
+  "recallCost": 2,
+  "level": 6,
+  "type": "spell",
+  "actions": {
+   "dmWghope7IyUxsoa": {
+    "type": "attack",
+    "_id": "dmWghope7IyUxsoa",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": true
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 16,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "range": "far",
+    "areas": [
+     {
+      "name": "Projetor de Escudo",
+      "type": "placed",
+      "shape": "emanation",
+      "size": "veryClose",
+      "effects": [
+       "OvAJShjM9P0B6daD"
+      ],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 64,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": {
+   "type": "die",
+   "value": 0,
+   "max": "",
+   "recovery": null,
+   "progression": "increasing",
+   "dieFaces": "d6",
+   "icon": ""
+  },
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Projetor de Escudo",
+   "disabled": false,
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "description": "",
+   "transfer": false,
+   "statuses": [],
+   "system": {
+    "changes": [],
+    "conditionals": [],
+    "duration": {
+     "description": "",
+     "type": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [
+     1
+    ]
+   },
+   "_id": "OvAJShjM9P0B6daD",
+   "type": "base",
+   "start": {
+    "time": 0,
+    "combat": null,
+    "combatant": null,
+    "initiative": null,
+    "round": null,
+    "turn": null
+   },
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "tint": "#ffffff",
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!hMXelQ2wzC5jcyhj.OvAJShjM9P0B6daD"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "shield-projector"
+  }
+ },
+ "_key": "!items!hMXelQ2wzC5jcyhj"
+}

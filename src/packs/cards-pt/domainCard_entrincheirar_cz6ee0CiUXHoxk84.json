@@ -1,0 +1,75 @@
+{
+ "_id": "cz6ee0CiUXHoxk84",
+ "name": "Entrincheirar",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/dig-in.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 21000,
+ "system": {
+  "description": "<p><em>Você arrasta os caixotes em fila, e os disparos estouram contra o duraço.</em></p><p>Uma vez por descanso, <strong>marque um Estresse</strong> para erguer uma cobertura em um ponto em alcance Muito Próximo. Quando você ou um aliado em alcance Muito Próximo da cobertura sofrer dano de um ataque feito de além do alcance Adjacente, você pode reduzir a gravidade em um limiar. Quando fizer isso, role um <strong>d6</strong>. Em um resultado 3 ou menor, a cobertura é destruída. Caso contrário, ela dura até o fim da cena. Essa cobertura não impõe desvantagem aos atacantes.</p>",
+  "domain": "kh-command",
+  "recallCost": 1,
+  "level": 1,
+  "type": "ability",
+  "actions": {
+   "NjDtMl3WhhtamiCT": {
+    "type": "effect",
+    "_id": "NjDtMl3WhhtamiCT",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/dig-in.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 42,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "dig-in"
+  }
+ },
+ "_key": "!items!cz6ee0CiUXHoxk84"
+}

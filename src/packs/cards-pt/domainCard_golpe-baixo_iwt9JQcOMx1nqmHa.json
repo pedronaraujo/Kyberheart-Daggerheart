@@ -1,0 +1,75 @@
+{
+ "_id": "iwt9JQcOMx1nqmHa",
+ "name": "Golpe Baixo",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 76000,
+ "system": {
+  "description": "<p><em>Quando as chances estão contra você, você joga sujo.</em></p><p>Quando fizer um ataque contra um adversário em alcance Adjacente a um dos seus aliados, você pode <strong>marcar um Estresse</strong> para golpear enquanto a atenção dele está no aliado. Em um sucesso, adicione um <strong>d12</strong> à rolagem de dano.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 1,
+  "level": 7,
+  "type": "ability",
+  "actions": {
+   "EynBpSeIyOjGLGMJ": {
+    "type": "effect",
+    "_id": "EynBpSeIyOjGLGMJ",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "range": "melee",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 49,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "cheap-shot"
+  }
+ },
+ "_key": "!items!iwt9JQcOMx1nqmHa"
+}

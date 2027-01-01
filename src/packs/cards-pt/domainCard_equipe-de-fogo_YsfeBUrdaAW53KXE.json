@@ -1,0 +1,36 @@
+{
+ "_id": "YsfeBUrdaAW53KXE",
+ "name": "Equipe de Fogo",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 26000,
+ "system": {
+  "description": "<p><em>Vocês treinaram isso juntos cem vezes.</em></p><p>Quando você Ajudar um Aliado, ele pode gastar uma Esperança para somar uma das suas Experiências ao teste dele, junto com o seu dado de vantagem.</p><p>Ao fazer um Teste em Dupla, você pode rolar um <strong>d20</strong> como seu Dado de Esperança.</p>",
+  "domain": "kh-command",
+  "recallCost": 1,
+  "level": 3,
+  "type": "ability",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 42,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "fire-team"
+  }
+ },
+ "_key": "!items!YsfeBUrdaAW53KXE"
+}

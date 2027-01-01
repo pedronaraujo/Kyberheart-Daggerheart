@@ -1,0 +1,66 @@
+{
+ "_id": "2U2h6kozeOS7thH5",
+ "name": "Suppression",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "EXGnHLbHlVKitJBY",
+ "sort": 120,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 27,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>When you succeed on a ranged attack, you can <strong>mark a Stress</strong> to suppress the target. It temporarily can’t move closer to you or your allies, and it makes its next attack roll with disadvantage.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "5HTUwGpHKUqzTF0u": {
+    "type": "effect",
+    "_id": "5HTUwGpHKUqzTF0u",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Mark 1 Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!2U2h6kozeOS7thH5"
+}

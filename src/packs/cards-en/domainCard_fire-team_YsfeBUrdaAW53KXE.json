@@ -1,0 +1,36 @@
+{
+ "_id": "YsfeBUrdaAW53KXE",
+ "name": "Fire Team",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 26000,
+ "system": {
+  "description": "<p><em>You’ve drilled this together a hundred times.</em></p><p>When you Help an Ally, they can spend a Hope to add one of your Experiences to their roll alongside your advantage die.</p><p>When making a Tag Team Roll, you can roll a <strong>d20</strong> as your Hope Die.</p>",
+  "domain": "kh-command",
+  "recallCost": 1,
+  "level": 3,
+  "type": "ability",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 42,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "fire-team"
+  }
+ },
+ "_key": "!items!YsfeBUrdaAW53KXE"
+}

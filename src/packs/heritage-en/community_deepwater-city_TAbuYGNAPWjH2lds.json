@@ -1,0 +1,29 @@
+{
+ "_id": "TAbuYGNAPWjH2lds",
+ "name": "Deepwater City",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/deepwater-city.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 9000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Being from a Deepwater City means you grew up beneath the surface, in a place like the Gungan city of Otoh Gunga or the undersea cities of Mon Cala. Some of these cities are open to the water, while others keep their air behind walls or bubble-like force fields. People who live there check the seals, watch the currents, and know what to do when an alarm sounds. Many deepwater cities have little to do with the people on the surface, and visitors can wait a long time to be trusted.</p><p>Deepwater folk are often calm, cautious, communal, private, proud, and stubborn.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-en.Item.v6YKMabJInWjSizy"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "deepwater-city"
+  }
+ },
+ "effects": [],
+ "_key": "!items!TAbuYGNAPWjH2lds"
+}

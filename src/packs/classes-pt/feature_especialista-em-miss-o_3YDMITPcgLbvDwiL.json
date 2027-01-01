@@ -1,0 +1,57 @@
+{
+ "_id": "3YDMITPcgLbvDwiL",
+ "name": "Especialista em Missão",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "EXGnHLbHlVKitJBY",
+ "sort": 102,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 27,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Sua Experiência Operações Especiais aumenta para +3. Uma vez por descanso, quando fizer um teste que a utilize, você pode rolar um <strong>d20</strong> como seu Dado de Esperança.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "HTBbjHbVP0PYcfct": {
+    "type": "effect",
+    "_id": "HTBbjHbVP0PYcfct",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!3YDMITPcgLbvDwiL"
+}

@@ -1,0 +1,172 @@
+/* Kyberheart: pele da ficha de personagem (sobre a ficha-base do sistema) */
+@font-face{font-family:"KH Aurebesh";src:url(../assets/fonts/aurebesh.ttf)}
+@font-face{font-family:"KH Title";src:url(../assets/fonts/federo-latin-400-normal.woff2)}
+@font-face{font-family:"KH Body";font-weight:400;src:url(../assets/fonts/barlow-latin-400-normal.woff2)}
+@font-face{font-family:"KH Body";font-weight:600;src:url(../assets/fonts/barlow-latin-600-normal.woff2)}
+@font-face{font-family:"KH Label";font-weight:600;src:url(../assets/fonts/barlow-semi-condensed-latin-600-normal.woff2)}
+@font-face{font-family:"KH Label";font-weight:700;src:url(../assets/fonts/barlow-semi-condensed-latin-700-normal.woff2)}
+
+.application.sheet.daggerheart.dh-style.kh{
+  --kh-gold:#d9a441;--kh-gold-d:#7d5a1c;--kh-blue:#4aa8ff;--kh-hp:#e0343f;--kh-st:#e0a92e;
+  --kh-bg:#07090e;--kh-bg-rgb:7 9 14;--kh-panel:#10151fd9;--kh-panel2:#1a2230;--kh-line:#33415a;
+  --kh-ink:#f3efe6;--kh-dim:#a9b2c2;--kh-plate:#05070b;--kh-plate-ink:#fff;--kh-cover-op:.95;
+  --kh-accent:var(--kh-c1,#b9531a);--kh-accent2:var(--kh-c2,#946400);
+  --dh-font-body:"KH Body";--dh-font-title:"KH Title";
+  color:var(--kh-ink);font-family:"KH Body",sans-serif;border:0;border-radius:0;box-shadow:none;
+  background:linear-gradient(160deg,var(--kh-gold),var(--kh-gold-d) 18%,#2b3342 45%,var(--kh-gold-d) 85%,var(--kh-gold));
+  clip-path:polygon(26px 0,100% 0,100% calc(100% - 26px),calc(100% - 26px) 100%,0 100%,0 26px);
+}
+.kh.kh-light.application.sheet.daggerheart.dh-style{
+  --kh-bg:#f4f1ea;--kh-bg-rgb:244 241 234;--kh-panel:#fffffff0;--kh-panel2:#fff;--kh-line:#cfc8b8;
+  --kh-ink:#15171c;--kh-dim:#5d6068;--kh-gold:#a8741a;--kh-blue:#1f6fc0;--kh-hp:#b51f2b;--kh-st:#8f6a0a;
+}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .window-content{
+  position:relative;background:var(--kh-bg);margin:2px;width:calc(100% - 4px);height:calc(100% - 4px);color:var(--kh-ink);
+  clip-path:polygon(25px 0,100% 0,100% calc(100% - 25px),calc(100% - 25px) 100%,0 100%,0 25px);
+  grid-template-columns:280px 1fr;overflow:hidden;
+}
+/* imagem de fundo */
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .window-content::before{
+  content:"";position:absolute;inset:0 0 auto 230px;height:400px;background:var(--kh-cover) 42% 0/cover;opacity:var(--kh-cover-op);
+  -webkit-mask:linear-gradient(#000 52%,#0000),linear-gradient(90deg,#0000,#000 22%);-webkit-mask-composite:source-in;
+  mask:linear-gradient(#000 52%,#0000),linear-gradient(90deg,#0000,#000 22%);mask-composite:intersect;pointer-events:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .window-content::after{
+  content:"";position:absolute;inset:0 0 auto 280px;height:400px;pointer-events:none;
+  background:linear-gradient(90deg,#05070b90,#05070b30 60%,#05070b10);-webkit-mask:linear-gradient(#000 55%,#0000);mask:linear-gradient(#000 55%,#0000)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .window-content>*{position:relative;z-index:1}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh>.window-header{position:absolute;z-index:5;right:8px;top:6px;left:auto;width:auto;background:none;border:0;height:28px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh>.window-header .window-title{display:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh>.window-header button{color:#fff;background:none;border:0;text-shadow:0 0 6px #000}
+
+/* lateral */
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-sidebar-sheet{width:280px;min-width:280px;border:0;background:linear-gradient(#0000 180px,rgb(var(--kh-bg-rgb)) 300px);overflow:hidden}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-sidebar-sheet .portrait{border:0;height:290px;flex:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-sidebar-sheet .portrait>img{width:280px;height:290px;object-fit:cover;object-position:50% 12%;border:0;border-radius:0;
+  -webkit-mask:linear-gradient(#000 76%,#0000),linear-gradient(270deg,#0000,#000 14%);-webkit-mask-composite:source-in;mask:linear-gradient(#000 76%,#0000),linear-gradient(270deg,#0000,#000 14%);mask-composite:intersect}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-sidebar-sheet .portrait::after{content:"";position:absolute;left:0;top:26px;width:6px;height:170px;
+  background:linear-gradient(var(--kh-accent) 50%,var(--kh-accent2) 50%)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-sidebar-sheet .info-section{top:-44px;margin-bottom:-38px;gap:9px;padding:0 14px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-sidebar-sheet .resources-section{justify-content:space-between;gap:8px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-section,.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-number{display:flex;flex-direction:column;align-items:stretch;filter:drop-shadow(0 3px 5px #0009)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-section{flex:1}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-section .status-value,.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-number .status-value,.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-sidebar-sheet .info-section .stat-row .status-number:not(.horizontal) .status-value{
+  position:relative;width:100%;height:42px;padding:0;display:flex;align-items:center;justify-content:center;gap:5px;border:0;border-radius:0;
+  background:var(--kh-plate);color:#fff;font:700 24px "KH Label",sans-serif;clip-path:polygon(10px 0,100% 0,100% 100%,0 100%,0 10px)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-section .status-value input,.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-number .status-value input{background:none!important;border:0!important;color:#fff;font:inherit!important;width:30px;text-align:right;padding:0;outline:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-section .bar-label,.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-number .bar-label{width:auto}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-section .progress-bar,.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-number .progress-bar{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:0;appearance:none;background:none;opacity:.9}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .progress-bar::-webkit-progress-bar{background:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-section .progress-bar::-webkit-progress-value{background:linear-gradient(90deg,#0000,var(--kh-r));border-radius:0}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-section:nth-child(1){--kh-r:var(--kh-hp)}.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-section:nth-child(2){--kh-r:var(--kh-st)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-value>*{position:relative}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-section .status-label,.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .status-number .status-label,.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-sidebar-sheet .info-section .stat-row .status-number:not(.horizontal) .status-label{
+  width:100%;background:var(--kh-r,#2b3950);color:#fff;border:0;border-radius:0;text-align:center;font:700 13px/20px "KH Label",sans-serif;text-transform:uppercase;padding:1px 0;white-space:nowrap;height:22px;
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-sidebar-sheet .stat-row{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:8px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-sidebar-sheet .stat-row .status-number.armor-slots{width:auto}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-sidebar-sheet .threshold-section{align-self:stretch;width:auto;height:30px;padding:0;gap:0;border:0;border-radius:0;justify-content:space-between;background:linear-gradient(90deg,#7a2630,#b9531a 50%,#e0343f);
+  clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-sidebar-sheet .threshold-section h4{flex:1;text-align:center;font:700 14px/30px "KH Label",sans-serif;color:#fff;margin:0;text-shadow:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-sidebar-sheet .threshold-section h4.threshold-value{flex:0 0 34px;background:var(--kh-plate);color:#fff;font-size:18px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .shortcut-items-section{padding:8px 14px 18px;-webkit-mask:none;mask:none;overflow-y:auto;scrollbar-width:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .shortcut-items-section>section .title{display:flex;gap:8px;margin:8px 0}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .shortcut-items-section side-line-div{display:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .shortcut-items-section>section .title h3{flex:1;display:flex;align-items:center;gap:8px;font:400 20px "KH Title",sans-serif;color:var(--kh-ink);text-align:left;margin:0}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .shortcut-items-section>section .title h3::before{content:"";width:9px;height:9px;background:var(--kh-gold);transform:rotate(45deg)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .shortcut-items-section>section .title h3::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--kh-gold),#0000)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .equipment-section .items-sidebar-list{gap:6px;margin:0;padding:0}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .equipment-section .inventory-item{display:grid;grid-template-columns:54px 1fr auto;column-gap:10px;padding:0 8px 0 0;min-height:48px;background:var(--kh-panel);border-left:3px solid var(--kh-gold);align-items:center}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .equipment-section .inventory-item .img-portrait{grid-row:1/3;width:54px;height:48px;background:linear-gradient(135deg,var(--kh-panel2),#0000)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .equipment-section .inventory-item .item-img{width:54px;height:48px;object-fit:contain;border:0;border-radius:0}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .equipment-section .item-name{align-self:end;font-weight:600;font-size:15px;line-height:1.1;color:var(--kh-ink)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .equipment-section .item-labels{grid-column:2;align-self:start;font-size:13px;color:var(--kh-dim)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .equipment-section .controls{grid-column:3;grid-row:1/3}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .roll-img{display:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .controls a{color:var(--kh-dim)}
+
+/* cartas na lateral */
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .loadout-section .items-sidebar-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0;margin:0 0 4px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .loadout-section .inventory-item{position:relative;display:block;height:170px;padding:0;overflow:hidden;background:var(--domain-color);transition:transform .18s,filter .18s;
+  clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .loadout-section .inventory-item:hover{transform:translateY(-4px);filter:brightness(1.15)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .loadout-section .img-portrait{position:absolute;inset:2px 2px 34px;width:auto;height:auto;overflow:hidden;clip-path:polygon(13px 0,100% 0,100% 100%,0 100%,0 13px)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .loadout-section .item-img{width:100%;height:100%;object-fit:cover;border:0;border-radius:0}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .loadout-section .inventory-item::before{content:attr(data-level);position:absolute;z-index:2;right:10px;top:0;width:28px;height:38px;padding-top:5px;text-align:center;color:#fff;background:var(--domain-color);
+  font:700 19px/1 "KH Label",sans-serif;clip-path:polygon(0 0,100% 0,100% 74%,50% 100%,0 74%)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .loadout-section .inventory-item .item-name{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;padding:0 6px 0 32px;color:#fff;font:700 15px/1 "KH Label",sans-serif;text-transform:uppercase;text-align:left}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .loadout-section .inventory-item::after{content:"";position:absolute;left:8px;bottom:8px;width:18px;height:18px;background:var(--kh-di) center/contain no-repeat}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .loadout-section .item-labels,.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .loadout-section .controls{display:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh [data-domain=kh-blade]{--kh-di:url(../assets/domains/blade.svg)}.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh [data-domain=kh-command]{--kh-di:url(../assets/domains/command.svg)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh [data-domain=kh-force]{--kh-di:url(../assets/domains/force.svg)}.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh [data-domain=kh-gunplay]{--kh-di:url(../assets/domains/gunplay.svg)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh [data-domain=kh-hunt]{--kh-di:url(../assets/domains/hunt.svg)}.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh [data-domain=kh-influence]{--kh-di:url(../assets/domains/influence.svg)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh [data-domain=kh-navigation]{--kh-di:url(../assets/domains/navigation.svg)}.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh [data-domain=kh-shadow]{--kh-di:url(../assets/domains/shadow.svg)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh [data-domain=kh-shield]{--kh-di:url(../assets/domains/shield.svg)}.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh [data-domain=kh-tech]{--kh-di:url(../assets/domains/tech.svg)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .experience-section .experience-list{gap:5px;margin:0}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .experience-section .experience-row{width:100%;background:var(--kh-panel);padding-right:8px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .experience-section .experience-value{background:var(--kh-gold)!important;color:#0b0b0d!important;height:28px!important;width:38px!important;font:700 17px/28px "KH Label",sans-serif!important;clip-path:polygon(0 0,100% 0,calc(100% - 7px) 100%,0 100%)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .experience-section .experience-name{flex:1;justify-content:flex-start;text-align:left;padding-left:4px;font-size:15px}
+
+/* cabecalho */
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet{padding:34px 0 0!important;text-shadow:0 1px 4px #000;color:#fff}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet>line-div{display:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet .name-row{align-items:center;padding-top:0}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet .name-row h1{font:400 40px/1.05 "KH Title",sans-serif;color:#fff;background:none;border:0;padding:0;margin:0;text-transform:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet .name-row .level-div{height:auto;margin:0}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet .level-div .label{display:flex;align-items:center;gap:0;margin:0;background:var(--kh-plate);border:1px solid var(--kh-gold);color:var(--kh-gold);font:700 15px "KH Label",sans-serif;text-transform:uppercase;padding:0 0 0 12px;clip-path:polygon(9px 0,100% 0,100% 100%,0 100%,0 9px)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet .level-div input{color:#fff;background:none;border:0;font:700 27px/38px "KH Label",sans-serif;height:38px;width:42px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet .character-details{color:#ffd98d;font-size:15px;font-weight:600;margin:2px 0 8px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet .character-row{margin-bottom:12px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet .hope-section,.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet .domains-section{background:none;border:0;height:34px;padding:0}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet .hope-section{gap:7px;background:#05070bcc;padding:0 14px 0 0;clip-path:polygon(0 0,100% 0,calc(100% - 9px) 100%,0 100%)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet .hope-section h4{background:#1f6fc0;color:#fff;font:700 16px/34px "KH Label",sans-serif;padding:0 16px 0 12px;margin:0;clip-path:polygon(0 0,100% 0,calc(100% - 9px) 100%,0 100%)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .hope-section .hope-value i{font-size:0;display:block;width:15px;height:15px;margin:0 2px;transform:rotate(45deg);border:2px solid #6fbcff;background:#0a1a2c}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .hope-section .hope-value i::before{content:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .hope-section .hope-value i.fa-diamond{background:#8fd0ff;box-shadow:0 0 10px 2px #3b9dff}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet .domains-section{gap:4px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .domains-section .domain{background:var(--kh-dc,#333);padding:6px 9px;height:34px;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet .character-row .domains-section .domain img{filter:none;width:22px;height:22px;border:0}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .domain:has([src*=blade]){--kh-dc:#a12a2a}.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .domain:has([src*=command]){--kh-dc:#5e6748}.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .domain:has([src*=force]){--kh-dc:#2a5cc8}.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .domain:has([src*=gunplay]){--kh-dc:#b9531a}.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .domain:has([src*=hunt]){--kh-dc:#2a8440}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .domain:has([src*=influence]){--kh-dc:#6f3fb0}.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .domain:has([src*=navigation]){--kh-dc:#946400}.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .domain:has([src*=shadow]){--kh-dc:#3d4152}.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .domain:has([src*=shield]){--kh-dc:#12707f}.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .domain:has([src*=tech]){--kh-dc:#7a4b26}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .downtime-section button{width:36px;height:34px;background:#05070bcc;border:1px solid #ffffff40;border-radius:0;color:#ffd98d}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-header-sheet .character-traits{max-width:none;margin:0 0 10px;gap:7px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-traits .trait{flex:1;min-width:0;filter:drop-shadow(0 3px 5px #000a)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-traits .trait .trait-name{height:21px;line-height:21px;margin:0;padding:0;background:var(--kh-plate);border:0;border-top:2px solid var(--kh-gold);border-radius:0;color:#fff;font:700 13px/19px "KH Label",sans-serif;text-transform:uppercase}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-traits .tier-mark{display:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-traits .trait-value-area{width:100%;height:42px;background:var(--kh-panel2);color:var(--kh-ink);text-shadow:none;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,12px 100%,0 calc(100% - 12px))}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-traits .trait-value-area svg{display:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-traits .trait-value-area .trait-value{margin:0;font:700 27px "KH Label",sans-serif}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-traits .with-spellcasting .trait-name{background:var(--kh-gold);color:#0b0b0d;text-shadow:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-traits .with-spellcasting .trait-value-area{background:linear-gradient(var(--kh-gold-d),#20180a);color:#fff}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-traits .spellcasting-mark{display:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .character-traits .trait:hover{filter:brightness(1.3)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .tab-navigation line-div{display:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .tab-navigation .navigation-container{display:flex;align-items:stretch;padding:0 15px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .tab-navigation .navigation-inner-container{flex:1}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .tab-navigation nav.tabs{display:flex;gap:3px;border:0;margin:0;padding:0;justify-content:stretch;height:auto}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .tab-navigation nav.tabs a{flex:1;text-align:center;padding:0;background:#05070bd0;color:#d6dbe4;font:700 15px/34px "KH Label",sans-serif;text-transform:uppercase;text-shadow:none;border:0;opacity:1;clip-path:polygon(8px 0,100% 0,100% 100%,0 100%,0 8px)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .tab-navigation nav.tabs a.active{background:var(--kh-accent);color:#fff}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .tab-navigation button{background:none;border:0;color:#ffd98d;margin:0}
+
+/* conteudo */
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .window-content .tab.active{margin:0;padding:12px 15px 16px;min-height:0;overflow:hidden;border-top:3px solid var(--kh-accent);background:linear-gradient(rgb(var(--kh-bg-rgb)/.86),rgb(var(--kh-bg-rgb)) 140px)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .features-sections{height:100%;overflow-y:auto;padding:0 6px 0 0;display:flex;flex-direction:column;gap:14px;-webkit-mask:none;mask:none;scrollbar-width:thin;scrollbar-color:var(--kh-gold) #0000}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset.drop-section{position:relative;margin:0;padding:38px 0 0;border:0;border-radius:0;background:var(--kh-panel);flex:none;clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset.drop-section legend{position:absolute;top:0;left:0;right:0;width:100%;height:30px;display:flex;align-items:center;padding:0 12px;background:linear-gradient(90deg,var(--kh-plate) 60%,var(--kh-accent));color:#fff;border:0;border-radius:0;font:700 16px "KH Label",sans-serif;text-transform:uppercase;text-align:left}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset.drop-section:nth-child(even) legend{background:linear-gradient(90deg,var(--kh-plate) 60%,var(--kh-accent2))}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset.drop-section legend a{color:#fff}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset.drop-section legend::before{content:"";width:9px;height:9px;margin-right:9px;background:var(--kh-gold);transform:rotate(45deg)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset.drop-section legend::after{content:"KYBERHEART";margin-left:auto;font:11px "KH Aurebesh";color:#fff;opacity:.75}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset .items-list{gap:0;padding:0;margin:0}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset .inventory-item{padding:7px 12px 9px;border:0;border-bottom:1px solid var(--kh-line)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset .inventory-item:last-child{border:0}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset .inventory-item-header{display:flex;align-items:center;gap:12px;min-height:44px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset .img-portrait{width:44px;height:44px;flex:none}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset .item-img{width:44px;height:44px;object-fit:cover;border:0;border-radius:0;clip-path:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset .item-label{flex:1}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset .item-name{font-weight:600;font-size:17px;color:var(--kh-ink)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset .item-buttons{display:flex;gap:8px;padding:2px 0 0 56px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset .item-buttons button{width:auto;height:28px;padding:0 14px 0 10px;background:#173a63;border:0;border-radius:0;color:#dff0ff;font:700 14px/28px "KH Label",sans-serif;clip-path:polygon(0 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset .item-buttons button:hover{background:#1f6fc0}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh fieldset .item-buttons button i{margin-right:6px}
+
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh.kh-light .character-sidebar-sheet .portrait>img{-webkit-mask:linear-gradient(#000 76%,#0000);mask:linear-gradient(#000 76%,#0000)}

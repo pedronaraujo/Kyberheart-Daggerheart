@@ -1,0 +1,27 @@
+{
+ "_id": "KrKyDxsykNAbdKcm",
+ "name": "Common Ground",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "S2ewTxxoUZ52vUf5",
+ "sort": 101,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 15,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>When you learn what the other party wants with Silver Tongue, you or an ally taking part in the conversation gets a spent Resolve Die back. If neither of you has spent one, you have advantage on your next Presence Roll with them.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!KrKyDxsykNAbdKcm"
+}

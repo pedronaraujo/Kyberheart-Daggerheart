@@ -1,0 +1,75 @@
+{
+ "_id": "8YD0bQSJvULu1oeT",
+ "name": "Fúria Desenfreada",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 20000,
+ "system": {
+  "description": "<p><em>Bem pelo meio da cantina, e não sobra ninguém de pé.</em></p><p><strong>Gaste 3 Esperanças</strong> para disparar em linha reta pelo campo de batalha até um ponto em alcance Distante, atacando todos os adversários no alcance da sua arma ao longo desse trajeto. Escolha a ordem em que causa dano aos alvos contra os quais teve sucesso. Para o primeiro, role o dano da arma com um bônus de +1 na Proficiência. Depois, remova um dado da sua rolagem de dano e cause o dano restante ao próximo alvo. Continue removendo um dado a cada alvo seguinte até não haver mais dados de dano ou adversários.</p><p>Você não pode mirar o mesmo adversário mais de uma vez por ataque.</p>",
+  "domain": "kh-blade",
+  "recallCost": 1,
+  "level": 10,
+  "type": "ability",
+  "actions": {
+   "agip6A1OhuSYlCKZ": {
+    "type": "effect",
+    "_id": "agip6A1OhuSYlCKZ",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "range": "far",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 41,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "rampage"
+  }
+ },
+ "_key": "!items!8YD0bQSJvULu1oeT"
+}

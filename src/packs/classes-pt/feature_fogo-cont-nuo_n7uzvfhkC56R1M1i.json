@@ -1,0 +1,27 @@
+{
+ "_id": "n7uzvfhkC56R1M1i",
+ "name": "Fogo Contínuo",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "EXGnHLbHlVKitJBY",
+ "sort": 121,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 27,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você suprime um alvo, ele também marca um Estresse.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!n7uzvfhkC56R1M1i"
+}

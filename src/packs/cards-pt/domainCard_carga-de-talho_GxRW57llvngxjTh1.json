@@ -1,0 +1,66 @@
+{
+ "_id": "GxRW57llvngxjTh1",
+ "name": "Carga de Talho",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 9000,
+ "system": {
+  "description": "<p><em>Abra caminho bem no meio deles.</em></p><p>Uma vez por descanso, escolha até dois adversários em alcance Próximo e faça um único ataque contra eles com uma arma corpo a corpo. Você atravessa entre eles como parte do ataque e termina em alcance Adjacente de um dos dois. Os alvos contra os quais você tiver sucesso sofrem o dano da sua arma.</p>",
+  "domain": "kh-blade",
+  "recallCost": 1,
+  "level": 5,
+  "type": "ability",
+  "actions": {
+   "KXKkQwTgOTvX8Ugx": {
+    "type": "effect",
+    "_id": "KXKkQwTgOTvX8Ugx",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 40,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "carving-charge"
+  }
+ },
+ "_key": "!items!GxRW57llvngxjTh1"
+}

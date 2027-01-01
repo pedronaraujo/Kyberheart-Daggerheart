@@ -1,0 +1,36 @@
+{
+ "_id": "73QsEAZZnERgCMRo",
+ "name": "Ás dos Ases",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 143000,
+ "system": {
+  "description": "<p><em>Poucos pilotos vivos se comparam a você.</em></p><p>Ganhe um bônus permanente de +2 em duas das suas Experiências ou um bônus permanente de +3 em uma das suas Experiências. Depois, coloque esta carta no seu cofre permanentemente.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 0,
+  "level": 9,
+  "type": "ability",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 59,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "ace-of-aces"
+  }
+ },
+ "_key": "!items!73QsEAZZnERgCMRo"
+}

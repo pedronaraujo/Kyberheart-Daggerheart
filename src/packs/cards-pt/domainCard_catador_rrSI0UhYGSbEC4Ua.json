@@ -1,0 +1,140 @@
+{
+ "_id": "rrSI0UhYGSbEC4Ua",
+ "name": "Catador",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "5ZsNnxr1bbEddDFG",
+ "sort": 95000,
+ "system": {
+  "description": "<p><em>Todo destroço e todo ermo têm algo que vale a pena levar.</em></p><p>Como um movimento de descanso adicional que você pode escolher, role um <strong>d6</strong> para ver o que você cata, ou dois <strong>d6s</strong> durante um descanso longo. Trabalhe com o Mestre para descrever cada achado e adicione-o ao seu inventário como consumível. Seu grupo pode carregar até cinco consumíveis catados ao mesmo tempo.</p><p>1. Uma barra de ração (limpe 2 de Estresse) 2. Um amuleto da sorte (ganhe 2 de Esperança) 3. Um estimulante de foco (+2 em um Teste de Foco) 4. Um adesivo de bacta (limpe <strong>1d4</strong> Pontos de Vida) 5. Um talismã de boa sorte (role novamente qualquer dado) 6. Escolha uma das opções acima.</p>",
+  "domain": "kh-hunt",
+  "recallCost": 1,
+  "level": 6,
+  "type": "ability",
+  "actions": {
+   "xkcJvM98L9jUvFcw": {
+    "type": "healing",
+    "_id": "xkcJvM98L9jUvFcw",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Recuperar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "",
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {
+      "stress": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "2"
+        },
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "stress",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      },
+      "hitPoints": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1d4"
+        },
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "hitPoints",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      },
+      "hope": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "2"
+        },
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "hope",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 52,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "scavenger"
+  }
+ },
+ "_key": "!items!rrSI0UhYGSbEC4Ua"
+}

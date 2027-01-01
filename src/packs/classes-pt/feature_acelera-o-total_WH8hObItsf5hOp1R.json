@@ -1,0 +1,36 @@
+{
+ "_id": "WH8hObItsf5hOp1R",
+ "name": "Aceleração Total",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/pilot.webp",
+ "folder": "trsxwpjxFSgqZstk",
+ "sort": 11,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 20,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Na primeira vez em uma cena que você tiver sucesso em um teste para pilotar um veículo ou em um Teste de Agilidade para manobrar, coloque um <strong>d6</strong> na sua ficha de personagem com o 2 para cima. Este é o seu Dado de Aceleração. A cada vez que você tiver sucesso em outro desses testes, aumente o valor dele em um, ou em dois se o sucesso for com Esperança, até o máximo de 6. Remova o dado no fim da cena, ou antes para fazer uma das opções a seguir. Se removê-lo antes, seu próximo sucesso em um desses testes o reinicia em 2.</p><p>Adicione o valor dele a um teste de ataque que você está prestes a fazer, ou a um teste para pilotar ou manobrar.</p><p>Use Evasiva sem marcar um Estresse, somando o valor do Dado de Aceleração em vez de rolar.</p><p>Mova você ou um veículo que esteja pilotando até uma faixa de alcance adicional como parte de uma ação.</p>",
+  "gmNotes": "",
+  "resource": {
+   "type": "diceValue",
+   "value": 0,
+   "max": "1",
+   "icon": "fa-solid fa-gauge-high",
+   "recovery": "scene",
+   "progression": "increasing",
+   "diceStates": {},
+   "dieFaces": "d6"
+  },
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!WH8hObItsf5hOp1R"
+}

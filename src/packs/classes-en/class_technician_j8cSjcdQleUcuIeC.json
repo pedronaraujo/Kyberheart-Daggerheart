@@ -1,0 +1,85 @@
+{
+ "_id": "j8cSjcdQleUcuIeC",
+ "name": "Technician",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/technician.webp",
+ "folder": "Letb13knekjciqao",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 28,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Play this class if you want to fix, build, or slice anything, and keep your crew’s machines alive.</em></p><p>Technicians are the engineers, mechanics, and slicers who keep the galaxy’s machines running and its locked systems open. Hyperdrives burn out, droids develop strange habits, and most secured doors are run by a computer that can be sliced.</p><p>Some technicians grew up in salvage yards and junk shops, rebuilding whatever the scavengers dragged in, while others learned in shipyards, military motor pools, or the back rooms where slicers trade their secrets. Members of this class tend to see the world as a series of problems with solutions.</p><p>Many talk to droids as colleagues and to their ships as old friends, and more than a few travel with a droid they built or rescued themselves. Most crews value a good technician above almost anyone else aboard.</p><p><strong>Clothes:</strong> Grease-stained coveralls, a heavy tool belt, magnifying goggles, a datapad strapped to the forearm, a jacket covered in patches</p><p><strong>Personality:</strong> A tinkerer, a raccoon, a puzzle box, an old astromech, a beehive</p><p><strong>Experiences:</strong> Traded with the Jawas, Hyperdrive Specialist, Sliced the Banking Clan, Droid Rights Advocate, Hit It Until It Works, Shut Them All Down</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-navigation",
+   "kh-tech"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-en.Item.EclMrnYBYL0Q0B2M",
+   "Compendium.kyberheart-daggerheart.gear-en.Item.6vnf8ip0qzMiV1Id"
+  ],
+  "hitPoints": 5,
+  "evasion": 11,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.fUngKhpN55RffIUd"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.xwE7bKg1hIBYNS7p"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.EclMrnYBYL0Q0B2M",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.6vnf8ip0qzMiV1Id"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 0,
+    "strength": -1,
+    "finesse": 1,
+    "instinct": 1,
+    "presence": 0,
+    "knowledge": 2
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-en.Item.VMYFWNRwaI5yAwTZ",
+   "suggestedSecondaryWeapon": "Compendium.kyberheart-daggerheart.gear-en.Item.TfwS3qsknGfCVwMZ",
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-en.Item.njQcxUHJWn7dkmK3"
+  },
+  "backgroundQuestions": [
+   "What machine did you build that you’re proudest of, and where is it now?",
+   "What system did you slice into that you should have left alone?",
+   "Which droid is your oldest friend, and how did you meet?"
+  ],
+  "connections": [
+   "What did I break that you had to fix?",
+   "Why do I trust your work with my life?",
+   "What did you build for me, and why haven’t I used it yet?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "technician"
+  }
+ },
+ "effects": [],
+ "_key": "!items!j8cSjcdQleUcuIeC"
+}

@@ -1,0 +1,66 @@
+{
+ "_id": "k1UUhB8Zf8MC0W2b",
+ "name": "Infrared Sight",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/rodian.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 111,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>You see heat, even in darkness. When you study a creature, object, or place, you can <strong>mark a Stress</strong> to ask the GM one question about what its heat shows, such as how recently someone was here or how many are hiding behind the crates.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "8ytSenFKo4NkRS5A": {
+    "type": "effect",
+    "_id": "8ytSenFKo4NkRS5A",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Mark 1 Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/rodian.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!k1UUhB8Zf8MC0W2b"
+}

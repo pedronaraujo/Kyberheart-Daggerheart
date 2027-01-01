@@ -1,0 +1,37 @@
+{
+ "_id": "VXFfhBciEFFigCOX",
+ "name": "Duros",
+ "type": "ancestry",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/duros.webp",
+ "folder": "3gJifwpIbOtlY0lD",
+ "sort": 1000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Blue-green humanoids from Duro, with large red eyes and long, noseless faces.</p>",
+  "gmNotes": "",
+  "features": [
+   {
+    "type": "primary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-en.Item.VMj9s0WqtaWDecni"
+   },
+   {
+    "type": "secondary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-en.Item.JxJMOCtGX4Exkqjy"
+   }
+  ],
+  "loreReference": null
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "ancestry": "duros"
+  }
+ },
+ "effects": [],
+ "_key": "!items!VXFfhBciEFFigCOX"
+}

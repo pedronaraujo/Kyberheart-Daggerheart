@@ -1,0 +1,27 @@
+{
+ "_id": "Z8KeUTU8zM9Qe5WZ",
+ "name": "Nascido na Multidão",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/city-world.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 70,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você tem vantagem em testes para se orientar em uma cidade, despistar um perseguidor na multidão ou encontrar uma pessoa, negócio ou serviço específico.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!Z8KeUTU8zM9Qe5WZ"
+}

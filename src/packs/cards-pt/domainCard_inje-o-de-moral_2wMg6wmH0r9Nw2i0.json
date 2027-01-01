@@ -1,0 +1,85 @@
+{
+ "_id": "2wMg6wmH0r9Nw2i0",
+ "name": "Injeção de Moral",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 27000,
+ "system": {
+  "description": "<p><em>Um tiro perfeito, e o esquadrão inteiro comemora.</em></p><p>Uma vez por descanso, quando você tiver um sucesso crítico em um ataque, todos os aliados em alcance Muito Próximo podem recuperar um Estresse ou ganhar uma Esperança.</p>",
+  "domain": "kh-command",
+  "recallCost": 1,
+  "level": 3,
+  "type": "ability",
+  "actions": {
+   "BcDixdRJbmWSdvfG": {
+    "type": "healing",
+    "_id": "BcDixdRJbmWSdvfG",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "friendly",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "veryClose",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 42,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "morale-boost"
+  }
+ },
+ "_key": "!items!2wMg6wmH0r9Nw2i0"
+}

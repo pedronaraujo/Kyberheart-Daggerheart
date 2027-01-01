@@ -1,0 +1,27 @@
+{
+ "_id": "Z8KeUTU8zM9Qe5WZ",
+ "name": "Crowd-Born",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/city-world.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 70,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>You have advantage on rolls to navigate a city, lose a pursuer in a crowd, or find a specific person, business, or service.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!Z8KeUTU8zM9Qe5WZ"
+}

@@ -1,0 +1,66 @@
+{
+ "_id": "6Z8oyQuUj5jclBxx",
+ "name": "Fogo em Marcha",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "EXGnHLbHlVKitJBY",
+ "sort": 122,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 27,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Uma vez por descanso, <strong>gaste uma Esperança</strong> para fazer um ataque contra todos os adversários em alcance Muito Próximo de um ponto dentro do alcance da sua arma. Cada alvo que você atingir fica suprimido.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "eEZ9gUcdn8zBMdKx": {
+    "type": "effect",
+    "_id": "eEZ9gUcdn8zBMdKx",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!6Z8oyQuUj5jclBxx"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "c5nW4ufyzlUFcqBz",
+ "name": "Laços com o Submundo",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/syndicate.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 140,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você tem vantagem em testes para negociar com criminosos, encontrar um mercado negro ou repassar mercadorias roubadas.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!c5nW4ufyzlUFcqBz"
+}

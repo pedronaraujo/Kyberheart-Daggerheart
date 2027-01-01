@@ -1,0 +1,75 @@
+{
+ "_id": "mLNRL7hi7WZ1V7Zs",
+ "name": "Galactic Renown",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 124000,
+ "system": {
+  "description": "<p><em>Worlds remember what you did for them.</em></p><p>Once per session, when you make your name known, <strong>spend 3 Hope</strong>. A faction or power in the system chooses to help you: the GM tells you who they are, and they give you one of the following:</p><p>Safe passage through their space. A ship for one journey. A squad for one scene (see Squads). A meeting with anyone they can reach.</p>",
+  "domain": "kh-influence",
+  "recallCost": 2,
+  "level": 10,
+  "type": "ability",
+  "actions": {
+   "QpX0gfWsxDx3VUdL": {
+    "type": "effect",
+    "_id": "QpX0gfWsxDx3VUdL",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 3,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "session",
+     "consumeOnSuccess": false
+    },
+    "name": "Spend 3 Hope",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 56,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "galactic-renown"
+  }
+ },
+ "_key": "!items!mLNRL7hi7WZ1V7Zs"
+}

@@ -1,0 +1,90 @@
+{
+ "_id": "dN6nmN52eQECdHEr",
+ "name": "Not on My Watch",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 37000,
+ "system": {
+  "description": "<p><em>“You don’t get to quit on me. Not today.”</em></p><p>Once per long rest, when you or an ally within Far range marks their last Hit Point or last Stress, make a <strong>Focus Roll (14)</strong>. On a success, each ally within Far range gains a Hope and clears 2 Stress.</p>",
+  "domain": "kh-command",
+  "recallCost": 2,
+  "level": 8,
+  "type": "spell",
+  "actions": {
+   "JIs6ocKmOpsbABjw": {
+    "type": "attack",
+    "_id": "JIs6ocKmOpsbABjw",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Focus Roll",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 14,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 44,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "not-on-my-watch"
+  }
+ },
+ "_key": "!items!dN6nmN52eQECdHEr"
+}

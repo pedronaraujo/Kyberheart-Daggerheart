@@ -1,0 +1,104 @@
+{
+ "_id": "33rjIGsjcejRL80m",
+ "name": "Estação Médica",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 201000,
+ "system": {
+  "description": "<p><em>Um kit de campo completo, pronto para o que aparecer.</em></p><p>Durante um descanso, quando você monta seu kit de campo, cada aliado ou droide que descansa com você limpa um Ponto de Vida ou Estresse adicional. Além disso, uma vez por descanso longo, você pode tratar um mal grave em uma criatura ou droide que consiga tocar, como um veneno, uma doença ou uma pane incapacitante: ele acaba.</p>",
+  "domain": "kh-tech",
+  "recallCost": 2,
+  "level": 6,
+  "type": "spell",
+  "actions": {
+   "5XhJU2LCjrcr5g4y": {
+    "type": "healing",
+    "_id": "5XhJU2LCjrcr5g4y",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Recuperar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {
+      "hitPoints": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "hitPoints",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 68,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "med-station"
+  }
+ },
+ "_key": "!items!33rjIGsjcejRL80m"
+}

@@ -1,0 +1,89 @@
+{
+ "_id": "GJTLdSvebdgOKpRd",
+ "name": "Guardião",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/guardian.webp",
+ "folder": "bz0oSGd0dKs4gfa7",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 16,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Jogue com esta classe se quiser levar um sabre de luz para a batalha e usar a Força para proteger seus amigos ou subjugar seus inimigos.</em></p><p>Guardiões são usuários da Força que lutam com um sabre de luz e carregam a Força em cada movimento, de um disparo de blaster defletido a um salto sobre um abismo. Por mil gerações, os Cavaleiros Jedi serviram como guardiões da paz e da justiça na República, e muitos deles passaram a vida em campo: mantendo a ordem em mundos distantes, protegendo diplomatas e, quando as Guerras Clônicas começaram, comandando exércitos. Os Sith também treinavam seus aprendizes para a batalha, mas com fins muito diferentes.</p><p>Depois que o Império caçou os Jedi quase até a extinção, carregar um sabre de luz se tornou algo perigoso. Um guardião pode ser um sobrevivente daquele expurgo, um estudante treinado em segredo por um mestre escondido ou alguém que encontrou uma lâmina antiga e aprendeu a usá-la por conta própria. Enquanto alguns lutam para proteger quem está ao redor, outros procuram o oponente mais forte do lugar e medem forças com ele. A maioria dos guardiões mostra o seu melhor quando a luta começa.</p><p><strong>Roupas:</strong> Vestes com capuz, uma túnica cinturada com um sabre no quadril, armadura acolchoada gasta, um manto de viagem castigado pelo tempo, uma túnica preta blindada</p><p><strong>Personalidade:</strong> Uma sentinela, uma muralha, uma lâmina desembainhada, um incêndio, uma tempestade</p><p><strong>Experiências:</strong> Comandou Clones como Padawan, Guarda do Templo, Fugiu do Inquisitorius, Construí Meu Próprio Sabre de Luz, Treinou com o Visor Abaixado, Eu Tenho o Terreno Elevado</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-force",
+   "kh-blade"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.rl6B0r5SRdFm5PVg",
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.t5x4ucP8PdsnI4Uy"
+  ],
+  "hitPoints": 6,
+  "evasion": 10,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.Dvn2rFoksELLZfPW"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.0wB80mhd6zDlbizy"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.zSeVGbktWGVfk8Tb"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.rl6B0r5SRdFm5PVg",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.t5x4ucP8PdsnI4Uy"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 1,
+    "strength": 1,
+    "finesse": 0,
+    "instinct": 2,
+    "presence": 0,
+    "knowledge": -1
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.sKaDps97DPKAt4ki",
+   "suggestedSecondaryWeapon": null,
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-pt.Item.TELyfbSO6gH2BNWF"
+  },
+  "backgroundQuestions": [
+   "Quem primeiro reconheceu sua ligação com a Força, e o que essa pessoa pediu em troca?",
+   "Quem ensinou você a lutar com um sabre de luz, e o que aconteceu com essa pessoa?",
+   "Você já perdeu uma luta que importava. Quem derrotou você, e o que isso lhe custou?"
+  ],
+  "connections": [
+   "Certa vez usei a Força para salvar sua vida. O que isso me custou?",
+   "Por que você sempre fica atrás de mim quando o tiroteio começa?",
+   "O que você me viu fazer em uma luta que ainda não consegue explicar?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "guardian"
+  }
+ },
+ "effects": [],
+ "_key": "!items!GJTLdSvebdgOKpRd"
+}

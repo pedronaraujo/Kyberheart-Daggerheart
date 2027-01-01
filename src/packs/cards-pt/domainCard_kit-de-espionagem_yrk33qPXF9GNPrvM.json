@@ -1,0 +1,240 @@
+{
+ "_id": "yrk33qPXF9GNPrvM",
+ "name": "Kit de Espionagem",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 151000,
+ "system": {
+  "description": "<p><em>Uma holomáscara, uma conexão de mira e uma isca igualzinha a você.</em></p><p><strong><em>Holomáscara:</em></strong> Você altera sua aparência e suas roupas com uma máscara holográfica para não ser reconhecido. Ela não concede bônus contra um exame atento.</p><p><strong><em>Conexão Tática:</em></strong> <strong>Gaste 2 Esperanças</strong> para vincular você ou um aliado em alcance Próximo à sua conexão de mira. Da próxima vez que o alvo fizer um ataque, ele pode atingir um alvo adicional dentro do alcance contra o qual seu teste de ataque teria sucesso. Você só pode manter a conexão em uma criatura por vez.</p><p><strong><em>Holoisca:</em></strong> Faça um <strong>Teste de Foco (14)</strong>. Em um sucesso, projete um holograma temporário, não maior que você, em alcance Próximo, que dura enquanto você olhar para ele. Ele resiste a um exame até que um observador esteja em alcance Adjacente.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 2,
+  "level": 2,
+  "type": "grimoire",
+  "actions": {
+   "Brfq07A9czyQmhNI": {
+    "type": "effect",
+    "_id": "Brfq07A9czyQmhNI",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "JYv2cBZXB4AUe0Np",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "name": "Holomáscara",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "self",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "3QGK8Yabfy4NQmxl": {
+    "type": "effect",
+    "_id": "3QGK8Yabfy4NQmxl",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 2,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "AxIZEuWdBW2JdLQF",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "friendly",
+     "amount": 1
+    },
+    "name": "Conexão Tática",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "close",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "L06hgvQVquiGOe8A": {
+    "type": "attack",
+    "_id": "L06hgvQVquiGOe8A",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 14,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Holoisca",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "close",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 60,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Conexão Tática",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "transfer": false,
+   "_id": "AxIZEuWdBW2JdLQF",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!yrk33qPXF9GNPrvM.AxIZEuWdBW2JdLQF"
+  },
+  {
+   "name": "Holomáscara",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "transfer": false,
+   "_id": "JYv2cBZXB4AUe0Np",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!yrk33qPXF9GNPrvM.JYv2cBZXB4AUe0Np"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "spy-kit"
+  }
+ },
+ "_key": "!items!yrk33qPXF9GNPrvM"
+}

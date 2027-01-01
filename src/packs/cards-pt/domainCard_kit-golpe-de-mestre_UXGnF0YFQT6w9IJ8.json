@@ -1,0 +1,128 @@
+{
+ "_id": "UXGnF0YFQT6w9IJ8",
+ "name": "Kit Golpe de Mestre",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 167000,
+ "system": {
+  "description": "<p><em>A emboscada perfeita, e nenhum pedido de socorro escapa.</em></p><p><strong><em>Emboscada Perfeita:</em></strong> Faça um <strong>Teste de Foco (18)</strong>. Uma vez por descanso longo em um sucesso, todos os adversários em alcance Distante são pegos completamente desprevenidos e não podem agir. Isso dura até que você ou um aliado faça um teste de ação contra um deles.</p><p><strong><em>Bloqueador de Comunicação:</em></strong> <strong>Gaste 5 Esperanças</strong> para bloquear todos os comunicadores e sensores em alcance Muito Distante até o seu próximo descanso. Os adversários ali não podem pedir socorro, e características que trazem os aliados deles falham.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 2,
+  "level": 10,
+  "type": "grimoire",
+  "actions": {
+   "3sCnzlqHx7hsdMIb": {
+    "type": "attack",
+    "_id": "3sCnzlqHx7hsdMIb",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Emboscada Perfeita",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 18,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   },
+   "VVjpQxJ0xYDpAJPY": {
+    "type": "effect",
+    "_id": "VVjpQxJ0xYDpAJPY",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 5,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Bloqueador de Comunicação",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "veryFar",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 62,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "masterstroke-kit"
+  }
+ },
+ "_key": "!items!UXGnF0YFQT6w9IJ8"
+}

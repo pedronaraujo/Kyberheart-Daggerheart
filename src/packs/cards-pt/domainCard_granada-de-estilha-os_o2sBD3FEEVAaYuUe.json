@@ -1,0 +1,121 @@
+{
+ "_id": "o2sBD3FEEVAaYuUe",
+ "name": "Granada de Estilhaços",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/frag-grenade.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 63000,
+ "system": {
+  "description": "<p><em>“Olha a granada!”</em></p><p><strong>Gaste uma Esperança</strong> para fazer um <strong>Teste de Agilidade</strong> contra todas as criaturas, incluindo aliados, em alcance Muito Próximo de um ponto que você possa ver em alcance Próximo. Os alvos contra os quais você tiver sucesso sofrem <strong>d8+2</strong> de dano físico usando sua Proficiência.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 1,
+  "level": 1,
+  "type": "ability",
+  "actions": {
+   "gaugGQTmECiq6ps7": {
+    "type": "attack",
+    "_id": "gaugGQTmECiq6ps7",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/frag-grenade.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": {
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "prof",
+       "flatMultiplier": 1,
+       "dice": "d8",
+       "bonus": 2
+      },
+      "applyTo": "hitPoints",
+      "base": false,
+      "resultBased": false,
+      "valueAlt": null,
+      "fullRestore": false,
+      "itemId": null,
+      "type": [
+       "physical"
+      ],
+      "includeBase": false,
+      "direct": false
+     },
+     "resources": {}
+    },
+    "roll": {
+     "type": "trait",
+     "trait": "agility",
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 48,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "frag-grenade"
+  }
+ },
+ "_key": "!items!o2sBD3FEEVAaYuUe"
+}

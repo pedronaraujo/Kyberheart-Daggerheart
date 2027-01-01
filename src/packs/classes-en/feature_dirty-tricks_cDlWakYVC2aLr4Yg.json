@@ -1,0 +1,66 @@
+{
+ "_id": "cDlWakYVC2aLr4Yg",
+ "name": "Dirty Tricks",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/scoundrel.webp",
+ "folder": "tKmqUlv9kG6gFOvp",
+ "sort": 11,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 22,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>When you succeed with Hope on an action roll against an adversary, you can <strong>mark a Stress</strong> to create an opening. The next ally to make a roll against that adversary gains a +2 bonus.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "DdqcJj1APtSaVv6R": {
+    "type": "effect",
+    "_id": "DdqcJj1APtSaVv6R",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Mark 1 Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/scoundrel.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!cDlWakYVC2aLr4Yg"
+}

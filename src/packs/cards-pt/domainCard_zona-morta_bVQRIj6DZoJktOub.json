@@ -1,0 +1,149 @@
+{
+ "_id": "bVQRIj6DZoJktOub",
+ "name": "Zona Morta",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 198000,
+ "system": {
+  "description": "<p><em>Sem alarmes, sem comunicadores, sem gritos.</em></p><p>Faça um <strong>Teste de Foco</strong> contra um alvo em alcance Próximo. Em um sucesso, <strong>gaste uma Esperança</strong> para projetar ao redor do alvo um campo abafador que abrange tudo em alcance Muito Próximo dele e o acompanha quando ele se move.</p><p>O alvo e qualquer coisa dentro da área ficam Silenciados até que o Mestre gaste um Medo no turno dele para remover essa condição, você use Zona Morta novamente ou sofra dano Maior. Enquanto estiverem Silenciados, não podem fazer barulho nem pedir ajuda ou reforços.</p>",
+  "domain": "kh-tech",
+  "recallCost": 1,
+  "level": 5,
+  "type": "spell",
+  "actions": {
+   "HqPxTsI0iEne8mQ7": {
+    "type": "attack",
+    "_id": "HqPxTsI0iEne8mQ7",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "consumeOnSuccess": true,
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "o72h6p4z1YFs773Z",
+      "onSave": false
+     }
+    ],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "close",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 67,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Zona Morta",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "transfer": false,
+   "_id": "o72h6p4z1YFs773Z",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "type": "temporary",
+     "description": "<p>Until the GM spends a Fear on their turn to clear this condition, you cast Hush again, or you take Major damage.</p>"
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": {
+    "time": 0,
+    "combat": null,
+    "combatant": null,
+    "initiative": null,
+    "round": null,
+    "turn": null
+   },
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!bVQRIj6DZoJktOub.o72h6p4z1YFs773Z"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "dead-zone"
+  }
+ },
+ "_key": "!items!bVQRIj6DZoJktOub"
+}

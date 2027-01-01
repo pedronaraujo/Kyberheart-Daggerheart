@@ -1,0 +1,81 @@
+{
+ "_id": "ZX5vNVsp21af1qL9",
+ "name": "Eyes Ahead",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
+ "folder": "idZOg6Yi9esgyu3x",
+ "sort": 11,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 24,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>When you scout an area before your party enters it, make an <strong>Instinct Roll (12)</strong>. On a success, gain a number of Scouting tokens equal to your Instinct + 1 (minimum 2). On a failure, gain one. You can scout each area only once, and you can have tokens for only one area at a time. Until your party leaves the area, you can spend a token to do one of the following:</p><p>Ask the GM a question about threats, useful terrain, or hidden routes. The GM answers honestly.</p><p>Give yourself or an ally who can hear you advantage on a roll to sneak, climb, track, or cross the terrain there.</p><p>When an attack targets you or an ally who can hear you, point out cover. The attack has disadvantage.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "RMLVrDQ2NSdIfwNF": {
+    "type": "attack",
+    "_id": "RMLVrDQ2NSdIfwNF",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Instinct Roll",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "trait",
+     "trait": "instinct",
+     "difficulty": 12,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!ZX5vNVsp21af1qL9"
+}

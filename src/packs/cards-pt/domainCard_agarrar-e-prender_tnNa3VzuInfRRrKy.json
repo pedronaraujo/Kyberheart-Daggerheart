@@ -1,0 +1,161 @@
+{
+ "_id": "tnNa3VzuInfRRrKy",
+ "name": "Agarrar e Prender",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 5000,
+ "system": {
+  "description": "<p><em>Um braço em volta do pescoço, e as algemas já estão saindo.</em></p><p>Quando você se posicionar atrás de uma criatura mais ou menos do seu tamanho, pode <strong>marcar um Estresse</strong> para puxá-la em uma imobilização com os braços, deixando-a temporariamente Vulnerável.</p><p>Quando uma criatura ataca um alvo que está Vulnerável dessa forma, ela causa <strong>2d6</strong> de dano extra.</p>",
+  "domain": "kh-blade",
+  "recallCost": 1,
+  "level": 3,
+  "type": "ability",
+  "actions": {
+   "H1rnpcor7aCajMZ1": {
+    "type": "effect",
+    "_id": "H1rnpcor7aCajMZ1",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "kgzOlx96qEWgRK5B",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Imobilizar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "SiCwHbZu4rKTibTB": {
+    "type": "damage",
+    "_id": "SiCwHbZu4rKTibTB",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "name": "Dano Extra",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 39,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Agarrar e Prender",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+   "transfer": false,
+   "_id": "kgzOlx96qEWgRK5B",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [
+    "vulnerable"
+   ],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!tnNa3VzuInfRRrKy.kgzOlx96qEWgRK5B"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "grapple-and-bind"
+  }
+ },
+ "_key": "!items!tnNa3VzuInfRRrKy"
+}

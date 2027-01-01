@@ -1,0 +1,57 @@
+{
+ "_id": "Zyyx7QcPtPGpkmZI",
+ "name": "Many Faces",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "JOOoREMjHHJJfL2U",
+ "sort": 102,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 19,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Once per session, you can reveal that you’ve been in the current scene all along, disguised as a minor character such as a guard, a servant, or a technician. With the GM’s approval, step out of that disguise wherever that character stands.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "TUpK3xTmry7XdAUp": {
+    "type": "effect",
+    "_id": "TUpK3xTmry7XdAUp",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "session",
+     "consumeOnSuccess": false
+    },
+    "name": "Use",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!Zyyx7QcPtPGpkmZI"
+}

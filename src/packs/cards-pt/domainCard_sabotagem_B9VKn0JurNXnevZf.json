@@ -1,0 +1,75 @@
+{
+ "_id": "B9VKn0JurNXnevZf",
+ "name": "Sabotagem",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/sabotage.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 149000,
+ "system": {
+  "description": "<p><em>Um fio solto aqui, um parafuso espanado ali, e ninguém jamais vai saber.</em></p><p>Quando nenhum inimigo estiver observando você, <strong>gaste uma Esperança</strong> para adulterar uma arma, veículo, porta ou máquina sem vigilância que você possa tocar. Na próxima vez que alguém usar o item, ele falha: um ataque com ele erra, um veículo morre ou uma porta não abre. Um veículo enguiçado ou uma porta emperrada continuam assim até que alguém gaste uma ação para consertar.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 1,
+  "level": 1,
+  "type": "ability",
+  "actions": {
+   "Nk7l6xBHkS3M24iF": {
+    "type": "effect",
+    "_id": "Nk7l6xBHkS3M24iF",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/sabotage.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 60,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "sabotage"
+  }
+ },
+ "_key": "!items!B9VKn0JurNXnevZf"
+}

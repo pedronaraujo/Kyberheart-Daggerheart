@@ -1,0 +1,29 @@
+{
+ "_id": "yKb2LgOU5QS0wODH",
+ "name": "Espacial",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/spacer.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 12000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Ser um Espacial significa que você cresceu a bordo de naves e estações espaciais, raramente pisando em um planeta por muito tempo. Seu lar era a tripulação de um cargueiro, uma plataforma de mineração ou um comboio mercante saltando de porto em porto. Você cresceu conhecendo cada escotilha e passagem de serviço a bordo, quais oficiais de espaçoporto podiam ser subornados e quais superstições mantinham a sorte de uma nave. Muitos espaciais se sentem inquietos em um planeta.</p><p>Os Espaciais costumam ser adaptáveis, de espírito livre, práticos, inquietos, supersticiosos e muito unidos.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.xkXNzQ7hXsilSmSm"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "spacer"
+  }
+ },
+ "effects": [],
+ "_key": "!items!yKb2LgOU5QS0wODH"
+}

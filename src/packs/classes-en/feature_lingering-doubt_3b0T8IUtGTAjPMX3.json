@@ -1,0 +1,27 @@
+{
+ "_id": "3b0T8IUtGTAjPMX3",
+ "name": "Lingering Doubt",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "YAhXkjL5yAs5toFv",
+ "sort": 123,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 13,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>When you use Touch Their Mind, you also have advantage on your next Presence Roll against that person.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!3b0T8IUtGTAjPMX3"
+}

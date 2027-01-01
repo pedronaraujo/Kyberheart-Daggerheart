@@ -1,0 +1,89 @@
+{
+ "_id": "63yXWQbyqyGRznmG",
+ "name": "Consular",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/consular.webp",
+ "folder": "YAhXkjL5yAs5toFv",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 12,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Jogue com esta classe se você quer sentir o que os outros não sentem, ler e influenciar mentes e usar a Força para mudar uma situação antes que ela vire briga.</em></p><p>Consulares são usuários da Força cujos maiores dons são os da mente. Eles sentem as emoções que os outros tentam esconder, pressentem o perigo antes que chegue e às vezes conseguem colocar um pensamento na cabeça de alguém com poucas palavras ditas em voz baixa. Nos tempos da República, os Jedi eram frequentemente enviados como embaixadores e mediadores para resolver disputas entre mundos antes que virassem guerras. Outros Jedi passavam a vida em estudo e meditação, buscando na Força visões do que estava por vir.</p><p>Os Consulares carregam sabres de luz e sabem usá-los, mas a maioria prefere encerrar uma luta antes que ela comece. Desde a queda dos Jedi, muitos aprenderam a esconder suas habilidades, usando um toque leve na mente de um guarda ou uma palavra discreta no ouvido certo. Enquanto alguns seguem os ensinamentos dos Jedi, outros usam os mesmos dons para amedrontar, enganar e controlar as pessoas ao redor, como faziam os Sith.</p><p><strong>Roupas:</strong> Mantos esvoaçantes, o traje formal de um diplomata, camadas envoltas, uma capa com capuz, um casaco simples de viajante</p><p><strong>Personalidade:</strong> Um monge, um eremita, um farol, um lago sereno, um sussurro</p><p><strong>Experiências:</strong> Mediador da República, Ensinou os Younglings, Eremita do Deserto, Estudioso de Antigas Profecias, Uma Palavra no Ouvido Certo, Seus Olhos Podem Enganar Você</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-influence",
+   "kh-force"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.bxO4Bn386oa7dWNQ",
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.kocKICEO0KtERpiy"
+  ],
+  "hitPoints": 6,
+  "evasion": 10,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.6jlbToHXqJyvqkoq"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.zDMcf4jPNOv0UlaG"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.RelnVBWQB0ddeUW6"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.bxO4Bn386oa7dWNQ",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.kocKICEO0KtERpiy"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 0,
+    "strength": -1,
+    "finesse": 1,
+    "instinct": 2,
+    "presence": 1,
+    "knowledge": 0
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.sKaDps97DPKAt4ki",
+   "suggestedSecondaryWeapon": null,
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-pt.Item.TELyfbSO6gH2BNWF"
+  },
+  "backgroundQuestions": [
+   "Você já teve a mesma visão mais de uma vez. O que você vê, e por que teme que ela se torne realidade?",
+   "O que você deixou para trás quando escolheu seu caminho, e você se arrepende disso às vezes?",
+   "Em que mente você já tocou sem permissão, e o que encontrou lá?"
+  ],
+  "connections": [
+   "O que eu senti em você na primeira vez que nos encontramos?",
+   "Por que você não confia totalmente em mim quando invoco a Força?",
+   "O que eu lhe disse sobre seu futuro que você tem tentado esquecer?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "consular"
+  }
+ },
+ "effects": [],
+ "_key": "!items!63yXWQbyqyGRznmG"
+}

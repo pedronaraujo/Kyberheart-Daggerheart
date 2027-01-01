@@ -1,0 +1,37 @@
+{
+ "_id": "DYbCaF0xG9zwYjXy",
+ "name": "Ithorian",
+ "type": "ancestry",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/ithorian.webp",
+ "folder": "3gJifwpIbOtlY0lD",
+ "sort": 5000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Um povo do mundo florestal de Ithor, muitas vezes chamado de cabeça-de-martelo, com o pescoço curvo e uma boca de cada lado.</p>",
+  "gmNotes": "",
+  "features": [
+   {
+    "type": "primary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.l42zuA0XKK0rNWSb"
+   },
+   {
+    "type": "secondary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.biN1I98t2w4pEMSF"
+   }
+  ],
+  "loreReference": null
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "ancestry": "ithorian"
+  }
+ },
+ "effects": [],
+ "_key": "!items!DYbCaF0xG9zwYjXy"
+}

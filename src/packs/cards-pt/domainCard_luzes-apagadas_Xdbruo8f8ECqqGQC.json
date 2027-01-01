@@ -1,0 +1,201 @@
+{
+ "_id": "Xdbruo8f8ECqqGQC",
+ "name": "Luzes Apagadas",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 208000,
+ "system": {
+  "description": "<p><em>Todas as luzes da instalação morrem de uma vez.</em></p><p>Faça um <strong>Teste de Foco (16)</strong>. Uma vez por descanso longo, em um sucesso, mergulhe toda a área em alcance Distante em uma escuridão completa através da qual só você e seus aliados conseguem enxergar. Testes de ataque têm desvantagem quando miram você ou um aliado dentro dessa escuridão.</p><p>Além disso, quando você ou um aliado tiver um sucesso com Esperança contra um adversário dentro dessa escuridão, o alvo deve marcar um Estresse.</p><p>Este efeito dura até o Mestre gastar um Medo no turno dele para removê-lo ou até você sofrer dano Severo.</p>",
+  "domain": "kh-tech",
+  "recallCost": 2,
+  "level": 10,
+  "type": "spell",
+  "actions": {
+   "CYeqXnsh0mK5GQJS": {
+    "type": "attack",
+    "_id": "CYeqXnsh0mK5GQJS",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": true
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "7gmgAdWvyf8DmBe1",
+      "onSave": false
+     }
+    ],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 16,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "far",
+    "areas": [
+     {
+      "name": "Luzes Apagadas",
+      "type": "placed",
+      "shape": "emanation",
+      "size": "far",
+      "effects": [],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   },
+   "AC8A5na1E5PCuuMW": {
+    "type": "damage",
+    "_id": "AC8A5na1E5PCuuMW",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "stress": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "stress",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "name": "Recuperar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 68,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Luzes Apagadas",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "transfer": false,
+   "_id": "7gmgAdWvyf8DmBe1",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.disadvantageSources",
+      "value": "Attacking you or an ally within this eclipse's shadow",
+      "priority": null,
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!Xdbruo8f8ECqqGQC.7gmgAdWvyf8DmBe1"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "lights-out"
+  }
+ },
+ "_key": "!items!Xdbruo8f8ECqqGQC"
+}

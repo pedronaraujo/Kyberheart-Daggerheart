@@ -1,0 +1,27 @@
+{
+ "_id": "4yvt4c81HjeqoQ36",
+ "name": "Saber Proibido",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/sith-acolytes.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 10,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 34,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você tem vantagem em testes para lembrar ou reconhecer os costumes dos Sith e do lado sombrio, decifrar textos e artefatos antigos ou esconder suas verdadeiras intenções.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!4yvt4c81HjeqoQ36"
+}

@@ -1,0 +1,66 @@
+{
+ "_id": "DLYwRIoyYhpj0gsg",
+ "name": "Contorcionismo",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/mirialan.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 81,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando fosse ficar Imobilizado, você pode <strong>marcar um Estresse</strong> para se soltar e evitar a condição.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "t3M2bwph7Opon5wc": {
+    "type": "effect",
+    "_id": "t3M2bwph7Opon5wc",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/mirialan.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!DLYwRIoyYhpj0gsg"
+}

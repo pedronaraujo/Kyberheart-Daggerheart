@@ -1,0 +1,37 @@
+{
+ "_id": "x30yiADj5jLfiBoZ",
+ "name": "Nautolan",
+ "type": "ancestry",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/nautolan.webp",
+ "folder": "3gJifwpIbOtlY0lD",
+ "sort": 10000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Humanoides anfíbios de Glee Anselm, com olhos grandes e escuros e longos tentáculos que crescem da cabeça.</p>",
+  "gmNotes": "",
+  "features": [
+   {
+    "type": "primary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.abU4MAgsgY5UOWk6"
+   },
+   {
+    "type": "secondary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.qV9emxbm8WKuPspc"
+   }
+  ],
+  "loreReference": null
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "ancestry": "nautolan"
+  }
+ },
+ "effects": [],
+ "_key": "!items!x30yiADj5jLfiBoZ"
+}

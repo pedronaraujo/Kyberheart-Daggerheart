@@ -1,0 +1,29 @@
+{
+ "_id": "nICBidE5YR0C2sdj",
+ "name": "Minidroide",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "awy7gvyLmGR3ceLP",
+ "sort": 4900,
+ "system": {
+  "description": "<p>Reconfigure este minúsculo droide no formato de um animal pequeno, e ele se comporta como esse animal. Ele mantém a memória e a personalidade em todas as formas.</p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 50,
+   "table": "loot"
+  }
+ },
+ "_key": "!items!nICBidE5YR0C2sdj"
+}

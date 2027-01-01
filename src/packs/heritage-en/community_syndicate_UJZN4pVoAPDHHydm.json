@@ -1,0 +1,29 @@
+{
+ "_id": "UJZN4pVoAPDHHydm",
+ "name": "Syndicate",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/syndicate.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 14000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Being part of a Syndicate means you grew up in the galaxy’s underworld, among the Hutt cartels and the smaller crews that answer to them. Spice runs, protection rackets, and smuggling routes were the family business. Syndicate members can be anyone from a crime lord’s heir to a street-level runner, but all of them live by codes that are enforced swiftly and without mercy.</p><p>Syndicate members are often calculating, charming, cutthroat, opportunistic, shrewd, and tenacious.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-en.Item.c5nW4ufyzlUFcqBz"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "syndicate"
+  }
+ },
+ "effects": [],
+ "_key": "!items!UJZN4pVoAPDHHydm"
+}

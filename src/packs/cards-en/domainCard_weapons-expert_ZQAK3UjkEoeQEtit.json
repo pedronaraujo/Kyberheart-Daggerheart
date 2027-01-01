@@ -1,0 +1,75 @@
+{
+ "_id": "ZQAK3UjkEoeQEtit",
+ "name": "Weapons Expert",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 6000,
+ "system": {
+  "description": "<p><em>Vibroaxe, force pike, or a bent pipe: you know how to use it.</em></p><p>You can use a different character trait for an equipped weapon, rather than the trait the weapon calls for.</p><p>When you deal damage, you can <strong>mark a Stress</strong> to use the maximum result of one of your damage dice instead of rolling it.</p>",
+  "domain": "kh-blade",
+  "recallCost": 1,
+  "level": 3,
+  "type": "ability",
+  "actions": {
+   "h5yNLdkwZbk0dl1A": {
+    "type": "effect",
+    "_id": "h5yNLdkwZbk0dl1A",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Mark 1 Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 39,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "weapons-expert"
+  }
+ },
+ "_key": "!items!ZQAK3UjkEoeQEtit"
+}

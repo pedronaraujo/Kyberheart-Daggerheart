@@ -1,0 +1,90 @@
+{
+ "_id": "oeBtaUFiNlj95oty",
+ "name": "Sow Dissent",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 113000,
+ "system": {
+  "description": "<p><em>A few words about who’s really in charge, and their loyalty cracks.</em></p><p>Make a <strong>Focus Roll</strong> against a Leader adversary within Close range whose followers can hear you. On a success, they stop trusting its orders: until the end of the scene, each time it uses a feature that commands or summons other adversaries, the GM must spend an additional Fear.</p><p>If there’s no Leader in the scene, you can make the roll against a group of Minions within Close range who can hear you instead. On a success, they lose their nerve and flee.</p>",
+  "domain": "kh-influence",
+  "recallCost": 1,
+  "level": 4,
+  "type": "spell",
+  "actions": {
+   "zSrV9mfQy5LFfI2z": {
+    "type": "attack",
+    "_id": "zSrV9mfQy5LFfI2z",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Focus Roll",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 55,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "sow-dissent"
+  }
+ },
+ "_key": "!items!oeBtaUFiNlj95oty"
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "1ihbsCcZl6M56iAi",
+ "name": "Voz da Razão",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 111000,
+ "system": {
+  "description": "<p><em>Quando você fala, até senhores da guerra param para ouvir.</em></p><p>Você fala com uma autoridade sem igual. Você recebe um bônus de +2 em testes de ação para apaziguar situações violentas ou convencer alguém a seguir sua liderança.</p><p>Além disso, os momentos de aperto lhe dão coragem. Quando todos os seus espaços de Estresse estiverem marcados, você ganha +1 de bônus na Proficiência para rolagens de dano.</p>",
+  "domain": "kh-influence",
+  "recallCost": 1,
+  "level": 3,
+  "type": "ability",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 54,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "voice-of-reason"
+  }
+ },
+ "_key": "!items!1ihbsCcZl6M56iAi"
+}

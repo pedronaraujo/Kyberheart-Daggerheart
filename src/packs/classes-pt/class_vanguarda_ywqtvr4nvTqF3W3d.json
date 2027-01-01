@@ -1,0 +1,89 @@
+{
+ "_id": "ywqtvr4nvTqF3W3d",
+ "name": "Vanguarda",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/vanguard.webp",
+ "folder": "3vIhH3U5uMFOr30n",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 30,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Jogue com esta classe se quiser se colocar entre seus amigos e o fogo dos blasters e manter a posição.</em></p><p>Vanguardas são protetores que se colocam entre os aliados e o perigo, mantendo a posição quando todos os outros recuam. Alguns são formalmente treinados para a função, como os guardas do palácio de Naboo ou a Guarda Real de vestes vermelhas que serve o Imperador, enquanto outros a assumem porque alguém de quem gostam precisa de proteção.</p><p>Guerreiros Wookiee, guarda-costas de senadores e rainhas e veteranos de mais batalhas do que conseguem contar podem ser encontrados entre eles. A força de um vanguarda vem da disciplina e da resistência.</p><p>Muitos se ligam a uma única pessoa ou causa, e para muitos essa causa se torna o grupo com quem viajam. Chefes do crime mantêm guardiões em suas portas, e mais de um já largou esse trabalho para proteger alguém que merecia.</p><p><strong>Roupas:</strong> Vestes cerimoniais carmesim sobre a armadura, uma bandoleira pesada, placas de armadura surradas, um manto grosso, um capacete de guarda com a insígnia raspada</p><p><strong>Personalidade:</strong> Uma montanha, um cão de guarda, um irmão mais velho, uma muralha, um carvalho</p><p><strong>Experiências:</strong> Ex-Guarda Real, Segurança de Cantina, Jurado por Dívida de Vida, Confere a Sala Primeiro, Fique Atrás de Mim, Arranca Braços das Juntas</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-blade",
+   "kh-shield"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.ooqCbF5UqJJnka2S",
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.fsLeRPP2aihPTHHr"
+  ],
+  "hitPoints": 7,
+  "evasion": 9,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.tNnx9ldNqmEQ6zyf"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.xwMnF4T339kkCZdW"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.Hs8WlGT75U73XBEK"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.ooqCbF5UqJJnka2S",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.fsLeRPP2aihPTHHr"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 0,
+    "strength": 2,
+    "finesse": -1,
+    "instinct": 1,
+    "presence": 1,
+    "knowledge": 0
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.tZuNfeJeUBcw2EEt",
+   "suggestedSecondaryWeapon": null,
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-pt.Item.zbYdetibAIZri1vC"
+  },
+  "backgroundQuestions": [
+   "Quem você não conseguiu proteger, e o que faz de diferente por causa disso?",
+   "Que juramento você fez, e a quem?",
+   "Quem ensinou você a lutar, e o que aconteceu com essa pessoa?"
+  ],
+  "connections": [
+   "Por que entrei na frente de um disparo de blaster que era para você?",
+   "O que você vive fazendo que torna o meu trabalho mais difícil?",
+   "Que promessa eu fiz a você, e será que a cumpri?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "vanguard"
+  }
+ },
+ "effects": [],
+ "_key": "!items!ywqtvr4nvTqF3W3d"
+}

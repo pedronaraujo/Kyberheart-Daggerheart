@@ -1,0 +1,75 @@
+{
+ "_id": "FjP7041ebzZMCuDZ",
+ "name": "Precisão de Caçador",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 78000,
+ "system": {
+  "description": "<p><em>Um tiro limpo, exatamente onde importa.</em></p><p>Uma vez por descanso longo, <strong>gaste 2 Esperanças</strong> para fazer um ataque com uma arma à distância. Em um sucesso, role o dano normalmente, e o alvo marca pelo menos 3 Pontos de Vida.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 2,
+  "level": 8,
+  "type": "ability",
+  "actions": {
+   "nt3ZnpQxLteDdULm": {
+    "type": "effect",
+    "_id": "nt3ZnpQxLteDdULm",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 2,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 2 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 50,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "hunters-precision"
+  }
+ },
+ "_key": "!items!FjP7041ebzZMCuDZ"
+}

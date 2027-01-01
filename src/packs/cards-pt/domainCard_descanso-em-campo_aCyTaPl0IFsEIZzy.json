@@ -1,0 +1,174 @@
+{
+ "_id": "aCyTaPl0IFsEIZzy",
+ "name": "Descanso em Campo",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 32000,
+ "system": {
+  "description": "<p><em>Tire cinco minutos de sono onde der.</em></p><p>Durante um descanso curto, você pode escolher um movimento de descanso longo. Você pode <strong>gastar uma Esperança</strong> para permitir que um aliado faça o mesmo.</p>",
+  "domain": "kh-command",
+  "recallCost": 1,
+  "level": 6,
+  "type": "ability",
+  "actions": {
+   "j6yFWwT7gCj2l65b": {
+    "type": "effect",
+    "_id": "j6yFWwT7gCj2l65b",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "AYeNfmnR2p5RaA4f",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 43,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Descanso em Campo",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+   "transfer": false,
+   "_id": "AYeNfmnR2p5RaA4f",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.bonuses.rest.shortRest.longMoves",
+      "type": "add",
+      "value": 1,
+      "priority": null,
+      "phase": "initial"
+     },
+     {
+      "key": "system.bonuses.rest.shortRest.shortMoves",
+      "type": "add",
+      "value": -1,
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!aCyTaPl0IFsEIZzy.AYeNfmnR2p5RaA4f"
+  },
+  {
+   "name": "Descanso em Campo",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.bonuses.rest.shortRest.longMoves",
+      "type": "add",
+      "value": 1,
+      "priority": null,
+      "phase": "initial"
+     },
+     {
+      "key": "system.bonuses.rest.shortRest.shortMoves",
+      "type": "add",
+      "value": -1,
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "_id": "Bjkli7WIXGb677Bq",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!aCyTaPl0IFsEIZzy.Bjkli7WIXGb677Bq"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "field-rest"
+  }
+ },
+ "_key": "!items!aCyTaPl0IFsEIZzy"
+}

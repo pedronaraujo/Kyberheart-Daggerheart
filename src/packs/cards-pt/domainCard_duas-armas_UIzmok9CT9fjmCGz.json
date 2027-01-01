@@ -1,0 +1,75 @@
+{
+ "_id": "UIzmok9CT9fjmCGz",
+ "name": "Duas Armas",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 73000,
+ "system": {
+  "description": "<p><em>Um para quem está na sua frente, outro para quem vier chegando por trás.</em></p><p>Enquanto você empunhar uma arma primária de longo alcance de uma mão e uma arma secundária de longo alcance, quando tiver sucesso em um ataque com a arma primária, pode <strong>marcar um Estresse</strong> para disparar as duas: role um dos dados de dano da sua arma secundária e some ao dano que você causa.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 1,
+  "level": 5,
+  "type": "ability",
+  "actions": {
+   "WlvAS7BB91FOaDZ1": {
+    "type": "effect",
+    "_id": "WlvAS7BB91FOaDZ1",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 49,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "two-guns"
+  }
+ },
+ "_key": "!items!UIzmok9CT9fjmCGz"
+}

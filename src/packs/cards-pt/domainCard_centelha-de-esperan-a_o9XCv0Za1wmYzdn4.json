@@ -1,0 +1,149 @@
+{
+ "_id": "o9XCv0Za1wmYzdn4",
+ "name": "Centelha de Esperança",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/spark-of-hope.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 23000,
+ "system": {
+  "description": "<p><em>Rebeliões se erguem sobre palavras como as suas.</em></p><p>Após um descanso longo, coloque nesta carta uma quantidade de marcadores igual à sua Presença (mínimo 1). Quando falar com um aliado, você pode gastar um marcador desta carta para dar a ele um dos seguintes benefícios:</p><p>Seu aliado recupera um Estresse. Seu aliado recupera um Ponto de Vida. Seu aliado ganha uma Esperança.</p><p>Quando fizer um descanso longo, remova todos os marcadores não gastos.</p>",
+  "domain": "kh-command",
+  "recallCost": 1,
+  "level": 1,
+  "type": "ability",
+  "actions": {
+   "r4aSs1rEIBqoukUB": {
+    "type": "healing",
+    "_id": "r4aSs1rEIBqoukUB",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Recuperar",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/spark-of-hope.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {
+      "stress": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "stress",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      },
+      "hitPoints": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "hitPoints",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      },
+      "hope": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "hope",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 42,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": {
+   "type": "simple",
+   "value": 0,
+   "max": "@system.traits.presence.value",
+   "icon": "fa-solid fa-circle-dot",
+   "recovery": "longRest",
+   "progression": "decreasing",
+   "diceStates": {},
+   "dieFaces": "d4"
+  },
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "spark-of-hope"
+  }
+ },
+ "_key": "!items!o9XCv0Za1wmYzdn4"
+}

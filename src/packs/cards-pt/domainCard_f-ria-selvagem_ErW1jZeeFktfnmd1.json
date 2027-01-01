@@ -1,0 +1,106 @@
+{
+ "_id": "ErW1jZeeFktfnmd1",
+ "name": "Fúria Selvagem",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 11000,
+ "system": {
+  "description": "<p><em>Um uivo irrompe de você, e seu próximo golpe pode arrancar um braço.</em></p><p>Antes de fazer um ataque com uma arma corpo a corpo, você pode <strong>marcar um Estresse</strong> para ganhar um bônus na rolagem de dano igual ao dobro do atributo usado no ataque. Você pode usar Fúria Selvagem duas vezes por ataque.</p>",
+  "domain": "kh-blade",
+  "recallCost": 1,
+  "level": 6,
+  "type": "ability",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 40,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Fúria Selvagem",
+   "type": "ephemeral",
+   "system": {
+    "changes": [
+     {
+      "type": "bonus",
+      "phase": "initial",
+      "priority": 20,
+      "affects": "damage",
+      "value": {
+       "multiplier": "custom",
+       "custom": "@scale * @system.traits.strength.value * 2",
+       "flatMultiplier": "1",
+       "dice": "d6",
+       "bonus": "0"
+      },
+      "damageType": null
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "conditionals": [
+     {
+      "type": "actionType",
+      "actionTypes": [
+       "attack"
+      ],
+      "traits": []
+     }
+    ],
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "availableAtMainRoll": true,
+    "costs": [
+     {
+      "scalable": true,
+      "type": "stress",
+      "value": 1,
+      "step": 1,
+      "max": 2
+     }
+    ]
+   },
+   "_id": "1VEHEkbFccdkWJIk",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!ErW1jZeeFktfnmd1.1VEHEkbFccdkWJIk"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "berserker-fury"
+  }
+ },
+ "_key": "!items!ErW1jZeeFktfnmd1"
+}

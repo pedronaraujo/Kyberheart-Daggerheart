@@ -1,0 +1,37 @@
+{
+ "_id": "yvxxtd2L7Q95gEfH",
+ "name": "Kel Dor",
+ "type": "ancestry",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/kel-dor.webp",
+ "folder": "3gJifwpIbOtlY0lD",
+ "sort": 7000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Humanoides altos e de pele coriácea de Dorin, que usam óculos para proteger os olhos e máscaras para barrar o oxigênio, que é venenoso para eles.</p>",
+  "gmNotes": "",
+  "features": [
+   {
+    "type": "primary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.QRqU7Hs7HTi093AN"
+   },
+   {
+    "type": "secondary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.nT67Dz6hv7GSWAkU"
+   }
+  ],
+  "loreReference": null
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "ancestry": "kel-dor"
+  }
+ },
+ "effects": [],
+ "_key": "!items!yvxxtd2L7Q95gEfH"
+}

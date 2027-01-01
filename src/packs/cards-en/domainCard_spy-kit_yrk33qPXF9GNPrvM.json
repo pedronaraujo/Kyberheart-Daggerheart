@@ -1,0 +1,240 @@
+{
+ "_id": "yrk33qPXF9GNPrvM",
+ "name": "Spy Kit",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 151000,
+ "system": {
+  "description": "<p><em>A holo-mask, a targeting uplink, and a decoy that looks just like you.</em></p><p><strong><em>Holo-Mask:</em></strong> You shift your appearance and clothing with a holographic mask to avoid recognition. It gives no bonus against scrutiny.</p><p><strong><em>Tactical Uplink:</em></strong> <strong>Spend 2 Hope</strong> to link yourself or an ally within Close range to your targeting uplink. The next time the target makes an attack, they can hit an additional target within range that their attack roll would succeed against. You can only maintain the uplink on one creature at a time.</p><p><strong><em>Holo-Decoy:</em></strong> Make a <strong>Focus Roll (14)</strong>. On a success, project a temporary hologram no larger than you within Close range that lasts for as long as you look at it. It holds up to scrutiny until an observer is within Melee range.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 2,
+  "level": 2,
+  "type": "grimoire",
+  "actions": {
+   "Brfq07A9czyQmhNI": {
+    "type": "effect",
+    "_id": "Brfq07A9czyQmhNI",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "JYv2cBZXB4AUe0Np",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "name": "Holo-Mask",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "self",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "3QGK8Yabfy4NQmxl": {
+    "type": "effect",
+    "_id": "3QGK8Yabfy4NQmxl",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 2,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "AxIZEuWdBW2JdLQF",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "friendly",
+     "amount": 1
+    },
+    "name": "Tactical Uplink",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "close",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "L06hgvQVquiGOe8A": {
+    "type": "attack",
+    "_id": "L06hgvQVquiGOe8A",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 14,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Holo-Decoy",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "close",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 60,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Tactical Uplink",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "transfer": false,
+   "_id": "AxIZEuWdBW2JdLQF",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!yrk33qPXF9GNPrvM.AxIZEuWdBW2JdLQF"
+  },
+  {
+   "name": "Holo-Mask",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "transfer": false,
+   "_id": "JYv2cBZXB4AUe0Np",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!yrk33qPXF9GNPrvM.JYv2cBZXB4AUe0Np"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "spy-kit"
+  }
+ },
+ "_key": "!items!yrk33qPXF9GNPrvM"
+}

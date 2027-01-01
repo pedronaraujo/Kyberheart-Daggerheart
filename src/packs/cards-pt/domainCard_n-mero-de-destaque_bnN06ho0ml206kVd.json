@@ -1,0 +1,99 @@
+{
+ "_id": "bnN06ho0ml206kVd",
+ "name": "Número de Destaque",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 79000,
+ "system": {
+  "description": "<p><em>Todos os olhos da cantina estão em você, e ninguém está vigiando a porta.</em></p><p>Uma vez por descanso, <strong>marque um Estresse</strong> para dar um show com seu blaster: um tiro acrobático, um giro, um floreio. Faça um <strong>Teste de Presença</strong> contra todos os adversários em alcance Distante que possam ver você. Os alvos contra os quais você tiver sucesso ficam distraídos até serem atacados: seus aliados têm vantagem em testes de ataque contra eles.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 2,
+  "level": 8,
+  "type": "ability",
+  "actions": {
+   "x7fWg7cT6sjZLG3Q": {
+    "type": "attack",
+    "_id": "x7fWg7cT6sjZLG3Q",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "trait",
+     "trait": "presence",
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 50,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "showstopper"
+  }
+ },
+ "_key": "!items!bnN06ho0ml206kVd"
+}

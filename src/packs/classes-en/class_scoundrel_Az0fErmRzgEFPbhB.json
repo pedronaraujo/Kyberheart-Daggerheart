@@ -1,0 +1,89 @@
+{
+ "_id": "Az0fErmRzgEFPbhB",
+ "name": "Scoundrel",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/scoundrel.webp",
+ "folder": "tKmqUlv9kG6gFOvp",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 22,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Play this class if you want to talk, cheat, and shoot your way out of trouble, always one bad deal away from a price on your head.</em></p><p>Scoundrels make their living in the places where the law can’t quite reach. Many are smugglers, gamblers, con artists, or hired guns, and they get by on charm, nerve, and a fast blaster.</p><p>Members of this class are most at home in the cantinas and spaceports of the Outer Rim, where cargo, credits, and rumors change hands every day. Crime lords such as the Hutts pay well for cargo moved quietly, and few scoundrels go long without owing one of them money.</p><p>While some care about nothing but the next score, others live by a code they would never admit to having, and more than a few have turned back to help a friend when running would have been easier.</p><p><strong>Clothes:</strong> An open-collared shirt and vest, a long spacer’s coat, a gun belt with a low-slung holster, a stolen uniform jacket, gaudy jewelry</p><p><strong>Personality:</strong> A fox, a card shark, a stray cat, a salesman, a rogue planet</p><p><strong>Experiences:</strong> Owes a Hutt Money, Gunfighter’s Reputation, Talks Past Customs, Smells a Setup, Sorry About the Mess, It’s Not My Fault</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-influence",
+   "kh-gunplay"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-en.Item.AliTFqsJU81z9Mrr",
+   "Compendium.kyberheart-daggerheart.gear-en.Item.1ecHjzbB0pppOUQl"
+  ],
+  "hitPoints": 6,
+  "evasion": 11,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.AkZ9GhqapjwcHPbJ"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.cDlWakYVC2aLr4Yg"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.KApiz0hgmIZQzOZ5"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.AliTFqsJU81z9Mrr",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.1ecHjzbB0pppOUQl"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 1,
+    "strength": -1,
+    "finesse": 2,
+    "instinct": 0,
+    "presence": 1,
+    "knowledge": 0
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-en.Item.yRoxsFWfECaS9fPo",
+   "suggestedSecondaryWeapon": "Compendium.kyberheart-daggerheart.gear-en.Item.8q9QZ0IsQ7COIwyr",
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-en.Item.cvsAQgEaKYPa8Dhk"
+  },
+  "backgroundQuestions": [
+   "Who do you owe, how much, and how close are they to collecting?",
+   "What cargo did you dump or lose that someone powerful still wants back?",
+   "Who is the one person you would never double-cross, and why?"
+  ],
+  "connections": [
+   "Why did I bail you out of that cantina brawl?",
+   "What did I win from you in a game of cards, and do you want it back?",
+   "Why do you trust me, even though you know better?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "scoundrel"
+  }
+ },
+ "effects": [],
+ "_key": "!items!Az0fErmRzgEFPbhB"
+}

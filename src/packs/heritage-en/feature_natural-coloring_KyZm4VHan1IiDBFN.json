@@ -1,0 +1,27 @@
+{
+ "_id": "KyZm4VHan1IiDBFN",
+ "name": "Natural Coloring",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/togruta.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 131,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>The coloring of your skin helps you blend in. While you stay still, you have advantage on rolls to hide.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!KyZm4VHan1IiDBFN"
+}

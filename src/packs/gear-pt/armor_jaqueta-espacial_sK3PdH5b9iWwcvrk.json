@@ -1,0 +1,47 @@
+{
+ "_id": "sK3PdH5b9iWwcvrk",
+ "name": "Jaqueta Espacial",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "0Uu0utccGWba302D",
+ "sort": 1200,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 3
+  },
+  "description": "",
+  "actions": {},
+  "tier": 1,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 5,
+   "severe": 12
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "khHiddenPockets": {
+    "value": "khHiddenPockets",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "spacers-jacket"
+  }
+ },
+ "_key": "!items!sK3PdH5b9iWwcvrk"
+}

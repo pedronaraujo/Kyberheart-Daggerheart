@@ -1,0 +1,85 @@
+{
+ "_id": "BDrDaTcXPgIw9sAi",
+ "name": "Emissário",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/envoy.webp",
+ "folder": "S2ewTxxoUZ52vUf5",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 14,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Jogue com esta classe se quiser vencer sem disparar um tiro, liderar seus aliados e mudar mentes como ninguém mais consegue.</em></p><p>Emissários são líderes e diplomatas que mudam o rumo dos acontecimentos mais vezes com palavras do que com armas. Muitos são senadores, embaixadores ou oficiais Rebeldes, e sabem ler um ambiente, conquistar uma multidão e conduzir uma negociação até o resultado que desejam.</p><p>Nos últimos anos da República, milhares de mundos enviavam representantes ao Senado em Coruscant para debater, negociar e votar. Quando o Imperador dissolveu o Senado, muitas dessas vozes se calaram, mas algumas continuaram a falar em segredo, e dos esforços delas nasceu a Aliança Rebelde. Poucos emissários têm algum poder especial próprio, e sua maior força costuma ser a confiança das pessoas que os seguem. Enquanto alguns preferem resolver conflitos na mesa de negociação, outros lideram da linha de frente quando a luta começa. Muitos emissários medem seu sucesso por quantos aliados voltam para casa em segurança.</p><p><strong>Roupas:</strong> Vestes senatoriais, um adereço de cabeça elaborado, um prático macacão branco, uma faixa oficial, um uniforme Rebelde emprestado</p><p><strong>Personalidade:</strong> Um enxadrista, um maestro, um farol, um pavão, um rio</p><p><strong>Experiências:</strong> Redator de Discursos, Acordos de Bastidores no Senado, Expulso do Senado pelo Voto, Líder de Célula Rebelde, Em Missão Diplomática, Negociações Agressivas</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-command",
+   "kh-influence"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.piltYBPBj9Tf3Qt7",
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.pTB7N8IGtJSjTopp"
+  ],
+  "hitPoints": 6,
+  "evasion": 10,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.2U1HOlNp4KxHJumi"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.tH3VdDi7wHRzw1PJ"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.piltYBPBj9Tf3Qt7",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.pTB7N8IGtJSjTopp"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 0,
+    "strength": -1,
+    "finesse": 0,
+    "instinct": 1,
+    "presence": 2,
+    "knowledge": 1
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.LjHtiiJWLE0VuexU",
+   "suggestedSecondaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.RNROR2gwNV6B18D8",
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-pt.Item.cvsAQgEaKYPa8Dhk"
+  },
+  "backgroundQuestions": [
+   "Em nome de que mundo ou povo você fala, e do que eles mais precisam?",
+   "Que tratado ou acordo que você intermediou fracassou, e quem pagou o preço?",
+   "Quem no poder deve um favor a você, e quem quer você em silêncio?"
+  ],
+  "connections": [
+   "Por que eu escuto você, mesmo quando discordo?",
+   "O que você me disse certa vez que eu nunca esqueci?",
+   "O que eu fiz que quase arruinou uma das suas negociações?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "envoy"
+  }
+ },
+ "effects": [],
+ "_key": "!items!BDrDaTcXPgIw9sAi"
+}

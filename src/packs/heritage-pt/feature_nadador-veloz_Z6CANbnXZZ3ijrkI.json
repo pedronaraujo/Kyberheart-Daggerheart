@@ -1,0 +1,27 @@
+{
+ "_id": "Z6CANbnXZZ3ijrkI",
+ "name": "Nadador Veloz",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/gungan.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 30,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você consegue respirar e se mover naturalmente debaixo d’água, e consegue prender a respiração em terra firme por muito tempo.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!Z6CANbnXZZ3ijrkI"
+}

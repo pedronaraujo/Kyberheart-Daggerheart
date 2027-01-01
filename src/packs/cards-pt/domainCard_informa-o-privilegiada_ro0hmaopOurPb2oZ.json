@@ -1,0 +1,66 @@
+{
+ "_id": "ro0hmaopOurPb2oZ",
+ "name": "Informação Privilegiada",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 165000,
+ "system": {
+  "description": "<p><em>Você sabe as senhas, as patrulhas e os pontos fracos.</em></p><p>Uma vez por descanso longo, quando você agir com base em informações que coletou antes na sessão, como uma senha, a rotação da guarda ou um ponto fraco, descreva o que descobriu. Até o fim da cena, você e todos os aliados em alcance Distante têm vantagem em testes contra as pessoas ou os lugares de que essas informações tratavam.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 2,
+  "level": 9,
+  "type": "ability",
+  "actions": {
+   "SxNtubLhzOQyBajL": {
+    "type": "effect",
+    "_id": "SxNtubLhzOQyBajL",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 62,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "inside-knowledge"
+  }
+ },
+ "_key": "!items!ro0hmaopOurPb2oZ"
+}

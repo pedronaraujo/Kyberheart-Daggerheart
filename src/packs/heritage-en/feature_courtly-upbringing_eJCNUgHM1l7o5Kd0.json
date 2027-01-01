@@ -1,0 +1,27 @@
+{
+ "_id": "eJCNUgHM1l7o5Kd0",
+ "name": "Courtly Upbringing",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/royal-court.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 60,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>You have advantage on rolls to deal with nobles and dignitaries, follow the customs of a formal occasion, or use your household’s name to get what you want.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!eJCNUgHM1l7o5Kd0"
+}

@@ -1,0 +1,47 @@
+{
+ "_id": "Q6RfKlpvKc1CwpfI",
+ "name": "Pressure Suit",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "0DH3iKr4d1UoZICu",
+ "sort": 4800,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 4
+  },
+  "description": "<p><em>TIE pilot flight suit</em></p>",
+  "actions": {},
+  "tier": 2,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 9,
+   "severe": 20
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "khSealed": {
+    "value": "khSealed",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "pressure-suit"
+  }
+ },
+ "_key": "!items!Q6RfKlpvKc1CwpfI"
+}

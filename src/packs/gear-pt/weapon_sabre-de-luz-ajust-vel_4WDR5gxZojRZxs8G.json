@@ -1,0 +1,166 @@
+{
+ "_id": "4WDR5gxZojRZxs8G",
+ "name": "Sabre de Luz Ajustável",
+ "type": "weapon",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "folder": "cPgmmcW9HcRE0iyE",
+ "sort": 17800,
+ "system": {
+  "description": "<p><em>Darth Vader’s lightsaber</em></p>",
+  "actions": {
+   "dmoNaXQFEYGbNWK7": {
+    "type": "effect",
+    "_id": "dmoNaXQFEYGbNWK7",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Sintonizar Cristal",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "tier": 2,
+  "equipped": false,
+  "secondary": false,
+  "burden": "oneHanded",
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "_id": "bxCYUzVcAfxNEv0j",
+   "baseAction": true,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": "instinct",
+    "difficulty": null,
+    "bonus": null,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "magical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   },
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": []
+  },
+  "rules": {
+   "attack": {
+    "roll": {
+     "trait": null
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 93,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "versatile": {
+    "value": "versatile",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {
+     "trait": "instinct",
+     "range": "veryClose",
+     "damage": {
+      "dice": "d6",
+      "bonus": 4,
+      "type": [
+       "magical"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "adjustable-lightsaber",
+   "attuned": true,
+   "attuneAction": "dmoNaXQFEYGbNWK7",
+   "lightsaber": true
+  }
+ },
+ "_key": "!items!4WDR5gxZojRZxs8G"
+}

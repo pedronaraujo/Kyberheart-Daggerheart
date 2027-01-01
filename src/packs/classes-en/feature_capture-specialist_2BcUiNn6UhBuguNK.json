@@ -1,0 +1,27 @@
+{
+ "_id": "2BcUiNn6UhBuguNK",
+ "name": "Capture Specialist",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "nKSgIZ70cKt5y7NH",
+ "sort": 100,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 11,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>You gain a +2 bonus to rolls to restrain, disable, or capture a creature. When you succeed with Hope on such a roll, the target becomes Vulnerable until it breaks free.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!2BcUiNn6UhBuguNK"
+}

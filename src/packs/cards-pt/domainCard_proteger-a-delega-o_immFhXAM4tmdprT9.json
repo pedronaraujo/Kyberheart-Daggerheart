@@ -1,0 +1,75 @@
+{
+ "_id": "immFhXAM4tmdprT9",
+ "name": "Proteger a Delegação",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "8xT4ReqrysmgqFQ1",
+ "sort": 172000,
+ "system": {
+  "description": "<p><em>Senadores, emissários e refugiados não morrem no seu turno.</em></p><p>Quando um ataque tiver como alvo um aliado ou PNJ em alcance Muito Próximo de você, você pode <strong>marcar um Estresse</strong> para se tornar o alvo no lugar dele. Sempre que você se tornar o alvo de um ataque no lugar de outra pessoa, com esta carta ou outra característica, e o ataque atingir você, reduza o dano em um valor igual à sua Força (mínimo 1).</p>",
+  "domain": "kh-shield",
+  "recallCost": 1,
+  "level": 2,
+  "type": "ability",
+  "actions": {
+   "YYKqvrrVWghni2B4": {
+    "type": "effect",
+    "_id": "YYKqvrrVWghni2B4",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 63,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "shield-the-delegation"
+  }
+ },
+ "_key": "!items!immFhXAM4tmdprT9"
+}

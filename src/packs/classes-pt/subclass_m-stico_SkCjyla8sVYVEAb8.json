@@ -1,0 +1,48 @@
+{
+ "_id": "SkCjyla8sVYVEAb8",
+ "name": "Místico",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "YAhXkjL5yAs5toFv",
+ "sort": 1,
+ "system": {
+  "description": "<p>Jogue de Místico se você quer enxergar o que está por vir e manter seus amigos firmes diante disso.</p>",
+  "spellcastingTrait": "instinct",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.c3krW047PLe3SDfw"
+   },
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.AAId3QKqcGUKeLlJ"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.NcCCzXmhGGZ15jvf"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.jpDN7dUW9CpuA3cA"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.qYfNjQMmCPgwQiC4"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 13,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-pt.Item.63yXWQbyqyGRznmG",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!SkCjyla8sVYVEAb8"
+}

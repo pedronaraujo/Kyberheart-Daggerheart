@@ -1,0 +1,27 @@
+{
+ "_id": "RTF4KIE39gCXBQvo",
+ "name": "Escudo Vivo",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "3vIhH3U5uMFOr30n",
+ "sort": 120,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 31,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você usar sua característica Protetor, reduza em um limiar a severidade do dano que sofrer desse ataque.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!RTF4KIE39gCXBQvo"
+}

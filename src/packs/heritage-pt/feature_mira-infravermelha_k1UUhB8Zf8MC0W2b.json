@@ -1,0 +1,66 @@
+{
+ "_id": "k1UUhB8Zf8MC0W2b",
+ "name": "Mira Infravermelha",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/rodian.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 111,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você enxerga calor, mesmo na escuridão. Quando estudar uma criatura, objeto ou lugar, você pode <strong>marcar um Estresse</strong> para fazer ao Mestre uma pergunta sobre o que o calor revela, como há quanto tempo alguém esteve ali ou quantos estão escondidos atrás dos caixotes.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "8ytSenFKo4NkRS5A": {
+    "type": "effect",
+    "_id": "8ytSenFKo4NkRS5A",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/rodian.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!k1UUhB8Zf8MC0W2b"
+}

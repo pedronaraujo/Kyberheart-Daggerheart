@@ -1,0 +1,126 @@
+{
+ "_id": "8aABtS8wHBwPGrCh",
+ "name": "Garras Dilacerantes",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/trandoshan.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 141,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Faça um <strong>Teste de Força</strong> para rasgar com suas garras um alvo em alcance Adjacente. Em um sucesso, ele fica temporariamente Vulnerável.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "adakr7GKu6TFPWvs": {
+    "type": "attack",
+    "_id": "adakr7GKu6TFPWvs",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Teste de Força",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/trandoshan.webp",
+    "range": "melee",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [
+     {
+      "_id": "9IW12dqJdRhp0760",
+      "onSave": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "trait",
+     "trait": "strength",
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [
+  {
+   "name": "Garras Dilacerantes",
+   "img": "modules/kyberheart-daggerheart/assets/art/ancestries/trandoshan.webp",
+   "_id": "9IW12dqJdRhp0760",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": "",
+     "type": "temporary"
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": false,
+   "statuses": [
+    "vulnerable"
+   ],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!8aABtS8wHBwPGrCh.9IW12dqJdRhp0760"
+  }
+ ],
+ "flags": {},
+ "_key": "!items!8aABtS8wHBwPGrCh"
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "5TlBzZmrCZs7kCha",
+ "name": "Grappling Hook",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "FIv0H5acXdU65r4o",
+ "sort": 1600,
+ "system": {
+  "description": "<p>You have advantage on rolls to climb sheer surfaces.</p><p><em>1 handful</em></p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "price": "1 handful"
+  }
+ },
+ "_key": "!items!5TlBzZmrCZs7kCha"
+}

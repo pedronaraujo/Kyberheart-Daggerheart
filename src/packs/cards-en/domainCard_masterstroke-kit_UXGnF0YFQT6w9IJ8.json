@@ -1,0 +1,128 @@
+{
+ "_id": "UXGnF0YFQT6w9IJ8",
+ "name": "Masterstroke Kit",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 167000,
+ "system": {
+  "description": "<p><em>The perfect ambush, and no call for help gets out.</em></p><p><strong><em>Perfect Ambush:</em></strong> Make a <strong>Focus Roll (18)</strong>. Once per long rest on a success, every adversary within Far range is caught completely off guard and can’t act. This lasts until you or an ally makes an action roll against one of them.</p><p><strong><em>Comm Jammer:</em></strong> <strong>Spend 5 Hope</strong> to jam every comm and sensor within Very Far range until your next rest. Adversaries there can’t call for help, and features that bring in their allies fail.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 2,
+  "level": 10,
+  "type": "grimoire",
+  "actions": {
+   "3sCnzlqHx7hsdMIb": {
+    "type": "attack",
+    "_id": "3sCnzlqHx7hsdMIb",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Perfect Ambush",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 18,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   },
+   "VVjpQxJ0xYDpAJPY": {
+    "type": "effect",
+    "_id": "VVjpQxJ0xYDpAJPY",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 5,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Comm Jammer",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "veryFar",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 62,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "masterstroke-kit"
+  }
+ },
+ "_key": "!items!UXGnF0YFQT6w9IJ8"
+}

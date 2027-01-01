@@ -1,0 +1,121 @@
+{
+ "_id": "Mjo6dWRrKubj05go",
+ "name": "Carga Moldada",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 205000,
+ "system": {
+  "description": "<p><em>Explosivo suficiente para abrir uma porta blindada.</em></p><p><strong>Gaste 2 Esperanças</strong> para instalar uma carga moldada em uma parede, porta, casco ou objeto em alcance Adjacente, ou arremessar uma em um ponto em alcance Próximo, e detone-a a qualquer momento antes do fim da cena. Cada criatura em alcance Muito Próximo dela deve fazer um Teste de Reação (17). Quem falhar sofre <strong>4d10+8</strong> de dano físico; quem tiver sucesso sofre metade. Uma parede, porta ou escotilha onde ela for instalada é arrombada pela explosão.</p>",
+  "domain": "kh-tech",
+  "recallCost": 2,
+  "level": 8,
+  "type": "spell",
+  "actions": {
+   "KFXxsucZc8c7EKBb": {
+    "type": "attack",
+    "_id": "KFXxsucZc8c7EKBb",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 2,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 2 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "melee",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": {
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "flat",
+       "flatMultiplier": 4,
+       "dice": "d10",
+       "bonus": 8
+      },
+      "applyTo": "hitPoints",
+      "base": false,
+      "resultBased": false,
+      "valueAlt": null,
+      "fullRestore": false,
+      "itemId": null,
+      "type": [
+       "physical"
+      ],
+      "includeBase": false,
+      "direct": false
+     },
+     "resources": {}
+    },
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 68,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "shaped-charge"
+  }
+ },
+ "_key": "!items!Mjo6dWRrKubj05go"
+}

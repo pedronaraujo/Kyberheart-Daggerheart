@@ -1,0 +1,66 @@
+{
+ "_id": "v6YKMabJInWjSizy",
+ "name": "Calm in the Deep",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/deepwater-city.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 90,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Once per session, when you would be forced to mark a Stress, you can <strong>spend a Hope</strong> instead.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "vTauhPoJPk9PcCZc": {
+    "type": "effect",
+    "_id": "vTauhPoJPk9PcCZc",
+    "systemPath": "actions",
+    "baseAction": false,
+    "description": "",
+    "chatDisplay": true,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "actionType": "action",
+    "triggers": [],
+    "areas": [],
+    "cost": [
+     {
+      "itemId": null,
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "session",
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Spend 1 Hope",
+    "range": "",
+    "img": "modules/kyberheart-daggerheart/assets/art/communities/deepwater-city.webp"
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!v6YKMabJInWjSizy"
+}

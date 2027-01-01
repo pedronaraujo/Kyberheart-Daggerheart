@@ -1,0 +1,98 @@
+{
+ "_id": "XGEvAlNLSXts2c1W",
+ "name": "Nothing Left to Lose",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 83000,
+ "system": {
+  "description": "<p><em>Backed into a corner, you shoot straighter.</em></p><p>When you make a successful attack against an adversary, you can <strong>mark 4 Stress</strong> to force the target to mark a number of Hit Points equal to the number of Hit Points you currently have marked instead of rolling for damage.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 0,
+  "level": 10,
+  "type": "ability",
+  "actions": {
+   "JHOajBGBfqyDp1Y2": {
+    "type": "damage",
+    "_id": "JHOajBGBfqyDp1Y2",
+    "systemPath": "actions",
+    "baseAction": false,
+    "description": "",
+    "chatDisplay": true,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "actionType": "action",
+    "triggers": [],
+    "areas": [],
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 4,
+      "itemId": null,
+      "step": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "hitPoints": {
+       "base": false,
+       "applyTo": "hitPoints",
+       "resultBased": false,
+       "value": {
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null,
+        "custom": {
+         "enabled": true,
+         "formula": "@system.resources.hitPoints.value"
+        }
+       },
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "name": "Mark 4 Stress",
+    "range": "",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 50,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "nothing-left-to-lose"
+  }
+ },
+ "_key": "!items!XGEvAlNLSXts2c1W"
+}

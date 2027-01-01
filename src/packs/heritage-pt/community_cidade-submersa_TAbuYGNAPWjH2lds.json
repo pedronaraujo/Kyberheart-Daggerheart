@@ -1,0 +1,29 @@
+{
+ "_id": "TAbuYGNAPWjH2lds",
+ "name": "Cidade Submersa",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/deepwater-city.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 9000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Vir de uma Cidade Submersa significa que você cresceu abaixo da superfície, em um lugar como a cidade Gungan de Otoh Gunga ou as cidades submarinas de Mon Cala. Algumas dessas cidades são abertas à água, enquanto outras mantêm o ar protegido por paredes ou campos de força em forma de bolha. Quem vive ali confere as vedações, observa as correntes e sabe o que fazer quando um alarme soa. Muitas cidades das profundezas têm pouco contato com o povo da superfície, e visitantes podem esperar muito tempo até ganhar confiança.</p><p>O povo das águas profundas costuma ser calmo, cauteloso, comunitário, reservado, orgulhoso e teimoso.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.v6YKMabJInWjSizy"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "deepwater-city"
+  }
+ },
+ "effects": [],
+ "_key": "!items!TAbuYGNAPWjH2lds"
+}

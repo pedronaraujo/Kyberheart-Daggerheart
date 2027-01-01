@@ -1,0 +1,89 @@
+{
+ "_id": "ch9Mdu8MGGGZfqr5",
+ "name": "Soldier",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/soldier.webp",
+ "folder": "EXGnHLbHlVKitJBY",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 26,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Play this class if you want to fight with discipline and firepower, and be the one the plan depends on.</em></p><p>Soldiers are fighters trained to work as part of a unit, with the discipline and firepower to hold a position or take one. War has shaped the galaxy for a generation. The Clone Wars filled whole worlds with clone troopers and battle droids, and the Empire that followed raised legions of stormtroopers to hold them, while the Rebellion answered with anyone willing to pick up a blaster.</p><p>A soldier might be a clone who outlived the war he was made for, a deserter from the Imperial ranks, or a volunteer who enlisted the day an occupation reached their homeworld. Whatever their history, members of this class share their training: how to move under fire, how to carry out a plan, and how to adapt when that plan falls apart. Many soldiers carry the weight of the orders they were given, and most look out for the troopers who serve beside them.</p><p><strong>Clothes:</strong> Plastoid armor with the markings painted over, olive fatigues, a battered helmet with unit stripes, an ammo bandolier, a stripped deserter’s uniform</p><p><strong>Personality:</strong> A drill sergeant, a sheepdog, a soldier ant, a brick, a veteran</p><p><strong>Experiences:</strong> Veteran of Geonosis, Homeworld Militia, Heavy Weapons Crew, Behind Enemy Lines, Knows Every Marching Song, Good Soldiers Follow Orders</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-shield",
+   "kh-command"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-en.Item.H6lWSngYNQsShDHc",
+   "Compendium.kyberheart-daggerheart.gear-en.Item.KWBIVxSJiQEGFh8q"
+  ],
+  "hitPoints": 7,
+  "evasion": 10,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.hKMYfsRabatK4M3V"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.sGIODY0rn3GVv1cj"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.5ezBRjM1vlrqqHRb"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.H6lWSngYNQsShDHc",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.KWBIVxSJiQEGFh8q"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 1,
+    "strength": 2,
+    "finesse": 1,
+    "instinct": 0,
+    "presence": 0,
+    "knowledge": -1
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-en.Item.5xx858ERq3jfeP7D",
+   "suggestedSecondaryWeapon": null,
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-en.Item.FeLkw4RbojtbSihM"
+  },
+  "backgroundQuestions": [
+   "Which army did you serve, and why did you leave it?",
+   "What battle do you still dream about?",
+   "Who from your old unit is still out there, and would they shoot you on sight?"
+  ],
+  "connections": [
+   "What order did I disobey to save your life?",
+   "Why do you keep calling me by my old rank?",
+   "What did we survive together that we never talk about?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "soldier"
+  }
+ },
+ "effects": [],
+ "_key": "!items!ch9Mdu8MGGGZfqr5"
+}

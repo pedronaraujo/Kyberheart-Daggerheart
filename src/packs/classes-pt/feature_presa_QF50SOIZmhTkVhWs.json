@@ -1,0 +1,66 @@
+{
+ "_id": "QF50SOIZmhTkVhWs",
+ "name": "Presa",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/bounty-hunter.webp",
+ "folder": "nKSgIZ70cKt5y7NH",
+ "sort": 11,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 10,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><strong>Gaste uma Esperança</strong> para nomear como sua Presa uma criatura que você possa ver ou esteja caçando ativamente. Quando aceitar um contrato pago, você pode nomear o alvo dele como sua Presa sem gastar Esperança; o cliente paga um punhado de créditos quando a Presa é capturada ou derrotada. Você pode Utilizar sua Presa como uma Experiência (+2), sem gastar Esperança, em testes para rastreá-la, identificá-la ou persegui-la. Você só pode ter uma Presa por vez.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "Q6ulY9PUdCFeaCit": {
+    "type": "effect",
+    "_id": "Q6ulY9PUdCFeaCit",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/bounty-hunter.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!QF50SOIZmhTkVhWs"
+}

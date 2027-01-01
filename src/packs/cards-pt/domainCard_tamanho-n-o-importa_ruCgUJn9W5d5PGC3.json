@@ -1,0 +1,121 @@
+{
+ "_id": "ruCgUJn9W5d5PGC3",
+ "name": "Tamanho Não Importa",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 55000,
+ "system": {
+  "description": "<p><em>O X-wing se ergue do pântano, pingando, e pousa na margem.</em></p><p><strong>Marque 2 Estresses</strong> e faça um <strong>Teste de Foco (15)</strong> para erguer um objeto ou veículo do tamanho de até um caça estelar em alcance Distante e movê-lo para qualquer lugar em alcance Distante. Você pode mantê-lo suspenso no ar até sofrer dano ou usar outra Técnica. Se você o largar sobre adversários, cada adversário em alcance Muito Próximo de onde ele cair deve fazer um Teste de Reação (15). Quem falhar sofre <strong>d20+5</strong> de dano físico usando sua Proficiência; quem tiver sucesso sofre metade do dano.</p>",
+  "domain": "kh-force",
+  "recallCost": 2,
+  "level": 7,
+  "type": "spell",
+  "actions": {
+   "zCNYyAKPxy9o4a3S": {
+    "type": "attack",
+    "_id": "zCNYyAKPxy9o4a3S",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 2,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 2 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": {
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "prof",
+       "flatMultiplier": 1,
+       "dice": "d20",
+       "bonus": 5
+      },
+      "applyTo": "hitPoints",
+      "base": false,
+      "resultBased": false,
+      "valueAlt": null,
+      "fullRestore": false,
+      "itemId": null,
+      "type": [
+       "physical"
+      ],
+      "includeBase": false,
+      "direct": false
+     },
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 15,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 46,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "size-matters-not"
+  }
+ },
+ "_key": "!items!ruCgUJn9W5d5PGC3"
+}

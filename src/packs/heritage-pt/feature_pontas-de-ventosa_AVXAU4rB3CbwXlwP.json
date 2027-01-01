@@ -1,0 +1,27 @@
+{
+ "_id": "AVXAU4rB3CbwXlwP",
+ "name": "Pontas de Ventosa",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/rodian.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 110,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você tem vantagem em testes para escalar e para se manter firme, como para resistir a ser sacudido, desarmado ou arremessado.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!AVXAU4rB3CbwXlwP"
+}

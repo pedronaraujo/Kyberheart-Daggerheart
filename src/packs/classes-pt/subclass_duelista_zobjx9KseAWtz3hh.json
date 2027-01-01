@@ -1,0 +1,48 @@
+{
+ "_id": "zobjx9KseAWtz3hh",
+ "name": "Duelista",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "bz0oSGd0dKs4gfa7",
+ "sort": 2,
+ "system": {
+  "description": "<p>Jogue com o Duelista se você quer pressionar o ataque e sobrepujar um único inimigo.</p>",
+  "spellcastingTrait": "strength",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.HVxW59cdFGZwjUIn"
+   },
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.bshA7RG1NrqE8Ao2"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.qMyNAmFIg0s6sg7Z"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.MrsIGzgZYR9xPt1R"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.0ZAuwOXR1g5tz4V2"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 17,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-pt.Item.GJTLdSvebdgOKpRd",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!zobjx9KseAWtz3hh"
+}

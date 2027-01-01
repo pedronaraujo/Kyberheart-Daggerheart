@@ -1,0 +1,27 @@
+{
+ "_id": "tv7YAqutRXPYfLqA",
+ "name": "Desert-Wise",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/dune-sea.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 110,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>You have advantage on rolls to survive and navigate wastelands, or to scavenge usable parts and supplies from wrecks.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!tv7YAqutRXPYfLqA"
+}

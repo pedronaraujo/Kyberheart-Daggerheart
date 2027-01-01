@@ -1,0 +1,36 @@
+{
+ "_id": "dlIZiBQlRQatViFl",
+ "name": "Graze",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/graze.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 1000,
+ "system": {
+  "description": "<p><em>Even a miss leaves a mark.</em></p><p>When you fail an attack with a melee weapon, the target still marks a Stress.</p>",
+  "domain": "kh-blade",
+  "recallCost": 0,
+  "level": 1,
+  "type": "ability",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 39,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "graze"
+  }
+ },
+ "_key": "!items!dlIZiBQlRQatViFl"
+}

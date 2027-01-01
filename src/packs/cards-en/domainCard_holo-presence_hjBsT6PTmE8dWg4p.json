@@ -1,0 +1,75 @@
+{
+ "_id": "hjBsT6PTmE8dWg4p",
+ "name": "Holo-Presence",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 121000,
+ "system": {
+  "description": "<p><em>Your flickering blue image addresses a council light-years away.</em></p><p>Once per long rest, <strong>mark a Stress</strong> to appear as a full-size hologram anywhere you’ve been before. You can see and hear through the hologram as though it were you, and you can speak and act socially as though you were there, but you can’t physically affect anything. Anyone who looks closely can tell it’s a hologram. This effect lasts until your next rest or the transmission is disrupted.</p>",
+  "domain": "kh-influence",
+  "recallCost": 0,
+  "level": 8,
+  "type": "spell",
+  "actions": {
+   "bjV4IGThNHUpcjPe": {
+    "type": "effect",
+    "_id": "bjV4IGThNHUpcjPe",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Mark 1 Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 56,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "holo-presence"
+  }
+ },
+ "_key": "!items!hjBsT6PTmE8dWg4p"
+}

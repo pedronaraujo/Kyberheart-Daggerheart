@@ -1,0 +1,102 @@
+{
+ "_id": "Zno0VRtVLJmgyMyz",
+ "name": "Laços e Fundas",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/canopy-clans.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 100,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Uma vez por descanso, você pode montar uma armadilha simples com materiais naturais. O primeiro adversário que passar por ela precisa ter sucesso em um Teste de Reação (13) ou fica Imobilizado até se soltar.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "ExZXPAAHvdC9Wb0B": {
+    "type": "effect",
+    "_id": "ExZXPAAHvdC9Wb0B",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/communities/canopy-clans.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "6vCWNbVxgEfJlJE2",
+      "onSave": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [
+  {
+   "name": "Laços e Fundas",
+   "img": "modules/kyberheart-daggerheart/assets/art/communities/canopy-clans.webp",
+   "_id": "6vCWNbVxgEfJlJE2",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": "",
+     "type": "temporary"
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": false,
+   "statuses": [
+    "restrained"
+   ],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!Zno0VRtVLJmgyMyz.6vCWNbVxgEfJlJE2"
+  }
+ ],
+ "flags": {},
+ "_key": "!items!Zno0VRtVLJmgyMyz"
+}

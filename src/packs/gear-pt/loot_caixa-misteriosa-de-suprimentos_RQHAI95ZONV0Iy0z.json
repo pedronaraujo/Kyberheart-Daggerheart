@@ -1,0 +1,59 @@
+{
+ "_id": "RQHAI95ZONV0Iy0z",
+ "name": "Caixa Misteriosa de Suprimentos",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "awy7gvyLmGR3ceLP",
+ "sort": 3300,
+ "system": {
+  "description": "<p>Uma vez por descanso longo, role um d12. Em 1–6, está vazia. Em 7–10, contém um consumível comum aleatório. Em 11–12, contém dois.</p>",
+  "quantity": 1,
+  "actions": {
+   "okqg4ueZPQ13A99v": {
+    "type": "effect",
+    "_id": "okqg4ueZPQ13A99v",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 34,
+   "table": "loot"
+  }
+ },
+ "_key": "!items!RQHAI95ZONV0Iy0z"
+}

@@ -1,0 +1,66 @@
+{
+ "_id": "FElC6PRFaYD6Z24m",
+ "name": "Estadista Experiente",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 116000,
+ "system": {
+  "description": "<p><em>Alguém no gabinete certo ainda atende suas ligações.</em></p><p>Uma vez por sessão, procure um oficial, senador ou administrador que lhe deva algo ou conheça você do passado. Ele concede um favor condizente com o cargo, como uma licença de atracagem, um relatório atrasado, um passe de viagem ou um aviso. Peça demais e ele recusa, para se proteger.</p>",
+  "domain": "kh-influence",
+  "recallCost": 1,
+  "level": 6,
+  "type": "ability",
+  "actions": {
+   "zZg7gceNieG9bzhG": {
+    "type": "effect",
+    "_id": "zZg7gceNieG9bzhG",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "session",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 55,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "seasoned-statesman"
+  }
+ },
+ "_key": "!items!FElC6PRFaYD6Z24m"
+}

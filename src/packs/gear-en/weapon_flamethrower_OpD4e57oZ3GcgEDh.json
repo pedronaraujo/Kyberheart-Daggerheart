@@ -1,0 +1,154 @@
+{
+ "_id": "OpD4e57oZ3GcgEDh",
+ "name": "Flamethrower",
+ "type": "weapon",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "folder": "cPgmmcW9HcRE0iyE",
+ "sort": 17300,
+ "system": {
+  "description": "<p><em>BT X-42</em></p>",
+  "actions": {
+   "dT8rMWiOk00I5zuf": {
+    "type": "effect",
+    "chatDisplay": true,
+    "name": "Burning",
+    "description": "",
+    "img": "icons/magic/fire/blast-jet-stream-embers-orange.webp",
+    "_id": "dT8rMWiOk00I5zuf",
+    "effects": [],
+    "systemPath": "actions",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "actionType": "action",
+    "triggers": [],
+    "areas": [],
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": null,
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    }
+   }
+  },
+  "tier": 2,
+  "equipped": false,
+  "secondary": false,
+  "burden": "twoHanded",
+  "attack": {
+   "name": "Attack",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "_id": "FpVgCc8Alb0IHP2a",
+   "baseAction": true,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "close",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": "instinct",
+    "difficulty": null,
+    "bonus": null,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 5
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   },
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": []
+  },
+  "rules": {
+   "attack": {
+    "roll": {
+     "trait": null
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 93,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "burning": {
+    "value": "burning",
+    "effectIds": [],
+    "actionIds": [
+     "dT8rMWiOk00I5zuf"
+    ],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "flamethrower"
+  }
+ },
+ "_key": "!items!OpD4e57oZ3GcgEDh"
+}

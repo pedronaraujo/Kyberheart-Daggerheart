@@ -1,0 +1,99 @@
+{
+ "_id": "B8d6cydTCg3i0DGV",
+ "name": "Force Absorb",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 58000,
+ "system": {
+  "description": "<p><em>You catch the lightning in your palm and send it home.</em></p><p>When you would take Force damage or damage from a blaster, you can <strong>spend any number of Hope</strong> to roll that many <strong>d6s</strong>. If any roll a 6, you turn the attack back on its source, dealing the damage to them instead.</p>",
+  "domain": "kh-force",
+  "recallCost": 1,
+  "level": 8,
+  "type": "spell",
+  "actions": {
+   "HfjSRVLhHMM47EcY": {
+    "type": "attack",
+    "_id": "HfjSRVLhHMM47EcY",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": true,
+      "key": "hope",
+      "value": 1,
+      "step": 1,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "diceSet",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "scale",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Spend X Hope",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 47,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "force-absorb"
+  }
+ },
+ "_key": "!items!B8d6cydTCg3i0DGV"
+}

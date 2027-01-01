@@ -1,0 +1,157 @@
+{
+ "_id": "ZNRLgkafWoU4jGsq",
+ "name": "Aproveitar a Brecha",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 71000,
+ "system": {
+  "description": "<p><em>Bem ali, entre o peitoral e a gola.</em></p><p>Faça um <strong>Teste de Foco</strong> contra um alvo em alcance Muito Próximo. Em um sucesso, <strong>gaste uma Esperança</strong> para enxergar as brechas nas defesas dele, reduzindo temporariamente a Dificuldade do alvo em um valor igual ao seu Conhecimento (mínimo 1).</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 1,
+  "level": 4,
+  "type": "spell",
+  "actions": {
+   "GotBfYjQS2c1ICZB": {
+    "type": "attack",
+    "_id": "GotBfYjQS2c1ICZB",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "consumeOnSuccess": true,
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "0VYCbMht9JJUgIj1",
+      "onSave": false
+     }
+    ],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "range": "veryClose",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 49,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Aproveitar a Brecha",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "transfer": false,
+   "_id": "0VYCbMht9JJUgIj1",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.difficulty",
+      "type": "add",
+      "value": "-max(ORIGIN.@system.traits.knowledge.value,1)",
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": "",
+     "type": "temporary"
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "start": {
+    "time": 0,
+    "combat": null,
+    "combatant": null,
+    "initiative": null,
+    "round": null,
+    "turn": null
+   },
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!ZNRLgkafWoU4jGsq.0VYCbMht9JJUgIj1"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "exploit-the-gap"
+  }
+ },
+ "_key": "!items!ZNRLgkafWoU4jGsq"
+}

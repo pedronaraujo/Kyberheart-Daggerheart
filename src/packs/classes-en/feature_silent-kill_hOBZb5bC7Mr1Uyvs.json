@@ -1,0 +1,27 @@
+{
+ "_id": "hOBZb5bC7Mr1Uyvs",
+ "name": "Silent Kill",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "JOOoREMjHHJJfL2U",
+ "sort": 121,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 19,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>When you defeat an adversary who was unaware of you, other adversaries don’t notice unless they can see the body, and you stay Hidden if you were.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!hOBZb5bC7Mr1Uyvs"
+}

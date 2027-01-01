@@ -1,0 +1,66 @@
+{
+ "_id": "6jlbToHXqJyvqkoq",
+ "name": "Senso de Perigo",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/consular.webp",
+ "folder": "YAhXkjL5yAs5toFv",
+ "sort": 10,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 12,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><strong>Gaste 3 Esperanças</strong> para fazer um adversário em alcance Distante rolar novamente um teste de ataque ou uma rolagem de dano.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "ojFyfwDXJg6mZ4Tw": {
+    "type": "effect",
+    "_id": "ojFyfwDXJg6mZ4Tw",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 3,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Gastar 3 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/consular.webp",
+    "range": "far",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!6jlbToHXqJyvqkoq"
+}

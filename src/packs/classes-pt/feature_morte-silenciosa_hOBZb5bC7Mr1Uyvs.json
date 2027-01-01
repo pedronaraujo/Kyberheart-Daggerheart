@@ -1,0 +1,27 @@
+{
+ "_id": "hOBZb5bC7Mr1Uyvs",
+ "name": "Morte Silenciosa",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "JOOoREMjHHJJfL2U",
+ "sort": 121,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 19,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você derrota um adversário que não tinha percebido você, os outros adversários não notam a menos que possam ver o corpo, e você continua Escondido se já estava.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!hOBZb5bC7Mr1Uyvs"
+}

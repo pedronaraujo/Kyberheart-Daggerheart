@@ -1,0 +1,66 @@
+{
+ "_id": "nxXjcgJabDWyKFND",
+ "name": "Em Movimento",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
+ "folder": "idZOg6Yi9esgyu3x",
+ "sort": 10,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 24,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><strong>Gaste 3 Esperanças</strong> para se mover até qualquer ponto em alcance Distante sem teste, mesmo através de perigos ou passando por adversários. Todos os aliados em alcance Muito Próximo de você podem se mover com você.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "jID9wSy6MrCzqe2M": {
+    "type": "effect",
+    "_id": "jID9wSy6MrCzqe2M",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 3,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 3 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!nxXjcgJabDWyKFND"
+}

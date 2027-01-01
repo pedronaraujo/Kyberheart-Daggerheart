@@ -1,0 +1,89 @@
+{
+ "_id": "63yXWQbyqyGRznmG",
+ "name": "Consular",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/consular.webp",
+ "folder": "YAhXkjL5yAs5toFv",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 12,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Play this class if you want to sense what others can’t, read and sway minds, and use the Force to change a situation before it becomes a fight.</em></p><p>Consulars are Force users whose strongest gifts are of the mind. They feel emotions others try to hide, sense danger before it arrives, and can sometimes put a thought in another person’s head with a few quiet words. In the days of the Republic, Jedi were often sent as ambassadors and mediators to settle disputes between worlds before they turned into wars. Other Jedi spent their lives in study and meditation, searching the Force for visions of what was to come.</p><p>Consulars carry lightsabers and know how to use them, but most would rather end a fight before it starts. Since the fall of the Jedi, many have learned to keep their abilities hidden, using a light touch on a guard’s mind or a quiet word in the right ear. While some follow the teachings of the Jedi, others use the same gifts to frighten, deceive, and control the people around them, as the Sith did.</p><p><strong>Clothes:</strong> Flowing robes, a diplomat’s formal wear, layered wraps, a hooded cloak, a plain traveler’s coat</p><p><strong>Personality:</strong> A monk, a hermit, a lighthouse, a still pool, a whisper</p><p><strong>Experiences:</strong> Republic Mediator, Taught the Younglings, Desert Hermit, Student of Old Prophecies, A Word in the Right Ear, Your Eyes Can Deceive You</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-influence",
+   "kh-force"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-en.Item.bxO4Bn386oa7dWNQ",
+   "Compendium.kyberheart-daggerheart.gear-en.Item.kocKICEO0KtERpiy"
+  ],
+  "hitPoints": 6,
+  "evasion": 10,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.6jlbToHXqJyvqkoq"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.zDMcf4jPNOv0UlaG"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.RelnVBWQB0ddeUW6"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.bxO4Bn386oa7dWNQ",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.kocKICEO0KtERpiy"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 0,
+    "strength": -1,
+    "finesse": 1,
+    "instinct": 2,
+    "presence": 1,
+    "knowledge": 0
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-en.Item.sKaDps97DPKAt4ki",
+   "suggestedSecondaryWeapon": null,
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-en.Item.TELyfbSO6gH2BNWF"
+  },
+  "backgroundQuestions": [
+   "You’ve had the same vision more than once. What do you see, and why do you fear it will come true?",
+   "What did you leave behind when you chose your path, and do you ever regret it?",
+   "Whose mind did you once touch without their permission, and what did you find there?"
+  ],
+  "connections": [
+   "What did I sense in you the first time we met?",
+   "Why don’t you fully trust me when I call on the Force?",
+   "What did I tell you about your future that you’ve tried to forget?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "consular"
+  }
+ },
+ "effects": [],
+ "_key": "!items!63yXWQbyqyGRznmG"
+}

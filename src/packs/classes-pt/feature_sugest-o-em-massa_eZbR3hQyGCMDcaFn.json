@@ -1,0 +1,90 @@
+{
+ "_id": "eZbR3hQyGCMDcaFn",
+ "name": "Sugestão em Massa",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "YAhXkjL5yAs5toFv",
+ "sort": 124,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 13,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Uma vez por descanso longo, <strong>gaste 3 Esperanças</strong> e faça um <strong>Teste de Foco</strong> contra cada adversário em alcance Próximo que possa ouvir você. Cada alvo contra o qual você tiver sucesso aceita temporariamente uma sugestão simples sua, desde que ela não coloque o alvo ou os aliados dele em perigo óbvio. Quando o efeito termina, eles não percebem que foram influenciados. Droides são imunes, e o Mestre pode decidir que alguns seres de vontade forte também são.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "xv3H8gelOl92BigL": {
+    "type": "attack",
+    "_id": "xv3H8gelOl92BigL",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 3,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 3 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!eZbR3hQyGCMDcaFn"
+}

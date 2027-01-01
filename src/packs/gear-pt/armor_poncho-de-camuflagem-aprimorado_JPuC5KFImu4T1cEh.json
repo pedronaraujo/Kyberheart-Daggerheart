@@ -1,0 +1,47 @@
+{
+ "_id": "JPuC5KFImu4T1cEh",
+ "name": "Poncho de Camuflagem Aprimorado",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "0DH3iKr4d1UoZICu",
+ "sort": 2100,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 4
+  },
+  "description": "",
+  "actions": {},
+  "tier": 2,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 8,
+   "severe": 18
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "khCamouflaged": {
+    "value": "khCamouflaged",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "camouflage-poncho"
+  }
+ },
+ "_key": "!items!JPuC5KFImu4T1cEh"
+}

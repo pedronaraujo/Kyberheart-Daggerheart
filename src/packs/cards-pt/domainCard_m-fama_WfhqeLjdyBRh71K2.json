@@ -1,0 +1,75 @@
+{
+ "_id": "WfhqeLjdyBRh71K2",
+ "name": "Má Fama",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 125000,
+ "system": {
+  "description": "<p><em>Seu nome é conhecido em espaçoportos por toda a galáxia.</em></p><p>As pessoas sabem quem você é e o que você fez, e tratam você de outro jeito por causa disso. Quando usar sua notoriedade para conseguir o que quer, você pode <strong>marcar um Estresse</strong> antes de rolar para ganhar um bônus de +10 no resultado. Sua comida e bebida são sempre de graça aonde quer que vá, e todo o resto que você compra tem o preço reduzido em uma bolsa de créditos (até o mínimo de um punhado).</p><p>Esta carta não conta para o máximo de 5 cartas da sua mão e não pode ser colocada no seu cofre.</p>",
+  "domain": "kh-influence",
+  "recallCost": 0,
+  "level": 10,
+  "type": "ability",
+  "actions": {
+   "6d6EHUVkBcgGiZBZ": {
+    "type": "effect",
+    "_id": "6d6EHUVkBcgGiZBZ",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 56,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "infamous"
+  }
+ },
+ "_key": "!items!WfhqeLjdyBRh71K2"
+}

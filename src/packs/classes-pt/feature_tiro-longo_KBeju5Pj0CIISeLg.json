@@ -1,0 +1,117 @@
+{
+ "_id": "KBeju5Pj0CIISeLg",
+ "name": "Tiro Longo",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
+ "folder": "idZOg6Yi9esgyu3x",
+ "sort": 12,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 24,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você fizer uma rolagem de dano com uma arma de longo alcance contra um alvo em alcance Distante ou Muito Distante, pode <strong>marcar um Estresse</strong> para ganhar um bônus de +1 na sua Proficiência.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "NRykVI1UpK9iHmSZ": {
+    "type": "effect",
+    "_id": "NRykVI1UpK9iHmSZ",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
+    "range": "",
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "lIhIVMlM4w92Mu1T",
+      "onSave": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [
+  {
+   "name": "Tiro Longo",
+   "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
+   "_id": "lIhIVMlM4w92Mu1T",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.proficiency",
+      "type": "add",
+      "value": 1,
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": "",
+     "type": "temporary"
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": false,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!KBeju5Pj0CIISeLg.lIhIVMlM4w92Mu1T"
+  }
+ ],
+ "flags": {},
+ "_key": "!items!KBeju5Pj0CIISeLg"
+}

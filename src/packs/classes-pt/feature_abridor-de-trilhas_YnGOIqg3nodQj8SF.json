@@ -1,0 +1,27 @@
+{
+ "_id": "YnGOIqg3nodQj8SF",
+ "name": "Abridor de Trilhas",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "idZOg6Yi9esgyu3x",
+ "sort": 100,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 25,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você guia o grupo por um terreno desconhecido, encontra o caminho mais seguro disponível sem precisar de teste, a menos que algo o oculte ativamente.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!YnGOIqg3nodQj8SF"
+}

@@ -1,0 +1,47 @@
+{
+ "_id": "hNox0loDgGNGuXmc",
+ "name": "Traje Reflec",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "0DH3iKr4d1UoZICu",
+ "sort": 6300,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 5
+  },
+  "description": "<p><em>Death trooper armor</em></p>",
+  "actions": {},
+  "tier": 2,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 8,
+   "severe": 18
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "khMuffled": {
+    "value": "khMuffled",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "reflec-suit"
+  }
+ },
+ "_key": "!items!hNox0loDgGNGuXmc"
+}

@@ -1,0 +1,99 @@
+{
+ "_id": "e6UJnGECck3hCANT",
+ "name": "Armadura Pesada de Assalto Lendária",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "3loFs5sqwrjxe0qP",
+ "sort": 4700,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 7
+  },
+  "description": "",
+  "actions": {},
+  "tier": 4,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 17,
+   "severe": 44
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "veryheavy": {
+    "value": "veryheavy",
+    "effectIds": [
+     "CfvEFisj0Dc3nZng"
+    ],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [
+  {
+   "name": "Muito Pesada",
+   "description": "",
+   "img": "icons/commodities/metal/ingot-stamped-steel.webp",
+   "_id": "CfvEFisj0Dc3nZng",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.evasion",
+      "type": "add",
+      "value": -2,
+      "phase": "initial"
+     },
+     {
+      "key": "system.traits.agility.value",
+      "type": "add",
+      "value": -1,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!e6UJnGECck3hCANT.CfvEFisj0Dc3nZng"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "heavy-assault-armor"
+  }
+ },
+ "_key": "!items!e6UJnGECck3hCANT"
+}

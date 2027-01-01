@@ -1,0 +1,66 @@
+{
+ "_id": "hMrjmTpDx4JJXWE1",
+ "name": "Reputação Temível",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "5ZsNnxr1bbEddDFG",
+ "sort": 101000,
+ "system": {
+  "description": "<p><em>Eles conhecem seu capacete, e sabem o que ele significa.</em></p><p>Uma vez por descanso longo, escolha quaisquer alvos em alcance Muito Próximo para reconhecerem você e o que você já fez. Os alvos precisam ter sucesso em um Teste de Reação (16) ou ficam temporariamente Horrorizados. Enquanto estiverem Horrorizados, ficam Vulneráveis.</p><p>Roube do Mestre uma quantidade de Medo igual ao número de alvos Horrorizados (até a quantidade de Medo na reserva do Mestre). Descarte o Medo roubado. Cada alvo Horrorizado marca 2 Estresses, e os Lacaios entre eles fogem.</p>",
+  "domain": "kh-hunt",
+  "recallCost": 2,
+  "level": 9,
+  "type": "spell",
+  "actions": {
+   "VD3jh63D4MftnYIp": {
+    "type": "effect",
+    "_id": "VD3jh63D4MftnYIp",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 53,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "fearsome-reputation"
+  }
+ },
+ "_key": "!items!hMrjmTpDx4JJXWE1"
+}

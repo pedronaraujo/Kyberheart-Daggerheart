@@ -1,0 +1,125 @@
+{
+ "_id": "fMxo7cetcBaU6qcS",
+ "name": "Tracking Fob",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/tracking-fob.webp",
+ "folder": "5ZsNnxr1bbEddDFG",
+ "sort": 86000,
+ "system": {
+  "description": "<p><em>The fob blinks faster. They’re close.</em></p><p>When you’re tracking a specific creature or group of creatures, you can <strong>spend any number of Hope</strong> and ask the GM that many questions from the following list:</p><p>What direction did they go? How long ago did they pass through? What were they doing in this location? How many of them were here?</p><p>If you’re tracking your Quarry, you can ask one question without spending Hope. When you encounter creatures you’ve tracked in this way, gain a +1 bonus to your Evasion against them.</p>",
+  "domain": "kh-hunt",
+  "recallCost": 0,
+  "level": 1,
+  "type": "ability",
+  "actions": {
+   "B9SdDw76DdKqAIkB": {
+    "type": "effect",
+    "_id": "B9SdDw76DdKqAIkB",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": true,
+      "key": "hope",
+      "value": 1,
+      "step": 1,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "gh6lfUMmZCQe9wYQ",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Spend X Hope",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/tracking-fob.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 51,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Tracking Fob",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/tracking-fob.webp",
+   "transfer": false,
+   "_id": "gh6lfUMmZCQe9wYQ",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.evasion",
+      "type": "add",
+      "value": "+1",
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!fMxo7cetcBaU6qcS.gh6lfUMmZCQe9wYQ"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "tracking-fob"
+  }
+ },
+ "_key": "!items!fMxo7cetcBaU6qcS"
+}

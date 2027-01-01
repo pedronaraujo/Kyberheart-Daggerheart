@@ -1,0 +1,27 @@
+{
+ "_id": "jW9FTn4qVCfaegMa",
+ "name": "Mostrar o Caminho",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "idZOg6Yi9esgyu3x",
+ "sort": 102,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 25,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Aliados que seguem sua liderança por terreno perigoso têm vantagem em testes para atravessá-lo, inclusive Testes de Reação contra os perigos dele.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!jW9FTn4qVCfaegMa"
+}

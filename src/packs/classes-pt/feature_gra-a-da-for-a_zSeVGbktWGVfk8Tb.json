@@ -1,0 +1,27 @@
+{
+ "_id": "zSeVGbktWGVfk8Tb",
+ "name": "Graça da Força",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/guardian.webp",
+ "folder": "bz0oSGd0dKs4gfa7",
+ "sort": 12,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 16,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você pode realizar à vontade façanhas inofensivas de equilíbrio com a Força, como manter-se de pé em uma saliência estreita ou em uma nave sacolejando, ou aterrissar em segurança de uma queda em alcance Distante.</p><p>Como qualquer usuário da Força, você pode tentar feitos da Força sem ter uma carta para eles, como mover um objeto com a mente (veja Feitos da Força em A Força e os Tipos de Dano).</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!zSeVGbktWGVfk8Tb"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "VMj9s0WqtaWDecni",
+ "name": "Navegador Nato",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/duros.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 10,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você nunca esquece uma rota que percorreu. Você tem vantagem em testes para navegar ou traçar um curso.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!VMj9s0WqtaWDecni"
+}

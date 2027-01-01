@@ -1,0 +1,113 @@
+{
+ "_id": "LStlWOSUvsp7EYrS",
+ "name": "Exfil Beacon",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 156000,
+ "system": {
+  "description": "<p><em>There’s always a way out, if you planned it in advance.</em></p><p><strong>Spend a Hope</strong> to plant an exfil beacon where you’re currently standing. <strong>Spend another Hope</strong> at any time before your next rest to slip away from where you are and reappear at the beacon, if there’s a way you could get there, then describe the escape route you planned. This effect ends after you reappear.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 2,
+  "level": 5,
+  "type": "spell",
+  "actions": {
+   "h8ephUsB5BOfu3lF": {
+    "type": "effect",
+    "_id": "h8ephUsB5BOfu3lF",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Plant Beacon",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "Wc1W0j5PGnUBt66E": {
+    "type": "effect",
+    "_id": "Wc1W0j5PGnUBt66E",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Return to Beacon",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 61,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "exfil-beacon"
+  }
+ },
+ "_key": "!items!LStlWOSUvsp7EYrS"
+}

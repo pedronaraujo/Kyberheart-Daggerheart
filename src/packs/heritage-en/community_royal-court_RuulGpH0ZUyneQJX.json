@@ -1,0 +1,29 @@
+{
+ "_id": "RuulGpH0ZUyneQJX",
+ "name": "Royal Court",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/royal-court.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 6000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Being part of a Royal Court means you grew up in the household of a ruling family or an elected monarch, like the Royal Palace in Theed or the palace of the Organas on Alderaan. You might have been an heir, a handmaiden, a guard’s child, or a page who carried messages between advisors. Court life runs on ceremony, and children there learn early how to address a visiting senator, when to keep quiet, and who really makes the decisions. Under the Empire, some courts keep their titles while quietly helping its enemies.</p><p>Members of a Royal Court are often composed, diplomatic, dutiful, gracious, observant, and sheltered.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-en.Item.eJCNUgHM1l7o5Kd0"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "royal-court"
+  }
+ },
+ "effects": [],
+ "_key": "!items!RuulGpH0ZUyneQJX"
+}

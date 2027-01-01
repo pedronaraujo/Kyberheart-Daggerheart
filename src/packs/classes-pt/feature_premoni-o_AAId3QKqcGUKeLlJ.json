@@ -1,0 +1,57 @@
+{
+ "_id": "AAId3QKqcGUKeLlJ",
+ "name": "Premonição",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "YAhXkjL5yAs5toFv",
+ "sort": 101,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 13,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Uma vez por sessão, você pode fazer ao Mestre uma pergunta sobre um perigo ou uma escolha que está por vir. O Mestre responde com honestidade, embora a resposta possa vir como uma visão difícil de interpretar.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "WrVmKzO5AkskEE6t": {
+    "type": "effect",
+    "_id": "WrVmKzO5AkskEE6t",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "session",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!AAId3QKqcGUKeLlJ"
+}

@@ -1,0 +1,180 @@
+{
+ "_id": "o1sakfSZLM5FczmH",
+ "name": "Meditação de Batalha",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 57000,
+ "system": {
+  "description": "<p><em>Você fecha os olhos, e o exército inteiro se move como um só.</em></p><p>Uma vez por descanso longo, você pode alcançar seus aliados através da Força e firmar o ânimo deles. Todos os aliados em alcance Distante limpam um Estresse e ganham uma Esperança cada. Além disso, seus aliados recebem vantagem em testes de ataque até que você ou um aliado role uma falha com Medo.</p>",
+  "domain": "kh-force",
+  "recallCost": 2,
+  "level": 8,
+  "type": "ability",
+  "actions": {
+   "zeG9jint6IUhQu0i": {
+    "type": "healing",
+    "_id": "zeG9jint6IUhQu0i",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "stress": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "stress",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      },
+      "hope": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "hope",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "sxVHFV1PSL3VRIfB",
+      "onSave": false
+     }
+    ],
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "name": "Recuperar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 47,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Meditação de Batalha",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+   "transfer": false,
+   "_id": "sxVHFV1PSL3VRIfB",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.advantageSources",
+      "type": "add",
+      "value": "On Attacks",
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "type": "temporary",
+     "description": "<p>Until you or an ally rolls a failure with Fear.</p>"
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": {
+    "time": 0,
+    "combat": null,
+    "combatant": null,
+    "initiative": null,
+    "round": null,
+    "turn": null
+   },
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!o1sakfSZLM5FczmH.sxVHFV1PSL3VRIfB"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "battle-meditation"
+  }
+ },
+ "_key": "!items!o1sakfSZLM5FczmH"
+}

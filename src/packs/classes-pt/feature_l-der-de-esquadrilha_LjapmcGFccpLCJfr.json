@@ -1,0 +1,57 @@
+{
+ "_id": "LjapmcGFccpLCJfr",
+ "name": "Líder de Esquadrilha",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "trsxwpjxFSgqZstk",
+ "sort": 122,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 21,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Uma vez por descanso longo, você e todos os aliados em alcance Distante, junto com quaisquer veículos que vocês estejam pilotando, recebem um bônus de +2 na Evasão até que um ataque tenha sucesso contra cada um de vocês ou a cena termine.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "Ebexb55CmpErlGvT": {
+    "type": "effect",
+    "_id": "Ebexb55CmpErlGvT",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!LjapmcGFccpLCJfr"
+}

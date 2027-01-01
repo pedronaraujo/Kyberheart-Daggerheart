@@ -1,0 +1,29 @@
+{
+ "_id": "8flQnJfuylaAkrCU",
+ "name": "City-World",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/city-world.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 7000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Being from a City-World means you grew up on a city-planet like Coruscant, where buildings cover every continent and the ground level hasn’t seen sunlight in centuries. You learned to read traffic lanes, turbolift maps, and the shifting moods of a billion strangers. Some city-world dwellers live in spires above the clouds; others never leave the lower levels. Either way, you know that anything can be found in the city if you know who to ask.</p><p>City-dwellers are often cosmopolitan, jaded, quick, savvy, streetwise, and tireless.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-en.Item.Z8KeUTU8zM9Qe5WZ"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "city-world"
+  }
+ },
+ "effects": [],
+ "_key": "!items!8flQnJfuylaAkrCU"
+}

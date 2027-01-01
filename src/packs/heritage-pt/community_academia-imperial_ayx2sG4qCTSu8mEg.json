@@ -1,0 +1,29 @@
+{
+ "_id": "ayx2sG4qCTSu8mEg",
+ "name": "Academia Imperial",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/imperial-academy.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 4000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 34,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Fazer parte de uma Academia Imperial significa que você foi moldado pelas escolas de oficiais e programas de treinamento do Império, ou de outra grande força militar galáctica. Cada hora seguia um cronograma, cada patente importava e cada fracasso era registrado. Você aprendeu os regulamentos de cor, como comandar e como obedecer, e como fazer uma burocracia ceder. Alguns formados ainda acreditam na ordem que lhes ensinaram; outros desertaram no instante em que viram para que ela servia.</p><p>Imperiais costumam ser ambiciosos, disciplinados, exigentes, metódicos, orgulhosos e implacáveis.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.uqQkcuhoI2xDZEg8"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "imperial-academy"
+  }
+ },
+ "effects": [],
+ "_key": "!items!ayx2sG4qCTSu8mEg"
+}

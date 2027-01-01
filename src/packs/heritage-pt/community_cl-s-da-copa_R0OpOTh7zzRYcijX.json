@@ -1,0 +1,29 @@
+{
+ "_id": "R0OpOTh7zzRYcijX",
+ "name": "Clãs da Copa",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/canopy-clans.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 10000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Fazer parte dos Clãs da Copa significa que você cresceu entre as aldeias no topo das árvores de um mundo florestal, como os povoados Ewok de Endor ou as cidades nas árvores wroshyr de Kashyyyk. Seu povo constrói muito acima do chão da floresta e defende seus lares com astúcia, e não com armas pesadas. As crianças aprendem a escalar antes de aprender a correr, e todos no clã sabem transformar cipós, troncos e pedras em armadilhas mortais contra invasores.</p><p>Os membros dos Clãs da Copa costumam ser espertos, ferozes, leais, acolhedores, brincalhões e territoriais.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.Zno0VRtVLJmgyMyz"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "canopy-clans"
+  }
+ },
+ "effects": [],
+ "_key": "!items!R0OpOTh7zzRYcijX"
+}

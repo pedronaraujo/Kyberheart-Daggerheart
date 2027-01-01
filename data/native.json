@@ -1,0 +1,3467 @@
+{
+ "card:Bull Rush": {
+  "score": 100,
+  "native": "Forceful Push",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Forceful_Push_z8FFPhDh2SdFkFfS.json",
+  "nums": true
+ },
+ "card:Graze": {
+  "score": 61,
+  "native": "Glancing Blow",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Glancing_Blow_nCNCqSH7UgW4O3To.json",
+  "nums": true
+ },
+ "card:Sweeping Strike": {
+  "score": 100,
+  "native": "Whirlwind",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Whirlwind_anO0arioUy7I5zBg.json",
+  "nums": true
+ },
+ "card:Aggressive Form": {
+  "score": 100,
+  "native": "Reckless",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Reckless_2ooUo2yoilGifY81.json",
+  "nums": true
+ },
+ "card:Heavy Hitter": {
+  "score": 77,
+  "native": "Body Basher",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Body_Basher_aQz8jKkCd8M9aKMA.json",
+  "nums": true
+ },
+ "card:Weapons Expert": {
+  "score": 100,
+  "native": "Versatile Fighter",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Versatile_Fighter_wQ53ImDswEHv5SGQ.json",
+  "nums": true
+ },
+ "card:Grapple and Bind": {
+  "score": 98,
+  "native": "Chokehold",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Chokehold_R5GYUalYXLLFRlNl.json",
+  "nums": true
+ },
+ "card:Duelist’s Focus": {
+  "score": 97,
+  "native": "Deadly Focus",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Deadly_Focus_xxZOXC4tiZQ6kg1e.json",
+  "nums": true
+ },
+ "card:Leaping Strike": {
+  "score": 79,
+  "native": "Boost",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Boost_VKAHS6eWz28ukcDs.json",
+  "nums": true
+ },
+ "card:Carving Charge": {
+  "score": 62,
+  "native": "Boost",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Boost_VKAHS6eWz28ukcDs.json",
+  "nums": false
+ },
+ "card:Unleashed Fury": {
+  "score": 100,
+  "native": "Champion's Edge",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Champion_s_Edge_rnejRbUQsNGX1GMC.json",
+  "nums": true
+ },
+ "card:Berserker Fury": {
+  "score": 77,
+  "native": "Rage Up",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Rage_Up_GRL0cvs96vrTDckZ.json",
+  "nums": true
+ },
+ "card:Counterattack": {
+  "score": 100,
+  "native": "Rapid Riposte",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Rapid_Riposte_tceJDcCUefrMS2Ov.json",
+  "nums": true
+ },
+ "card:Heavy Swing": {
+  "score": 90,
+  "native": "Glancing Blow",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Glancing_Blow_nCNCqSH7UgW4O3To.json",
+  "nums": true
+ },
+ "card:Not Done Yet": {
+  "score": 100,
+  "native": "Battle-Hardened",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Battle_Hardened_NeEOghgfyDUBTwBG.json",
+  "nums": true
+ },
+ "card:Shockwave Slam": {
+  "score": 98,
+  "native": "Ground Pound",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Ground_Pound_WnGldYhJPDhx8v9X.json",
+  "nums": true
+ },
+ "card:Berserk": {
+  "score": 92,
+  "native": "Frenzy",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Frenzy_MMl7abdGRLl7TJLO.json",
+  "nums": true
+ },
+ "card:Decisive Strike": {
+  "score": 100,
+  "native": "Reaper's Strike",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Reaper_s_Strike_MCgNRlh0s5XUPCfl.json",
+  "nums": true
+ },
+ "card:Glory of Battle": {
+  "score": 100,
+  "native": "Gore and Glory",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Gore_and_Glory_3zvjgZ5Od343wHzx.json",
+  "nums": true
+ },
+ "card:Rampage": {
+  "score": 100,
+  "native": "Deathrun",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Deathrun_xFOSn8IVVNizgHFq.json",
+  "nums": true
+ },
+ "card:Juggernaut": {
+  "score": 100,
+  "native": "Onslaught",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Onslaught_I7pNsQ9Yx6mRJX4V.json",
+  "nums": true
+ },
+ "card:On My Target!": {
+  "score": 57,
+  "native": "Support Tank",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Support_Tank_stId5syX7YpP2JGz.json",
+  "nums": false
+ },
+ "card:Spark of Hope": {
+  "score": 94,
+  "native": "Inspirational Words",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Inspirational_Words_cWu1o82ZF7GvnbXc.json",
+  "nums": false
+ },
+ "card:Dig In": {
+  "score": 57,
+  "native": "Shield Aura",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Shield_Aura_rfIv6lln40Fh6EIl.json",
+  "nums": false
+ },
+ "card:Battle Plan": {
+  "score": 98,
+  "native": "Strategic Approach",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Strategic_Approach_5b1awkgTmMp3FVrm.json",
+  "nums": true
+ },
+ "card:Parade-Ground Voice": {
+  "score": 57,
+  "native": "Critical Inspiration",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Critical_Inspiration_ABp9pUfBS69NomTD.json",
+  "nums": false
+ },
+ "card:Morale Boost": {
+  "score": 100,
+  "native": "Critical Inspiration",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Critical_Inspiration_ABp9pUfBS69NomTD.json",
+  "nums": true
+ },
+ "card:Fire Team": {
+  "score": 100,
+  "native": "Tactician",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Tactician_WChWEH36lUpXAC0K.json",
+  "nums": true
+ },
+ "card:Cover Me": {
+  "score": 100,
+  "native": "Support Tank",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Support_Tank_stId5syX7YpP2JGz.json",
+  "nums": true
+ },
+ "card:Rally Point": {
+  "score": 82,
+  "native": "Second Wind",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Second_Wind_ffPbSEvLuFrFsMxl.json",
+  "nums": false
+ },
+ "card:Rallying Strike": {
+  "score": 100,
+  "native": "Rousing Strike",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Rousing_Strike_pcbYD33rBBdAo5f9.json",
+  "nums": true
+ },
+ "card:Comforting Presence": {
+  "score": 100,
+  "native": "Soothing Speech",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Soothing_Speech_QED2PDYePOSTbLtC.json",
+  "nums": true
+ },
+ "card:Field Rest": {
+  "score": 100,
+  "native": "Recovery",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Recovery_gsiQFT6q3WOgqerJ.json",
+  "nums": true
+ },
+ "card:Restore Morale": {
+  "score": 92,
+  "native": "Restoration",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Restoration_wUQFsRtww18naYaq.json",
+  "nums": true
+ },
+ "card:Rally the Wounded": {
+  "score": 100,
+  "native": "Healing Strike",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Healing_Strike_XtSc0jIJLOoMTMYS.json",
+  "nums": true
+ },
+ "card:Adapt and Overcome": {
+  "score": 100,
+  "native": "Inevitable",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Inevitable_XTT8c8uJ4D7fvtbL.json",
+  "nums": true
+ },
+ "card:Move, Move, Move": {
+  "score": 100,
+  "native": "Wrangle",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Wrangle_9DwSxHoUwl8Kxj3n.json",
+  "nums": true
+ },
+ "card:Not on My Watch": {
+  "score": 62,
+  "native": "Second Wind",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Second_Wind_ffPbSEvLuFrFsMxl.json",
+  "nums": false
+ },
+ "card:Lead the Charge": {
+  "score": 100,
+  "native": "Lead by Example",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Lead_by_Example_YWCRplmtwpCjpq5i.json",
+  "nums": true
+ },
+ "card:First Aid": {
+  "score": 56,
+  "native": "Reaper's Strike",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Reaper_s_Strike_MCgNRlh0s5XUPCfl.json",
+  "nums": false
+ },
+ "card:Veteran’s Instincts": {
+  "score": 69,
+  "native": "Swift Step",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Swift_Step_H6TqCJBaa1eWEQ1z.json",
+  "nums": true
+ },
+ "card:Second Chance": {
+  "score": 100,
+  "native": "Invigoration",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Invigoration_X8OfkEoI5gLTRf1B.json",
+  "nums": true
+ },
+ "card:Force Push": {
+  "score": 78,
+  "native": "Preservation Blast",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Preservation_Blast_1p1cOmbnRd5CoKBp.json",
+  "nums": false
+ },
+ "card:Mind Trick": {
+  "score": 61,
+  "native": "Tell No Lies",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Tell_No_Lies_HTv9QEPS466WsstP.json",
+  "nums": true
+ },
+ "card:Force Leap": {
+  "score": 69,
+  "native": "Deft Maneuvers",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Deft_Maneuvers_dc4rAXlv95srZUct.json",
+  "nums": true
+ },
+ "card:Force Choke": {
+  "score": 65,
+  "native": "Bolt Beacon",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Bolt_Beacon_BNevJyGk7hmN7XOY.json",
+  "nums": false
+ },
+ "card:Force Pull": {
+  "score": 58,
+  "native": "Healing Hands",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Healing_Hands_WTlhnQMajc1r8i50.json",
+  "nums": false
+ },
+ "card:Force Flip": {
+  "score": 86,
+  "native": "Scramble",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Scramble_5bBU9jWHOuOY12lR.json",
+  "nums": true
+ },
+ "card:Force Speed": {
+  "score": 56,
+  "native": "Deft Maneuvers",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Deft_Maneuvers_dc4rAXlv95srZUct.json",
+  "nums": false
+ },
+ "card:Force Repulse": {
+  "score": 77,
+  "native": "Preservation Blast",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Preservation_Blast_1p1cOmbnRd5CoKBp.json",
+  "nums": false
+ },
+ "card:Unseen Sense": {
+  "score": 55,
+  "native": "I See It Coming",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_I_See_It_Coming_Kp6RejHGimnuoBom.json",
+  "nums": false
+ },
+ "card:Force Lightning": {
+  "score": 93,
+  "native": "Chain Lightning",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Chain_Lightning_0kAVO6rordCfZqYP.json",
+  "nums": false
+ },
+ "card:Force Vision": {
+  "score": 87,
+  "native": "Premonition",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Premonition_aC43NiFQLpOADyjO.json",
+  "nums": true
+ },
+ "card:Telekinetic Throw": {
+  "score": 72,
+  "native": "Telekinesis",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Telekinesis_FgzBppvLjXr0UbUI.json",
+  "nums": true
+ },
+ "card:Give In to Anger": {
+  "score": 55,
+  "native": "Arcana-Touched",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Arcana_Touched_5PvMQKCjrgSxzstn.json",
+  "nums": false
+ },
+ "card:Vanish": {
+  "score": 95,
+  "native": "Cloaking Blast",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Cloaking_Blast_Zhw7PtK8nMPlsOqD.json",
+  "nums": true
+ },
+ "card:Size Matters Not": {
+  "score": 61,
+  "native": "Book of Norai",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Book_of_Norai_WtwSWXTRZa7QVvmo.json",
+  "nums": false
+ },
+ "card:Force Absorb": {
+  "score": 85,
+  "native": "Arcane Reflection",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Arcane_Reflection_JzSvxy9Mu3RJp1jV.json",
+  "nums": true
+ },
+ "card:Battle Meditation": {
+  "score": 81,
+  "native": "Battle Cry",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Battle_Cry_Ef1JsUG50LIoKx2F.json",
+  "nums": true
+ },
+ "card:Far Sight": {
+  "score": 80,
+  "native": "Sensory Projection",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Sensory_Projection_gZOMzskSOfeiXn54.json",
+  "nums": true
+ },
+ "card:The Good in Them": {
+  "score": 55,
+  "native": "Eclipse",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Eclipse_62Sj67PdPFzwWVe3.json",
+  "nums": false
+ },
+ "card:Will of the Force": {
+  "score": 100,
+  "native": "Adjust Reality",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Adjust_Reality_Zp2S2EnLS5Iv3XuT.json",
+  "nums": true
+ },
+ "card:Tempest": {
+  "score": 84,
+  "native": "Falling Sky",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Falling_Sky_hZJp9mdkMnqKDROe.json",
+  "nums": false
+ },
+ "card:Frag Grenade": {
+  "score": 68,
+  "native": "Wrangle",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Wrangle_9DwSxHoUwl8Kxj3n.json",
+  "nums": false
+ },
+ "card:Trick Shot": {
+  "score": 78,
+  "native": "Bolt Beacon",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Bolt_Beacon_BNevJyGk7hmN7XOY.json",
+  "nums": true
+ },
+ "card:Lock On": {
+  "score": 57,
+  "native": "Whirlwind",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Whirlwind_anO0arioUy7I5zBg.json",
+  "nums": true
+ },
+ "card:Stay on Target": {
+  "score": 78,
+  "native": "Reassurance",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Reassurance_iYNVTB7uAD1FTCZu.json",
+  "nums": true
+ },
+ "card:Wrist Rockets": {
+  "score": 85,
+  "native": "Rain of Blades",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Rain_of_Blades_Ucenef6JpjQxwXni.json",
+  "nums": false
+ },
+ "card:Flash Bang": {
+  "score": 90,
+  "native": "Hypnotic Shimmer",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Hypnotic_Shimmer_2ZeuCGVatQdPOVC6.json",
+  "nums": true
+ },
+ "card:Acid Round": {
+  "score": 88,
+  "native": "Corrosive Projectile",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Corrosive_Projectile_qJaSNTuDfbPVr8Lb.json",
+  "nums": true
+ },
+ "card:Exploit the Gap": {
+  "score": 86,
+  "native": "Glyph of Nightfall",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Glyph_of_Nightfall_B5HXqYRJiL3xMNKT.json",
+  "nums": true
+ },
+ "card:Crossfire": {
+  "score": 91,
+  "native": "Redirect",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Redirect_faU0XkJCbar69PiN.json",
+  "nums": true
+ },
+ "card:Marksman’s Precision": {
+  "score": 64,
+  "native": "Forceful Push",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Forceful_Push_z8FFPhDh2SdFkFfS.json",
+  "nums": false
+ },
+ "card:Two Guns": {
+  "score": 56,
+  "native": "Smite",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Smite_U1uWJE94HZVudujz.json",
+  "nums": false
+ },
+ "card:Payback": {
+  "score": 100,
+  "native": "Never Upstaged",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Never_Upstaged_McdncxmO9K1YNP7Y.json",
+  "nums": true
+ },
+ "card:Trained Marksman": {
+  "score": 56,
+  "native": "Rapid Riposte",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Rapid_Riposte_tceJDcCUefrMS2Ov.json",
+  "nums": false
+ },
+ "card:Dead Aim": {
+  "score": 97,
+  "native": "Cruel Precision",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Cruel_Precision_bap1eCWryPNowbyo.json",
+  "nums": true
+ },
+ "card:Cheap Shot": {
+  "score": 65,
+  "native": "Rapid Riposte",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Rapid_Riposte_tceJDcCUefrMS2Ov.json",
+  "nums": false
+ },
+ "card:Showstopper": {
+  "score": 58,
+  "native": "Boost",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Boost_VKAHS6eWz28ukcDs.json",
+  "nums": false
+ },
+ "card:Hunter’s Precision": {
+  "score": 67,
+  "native": "Reaper's Strike",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Reaper_s_Strike_MCgNRlh0s5XUPCfl.json",
+  "nums": false
+ },
+ "card:Suppressing Fire": {
+  "score": 99,
+  "native": "Splintering Strike",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Splintering_Strike_TYKfM3H9vBXyWiH4.json",
+  "nums": true
+ },
+ "card:Ricochet Volley": {
+  "score": 62,
+  "native": "Whirlwind",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Whirlwind_anO0arioUy7I5zBg.json",
+  "nums": true
+ },
+ "card:Double Tap": {
+  "score": 100,
+  "native": "Encore",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Encore_klahWDFwihqqEhXP.json",
+  "nums": true
+ },
+ "card:Nothing Left to Lose": {
+  "score": 100,
+  "native": "Battle Monster",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Battle_Monster_P0ezScyQ5t8ruByf.json",
+  "nums": true
+ },
+ "card:Tracking Fob": {
+  "score": 89,
+  "native": "Gifted Tracker",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Gifted_Tracker_VZ2b4zfRzV73XTuT.json",
+  "nums": true
+ },
+ "card:Bolas": {
+  "score": 89,
+  "native": "Vicious Entangle",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Vicious_Entangle_qvpvTnkAoRn9vYO4.json",
+  "nums": false
+ },
+ "card:One with the Wild": {
+  "score": 78,
+  "native": "Nature's Tongue",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Nature_s_Tongue_atWLorlCOxcrq8WB.json",
+  "nums": true
+ },
+ "card:Stun Bolt": {
+  "score": 56,
+  "native": "Words of Discord",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Words_of_Discord_ZjAdi1FSNCDDHI3X.json",
+  "nums": false
+ },
+ "card:Predator’s Instinct": {
+  "score": 100,
+  "native": "Ferocity",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Ferocity_jSQsSP61CX4MhSN7.json",
+  "nums": true
+ },
+ "card:Hard Target": {
+  "score": 100,
+  "native": "Untouchable",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Untouchable_9QElncQUDSakuSdR.json",
+  "nums": true
+ },
+ "card:Up and Over": {
+  "score": 55,
+  "native": "Forest Sprites",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Forest_Sprites_JrkUMTzaFmQNBHVm.json",
+  "nums": false
+ },
+ "card:Snare Line": {
+  "score": 92,
+  "native": "Death Grip",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Death_Grip_x0FVGE1YbfXalJiw.json",
+  "nums": true
+ },
+ "card:Trained Beast": {
+  "score": 80,
+  "native": "Natural Familiar",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Natural_Familiar_Tag303LoRNC5zGgl.json",
+  "nums": true
+ },
+ "card:Bounty Dossier": {
+  "score": 100,
+  "native": "Know Thy Enemy",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Know_Thy_Enemy_O38MQMhJWdZnXi6b.json",
+  "nums": true
+ },
+ "card:Field Remedies": {
+  "score": 72,
+  "native": "Healing Field",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Healing_Field_GlRm1Dxlc0Z1b04o.json",
+  "nums": true
+ },
+ "card:Scavenger": {
+  "score": 82,
+  "native": "Forager",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Forager_06UapZuaA5S6fAKl.json",
+  "nums": false
+ },
+ "card:Wild Mounts": {
+  "score": 56,
+  "native": "Arcane Reflection",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Arcane_Reflection_JzSvxy9Mu3RJp1jV.json",
+  "nums": false
+ },
+ "card:Tracking Bug": {
+  "score": 56,
+  "native": "Strategic Approach",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Strategic_Approach_5b1awkgTmMp3FVrm.json",
+  "nums": false
+ },
+ "card:Night Hunter": {
+  "score": 53,
+  "native": "Frenzy",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Frenzy_MMl7abdGRLl7TJLO.json",
+  "nums": false
+ },
+ "card:Herd Them": {
+  "score": 56,
+  "native": "Hold the Line",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Hold_the_Line_kdFoLo3KXwn4LqTG.json",
+  "nums": false
+ },
+ "card:Booby-Trapped Retreat": {
+  "score": 65,
+  "native": "Ground Pound",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Ground_Pound_WnGldYhJPDhx8v9X.json",
+  "nums": false
+ },
+ "card:Fearsome Reputation": {
+  "score": 84,
+  "native": "Night Terror",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Night_Terror_zcldCuqOg3dphUVI.json",
+  "nums": false
+ },
+ "card:Study the Target": {
+  "score": 71,
+  "native": "Fane of the Wilds",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Fane_of_the_Wilds_F2m9wvZ3v5c3yCtv.json",
+  "nums": true
+ },
+ "card:Collect the Debt": {
+  "score": 58,
+  "native": "Reaper's Strike",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Reaper_s_Strike_MCgNRlh0s5XUPCfl.json",
+  "nums": false
+ },
+ "card:Survivor": {
+  "score": 56,
+  "native": "Boost",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Boost_VKAHS6eWz28ukcDs.json",
+  "nums": false
+ },
+ "card:Read the Room": {
+  "score": 62,
+  "native": "Gifted Tracker",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Gifted_Tracker_VZ2b4zfRzV73XTuT.json",
+  "nums": true
+ },
+ "card:Command Attention": {
+  "score": 93,
+  "native": "Enrapture",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Enrapture_a8lFiKX1o8T924ze.json",
+  "nums": true
+ },
+ "card:Fast Talker": {
+  "score": 95,
+  "native": "Deft Deceiver",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Deft_Deceiver_38znCh6kHTkaPwYi.json",
+  "nums": true
+ },
+ "card:Truth Will Out": {
+  "score": 84,
+  "native": "Tell No Lies",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Tell_No_Lies_HTv9QEPS466WsstP.json",
+  "nums": true
+ },
+ "card:Smart Mouth": {
+  "score": 100,
+  "native": "Troublemaker",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Troublemaker_JrdZedm1BFKeV7Yb.json",
+  "nums": true
+ },
+ "card:Voice of Reason": {
+  "score": 93,
+  "native": "Voice of Reason",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Voice_of_Reason_t3RRGH6mMYYJJCcF.json",
+  "nums": false
+ },
+ "card:Gambler’s Read": {
+  "score": 54,
+  "native": "Ferocity",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Ferocity_jSQsSP61CX4MhSN7.json",
+  "nums": false
+ },
+ "card:Sow Dissent": {
+  "score": 58,
+  "native": "Hush",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Hush_gwmYasmfgXZ7tFS6.json",
+  "nums": true
+ },
+ "card:Read the Table": {
+  "score": 55,
+  "native": "Battle Monster",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Battle_Monster_P0ezScyQ5t8ruByf.json",
+  "nums": false
+ },
+ "card:Double-Cross": {
+  "score": 93,
+  "native": "Words of Discord",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Words_of_Discord_ZjAdi1FSNCDDHI3X.json",
+  "nums": true
+ },
+ "card:Read Their Intentions": {
+  "score": 77,
+  "native": "Thought Delver",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Thought_Delver_B4choj481tqajWb9.json",
+  "nums": true
+ },
+ "card:Take the Heat": {
+  "score": 79,
+  "native": "Share the Burden",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Share_the_Burden_8nRle10pw1HO8QVu.json",
+  "nums": true
+ },
+ "card:Seasoned Statesman": {
+  "score": 51,
+  "native": "Divination",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Divination_K8oFepK24UVsAX8B.json",
+  "nums": false
+ },
+ "card:Persuasive": {
+  "score": 100,
+  "native": "Endless Charisma",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Endless_Charisma_tNzFNlVHghloKsFi.json",
+  "nums": true
+ },
+ "card:Charm Offensive": {
+  "score": 51,
+  "native": "Reaper's Strike",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Reaper_s_Strike_MCgNRlh0s5XUPCfl.json",
+  "nums": false
+ },
+ "card:Hold the Floor": {
+  "score": 93,
+  "native": "Mass Enrapture",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Mass_Enrapture_ubpixIgZrJXKyM3b.json",
+  "nums": true
+ },
+ "card:Holo-Presence": {
+  "score": 70,
+  "native": "Astral Projection",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Astral_Projection_YNOCNmZ96sCp9NEr.json",
+  "nums": true
+ },
+ "card:Diplomat’s Insight": {
+  "score": 94,
+  "native": "Copycat",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Copycat_3A7LZ1xmDEMGa165.json",
+  "nums": true
+ },
+ "card:Long Con": {
+  "score": 96,
+  "native": "Twilight Toll",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Twilight_Toll_SDjjV61TC1NceV1m.json",
+  "nums": true
+ },
+ "card:Infamous": {
+  "score": 99,
+  "native": "Notorious",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Notorious_IqxzvvjZiYbgx21A.json",
+  "nums": true
+ },
+ "card:Galactic Renown": {
+  "score": 53,
+  "native": "Inspirational Words",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Inspirational_Words_cWu1o82ZF7GvnbXc.json",
+  "nums": false
+ },
+ "card:Punch It": {
+  "score": 74,
+  "native": "Deft Maneuvers",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Deft_Maneuvers_dc4rAXlv95srZUct.json",
+  "nums": true
+ },
+ "card:Brace for Impact": {
+  "score": 67,
+  "native": "Get Back Up",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Get_Back_Up_BFWN2cObMdlk9uVz.json",
+  "nums": true
+ },
+ "card:Flight Plan": {
+  "score": 60,
+  "native": "Inspirational Words",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Inspirational_Words_cWu1o82ZF7GvnbXc.json",
+  "nums": false
+ },
+ "card:Quick Turnaround": {
+  "score": 55,
+  "native": "Soothing Speech",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Soothing_Speech_QED2PDYePOSTbLtC.json",
+  "nums": true
+ },
+ "card:Read Their Flying": {
+  "score": 55,
+  "native": "I See It Coming",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_I_See_It_Coming_Kp6RejHGimnuoBom.json",
+  "nums": false
+ },
+ "card:Flyboy Charm": {
+  "score": 53,
+  "native": "Second Wind",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Second_Wind_ffPbSEvLuFrFsMxl.json",
+  "nums": false
+ },
+ "card:Showoff": {
+  "score": 57,
+  "native": "Signature Move",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Signature_Move_LWRkhNY968Cu2Zl5.json",
+  "nums": false
+ },
+ "card:Daredevil Leap": {
+  "score": 59,
+  "native": "Boost",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Boost_VKAHS6eWz28ukcDs.json",
+  "nums": false
+ },
+ "card:Taunting Flyby": {
+  "score": 57,
+  "native": "Boost",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Boost_VKAHS6eWz28ukcDs.json",
+  "nums": false
+ },
+ "card:Signature Maneuver": {
+  "score": 87,
+  "native": "Signature Move",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Signature_Move_LWRkhNY968Cu2Zl5.json",
+  "nums": true
+ },
+ "card:Call the Shots": {
+  "score": 57,
+  "native": "Boost",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Boost_VKAHS6eWz28ukcDs.json",
+  "nums": false
+ },
+ "card:Sensor Ghost": {
+  "score": 50,
+  "native": "Battle-Hardened",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Battle_Hardened_NeEOghgfyDUBTwBG.json",
+  "nums": true
+ },
+ "card:Hull Patch": {
+  "score": 58,
+  "native": "Signature Move",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Signature_Move_LWRkhNY968Cu2Zl5.json",
+  "nums": false
+ },
+ "card:Evac Run": {
+  "score": 55,
+  "native": "Disintegration Wave",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Disintegration_Wave_kja5qvh4rdeDBB96.json",
+  "nums": false
+ },
+ "card:Lose Them in the Clouds": {
+  "score": 52,
+  "native": "Darkfire",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Darkfire_CfxaFKF0ISwzSYsu.json",
+  "nums": false
+ },
+ "card:Strafing Pass": {
+  "score": 100,
+  "native": "Breaking Blow",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Breaking_Blow_8UANBgSdhMZ0sqfO.json",
+  "nums": true
+ },
+ "card:Shortcut": {
+  "score": 52,
+  "native": "Healing Hands",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Healing_Hands_WTlhnQMajc1r8i50.json",
+  "nums": false
+ },
+ "card:Running on Fumes": {
+  "score": 84,
+  "native": "On the Brink",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_On_the_Brink_zbxPl81kbWEegKQN.json",
+  "nums": true
+ },
+ "card:Ace of Aces": {
+  "score": 100,
+  "native": "Master of the Craft",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Master_of_the_Craft_yAGTwXHUC3qxpTeK.json",
+  "nums": true
+ },
+ "card:Untouchable Ace": {
+  "score": 70,
+  "native": "Swift Step",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Swift_Step_H6TqCJBaa1eWEQ1z.json",
+  "nums": false
+ },
+ "card:Trench Run": {
+  "score": 58,
+  "native": "Reaper's Strike",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Reaper_s_Strike_MCgNRlh0s5XUPCfl.json",
+  "nums": false
+ },
+ "card:Holo-Disguise": {
+  "score": 93,
+  "native": "Uncanny Disguise",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Uncanny_Disguise_TV56wSysbU5xAlOa.json",
+  "nums": true
+ },
+ "card:Infiltrator’s Kit": {
+  "score": 69,
+  "native": "Book of Tyfar",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Book_of_Tyfar_1VXzwRbvbBj5bd5V.json",
+  "nums": true
+ },
+ "card:Sabotage": {
+  "score": 51,
+  "native": "Hold the Line",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Hold_the_Line_kdFoLo3KXwn4LqTG.json",
+  "nums": false
+ },
+ "card:Spy Kit": {
+  "score": 82,
+  "native": "Book of Sitil",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Book_of_Sitil_eq8VNqYMRHhF9xw9.json",
+  "nums": true
+ },
+ "card:Light Fingers": {
+  "score": 93,
+  "native": "Pick and Pull",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Pick_and_Pull_HdgZUfWd7Hyj7nBW.json",
+  "nums": true
+ },
+ "card:Blackout": {
+  "score": 90,
+  "native": "Veil of Night",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Veil_of_Night_gV4L5ZZmfPrEbIDh.json",
+  "nums": true
+ },
+ "card:Probe Droid": {
+  "score": 84,
+  "native": "Midnight Spirit",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Midnight_Spirit_FXLsB3QbQvTtqX5B.json",
+  "nums": true
+ },
+ "card:Ghost Walk": {
+  "score": 100,
+  "native": "Stealth Expertise",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Stealth_Expertise_NIUhmuQGwbb3UClZ.json",
+  "nums": true
+ },
+ "card:Bugged": {
+  "score": 69,
+  "native": "Through Your Eyes",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Through_Your_Eyes_7b0mzV5QMPjVPT4o.json",
+  "nums": true
+ },
+ "card:Exfil Beacon": {
+  "score": 74,
+  "native": "Phantom Retreat",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Phantom_Retreat_0vdpIn06ifF3xxqZ.json",
+  "nums": true
+ },
+ "card:Hunker Down": {
+  "score": 85,
+  "native": "Wild Fortress",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Wild_Fortress_9dFvcM1i3bxG3BSA.json",
+  "nums": true
+ },
+ "card:Team Disguise": {
+  "score": 96,
+  "native": "Mass Disguise",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Mass_Disguise_dT95m0Jam8sWbeuC.json",
+  "nums": true
+ },
+ "card:Countermeasures Kit": {
+  "score": 85,
+  "native": "Book of Grynn",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Book_of_Grynn_R0LNheiZycZlZzV3.json",
+  "nums": true
+ },
+ "card:Fade Out": {
+  "score": 92,
+  "native": "Vanishing Dodge",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Vanishing_Dodge_GBMIElIpk4cvk1Bd.json",
+  "nums": true
+ },
+ "card:Adrenaline Surge": {
+  "score": 84,
+  "native": "Wild Surge",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Wild_Surge_DjnKlZQYaWdQGKcK.json",
+  "nums": true
+ },
+ "card:Interrogation Kit": {
+  "score": 86,
+  "native": "Book of Vyola",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Book_of_Vyola_VOIgm2j2Ijszwc5m.json",
+  "nums": true
+ },
+ "card:Shadow Dweller": {
+  "score": 79,
+  "native": "Shadowhunter",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Shadowhunter_A0XzD6MmBXYdk7Ps.json",
+  "nums": true
+ },
+ "card:Chameleon Kit": {
+  "score": 83,
+  "native": "Book of Ronin",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Book_of_Ronin_SZMNR3uGNinJcN4N.json",
+  "nums": true
+ },
+ "card:Inside Knowledge": {
+  "score": 55,
+  "native": "Battle Cry",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Battle_Cry_Ef1JsUG50LIoKx2F.json",
+  "nums": true
+ },
+ "card:Masterstroke Kit": {
+  "score": 59,
+  "native": "Eclipse",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Eclipse_62Sj67PdPFzwWVe3.json",
+  "nums": false
+ },
+ "card:Ghost of the Wilds": {
+  "score": 61,
+  "native": "Vanishing Dodge",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Vanishing_Dodge_GBMIElIpk4cvk1Bd.json",
+  "nums": true
+ },
+ "card:Grit Your Teeth": {
+  "score": 100,
+  "native": "Get Back Up",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Get_Back_Up_BFWN2cObMdlk9uVz.json",
+  "nums": true
+ },
+ "card:Built Tough": {
+  "score": 100,
+  "native": "Bare Bones",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Bare_Bones_l5D9kq901JDESaXw.json",
+  "nums": true
+ },
+ "card:Tough as Durasteel": {
+  "score": 61,
+  "native": "Brace",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Brace_QXs4vssSqNGQu5b8.json",
+  "nums": true
+ },
+ "card:Imposing": {
+  "score": 94,
+  "native": "Bold Presence",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Bold_Presence_tdsL00yTSLNgZWs6.json",
+  "nums": true
+ },
+ "card:Shield the Delegation": {
+  "score": 61,
+  "native": "I Am Your Shield",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_I_Am_Your_Shield_KOf6LLpMRNwjezDx.json",
+  "nums": false
+ },
+ "card:I’ve Got You": {
+  "score": 93,
+  "native": "Lean on Me",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Lean_on_Me_BdePs1ZWpZTZvY1Z.json",
+  "nums": true
+ },
+ "card:Armored Up": {
+  "score": 100,
+  "native": "Brace",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Brace_QXs4vssSqNGQu5b8.json",
+  "nums": true
+ },
+ "card:Come and Get It": {
+  "score": 100,
+  "native": "Goad Them On",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Goad_Them_On_HufF5KzuNfEb9RTi.json",
+  "nums": true
+ },
+ "card:Reinforced Plating": {
+  "score": 97,
+  "native": "Fortified Armor",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Fortified_Armor_oVa49lI107eZILZr.json",
+  "nums": true
+ },
+ "card:Armorer": {
+  "score": 100,
+  "native": "Armorer",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Armorer_cy8GjBPGc9w9RaGO.json",
+  "nums": true
+ },
+ "card:Deployable Barrier": {
+  "score": 89,
+  "native": "Manifest Wall",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Manifest_Wall_TtGOtWkbr23VhHfH.json",
+  "nums": true
+ },
+ "card:Unbowed": {
+  "score": 100,
+  "native": "Rise Up",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Rise_Up_oDIZoC4l19Nli0Fj.json",
+  "nums": true
+ },
+ "card:Shield Projector": {
+  "score": 97,
+  "native": "Zone of Protection",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Zone_of_Protection_lOZaRb4fCVgQsWB5.json",
+  "nums": true
+ },
+ "card:Walk It Off": {
+  "score": 100,
+  "native": "Shrug It Off",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Shrug_It_Off_JwfhtgmmuRxg4zhI.json",
+  "nums": true
+ },
+ "card:Iron Constitution": {
+  "score": 100,
+  "native": "Vitality",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Vitality_sWUlSPOJEaXyQLCj.json",
+  "nums": true
+ },
+ "card:Combat Stims": {
+  "score": 88,
+  "native": "Full Surge",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Full_Surge_SgvjJfMyubZowPxS.json",
+  "nums": true
+ },
+ "card:Personal Shield": {
+  "score": 90,
+  "native": "Shield Aura",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Shield_Aura_rfIv6lln40Fh6EIl.json",
+  "nums": true
+ },
+ "card:Immovable": {
+  "score": 100,
+  "native": "Hold the Line",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Hold_the_Line_kdFoLo3KXwn4LqTG.json",
+  "nums": true
+ },
+ "card:Battle-Tested Armor": {
+  "score": 100,
+  "native": "Unyielding Armor",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Unyielding_Armor_s3zRsOMeUkuDwgd8.json",
+  "nums": true
+ },
+ "card:Not Today": {
+  "score": 100,
+  "native": "Unbreakable",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Unbreakable_CUIQmrPjf9VCHmwJ.json",
+  "nums": true
+ },
+ "card:Shield Network": {
+  "score": 83,
+  "native": "Transcendent Union",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Transcendent_Union_kVkoCLBXLAIifqpz.json",
+  "nums": true
+ },
+ "card:Field Engineer’s Kit": {
+  "score": 77,
+  "native": "Book of Ava",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Book_of_Ava_YtZzYBtR0yLPPA93.json",
+  "nums": true
+ },
+ "card:Slicer’s Kit": {
+  "score": 70,
+  "native": "Book of Illiat",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Book_of_Illiat_df4iRqQzRntrF6Qw.json",
+  "nums": true
+ },
+ "card:Patch Job": {
+  "score": 80,
+  "native": "Mending Touch",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Mending_Touch_TGjR4vJVNbQRV8zr.json",
+  "nums": true
+ },
+ "card:Security Kit": {
+  "score": 78,
+  "native": "Book of Vagras",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Book_of_Vagras_aknDDYtN7EObv94t.json",
+  "nums": true
+ },
+ "card:Field Medic": {
+  "score": 97,
+  "native": "Healing Hands",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Healing_Hands_WTlhnQMajc1r8i50.json",
+  "nums": true
+ },
+ "card:Ordnance Kit": {
+  "score": 89,
+  "native": "Book of Norai",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Book_of_Norai_WtwSWXTRZa7QVvmo.json",
+  "nums": true
+ },
+ "card:Repulsor Kit": {
+  "score": 83,
+  "native": "Book of Korvax",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Book_of_Korvax_cWRFHJdxEZ0M1dAg.json",
+  "nums": true
+ },
+ "card:Droidsmith Kit": {
+  "score": 82,
+  "native": "Book of Exota",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Book_of_Exota_oVs2MSC6Uf5GbgEG.json",
+  "nums": true
+ },
+ "card:Auto-Injector": {
+  "score": 85,
+  "native": "Life Ward",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Life_Ward_OszbCj0jTqq2ADx9.json",
+  "nums": true
+ },
+ "card:Fabricator": {
+  "score": 86,
+  "native": "Shape Material",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Shape_Material_db4xV3YErHRslbVE.json",
+  "nums": true
+ },
+ "card:Dead Zone": {
+  "score": 89,
+  "native": "Hush",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Hush_gwmYasmfgXZ7tFS6.json",
+  "nums": true
+ },
+ "card:Handler Link": {
+  "score": 84,
+  "native": "Dark Whispers",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Dark_Whispers_yL2qrSWmTwXVOySH.json",
+  "nums": true
+ },
+ "card:Med Station": {
+  "score": 55,
+  "native": "Second Wind",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Second_Wind_ffPbSEvLuFrFsMxl.json",
+  "nums": false
+ },
+ "card:Breaching Kit": {
+  "score": 66,
+  "native": "Book of Homet",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Book_of_Homet_gFMx08ogQ8hS2Obi.json",
+  "nums": true
+ },
+ "card:Combat Medic": {
+  "score": 64,
+  "native": "Reaper's Strike",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Reaper_s_Strike_MCgNRlh0s5XUPCfl.json",
+  "nums": false
+ },
+ "card:Arc Cannon": {
+  "score": 91,
+  "native": "Stunning Sunlight",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Stunning_Sunlight_lRHo6ZkK1zybeEoG.json",
+  "nums": true
+ },
+ "card:Shaped Charge": {
+  "score": 60,
+  "native": "Ground Pound",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Ground_Pound_WnGldYhJPDhx8v9X.json",
+  "nums": true
+ },
+ "card:Kill Switch": {
+  "score": 77,
+  "native": "Disintegration Wave",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Disintegration_Wave_kja5qvh4rdeDBB96.json",
+  "nums": true
+ },
+ "card:Bacta Mist": {
+  "score": 100,
+  "native": "Salvation Beam",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Salvation_Beam_4uAFGp3LxiC07woC.json",
+  "nums": true
+ },
+ "card:Lights Out": {
+  "score": 95,
+  "native": "Eclipse",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Eclipse_62Sj67PdPFzwWVe3.json",
+  "nums": true
+ },
+ "card:Overclock": {
+  "score": 56,
+  "native": "Reaper's Strike",
+  "type": "domainCard",
+  "path": "src/packs/domains/domainCard_Reaper_s_Strike_MCgNRlh0s5XUPCfl.json",
+  "nums": false
+ },
+ "feat:Bounty Hunter:Wanted Dead or Alive": {
+  "score": 51,
+  "native": "Twin Fang",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Twin_Fang_i4iY1IBTBWEI01QU.json",
+  "nums": false
+ },
+ "feat:Bounty Hunter:Quarry": {
+  "score": 52,
+  "native": "Found Family",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Found_Family_3Q6bQ73PdGz2Bmcz.json",
+  "nums": false
+ },
+ "feat:Bounty Hunter:No Escape": {
+  "score": 60,
+  "native": "Overwhelm",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Overwhelm_36POMgbO969M38Ky.json",
+  "nums": true
+ },
+ "feat:Trapper:Capture Specialist": {
+  "score": 55,
+  "native": "Rogue's Dodge",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Rogue_s_Dodge_hVaaPIjxoextIgSL.json",
+  "nums": false
+ },
+ "feat:Trapper:Inescapable": {
+  "score": 60,
+  "native": "Weight of Divinity",
+  "type": "feature",
+  "path": "src/packs/transformations/feature_Weight_of_Divinity_S03wpIyK6S6qENlu.json",
+  "nums": true
+ },
+ "feat:Trapper:Bring ’Em In": {
+  "score": 55,
+  "native": "Loyal Friend",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Loyal_Friend_xjZHD5Yo3Tu26rLm.json",
+  "nums": true
+ },
+ "feat:Heavy:Armored Hunter": {
+  "score": 66,
+  "native": "Unyielding",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Unyielding_vEAQ4cfsoPmOv2Gg.json",
+  "nums": false
+ },
+ "feat:Heavy:Walking Arsenal": {
+  "score": 52,
+  "native": "Brilliant",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Brilliant_2A0HBDxGc4gEARou.json",
+  "nums": true
+ },
+ "feat:Heavy:Durasteel Wall": {
+  "score": 62,
+  "native": "Ascendant",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Ascendant_fefLgx6kcYWusjBb.json",
+  "nums": false
+ },
+ "feat:Consular:Danger Sense": {
+  "score": 90,
+  "native": "Not This Time",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Not_This_Time_h3VE0jhcM5xHKBs4.json",
+  "nums": true
+ },
+ "feat:Consular:Force Sense": {
+  "score": 55,
+  "native": "Overwhelm",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Overwhelm_36POMgbO969M38Ky.json",
+  "nums": true
+ },
+ "feat:Consular:Reach Out": {
+  "score": 51,
+  "native": "Well-Connected",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Well_Connected_7KnSOazixXXSnspj.json",
+  "nums": true
+ },
+ "feat:Mystic:Serenity": {
+  "score": 62,
+  "native": "Unbound",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Unbound_OyzEkHdHYwmoofQx.json",
+  "nums": true
+ },
+ "feat:Mystic:Premonition": {
+  "score": 54,
+  "native": "Bird's-Eye View",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Bird_s_Eye_View_FNKQlWQcArSorMPK.json",
+  "nums": true
+ },
+ "feat:Mystic:Calm Focus": {
+  "score": 44,
+  "native": "Deadly Determination",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Deadly_Determination_lO3Xyd21qYimrWBs.json",
+  "nums": false
+ },
+ "feat:Mystic:Shared Calm": {
+  "score": 60,
+  "native": "Hero's Helm",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Hero_s_Helm_kKl1YqFQASZWlcal.json",
+  "nums": true
+ },
+ "feat:Mystic:Clear Sight": {
+  "score": 55,
+  "native": "Lifespring",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Lifespring_HCyMnY3yW1PBTZvc.json",
+  "nums": true
+ },
+ "feat:Emissary:Force Persuasion": {
+  "score": 74,
+  "native": "Dread Visage",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Dread_Visage_i92lYjDhVB0LyPid.json",
+  "nums": true
+ },
+ "feat:Emissary:Touch Their Mind": {
+  "score": 56,
+  "native": "Nighthawker's Ring",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Nighthawker_s_Ring_E7iVLwAEHiTccm3A.json",
+  "nums": true
+ },
+ "feat:Emissary:Terrifying Presence": {
+  "score": 60,
+  "native": "Weight of Divinity",
+  "type": "feature",
+  "path": "src/packs/transformations/feature_Weight_of_Divinity_S03wpIyK6S6qENlu.json",
+  "nums": true
+ },
+ "feat:Emissary:Lingering Doubt": {
+  "score": 61,
+  "native": "Skeleton Key",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Skeleton_Key_edkNgwy4xghZreBa.json",
+  "nums": true
+ },
+ "feat:Emissary:Mass Suggestion": {
+  "score": 53,
+  "native": "Ranger's Focus",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Ranger_s_Focus_ncLx2P8BOUtrAD38.json",
+  "nums": false
+ },
+ "feat:Envoy:Rallying Words": {
+  "score": 75,
+  "native": "Life Support",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Life_Support_lSlvSUHbOoX36q2j.json",
+  "nums": true
+ },
+ "feat:Envoy:Shared Resolve": {
+  "score": 72,
+  "native": "Rally",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Rally_PydiMnNCKpd44SGS.json",
+  "nums": false
+ },
+ "feat:Ambassador:Silver Tongue": {
+  "score": 53,
+  "native": "Scoundrel",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Scoundrel_ZmEuBdL0JrvuA8le.json",
+  "nums": true
+ },
+ "feat:Ambassador:Common Ground": {
+  "score": 53,
+  "native": "Weapon Specialist",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Weapon_Specialist_HAqtoKUTrk8Mip1n.json",
+  "nums": false
+ },
+ "feat:Ambassador:Ceasefire": {
+  "score": 53,
+  "native": "Takedown",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Takedown_0ey4kM9ssj2otHvb.json",
+  "nums": false
+ },
+ "feat:Commander:Follow Me": {
+  "score": 58,
+  "native": "Witch's Charm",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Witch_s_Charm_7nIDpcWOGzO8Y6gq.json",
+  "nums": false
+ },
+ "feat:Commander:Battle Orders": {
+  "score": 64,
+  "native": "Skeleton Key",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Skeleton_Key_edkNgwy4xghZreBa.json",
+  "nums": true
+ },
+ "feat:Commander:Inspiring Leader": {
+  "score": 62,
+  "native": "Rousing Speech",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Rousing_Speech_PCmYTX02JLzBpgml.json",
+  "nums": true
+ },
+ "feat:Guardian:The Force Is With Me": {
+  "score": 65,
+  "native": "Feline Instincts",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Feline_Instincts_lNgbbYnCKgrdvA85.json",
+  "nums": false
+ },
+ "feat:Guardian:Force Sense": {
+  "score": 55,
+  "native": "Overwhelm",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Overwhelm_36POMgbO969M38Ky.json",
+  "nums": true
+ },
+ "feat:Guardian:Force Grace": {
+  "score": 51,
+  "native": "Gambler's Fallacy",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Gambler_s_Fallacy_sgqL3qFiArgCR8oI.json",
+  "nums": false
+ },
+ "feat:Bastion:Lightsaber Defense": {
+  "score": 68,
+  "native": "Partner-in-Arms",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Partner_in_Arms_G54qY96XK62hgoK9.json",
+  "nums": true
+ },
+ "feat:Bastion:Bolt Guard": {
+  "score": 67,
+  "native": "Partner-in-Arms",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Partner_in_Arms_G54qY96XK62hgoK9.json",
+  "nums": true
+ },
+ "feat:Bastion:Return Fire": {
+  "score": 59,
+  "native": "Tusks",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Tusks_YhxD1ujZpftPu19w.json",
+  "nums": false
+ },
+ "feat:Bastion:Keeper of the Peace": {
+  "score": 67,
+  "native": "Dread Visage",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Dread_Visage_i92lYjDhVB0LyPid.json",
+  "nums": true
+ },
+ "feat:Bastion:Master’s Guard": {
+  "score": 59,
+  "native": "Battle-Bonded",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Battle_Bonded_hWsKyed1vfILg0I8.json",
+  "nums": false
+ },
+ "feat:Duelist:Ferocity": {
+  "score": 62,
+  "native": "Thrive in Chaos",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Thrive_in_Chaos_1nmFmkNXY6OYyyju.json",
+  "nums": false
+ },
+ "feat:Duelist:Single Combat": {
+  "score": 67,
+  "native": "Battle-Bonded",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Battle_Bonded_hWsKyed1vfILg0I8.json",
+  "nums": false
+ },
+ "feat:Duelist:Flow of Battle": {
+  "score": 64,
+  "native": "Hallowed Aura",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Hallowed_Aura_k9hwCXpESBx326PC.json",
+  "nums": false
+ },
+ "feat:Duelist:Overwhelm": {
+  "score": 58,
+  "native": "Diminish My Foes",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Diminish_My_Foes_MEpNIeVPWz0RjEos.json",
+  "nums": true
+ },
+ "feat:Duelist:Master Duelist": {
+  "score": 53,
+  "native": "Flow State",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Flow_State_iuqAzugTIf7Ipcmb.json",
+  "nums": false
+ },
+ "feat:Operative:Gone to Ground": {
+  "score": 54,
+  "native": "Elusive Amulet",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Elusive_Amulet_PkmTZXRMZL022O75.json",
+  "nums": false
+ },
+ "feat:Operative:Covert Operative": {
+  "score": 57,
+  "native": "Adaptability",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Adaptability_BNofV1UC4ZbdFTkb.json",
+  "nums": true
+ },
+ "feat:Operative:Exploit Weakness": {
+  "score": 61,
+  "native": "Battle-Bonded",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Battle_Bonded_hWsKyed1vfILg0I8.json",
+  "nums": true
+ },
+ "feat:Spy:Deep Cover": {
+  "score": 51,
+  "native": "Low-Light Living",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Low_Light_Living_aMla3xQuCHEwORGD.json",
+  "nums": true
+ },
+ "feat:Spy:Perfect Cover": {
+  "score": 56,
+  "native": "Adaptability",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Adaptability_BNofV1UC4ZbdFTkb.json",
+  "nums": true
+ },
+ "feat:Spy:Many Faces": {
+  "score": 50,
+  "native": "Moonbeam",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Moonbeam_KtkCySTmYjN2uXF4.json",
+  "nums": false
+ },
+ "feat:Assassin:Kill Shot": {
+  "score": 64,
+  "native": "Pack Hunting",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Pack_Hunting_d3q8lfeiEMyTjusT.json",
+  "nums": true
+ },
+ "feat:Assassin:Silent Kill": {
+  "score": 51,
+  "native": "Elusive Amulet",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Elusive_Amulet_PkmTZXRMZL022O75.json",
+  "nums": true
+ },
+ "feat:Assassin:Death Mark": {
+  "score": 51,
+  "native": "Devout",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Devout_J3A7ycmj65hlhWnI.json",
+  "nums": false
+ },
+ "feat:Pilot:Impossible Maneuver": {
+  "score": 54,
+  "native": "Charge",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Charge_AA2CZlJSWW8GPhrR.json",
+  "nums": false
+ },
+ "feat:Pilot:Full Throttle": {
+  "score": 52,
+  "native": "Unstoppable",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Unstoppable_PnD2UCgzIlwX6cY3.json",
+  "nums": false
+ },
+ "feat:Pilot:Evasive": {
+  "score": 75,
+  "native": "Elusive Prey",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Elusive_Prey_a7Qvmm14nx9BCysA.json",
+  "nums": false
+ },
+ "feat:Hotshot:Push the Limit": {
+  "score": 57,
+  "native": "Heart of a Poet",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Heart_of_a_Poet_Ce0sn0kqAw3PFe0k.json",
+  "nums": false
+ },
+ "feat:Hotshot:Redline": {
+  "score": 54,
+  "native": "Phobophage's Circlet",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Phobophage_s_Circlet_ERL0eMaAW1Akx6Nn.json",
+  "nums": false
+ },
+ "feat:Hotshot:Legendary Flyer": {
+  "score": 59,
+  "native": "Ambush",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Ambush_WkrwX3w8K4wLpaY8.json",
+  "nums": false
+ },
+ "feat:Wingmate:On Your Wing": {
+  "score": 69,
+  "native": "Keen Defenses",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Keen_Defenses_pv1hw4kJ1Q28xSiG.json",
+  "nums": false
+ },
+ "feat:Wingmate:Tight Formation": {
+  "score": 57,
+  "native": "Control Potion",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Control_Potion_eeBhZSGLjuNZuJuI.json",
+  "nums": false
+ },
+ "feat:Wingmate:Squadron Leader": {
+  "score": 60,
+  "native": "Eye of the Storm",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Eye_of_the_Storm_H18ab3im0cn6gYdC.json",
+  "nums": false
+ },
+ "feat:Scoundrel:Never Tell Me the Odds": {
+  "score": 56,
+  "native": "Witch's Charm",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Witch_s_Charm_7nIDpcWOGzO8Y6gq.json",
+  "nums": true
+ },
+ "feat:Scoundrel:Dirty Tricks": {
+  "score": 64,
+  "native": "Diminish My Foes",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Diminish_My_Foes_MEpNIeVPWz0RjEos.json",
+  "nums": false
+ },
+ "feat:Scoundrel:Lucky Break": {
+  "score": 72,
+  "native": "True Strike",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_True_Strike_D0Kno09So9aRO2Lf.json",
+  "nums": true
+ },
+ "feat:Smuggler:I Know a Guy": {
+  "score": 53,
+  "native": "Moonbeam",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Moonbeam_KtkCySTmYjN2uXF4.json",
+  "nums": false
+ },
+ "feat:Smuggler:Friends Everywhere": {
+  "score": 52,
+  "native": "Brave Face",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Brave_Face_E7QiHAoOxQIZEVR1.json",
+  "nums": false
+ },
+ "feat:Smuggler:Smuggler’s Run": {
+  "score": 56,
+  "native": "Unbound",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Unbound_OyzEkHdHYwmoofQx.json",
+  "nums": false
+ },
+ "feat:Gunslinger:Fast on the Draw": {
+  "score": 57,
+  "native": "Honed",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Honed_aJKTuq1Ja5o9lB16.json",
+  "nums": false
+ },
+ "feat:Gunslinger:Lucky Shot": {
+  "score": 68,
+  "native": "Honed",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Honed_aJKTuq1Ja5o9lB16.json",
+  "nums": true
+ },
+ "feat:Gunslinger:Quick Draw": {
+  "score": 53,
+  "native": "Danger Sense",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Danger_Sense_AXqcoxnRoWBbbKpK.json",
+  "nums": false
+ },
+ "feat:Gunslinger:Clear the Cantina": {
+  "score": 65,
+  "native": "Not This Time",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Not_This_Time_h3VE0jhcM5xHKBs4.json",
+  "nums": false
+ },
+ "feat:Scout:On the Move": {
+  "score": 57,
+  "native": "Lifespring",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Lifespring_HCyMnY3yW1PBTZvc.json",
+  "nums": false
+ },
+ "feat:Scout:Eyes Ahead": {
+  "score": 53,
+  "native": "Circle of Power",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Circle_of_Power_VmX3uaONxYo3wzsU.json",
+  "nums": false
+ },
+ "feat:Scout:Long Shot": {
+  "score": 65,
+  "native": "Rampage",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Rampage_8upqfcZvi7b5hRLE.json",
+  "nums": false
+ },
+ "feat:Pathfinder:Trailblazer": {
+  "score": 53,
+  "native": "Mesmer's Tonic",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Mesmer_s_Tonic_2ItBeUYNkiPEPSgc.json",
+  "nums": true
+ },
+ "feat:Pathfinder:Safe Passage": {
+  "score": 57,
+  "native": "Maestro",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Maestro_ZFkCz8XV1EtMoJ1w.json",
+  "nums": true
+ },
+ "feat:Pathfinder:Lead the Way": {
+  "score": 54,
+  "native": "Steady",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Steady_DYmmr5CknLtHnwuj.json",
+  "nums": true
+ },
+ "feat:Pathfinder:Gone to the Wilds": {
+  "score": 63,
+  "native": "Warden's Protection",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Warden_s_Protection_2F1bUFY80oce97C9.json",
+  "nums": false
+ },
+ "feat:Recon:Spotter": {
+  "score": 70,
+  "native": "Retracting Claws",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Retracting_Claws_Zj69cAeb3NjIa8Hn.json",
+  "nums": true
+ },
+ "feat:Recon:Painted Target": {
+  "score": 55,
+  "native": "Adrenaline",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Adrenaline_uByM34yQlw38yf1V.json",
+  "nums": false
+ },
+ "feat:Recon:Overwatch": {
+  "score": 62,
+  "native": "Revenge",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Revenge_oNfA5F9cKwNR7joq.json",
+  "nums": false
+ },
+ "feat:Soldier:Second Wind": {
+  "score": 80,
+  "native": "Deadly Determination",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Deadly_Determination_lO3Xyd21qYimrWBs.json",
+  "nums": true
+ },
+ "feat:Soldier:Squad Tactics": {
+  "score": 100,
+  "native": "Companion",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Companion_jhWSC5bNZyYUAA5Q.json",
+  "nums": true
+ },
+ "feat:Soldier:Battlefield Awareness": {
+  "score": 55,
+  "native": "Clarity of Nature",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Clarity_of_Nature_etaQ01yGJhBLDUqZ.json",
+  "nums": true
+ },
+ "feat:Commando:Special Operations": {
+  "score": 51,
+  "native": "Honing Relic",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Honing_Relic_SAAnEAeXDnhBbLjB.json",
+  "nums": false
+ },
+ "feat:Commando:Breach and Clear": {
+  "score": 53,
+  "native": "Low-Light Living",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Low_Light_Living_aMla3xQuCHEwORGD.json",
+  "nums": true
+ },
+ "feat:Commando:Mission Specialist": {
+  "score": 57,
+  "native": "Rise to the Challenge",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Rise_to_the_Challenge_dcutk8RVOJ2sEkO1.json",
+  "nums": false
+ },
+ "feat:Heavy Trooper:Suppression": {
+  "score": 60,
+  "native": "Hobbling Strike",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Hobbling_Strike_8u0HkK3WgtU9lWYs.json",
+  "nums": true
+ },
+ "feat:Heavy Trooper:Sustained Fire": {
+  "score": 67,
+  "native": "Scary",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Scary_b16QLSE6UYZExF76.json",
+  "nums": true
+ },
+ "feat:Heavy Trooper:Walking Fire": {
+  "score": 60,
+  "native": "Lifespring",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Lifespring_HCyMnY3yW1PBTZvc.json",
+  "nums": true
+ },
+ "feat:Technician:I Can Fix This": {
+  "score": 52,
+  "native": "Emberite Shard",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Emberite_Shard_Iy67pwuveS0tqJ7g.json",
+  "nums": false
+ },
+ "feat:Technician:Spare Parts": {
+  "score": 52,
+  "native": "Combo Strike",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Combo_Strike_LtG3pKzd4gtfLgFJ.json",
+  "nums": false
+ },
+ "feat:Mechanic:Droid Companion": {
+  "score": 63,
+  "native": "Companion",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Companion_MBFXxIEwc0Dl4kJg.json",
+  "nums": true
+ },
+ "feat:Mechanic:Expert Training": {
+  "score": 71,
+  "native": "Expert Training",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Expert_Training_iCXtOWBKv1FdKdWz.json",
+  "nums": true
+ },
+ "feat:Mechanic:Field Repairs": {
+  "score": 59,
+  "native": "Sweet Moss",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Sweet_Moss_GrDrRqWgv7gvl9vn.json",
+  "nums": false
+ },
+ "feat:Mechanic:Advanced Training": {
+  "score": 72,
+  "native": "Advanced Training",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Advanced_Training_uGcs785h94RMtueH.json",
+  "nums": true
+ },
+ "feat:Mechanic:Rebuilt Better": {
+  "score": 55,
+  "native": "Witch's Charm",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Witch_s_Charm_7nIDpcWOGzO8Y6gq.json",
+  "nums": false
+ },
+ "feat:Slicer:Systems Intrusion": {
+  "score": 57,
+  "native": "Heart of a Poet",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Heart_of_a_Poet_Ce0sn0kqAw3PFe0k.json",
+  "nums": false
+ },
+ "feat:Slicer:Back Door": {
+  "score": 55,
+  "native": "Diminish My Foes",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Diminish_My_Foes_MEpNIeVPWz0RjEos.json",
+  "nums": true
+ },
+ "feat:Slicer:Total System Control": {
+  "score": 58,
+  "native": "Focus Cannon",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Focus_Cannon_fMiu9xPbBVDizZEB.json",
+  "nums": false
+ },
+ "feat:Vanguard:Stand Your Ground": {
+  "score": 68,
+  "native": "Rogue's Dodge",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Rogue_s_Dodge_hVaaPIjxoextIgSL.json",
+  "nums": false
+ },
+ "feat:Vanguard:Protector": {
+  "score": 68,
+  "native": "Partner-in-Arms",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Partner_in_Arms_G54qY96XK62hgoK9.json",
+  "nums": true
+ },
+ "feat:Vanguard:No Retreat": {
+  "score": 55,
+  "native": "Feed",
+  "type": "feature",
+  "path": "src/packs/transformations/feature_Feed_zVXqx9HWIIhwky6I.json",
+  "nums": false
+ },
+ "feat:Champion:Relentless Warrior": {
+  "score": 66,
+  "native": "Overwhelm",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Overwhelm_36POMgbO969M38Ky.json",
+  "nums": true
+ },
+ "feat:Champion:Unstoppable Momentum": {
+  "score": 51,
+  "native": "Internal Compass",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Internal_Compass_e2Cu6exxtvfQzc1e.json",
+  "nums": false
+ },
+ "feat:Champion:Champion’s Roar": {
+  "score": 62,
+  "native": "Danger Sense",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Danger_Sense_AXqcoxnRoWBbbKpK.json",
+  "nums": true
+ },
+ "feat:Bodyguard:Living Shield": {
+  "score": 56,
+  "native": "Partner-in-Arms",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Partner_in_Arms_G54qY96XK62hgoK9.json",
+  "nums": true
+ },
+ "feat:Bodyguard:Ever Vigilant": {
+  "score": 59,
+  "native": "Isolating",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Isolating_QVKgnF8eUwbX8K9H.json",
+  "nums": true
+ },
+ "feat:Bodyguard:Last Line": {
+  "score": 67,
+  "native": "Partner-in-Arms",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Partner_in_Arms_G54qY96XK62hgoK9.json",
+  "nums": true
+ },
+ "feat:Droid:Purposeful Design": {
+  "score": 50,
+  "native": "Purposeful Design",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Purposeful_Design_g6I4tRUQNgL4vZ6H.json",
+  "nums": false
+ },
+ "feat:Droid:Self-Repair Protocols": {
+  "score": 52,
+  "native": "Spirit Weapon",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Spirit_Weapon_McoS0RxNLOg3SfSt.json",
+  "nums": false
+ },
+ "feat:Duros:Born Navigator": {
+  "score": 59,
+  "native": "Lightfoot",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Lightfoot_TQ1AIQjndC4mYmmU.json",
+  "nums": true
+ },
+ "feat:Duros:Bad Taste": {
+  "score": 55,
+  "native": "Takedown",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Takedown_0ey4kM9ssj2otHvb.json",
+  "nums": false
+ },
+ "feat:Ewok:Nimble Scrambler": {
+  "score": 67,
+  "native": "Natural Climber",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Natural_Climber_soQvPL0MrTLLcc31.json",
+  "nums": true
+ },
+ "feat:Ewok:Small Target": {
+  "score": 100,
+  "native": "Nimble",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Nimble_3lNqft3LmOlEIEkw.json",
+  "nums": true
+ },
+ "feat:Gungan:Swift Swimmer": {
+  "score": 59,
+  "native": "Aquatic",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Aquatic_kQWWx9P3fCyGSVOI.json",
+  "nums": true
+ },
+ "feat:Gungan:Long Tongue": {
+  "score": 99,
+  "native": "Long Tongue",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Long_Tongue_oWbdlh51ajn1Q5kL.json",
+  "nums": false
+ },
+ "feat:Human:High Stamina": {
+  "score": 100,
+  "native": "High Stamina",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_High_Stamina_HMXNJZ7ynzajR2KT.json",
+  "nums": true
+ },
+ "feat:Human:Adaptability": {
+  "score": 96,
+  "native": "Adaptability",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Adaptability_BNofV1UC4ZbdFTkb.json",
+  "nums": true
+ },
+ "feat:Ithorian:Two Stomachs": {
+  "score": 60,
+  "native": "Not Done Yet",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Not_Done_Yet_kKdC6wJ7YAF4F12p.json",
+  "nums": true
+ },
+ "feat:Ithorian:Four Throats": {
+  "score": 60,
+  "native": "Dragonbloom Tea",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Dragonbloom_Tea_wM18PWWW2Ami4fBG.json",
+  "nums": false
+ },
+ "feat:Jawa:Small Target": {
+  "score": 100,
+  "native": "Nimble",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Nimble_3lNqft3LmOlEIEkw.json",
+  "nums": true
+ },
+ "feat:Jawa:Scurry": {
+  "score": 63,
+  "native": "Elusive Prey",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Elusive_Prey_a7Qvmm14nx9BCysA.json",
+  "nums": false
+ },
+ "feat:Kel Dor:Thick Skin": {
+  "score": 77,
+  "native": "Thick Skin",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Thick_Skin_S0Ww7pYOSREt8qKg.json",
+  "nums": true
+ },
+ "feat:Kel Dor:Antiox Mask": {
+  "score": 51,
+  "native": "Insomniac's Periapt",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Insomniac_s_Periapt_o9aFNNwFJkEeyWel.json",
+  "nums": false
+ },
+ "feat:Mirialan:Enhanced Reflexes": {
+  "score": 100,
+  "native": "Feline Instincts",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Feline_Instincts_lNgbbYnCKgrdvA85.json",
+  "nums": true
+ },
+ "feat:Mirialan:Contortion": {
+  "score": 63,
+  "native": "Gloves of Alacrity",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Gloves_of_Alacrity_meZiyR86vH97h8pJ.json",
+  "nums": true
+ },
+ "feat:Mon Calamari:Amphibious": {
+  "score": 100,
+  "native": "Aquatic",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Aquatic_kQWWx9P3fCyGSVOI.json",
+  "nums": true
+ },
+ "feat:Mon Calamari:Wide-Set Eyes": {
+  "score": 84,
+  "native": "Danger Sense",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Danger_Sense_AXqcoxnRoWBbbKpK.json",
+  "nums": true
+ },
+ "feat:Nautolan:Deep Swimmer": {
+  "score": 59,
+  "native": "Ocean Master",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Ocean_Master_tGDdEH40wyOCsFmH.json",
+  "nums": true
+ },
+ "feat:Nautolan:Emotion Scent": {
+  "score": 54,
+  "native": "Overwhelm",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Overwhelm_36POMgbO969M38Ky.json",
+  "nums": true
+ },
+ "feat:Rodian:Suction Tips": {
+  "score": 57,
+  "native": "Scoundrel",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Scoundrel_ZmEuBdL0JrvuA8le.json",
+  "nums": true
+ },
+ "feat:Rodian:Infrared Sight": {
+  "score": 52,
+  "native": "Bird's-Eye View",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Bird_s_Eye_View_FNKQlWQcArSorMPK.json",
+  "nums": true
+ },
+ "feat:Sullustan:Keen Ears": {
+  "score": 59,
+  "native": "Privilege",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Privilege_C7NR6qRatawZusmg.json",
+  "nums": true
+ },
+ "feat:Sullustan:Ear for Engines": {
+  "score": 62,
+  "native": "Luckbender",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Luckbender_U6iFjZgLYawlOlQZ.json",
+  "nums": false
+ },
+ "feat:Togruta:Montral Sense": {
+  "score": 54,
+  "native": "Shadow Stepper",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Shadow_Stepper_hAwTXjhyphiE3aeW.json",
+  "nums": true
+ },
+ "feat:Togruta:Natural Coloring": {
+  "score": 60,
+  "native": "Lightfoot",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Lightfoot_TQ1AIQjndC4mYmmU.json",
+  "nums": true
+ },
+ "feat:Trandoshan:Regeneration": {
+  "score": 58,
+  "native": "Sparing Touch",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Sparing_Touch_GfOSgVJW8bS1OjNq.json",
+  "nums": false
+ },
+ "feat:Trandoshan:Rending Claws": {
+  "score": 84,
+  "native": "Retracting Claws",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Retracting_Claws_Zj69cAeb3NjIa8Hn.json",
+  "nums": true
+ },
+ "feat:Twi’lek:Sensitive Lekku": {
+  "score": 55,
+  "native": "Luckbender",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Luckbender_U6iFjZgLYawlOlQZ.json",
+  "nums": false
+ },
+ "feat:Twi’lek:Lekku Language": {
+  "score": 54,
+  "native": "Moonbeam",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Moonbeam_KtkCySTmYjN2uXF4.json",
+  "nums": false
+ },
+ "feat:Wookiee:Mighty Frame": {
+  "score": 100,
+  "native": "Endurance",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Endurance_tXWEMdLXafUSZTbK.json",
+  "nums": true
+ },
+ "feat:Wookiee:Wookiee Rage": {
+  "score": 63,
+  "native": "Revenge",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Revenge_oNfA5F9cKwNR7joq.json",
+  "nums": false
+ },
+ "feat:Zabrak:Double Cardio": {
+  "score": 56,
+  "native": "Scoundrel",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Scoundrel_ZmEuBdL0JrvuA8le.json",
+  "nums": true
+ },
+ "feat:Zabrak:Pain Tolerance": {
+  "score": 69,
+  "native": "Partner-in-Arms",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Partner_in_Arms_G54qY96XK62hgoK9.json",
+  "nums": true
+ },
+ "feat:Jedi Order:The Code": {
+  "score": 87,
+  "native": "Dedicated",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Dedicated_7aXWdH3gzaYREK0X.json",
+  "nums": true
+ },
+ "feat:Sith Acolytes:Forbidden Lore": {
+  "score": 56,
+  "native": "Privilege",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Privilege_C7NR6qRatawZusmg.json",
+  "nums": true
+ },
+ "feat:Batch:Trained as One": {
+  "score": 69,
+  "native": "Found Family",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Found_Family_3Q6bQ73PdGz2Bmcz.json",
+  "nums": true
+ },
+ "feat:Rebel Cell:Guerrilla": {
+  "score": 60,
+  "native": "Scoundrel",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Scoundrel_ZmEuBdL0JrvuA8le.json",
+  "nums": true
+ },
+ "feat:Imperial Academy:Chain of Command": {
+  "score": 55,
+  "native": "Privilege",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Privilege_C7NR6qRatawZusmg.json",
+  "nums": true
+ },
+ "feat:Mandalorian Clans:This Is the Way": {
+  "score": 53,
+  "native": "Scoundrel",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Scoundrel_ZmEuBdL0JrvuA8le.json",
+  "nums": true
+ },
+ "feat:Royal Court:Courtly Upbringing": {
+  "score": 65,
+  "native": "Privilege",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Privilege_C7NR6qRatawZusmg.json",
+  "nums": true
+ },
+ "feat:City-World:Crowd-Born": {
+  "score": 62,
+  "native": "Scoundrel",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Scoundrel_ZmEuBdL0JrvuA8le.json",
+  "nums": true
+ },
+ "feat:Homestead:Good Neighbors": {
+  "score": 100,
+  "native": "Close-Knit",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Close_Knit_u5OSsvjcD8tvf5Gc.json",
+  "nums": true
+ },
+ "feat:Deepwater City:Calm in the Deep": {
+  "score": 100,
+  "native": "Brave Face",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Brave_Face_E7QiHAoOxQIZEVR1.json",
+  "nums": true
+ },
+ "feat:Canopy Clans:Snares and Slings": {
+  "score": 56,
+  "native": "Arcticite Shard",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Arcticite_Shard_nSjz413RgiOwfzdb.json",
+  "nums": false
+ },
+ "feat:Dune Sea:Desert-Wise": {
+  "score": 57,
+  "native": "Scoundrel",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Scoundrel_ZmEuBdL0JrvuA8le.json",
+  "nums": true
+ },
+ "feat:Spacer:Spacer’s Duffel": {
+  "score": 84,
+  "native": "Nomadic Pack",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Nomadic_Pack_2RSrQouA2zEJ5Xee.json",
+  "nums": true
+ },
+ "feat:Orbital Shipyards:Shipwright’s Mind": {
+  "score": 57,
+  "native": "Scoundrel",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Scoundrel_ZmEuBdL0JrvuA8le.json",
+  "nums": true
+ },
+ "feat:Syndicate:Underworld Ties": {
+  "score": 76,
+  "native": "Scoundrel",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Scoundrel_ZmEuBdL0JrvuA8le.json",
+  "nums": true
+ },
+ "feat:Spynet:Rumor Mill": {
+  "score": 53,
+  "native": "Overwhelm",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Overwhelm_36POMgbO969M38Ky.json",
+  "nums": true
+ },
+ "feat:Hunting Lodge:The Tally": {
+  "score": 79,
+  "native": "Know the Tide",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Know_the_Tide_07x6Qe6qMzDw2xN4.json",
+  "nums": true
+ },
+ "loot:Thermal Bedroll": {
+  "score": 100,
+  "native": "Premium Bedroll",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Premium_Bedroll_QGYPNBIufpBguwjC.json",
+  "nums": true
+ },
+ "loot:Distress Beacon": {
+  "score": 53,
+  "native": "Cheater's Coin",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Cheater_s_Coin_Gf9ux8Vo2LGfEr6e.json",
+  "nums": false
+ },
+ "loot:Overcharged Power Cell": {
+  "score": 86,
+  "native": "Charging Quiver",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Charging_Quiver_gsUDP90d4SRtLEUn.json",
+  "nums": true
+ },
+ "loot:Floodlight Glow Rod": {
+  "score": 56,
+  "native": "Alistair's Torch",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Alistair_s_Torch_MeEg57T6MKpw3sme.json",
+  "nums": true
+ },
+ "loot:Hypercomm Pair": {
+  "score": 70,
+  "native": "Speaking Orbs",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Speaking_Orbs_LZrG6CFiSjpLA2F1.json",
+  "nums": true
+ },
+ "loot:Binders": {
+  "score": 74,
+  "native": "Manacles",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Manacles_GkmATIuemyFtQX1D.json",
+  "nums": true
+ },
+ "loot:Optical Camouflage System": {
+  "score": 66,
+  "native": "Arcane Cloak",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Arcane_Cloak_4STt98biZwjFoKOe.json",
+  "nums": true
+ },
+ "loot:Stun Net": {
+  "score": 93,
+  "native": "Woven Net",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Woven_Net_ARuv48PWUGJGBC4n.json",
+  "nums": true
+ },
+ "loot:Fire Paste": {
+  "score": 51,
+  "native": "Sparing Touch",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Sparing_Touch_GfOSgVJW8bS1OjNq.json",
+  "nums": false
+ },
+ "loot:Gravity Lock": {
+  "score": 54,
+  "native": "Suspended Rod",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Suspended_Rod_nnj12RiFanq7s5zv.json",
+  "nums": true
+ },
+ "loot:Holographic Disguise Matrix": {
+  "score": 67,
+  "native": "Glamour Stone",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Glamour_Stone_Pj17cvdJ1XG1jv6I.json",
+  "nums": true
+ },
+ "loot:Smuggler’s Crate": {
+  "score": 65,
+  "native": "Empty Chest",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Empty_Chest_p2yy61uKsyIsl8cU.json",
+  "nums": true
+ },
+ "loot:Stasis Pod": {
+  "score": 79,
+  "native": "Companion Case",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Companion_Case_V25uXkAQvK3hUta4.json",
+  "nums": true
+ },
+ "loot:Armor-Piercing Cells": {
+  "score": 86,
+  "native": "Piercing Arrows",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Piercing_Arrows_I63LTFD6GXHgyGpR.json",
+  "nums": true
+ },
+ "loot:Shock-Dampening Plating (mod)": {
+  "score": 80,
+  "native": "Unyielding",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Unyielding_vEAQ4cfsoPmOv2Gg.json",
+  "nums": false
+ },
+ "loot:Electronic Lock Breaker": {
+  "score": 95,
+  "native": "Skeleton Key",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Skeleton_Key_edkNgwy4xghZreBa.json",
+  "nums": true
+ },
+ "loot:Signal Booster Relay": {
+  "score": 74,
+  "native": "Arcane Prism",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Arcane_Prism_Mn1eo2Mdtu1kzyxB.json",
+  "nums": true
+ },
+ "loot:Stim Formula": {
+  "score": 48,
+  "native": "Minor Health Potion Recipe",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Minor_Health_Potion_Recipe_PQxvxAVBbkt0TleC.json",
+  "nums": true
+ },
+ "loot:Bacta Formula": {
+  "score": 51,
+  "native": "Minor Health Potion Recipe",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Minor_Health_Potion_Recipe_PQxvxAVBbkt0TleC.json",
+  "nums": true
+ },
+ "loot:Paired Tracking Fobs": {
+  "score": 82,
+  "native": "Homing Compasses",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Homing_Compasses_yrAGYlDyoe4OYl7d.json",
+  "nums": true
+ },
+ "loot:Tactical Earpiece": {
+  "score": 65,
+  "native": "Quick Reactions",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Quick_Reactions_0NSPSuB8KSEYTJIP.json",
+  "nums": true
+ },
+ "loot:Climbing Gloves": {
+  "score": 38,
+  "native": "Gecko Gloves",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Gecko_Gloves_CGzjBpHJRG8KSt5Y.json",
+  "nums": true
+ },
+ "loot:Threat Assessment Datapad": {
+  "score": 82,
+  "native": "Lorekeeper",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Lorekeeper_JsPYzrqpITqGj23I.json",
+  "nums": true
+ },
+ "loot:Smoke Bomb Formula": {
+  "score": 63,
+  "native": "Snap Powder",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Snap_Powder_cg6VtQ0eVZjDdcK0.json",
+  "nums": true
+ },
+ "loot:Overcharger (mod)": {
+  "score": 45,
+  "native": "At Ease",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_At_Ease_xPWFvGvtUjIcqgJq.json",
+  "nums": true
+ },
+ "loot:Focusing Lens or Amplified Barrel (mod)": {
+  "score": 49,
+  "native": "Brooch",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Brooch_hNCCPH0wV2GLFKT6.json",
+  "nums": true
+ },
+ "loot:Hover-Ejector": {
+  "score": 78,
+  "native": "Glider",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Glider_CiXwelozmBDcPY48.json",
+  "nums": true
+ },
+ "loot:Personal Sound Dampener": {
+  "score": 82,
+  "native": "Ring of Silence",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Ring_of_Silence_K1ysGnTpNyxPu5Au.json",
+  "nums": true
+ },
+ "loot:Japor Snippet": {
+  "score": 92,
+  "native": "Calming Pendant",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Calming_Pendant_tgFFMxpuRSiRrrEB.json",
+  "nums": true
+ },
+ "loot:Dual-Chamber Flask": {
+  "score": 64,
+  "native": "Dual Flask",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Dual_Flask_HCvcAu3sdHCspGMP.json",
+  "nums": true
+ },
+ "loot:Pocket Sand Pouch": {
+  "score": 64,
+  "native": "Retracting Claws",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Retracting_Claws_Zj69cAeb3NjIa8Hn.json",
+  "nums": false
+ },
+ "loot:Personal Deflector": {
+  "score": 90,
+  "native": "Ring of Resistance",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Ring_of_Resistance_aUqRifqR5JXXa1dN.json",
+  "nums": true
+ },
+ "loot:Old Pilot’s Medal": {
+  "score": 73,
+  "native": "Phoenix Feather",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Phoenix_Feather_QNtzJSVENww63THa.json",
+  "nums": true
+ },
+ "loot:Mystery Supply Crate": {
+  "score": 66,
+  "native": "Box of Many Goods",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Box_of_Many_Goods_bZyT7Qw7iafswlTY.json",
+  "nums": true
+ },
+ "loot:Sonic Emitter": {
+  "score": 80,
+  "native": "Airblade Charm",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Airblade_Charm_cTYvyaSKBxosM9Y9.json",
+  "nums": true
+ },
+ "loot:Hyperspace Beacon Set": {
+  "score": 52,
+  "native": "Portal Seed",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Portal_Seed_eRd5Gk7J7hPCqp11.json",
+  "nums": false
+ },
+ "loot:Oath Token": {
+  "score": 84,
+  "native": "Paragon's Chain",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Paragon_s_Chain_F4hoRfvVdZq5bhhI.json",
+  "nums": true
+ },
+ "loot:Stealth Field Generator": {
+  "score": 81,
+  "native": "Elusive Amulet",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Elusive_Amulet_PkmTZXRMZL022O75.json",
+  "nums": true
+ },
+ "loot:Starbird Pin": {
+  "score": 70,
+  "native": "Hopekeeper Locket",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Hopekeeper_Locket_9DcFR75tsnBYIp6Z.json",
+  "nums": true
+ },
+ "loot:Hoversled": {
+  "score": 54,
+  "native": "Infinite Bag",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Infinite_Bag_Iedjw1LVWEozVh0J.json",
+  "nums": true
+ },
+ "loot:Reflex Implant": {
+  "score": 59,
+  "native": "Stride Potion",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Stride_Potion_lNtcrkgFGOJNaroE.json",
+  "nums": true
+ },
+ "loot:Muscle-Weave Implant": {
+  "score": 60,
+  "native": "Major Bolster Potion",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Major_Bolster_Potion_mnyQDRtngWWQeRXF.json",
+  "nums": true
+ },
+ "loot:Stabilizer Implant": {
+  "score": 60,
+  "native": "Control Potion",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Control_Potion_eeBhZSGLjuNZuJuI.json",
+  "nums": true
+ },
+ "loot:Sensory Implant": {
+  "score": 61,
+  "native": "Attune Potion",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Attune_Potion_JGD3M9hBHtVAA8XP.json",
+  "nums": true
+ },
+ "loot:Vocal Modulator Implant": {
+  "score": 60,
+  "native": "Major Charm Potion",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Major_Charm_Potion_IJLAUlQymbSjzsri.json",
+  "nums": true
+ },
+ "loot:Cyber-Memory Implant": {
+  "score": 61,
+  "native": "Major Enlighten Potion",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Major_Enlighten_Potion_SDdv1G2veMLKrxcJ.json",
+  "nums": true
+ },
+ "loot:Cyborg Construct": {
+  "score": 70,
+  "native": "Honing Relic",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Honing_Relic_SAAnEAeXDnhBbLjB.json",
+  "nums": true
+ },
+ "loot:Vibro-Extension": {
+  "score": 70,
+  "native": "Flickerfly Pendant",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Flickerfly_Pendant_9VKYSBQxN9XFWlAm.json",
+  "nums": true
+ },
+ "loot:Hover Boots": {
+  "score": 78,
+  "native": "Lakestrider Boots",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Lakestrider_Boots_NgvmrJYKpA2PrRSo.json",
+  "nums": true
+ },
+ "loot:Mini-Droid": {
+  "score": 51,
+  "native": "Companion Case",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Companion_Case_V25uXkAQvK3hUta4.json",
+  "nums": true
+ },
+ "loot:Diatium Cell Formula": {
+  "score": 57,
+  "native": "Mythic Dust Recipe",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Mythic_Dust_Recipe_5YZls8XH3MB7twNa.json",
+  "nums": true
+ },
+ "loot:Memory Core": {
+  "score": 89,
+  "native": "Shard of Memory",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Shard_of_Memory_2ULPgNyqCrxea0v0.json",
+  "nums": true
+ },
+ "loot:Calibrated Grip (Agility)": {
+  "score": 55,
+  "native": "Gem of Alacrity",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Gem_of_Alacrity_zecFwBUSWtB3HW8X.json",
+  "nums": true
+ },
+ "loot:Calibrated Grip (Strength)": {
+  "score": 55,
+  "native": "Gem of Might",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Gem_of_Might_rtSInNPc4B3ChBUZ.json",
+  "nums": true
+ },
+ "loot:Calibrated Grip (Finesse)": {
+  "score": 55,
+  "native": "Gem of Precision",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Gem_of_Precision_CrvJ7vb4s40YgEcy.json",
+  "nums": true
+ },
+ "loot:Calibrated Grip (Instinct)": {
+  "score": 56,
+  "native": "Gem of Insight",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Gem_of_Insight_TbgeT9ZxKHqFqJSN.json",
+  "nums": true
+ },
+ "loot:Calibrated Grip (Presence)": {
+  "score": 55,
+  "native": "Gem of Audacity",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Gem_of_Audacity_hMu9It3ThCLCXuCA.json",
+  "nums": true
+ },
+ "loot:Calibrated Grip (Knowledge)": {
+  "score": 55,
+  "native": "Gem of Sagacity",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Gem_of_Sagacity_ua351S7CsH22X1x2.json",
+  "nums": true
+ },
+ "loot:Commander’s Signet": {
+  "score": 97,
+  "native": "Ring of Unbreakable Resolve",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Ring_of_Unbreakable_Resolve_kn71qCQY0DnjmQBJ.json",
+  "nums": true
+ },
+ "loot:Tac Comlink": {
+  "score": 100,
+  "native": "Belt of Unity",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Belt_of_Unity_gFzkUGCjkRJtyoe9.json",
+  "nums": true
+ },
+ "loot:Weighted Chance Cube": {
+  "score": 76,
+  "native": "Loaded Dice",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Loaded_Dice_KZ6EMEXj3sBl69Ko.json",
+  "nums": true
+ },
+ "loot:Speech Scrambler": {
+  "score": 56,
+  "native": "Lightfoot",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Lightfoot_TQ1AIQjndC4mYmmU.json",
+  "nums": true
+ },
+ "loot:Signal Jammer": {
+  "score": 59,
+  "native": "Hallowed Aura",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Hallowed_Aura_k9hwCXpESBx326PC.json",
+  "nums": true
+ },
+ "loot:Listening Device": {
+  "score": 56,
+  "native": "Witch's Charm",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Witch_s_Charm_7nIDpcWOGzO8Y6gq.json",
+  "nums": false
+ },
+ "loot:Training Remote": {
+  "score": 64,
+  "native": "Elusive Predator",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Elusive_Predator_Cjtc43V3IzAmfIFG.json",
+  "nums": true
+ },
+ "loot:Rangefinder": {
+  "score": 56,
+  "native": "Danger Sense",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Danger_Sense_AXqcoxnRoWBbbKpK.json",
+  "nums": true
+ },
+ "loot:Blaster Holster": {
+  "score": 57,
+  "native": "Brave Face",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Brave_Face_E7QiHAoOxQIZEVR1.json",
+  "nums": true
+ },
+ "loot:Bandolier": {
+  "score": 94,
+  "native": "Gloves of Alacrity",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Gloves_of_Alacrity_meZiyR86vH97h8pJ.json",
+  "nums": true
+ },
+ "loot:Droid Caller": {
+  "score": 57,
+  "native": "Blood of the Yorgi",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Blood_of_the_Yorgi_pDGzmczoTlKGmKgd.json",
+  "nums": true
+ },
+ "loot:Cam Droid": {
+  "score": 57,
+  "native": "Night Hag's Dust",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Night_Hag_s_Dust_wljly6bqiDe3ZmVy.json",
+  "nums": true
+ },
+ "loot:Cybernetic Eye": {
+  "score": 56,
+  "native": "Low-Light Living",
+  "type": "feature",
+  "path": "src/packs/communities/feature_Low_Light_Living_aMla3xQuCHEwORGD.json",
+  "nums": true
+ },
+ "loot:Lucky Dice": {
+  "score": 92,
+  "native": "Eclipse Coin",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Eclipse_Coin_fEd9wEKp1AwG6nio.json",
+  "nums": false
+ },
+ "loot:Stim Dispenser": {
+  "score": 98,
+  "native": "Insomniac's Periapt",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Insomniac_s_Periapt_o9aFNNwFJkEeyWel.json",
+  "nums": true
+ },
+ "loot:Commander’s Pauldron": {
+  "score": 100,
+  "native": "Hero's Helm",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Hero_s_Helm_kKl1YqFQASZWlcal.json",
+  "nums": true
+ },
+ "loot:Paired Earpieces": {
+  "score": 62,
+  "native": "Rings of Alliance",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Rings_of_Alliance_GK0z0U4xxxOgQPC3.json",
+  "nums": true
+ },
+ "loot:Personal Shield Belt": {
+  "score": 92,
+  "native": "Two-Faced Aegis Brooch",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Two_Faced_Aegis_Brooch_LYiCqC7yYu60be4X.json",
+  "nums": false
+ },
+ "consumables:Bacta Patch": {
+  "score": 97,
+  "native": "Minor Health Potion",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Minor_Health_Potion_tPfKtKRRjv8qdSqy.json",
+  "nums": true
+ },
+ "consumables:Stamina Stim": {
+  "score": 100,
+  "native": "Minor Stamina Potion",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Minor_Stamina_Potion_b6vGSPFWOlzZZDLO.json",
+  "nums": true
+ },
+ "consumables:Blue Milk": {
+  "score": 57,
+  "native": "Celestial Trance",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Celestial_Trance_TfolXWFG2W2hx6sK.json",
+  "nums": false
+ },
+ "consumables:Trait Stim": {
+  "score": 54,
+  "native": "Lorekeeper",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Lorekeeper_JsPYzrqpITqGj23I.json",
+  "nums": false
+ },
+ "consumables:Weapon Charge Pack": {
+  "score": 63,
+  "native": "Grindletooth Venom",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Grindletooth_Venom_8WkhvSzeOmLdnoLJ.json",
+  "nums": true
+ },
+ "consumables:Ration Pack": {
+  "score": 66,
+  "native": "Yakamel Milk",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Yakamel_Milk_wmwbo6ogg6ExLozU.json",
+  "nums": true
+ },
+ "consumables:Night-Vision Goggles": {
+  "score": 63,
+  "native": "Vial of Moondrip",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Vial_of_Moondrip_VqEX5YwK5oL3r1t6.json",
+  "nums": true
+ },
+ "consumables:Spice Dose": {
+  "score": 55,
+  "native": "Weight of Divinity",
+  "type": "feature",
+  "path": "src/packs/transformations/feature_Weight_of_Divinity_S03wpIyK6S6qENlu.json",
+  "nums": false
+ },
+ "consumables:Death Sticks": {
+  "score": 58,
+  "native": "Grapnel",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Grapnel_RcYICit5t9dnMhzi.json",
+  "nums": false
+ },
+ "consumables:Power Converter": {
+  "score": 56,
+  "native": "Sleeping Sap",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Sleeping_Sap_XZavUVlHEvE2srEt.json",
+  "nums": false
+ },
+ "consumables:Smoke Grenade": {
+  "score": 59,
+  "native": "Defensive",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Defensive_YGQ7hhRGrYm8BFDP.json",
+  "nums": true
+ },
+ "consumables:Flash Grenade": {
+  "score": 66,
+  "native": "Arcticite Shard",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Arcticite_Shard_nSjz413RgiOwfzdb.json",
+  "nums": false
+ },
+ "consumables:Bacta Canister": {
+  "score": 92,
+  "native": "Minor Health Potion",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Minor_Health_Potion_tPfKtKRRjv8qdSqy.json",
+  "nums": false
+ },
+ "consumables:Concussion Grenade": {
+  "score": 76,
+  "native": "Arcticite Shard",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Arcticite_Shard_nSjz413RgiOwfzdb.json",
+  "nums": false
+ },
+ "consumables:Combat Adrenaline": {
+  "score": 94,
+  "native": "Minor Stamina Potion",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Minor_Stamina_Potion_b6vGSPFWOlzZZDLO.json",
+  "nums": false
+ },
+ "consumables:Booma": {
+  "score": 73,
+  "native": "Fulgurite Shard",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Fulgurite_Shard_vrbpqW9l3zf6GPZy.json",
+  "nums": false
+ },
+ "consumables:Kamino Saberdart": {
+  "score": 59,
+  "native": "Venomous Strike",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Venomous_Strike_uW3853pViM9VAfHb.json",
+  "nums": false
+ },
+ "consumables:Glop Grenade": {
+  "score": 80,
+  "native": "Arcticite Shard",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Arcticite_Shard_nSjz413RgiOwfzdb.json",
+  "nums": false
+ },
+ "consumables:Homing Beacon": {
+  "score": 53,
+  "native": "Kick",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Kick_gpW19TfJk0WWFh1S.json",
+  "nums": false
+ },
+ "consumables:Hyperdrive Motivator": {
+  "score": 51,
+  "native": "Agile",
+  "type": "feature",
+  "path": "src/packs/beastforms/feature_Agile_xLS5YT1B6yeCiNTg.json",
+  "nums": true
+ },
+ "consumables:Ion Grenade": {
+  "score": 73,
+  "native": "Fulgurite Shard",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Fulgurite_Shard_vrbpqW9l3zf6GPZy.json",
+  "nums": false
+ },
+ "consumables:Instant Shelter": {
+  "score": 64,
+  "native": "Instant Camp",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Instant_Camp_NjrThlxWMaLZT0Sa.json",
+  "nums": true
+ },
+ "consumables:Fragmentation Grenade": {
+  "score": 75,
+  "native": "Arcticite Shard",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Arcticite_Shard_nSjz413RgiOwfzdb.json",
+  "nums": false
+ },
+ "consumables:Armor Patch Kit": {
+  "score": 82,
+  "native": "Armor Stitcher",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Armor_Stitcher_VlbsCjvvLNfTzNXb.json",
+  "nums": true
+ },
+ "consumables:Proximity Mine": {
+  "score": 66,
+  "native": "Arcticite Shard",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Arcticite_Shard_nSjz413RgiOwfzdb.json",
+  "nums": false
+ },
+ "consumables:Corrosive Rounds": {
+  "score": 69,
+  "native": "Green Ooze Oil",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Green_Ooze_Oil_YAJKrrRTqNJvfRqn.json",
+  "nums": true
+ },
+ "consumables:Advanced Bacta": {
+  "score": 92,
+  "native": "Minor Health Potion",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Minor_Health_Potion_tPfKtKRRjv8qdSqy.json",
+  "nums": false
+ },
+ "consumables:Incendiary Rounds": {
+  "score": 79,
+  "native": "Red Ooze Oil",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Red_Ooze_Oil_3vr1v9tKLW2huI3H.json",
+  "nums": true
+ },
+ "consumables:Incendiary Grenade": {
+  "score": 71,
+  "native": "Arcticite Shard",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Arcticite_Shard_nSjz413RgiOwfzdb.json",
+  "nums": false
+ },
+ "consumables:CryoBan Grenade": {
+  "score": 89,
+  "native": "Arcticite Shard",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Arcticite_Shard_nSjz413RgiOwfzdb.json",
+  "nums": true
+ },
+ "consumables:Sonic Grenade": {
+  "score": 80,
+  "native": "Fulgurite Shard",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Fulgurite_Shard_vrbpqW9l3zf6GPZy.json",
+  "nums": true
+ },
+ "consumables:Bacta Bomb": {
+  "score": 59,
+  "native": "Life Support",
+  "type": "feature",
+  "path": "src/packs/classes/feature_Life_Support_lSlvSUHbOoX36q2j.json",
+  "nums": false
+ },
+ "consumables:Advanced Stim": {
+  "score": 94,
+  "native": "Minor Stamina Potion",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Minor_Stamina_Potion_b6vGSPFWOlzZZDLO.json",
+  "nums": false
+ },
+ "consumables:Dioxis Grenade": {
+  "score": 56,
+  "native": "Harrowing Invocation",
+  "type": "feature",
+  "path": "src/packs/subclasses/feature_Harrowing_Invocation_aLL9AQUVBnpGfO2T.json",
+  "nums": true
+ },
+ "consumables:Precision Stim": {
+  "score": 80,
+  "native": "Demiurge's Draught",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Demiurge_s_Draught_W5lLL29DqYFoZuwS.json",
+  "nums": true
+ },
+ "consumables:Reflex Stim": {
+  "score": 85,
+  "native": "Potion of Vigilance",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Potion_of_Vigilance_DoUn74xOoGNnKv76.json",
+  "nums": true
+ },
+ "consumables:Breaching Charge": {
+  "score": 52,
+  "native": "Hallowed Aura",
+  "type": "feature",
+  "path": "src/packs/ancestries/feature_Hallowed_Aura_k9hwCXpESBx326PC.json",
+  "nums": true
+ },
+ "consumables:Thermal Detonator": {
+  "score": 76,
+  "native": "Arcticite Shard",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Arcticite_Shard_nSjz413RgiOwfzdb.json",
+  "nums": false
+ },
+ "consumables:Voice Sampler": {
+  "score": 61,
+  "native": "Lyrebird Lozenge",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Lyrebird_Lozenge_ojK5ogZD6WJqamaP.json",
+  "nums": true
+ },
+ "consumables:Rally Flare": {
+  "score": 62,
+  "native": "Hopehold Flare",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Hopehold_Flare_EhaQCPJ8oiqpRIwB.json",
+  "nums": true
+ },
+ "consumables:Hologram Decoy": {
+  "score": 75,
+  "native": "Displacement Token",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Displacement_Token_pGSYSCJhas5crBG2.json",
+  "nums": true
+ },
+ "consumables:Truth Serum": {
+  "score": 62,
+  "native": "Quillshawl",
+  "type": "loot",
+  "path": "src/packs/items/loot/loot_Quillshawl_HE6Ka3DD2jdreiVO.json",
+  "nums": false
+ },
+ "consumables:Bacta Tank Dose": {
+  "score": 73,
+  "native": "Minor Health Potion",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Minor_Health_Potion_tPfKtKRRjv8qdSqy.json",
+  "nums": false
+ },
+ "consumables:Thermal Imploder": {
+  "score": 75,
+  "native": "Arcticite Shard",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Arcticite_Shard_nSjz413RgiOwfzdb.json",
+  "nums": false
+ },
+ "consumables:Emergency Bacta Injector": {
+  "score": 59,
+  "native": "Sprite Bottle",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Sprite_Bottle_4VcsFnUD9VHm9ie8.json",
+  "nums": true
+ },
+ "consumables:Smoke Bomb": {
+  "score": 94,
+  "native": "Vial of Darksmoke",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Vial_of_Darksmoke_Nwv5ydGf0MWnzq1n.json",
+  "nums": true
+ },
+ "consumables:High-Output Diatium Cell": {
+  "score": 64,
+  "native": "Mythic Dust",
+  "type": "consumable",
+  "path": "src/packs/items/consumables/consumable_Mythic_Dust_Zsh2AvZr8EkGtLyw.json",
+  "nums": true
+ }
+}

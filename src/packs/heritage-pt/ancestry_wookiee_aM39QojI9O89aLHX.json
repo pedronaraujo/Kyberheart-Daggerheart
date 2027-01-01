@@ -1,0 +1,37 @@
+{
+ "_id": "aM39QojI9O89aLHX",
+ "name": "Wookiee",
+ "type": "ancestry",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/wookiee.webp",
+ "folder": "3gJifwpIbOtlY0lD",
+ "sort": 16000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Guerreiros imponentes e cobertos de pelos de Kashyyyk, famosos pela força e pela vida longa.</p>",
+  "gmNotes": "",
+  "features": [
+   {
+    "type": "primary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.w1d0OjCcYlgriBUv"
+   },
+   {
+    "type": "secondary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.8NuIYnQ3J996hZvW"
+   }
+  ],
+  "loreReference": null
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "ancestry": "wookiee"
+  }
+ },
+ "effects": [],
+ "_key": "!items!aM39QojI9O89aLHX"
+}

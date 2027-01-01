@@ -1,0 +1,30 @@
+{
+ "_id": "6tXtOhxPwesvglUW",
+ "name": "Granada de Dioxis",
+ "type": "consumable",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "folder": "E4pVMb7lECYvquS9",
+ "sort": 3300,
+ "system": {
+  "description": "<p>Enche uma área em alcance Próximo com gás venenoso até o fim da cena. Uma criatura viva que agir dentro dela sem máscara respiratória, respirador ou armadura Filtrada ou Vedada marca um Estresse.</p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "consumeOnUse": true
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 34,
+   "rarity": "rare"
+  }
+ },
+ "_key": "!items!6tXtOhxPwesvglUW"
+}

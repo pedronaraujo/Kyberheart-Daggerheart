@@ -1,0 +1,30 @@
+{
+ "_id": "B1zGv3ywCfd7v7K5",
+ "name": "Incendiary Rounds",
+ "type": "consumable",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "folder": "E4pVMb7lECYvquS9",
+ "sort": 2700,
+ "system": {
+  "description": "<p>Your next successful attack with a ranged weapon deals an extra 1d8 physical damage and temporarily Ignites the target. While Ignited, it takes 1d4 physical damage when it takes the spotlight.</p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "consumeOnUse": true
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 28,
+   "rarity": "rare"
+  }
+ },
+ "_key": "!items!B1zGv3ywCfd7v7K5"
+}

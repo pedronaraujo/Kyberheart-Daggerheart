@@ -1,0 +1,84 @@
+{
+ "_id": "JEzg3YiRZKnk3uFN",
+ "name": "Golpe Varredor",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/sweeping-strike.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 2000,
+ "system": {
+  "description": "<p><em>Um corte amplo abre espaço ao seu redor.</em></p><p>Quando fizer um ataque bem-sucedido contra um alvo em alcance Muito Próximo, você pode <strong>gastar uma Esperança</strong> para usar o ataque contra todos os outros alvos em alcance Muito Próximo. Todos os adversários adicionais contra os quais você tiver sucesso com esta habilidade sofrem metade do dano.</p>",
+  "domain": "kh-blade",
+  "recallCost": 0,
+  "level": 1,
+  "type": "ability",
+  "actions": {
+   "vdaIQmctfJYbMfjh": {
+    "type": "effect",
+    "_id": "vdaIQmctfJYbMfjh",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/sweeping-strike.webp",
+    "range": "",
+    "areas": [
+     {
+      "name": "Golpe Varredor",
+      "type": "placed",
+      "shape": "emanation",
+      "size": "veryClose",
+      "effects": [],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 39,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "sweeping-strike"
+  }
+ },
+ "_key": "!items!JEzg3YiRZKnk3uFN"
+}

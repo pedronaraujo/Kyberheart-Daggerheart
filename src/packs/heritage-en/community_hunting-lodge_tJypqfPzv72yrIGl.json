@@ -1,0 +1,29 @@
+{
+ "_id": "tJypqfPzv72yrIGl",
+ "name": "Hunting Lodge",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/hunting-lodge.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 16000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Being part of a Hunting Lodge means you were raised in a culture that measures worth by the hunt, like Trandoshan clans tallying points for the Scorekeeper, Rodian hunting traditions, or big-game guides on wild worlds. You learned patience, tracking, and the habits of every kind of prey, including sentient ones.</p><p>Hunters are often competitive, patient, predatory, proud, relentless, and watchful.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-en.Item.3q0xYvJq8NcaWHyG"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "hunting-lodge"
+  }
+ },
+ "effects": [],
+ "_key": "!items!tJypqfPzv72yrIGl"
+}

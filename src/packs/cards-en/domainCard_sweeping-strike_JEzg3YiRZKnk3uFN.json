@@ -1,0 +1,84 @@
+{
+ "_id": "JEzg3YiRZKnk3uFN",
+ "name": "Sweeping Strike",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/sweeping-strike.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 2000,
+ "system": {
+  "description": "<p><em>One wide cut clears the space around you.</em></p><p>When you make a successful attack against a target within Very Close range, you can <strong>spend a Hope</strong> to use the attack against all other targets within Very Close range. All additional adversaries you succeed against with this ability take half damage.</p>",
+  "domain": "kh-blade",
+  "recallCost": 0,
+  "level": 1,
+  "type": "ability",
+  "actions": {
+   "vdaIQmctfJYbMfjh": {
+    "type": "effect",
+    "_id": "vdaIQmctfJYbMfjh",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Spend 1 Hope",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/sweeping-strike.webp",
+    "range": "",
+    "areas": [
+     {
+      "name": "Sweeping Strike",
+      "type": "placed",
+      "shape": "emanation",
+      "size": "veryClose",
+      "effects": [],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 39,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "sweeping-strike"
+  }
+ },
+ "_key": "!items!JEzg3YiRZKnk3uFN"
+}

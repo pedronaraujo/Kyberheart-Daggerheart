@@ -1,0 +1,57 @@
+{
+ "_id": "AAId3QKqcGUKeLlJ",
+ "name": "Premonition",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "YAhXkjL5yAs5toFv",
+ "sort": 101,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 13,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Once per session, you can ask the GM one question about a danger or a choice that lies ahead. The GM answers honestly, though the answer can come as a vision that’s hard to read.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "WrVmKzO5AkskEE6t": {
+    "type": "effect",
+    "_id": "WrVmKzO5AkskEE6t",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "session",
+     "consumeOnSuccess": false
+    },
+    "name": "Use",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!AAId3QKqcGUKeLlJ"
+}
