@@ -2,7 +2,7 @@
  "_id": "XZUmqZgvQSUNJGFr",
  "name": "Wide-Set Eyes",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/mon-calamari.webp",
  "folder": "keODt56OVcR8LtAC",
  "sort": 91,
  "system": {
@@ -46,7 +46,7 @@
      "amount": null
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/mon-calamari.webp",
     "range": "veryClose",
     "baseAction": false,
     "originItem": {

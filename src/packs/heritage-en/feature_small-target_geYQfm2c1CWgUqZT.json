@@ -2,7 +2,7 @@
  "_id": "geYQfm2c1CWgUqZT",
  "name": "Small Target",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/ewok.webp",
  "folder": "keODt56OVcR8LtAC",
  "sort": 21,
  "system": {
@@ -26,7 +26,7 @@
    "name": "Small Target",
    "type": "base",
    "_id": "eIYvhrITBr0jM0ze",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ancestries/ewok.webp",
    "system": {
     "changes": [
      {

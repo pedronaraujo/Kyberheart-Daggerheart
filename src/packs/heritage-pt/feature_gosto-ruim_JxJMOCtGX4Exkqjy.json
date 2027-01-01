@@ -2,7 +2,7 @@
  "_id": "JxJMOCtGX4Exkqjy",
  "name": "Gosto Ruim",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/duros.webp",
  "folder": "keODt56OVcR8LtAC",
  "sort": 11,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/duros.webp",
     "range": "melee",
     "target": {
      "type": "any",

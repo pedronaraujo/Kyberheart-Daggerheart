@@ -2,7 +2,7 @@
  "_id": "sCCavNHJbuieAWK8",
  "name": "Cerrar os Dentes",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/grit-your-teeth.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 169000,
  "system": {
@@ -49,7 +49,7 @@
     "conditionals": []
    },
    "_id": "00tYVhLB7AaONw5c",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/grit-your-teeth.webp",
    "disabled": false,
    "duration": {
     "value": null,

@@ -2,7 +2,7 @@
  "_id": "L6ZvfxfV2klGcHBO",
  "name": "Brace for Impact",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/brace-for-impact.webp",
  "folder": "ypeZasTWvSeVcVJY",
  "sort": 126000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/brace-for-impact.webp",
     "range": "",
     "target": {
      "type": "any",

@@ -2,7 +2,7 @@
  "_id": "XmAe8GtkrLo4fmhf",
  "name": "Long Tongue",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/gungan.webp",
  "folder": "keODt56OVcR8LtAC",
  "sort": 31,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/gungan.webp",
     "range": "close",
     "target": {
      "type": "any",

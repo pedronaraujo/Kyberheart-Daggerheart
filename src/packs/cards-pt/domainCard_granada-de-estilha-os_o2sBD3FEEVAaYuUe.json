@@ -2,7 +2,7 @@
  "_id": "o2sBD3FEEVAaYuUe",
  "name": "Granada de Estilhaços",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/frag-grenade.webp",
  "folder": "GQgm0cYLWac2s6fN",
  "sort": 63000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/frag-grenade.webp",
     "range": "veryClose",
     "target": {
      "type": "any",

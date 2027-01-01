@@ -2,7 +2,7 @@
  "_id": "In188MPxNPahNjGD",
  "name": "O Código",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/jedi-order.webp",
  "folder": "eumg9EtV1rOvc2dW",
  "sort": 0,
  "system": {
@@ -37,7 +37,7 @@
      "amount": null
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/communities/jedi-order.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

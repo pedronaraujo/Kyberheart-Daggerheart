@@ -2,7 +2,7 @@
  "_id": "OMZBeJfRV8Zq25rJ",
  "name": "Sumido na Toca",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/operative.webp",
  "folder": "JOOoREMjHHJJfL2U",
  "sort": 10,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 3 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/operative.webp",
     "range": "",
     "target": {
      "type": "self",
@@ -68,7 +68,7 @@
  "effects": [
   {
    "name": "Sumido na Toca",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/classes/operative.webp",
    "_id": "dehQILhiMc2XULlP",
    "type": "base",
    "system": {

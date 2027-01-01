@@ -2,7 +2,7 @@
  "_id": "biN1I98t2w4pEMSF",
  "name": "Four Throats",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/ithorian.webp",
  "folder": "keODt56OVcR8LtAC",
  "sort": 51,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Bellow (Strength)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/ithorian.webp",
     "range": "veryClose",
     "target": {
      "type": "any",
@@ -103,7 +103,7 @@
      "consumeOnSuccess": false
     },
     "name": "Bellow (Presence)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/ithorian.webp",
     "range": "veryClose",
     "target": {
      "type": "any",

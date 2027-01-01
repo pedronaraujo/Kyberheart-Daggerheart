@@ -2,7 +2,7 @@
  "_id": "hKMYfsRabatK4M3V",
  "name": "Second Wind",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/soldier.webp",
  "folder": "EXGnHLbHlVKitJBY",
  "sort": 10,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend 3 Hope (Stress)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/soldier.webp",
     "range": "",
     "target": {
      "type": "self",
@@ -117,7 +117,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend 3 Hope (HP)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/soldier.webp",
     "range": "",
     "target": {
      "type": "self",

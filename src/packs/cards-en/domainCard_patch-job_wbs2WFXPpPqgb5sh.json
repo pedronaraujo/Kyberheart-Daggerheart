@@ -2,7 +2,7 @@
  "_id": "wbs2WFXPpPqgb5sh",
  "name": "Patch Job",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/patch-job.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 190000,
  "system": {
@@ -79,7 +79,7 @@
      "useDefault": false
     },
     "name": "Spend 2 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/patch-job.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -155,7 +155,7 @@
      "useDefault": false
     },
     "name": "Spend 2 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/patch-job.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -239,7 +239,7 @@
      "useDefault": false
     },
     "name": "Spend 2 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/patch-job.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -323,7 +323,7 @@
      "useDefault": false
     },
     "name": "Spend 2 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/patch-job.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

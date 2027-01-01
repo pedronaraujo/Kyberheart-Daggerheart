@@ -2,7 +2,7 @@
  "_id": "xwE7bKg1hIBYNS7p",
  "name": "Peças Sobressalentes",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/technician.webp",
  "folder": "Letb13knekjciqao",
  "sort": 11,
  "system": {
@@ -50,7 +50,7 @@
      "consumeOnSuccess": false
     },
     "name": "Improvisar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/technician.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -88,7 +88,7 @@
      "consumeOnSuccess": false
     },
     "name": "Impulso",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/technician.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -126,7 +126,7 @@
      "consumeOnSuccess": false
     },
     "name": "Dar a Volta no Problema",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/technician.webp",
     "range": "",
     "target": {
      "type": "any",

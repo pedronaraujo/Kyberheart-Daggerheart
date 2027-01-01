@@ -2,7 +2,7 @@
  "_id": "nxXjcgJabDWyKFND",
  "name": "On the Move",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
  "folder": "idZOg6Yi9esgyu3x",
  "sort": 10,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend 3 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
     "range": "far",
     "target": {
      "type": "any",

@@ -2,7 +2,7 @@
  "_id": "Vw4stmNxaPrwCbWV",
  "name": "Trick Shot",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/trick-shot.webp",
  "folder": "GQgm0cYLWac2s6fN",
  "sort": 65000,
  "system": {
@@ -92,7 +92,7 @@
      "damageMod": "none"
     },
     "name": "Spend 1 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/trick-shot.webp",
     "range": "far",
     "baseAction": false,
     "originItem": {
@@ -119,7 +119,7 @@
  "effects": [
   {
    "name": "Trick Shot",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/trick-shot.webp",
    "transfer": false,
    "_id": "UlQnGa2LrXvpdSS7",
    "type": "base",

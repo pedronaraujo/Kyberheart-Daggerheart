@@ -2,7 +2,7 @@
  "_id": "AZI6FKnrKsoeBWwE",
  "name": "Adaptabilidade",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/human.webp",
  "folder": "keODt56OVcR8LtAC",
  "sort": 41,
  "system": {
@@ -46,7 +46,7 @@
      "amount": null
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/human.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

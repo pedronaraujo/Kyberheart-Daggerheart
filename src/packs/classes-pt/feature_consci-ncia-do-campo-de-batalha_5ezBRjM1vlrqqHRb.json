@@ -2,7 +2,7 @@
  "_id": "5ezBRjM1vlrqqHRb",
  "name": "Consciência do Campo de Batalha",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/soldier.webp",
  "folder": "EXGnHLbHlVKitJBY",
  "sort": 12,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/soldier.webp",
     "range": "close",
     "target": {
      "type": "any",

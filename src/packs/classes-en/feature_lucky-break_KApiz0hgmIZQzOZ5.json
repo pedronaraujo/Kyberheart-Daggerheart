@@ -2,7 +2,7 @@
  "_id": "KApiz0hgmIZQzOZ5",
  "name": "Lucky Break",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/scoundrel.webp",
  "folder": "tKmqUlv9kG6gFOvp",
  "sort": 12,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/scoundrel.webp",
     "range": "",
     "target": {
      "type": "any",

@@ -2,7 +2,7 @@
  "_id": "gFo7IMeNdCrrgbyq",
  "name": "Infiltrator’s Kit",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/infiltrators-kit.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 148000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Shock Gloves",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/infiltrators-kit.webp",
     "range": "melee",
     "target": {
      "type": "any",
@@ -111,7 +111,7 @@
      "consumeOnSuccess": false
     },
     "name": "Grapple Line",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/infiltrators-kit.webp",
     "range": "far",
     "target": {
      "type": "any",
@@ -140,7 +140,7 @@
      "consumeOnSuccess": false
     },
     "name": "Smoke Grenade",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/infiltrators-kit.webp",
     "range": "veryClose",
     "target": {
      "type": "any",

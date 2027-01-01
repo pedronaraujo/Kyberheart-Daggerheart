@@ -2,7 +2,7 @@
  "_id": "w1d0OjCcYlgriBUv",
  "name": "Mighty Frame",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/wookiee.webp",
  "folder": "keODt56OVcR8LtAC",
  "sort": 160,
  "system": {
@@ -26,7 +26,7 @@
    "name": "Mighty Frame",
    "type": "base",
    "_id": "P0dBu7lxkWIJ3ed2",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ancestries/wookiee.webp",
    "system": {
     "changes": [
      {

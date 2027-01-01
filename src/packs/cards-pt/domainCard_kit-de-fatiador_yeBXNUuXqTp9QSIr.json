@@ -2,7 +2,7 @@
  "_id": "yeBXNUuXqTp9QSIr",
  "name": "Kit de Fatiador",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/slicers-kit.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 191000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Anulação de Comando",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/slicers-kit.webp",
     "range": "veryClose",
     "target": {
      "type": "any",
@@ -89,7 +89,7 @@
      "consumeOnSuccess": false
     },
     "name": "Rajada de Íons",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/slicers-kit.webp",
     "range": "close",
     "target": {
      "type": "any",
@@ -127,7 +127,7 @@
      "consumeOnSuccess": false
     },
     "name": "Grampo de Comunicação",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/slicers-kit.webp",
     "range": "",
     "target": {
      "type": "any",

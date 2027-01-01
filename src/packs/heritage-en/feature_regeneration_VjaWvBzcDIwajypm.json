@@ -2,7 +2,7 @@
  "_id": "VjaWvBzcDIwajypm",
  "name": "Regeneration",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/trandoshan.webp",
  "folder": "keODt56OVcR8LtAC",
  "sort": 140,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Regenerate",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/trandoshan.webp",
     "range": "",
     "target": {
      "type": "self",

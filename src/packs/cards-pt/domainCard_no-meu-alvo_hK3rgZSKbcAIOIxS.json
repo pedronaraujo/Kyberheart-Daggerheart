@@ -2,7 +2,7 @@
  "_id": "hK3rgZSKbcAIOIxS",
  "name": "No Meu Alvo!",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/on-my-target.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 22000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/on-my-target.webp",
     "range": "close",
     "target": {
      "type": "any",

@@ -2,7 +2,7 @@
  "_id": "JCaNTFTC70es4BcS",
  "name": "Built Tough",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/built-tough.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 168000,
  "system": {
@@ -57,7 +57,7 @@
     "conditionals": []
    },
    "_id": "RHHGIfVWrUfe9kVe",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/built-tough.webp",
    "disabled": false,
    "start": {
     "time": 0,

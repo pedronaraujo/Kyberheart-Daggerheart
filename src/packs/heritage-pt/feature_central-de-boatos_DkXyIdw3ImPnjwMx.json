@@ -2,7 +2,7 @@
  "_id": "DkXyIdw3ImPnjwMx",
  "name": "Central de Boatos",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/spynet.webp",
  "folder": "eumg9EtV1rOvc2dW",
  "sort": 150,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/communities/spynet.webp",
     "range": "",
     "target": {
      "type": "any",

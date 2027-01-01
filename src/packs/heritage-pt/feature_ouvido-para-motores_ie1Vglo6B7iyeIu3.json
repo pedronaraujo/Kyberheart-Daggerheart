@@ -2,7 +2,7 @@
  "_id": "ie1Vglo6B7iyeIu3",
  "name": "Ouvido para Motores",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/sullustan.webp",
  "folder": "keODt56OVcR8LtAC",
  "sort": 121,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/sullustan.webp",
     "range": "close",
     "target": {
      "type": "any",

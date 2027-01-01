@@ -2,7 +2,7 @@
  "_id": "YUEvTFmjpaTN42Gn",
  "name": "Treinados como Um Só",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/batch.webp",
  "folder": "eumg9EtV1rOvc2dW",
  "sort": 20,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/communities/batch.webp",
     "range": "",
     "target": {
      "type": "any",

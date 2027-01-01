@@ -2,7 +2,7 @@
  "_id": "996eL10jkTVenlAT",
  "name": "Kit de Engenheiro de Campo",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 189000,
  "system": {
@@ -78,7 +78,7 @@
      "damageMod": "none"
     },
     "name": "Rajada Repulsora",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
     "range": "melee",
     "baseAction": false,
     "originItem": {
@@ -121,7 +121,7 @@
      "amount": 1
     },
     "name": "Blindagem de Energia",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -174,7 +174,7 @@
      "damageMod": "none"
     },
     "name": "Torreta Sentinela",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -249,7 +249,7 @@
      "damageMod": "none"
     },
     "name": "Torreta Sentinela (2)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -276,7 +276,7 @@
  "effects": [
   {
    "name": "Blindagem de Energia",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
    "transfer": false,
    "_id": "tfhzJuoMVIg9KTQX",
    "type": "base",

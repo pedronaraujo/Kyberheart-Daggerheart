@@ -2,7 +2,7 @@
  "_id": "zDMcf4jPNOv0UlaG",
  "name": "Sentido da Força",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/consular.webp",
  "folder": "YAhXkjL5yAs5toFv",
  "sort": 11,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/consular.webp",
     "range": "far",
     "target": {
      "type": "any",

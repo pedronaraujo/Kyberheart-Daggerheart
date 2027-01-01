@@ -2,7 +2,7 @@
  "_id": "R2e1VrMzb16nFXTy",
  "name": "Enhanced Reflexes",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/mirialan.webp",
  "folder": "keODt56OVcR8LtAC",
  "sort": 80,
  "system": {
@@ -46,7 +46,7 @@
      "amount": null
     },
     "name": "Spend 2 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/mirialan.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

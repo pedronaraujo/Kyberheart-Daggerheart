@@ -2,7 +2,7 @@
  "_id": "xwMnF4T339kkCZdW",
  "name": "Protector",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/vanguard.webp",
  "folder": "3vIhH3U5uMFOr30n",
  "sort": 11,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/vanguard.webp",
     "range": "veryClose",
     "target": {
      "type": "any",

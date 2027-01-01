@@ -2,7 +2,7 @@
  "_id": "ajPeravovyzflIHO",
  "name": "Holo-Disguise",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/holo-disguise.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 147000,
  "system": {
@@ -91,7 +91,7 @@
     },
     "name": "Mark 1 Stress",
     "range": "self",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp"
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/holo-disguise.webp"
    },
    "Wr3HT7bvIRTKG02V": {
     "type": "effect",
@@ -122,7 +122,7 @@
      "amount": null
     },
     "name": "Use",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/holo-disguise.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -158,7 +158,7 @@
  "effects": [
   {
    "name": "Holo-Disguise",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/holo-disguise.webp",
    "transfer": false,
    "_id": "d3YP5gsT0AlU72Sz",
    "type": "base",
@@ -203,7 +203,7 @@
   {
    "name": "Holo-Disguise",
    "disabled": false,
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/holo-disguise.webp",
    "description": "",
    "transfer": false,
    "statuses": [],

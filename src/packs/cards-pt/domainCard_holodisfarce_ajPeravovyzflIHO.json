@@ -2,7 +2,7 @@
  "_id": "ajPeravovyzflIHO",
  "name": "Holodisfarce",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/holo-disguise.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 147000,
  "system": {
@@ -91,7 +91,7 @@
     },
     "name": "Marcar 1 Estresse",
     "range": "self",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp"
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/holo-disguise.webp"
    },
    "Wr3HT7bvIRTKG02V": {
     "type": "effect",
@@ -122,7 +122,7 @@
      "amount": null
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/holo-disguise.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -158,7 +158,7 @@
  "effects": [
   {
    "name": "Holodisfarce",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/holo-disguise.webp",
    "transfer": false,
    "_id": "d3YP5gsT0AlU72Sz",
    "type": "base",
@@ -203,7 +203,7 @@
   {
    "name": "Holodisfarce",
    "disabled": false,
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/holo-disguise.webp",
    "description": "",
    "transfer": false,
    "statuses": [],

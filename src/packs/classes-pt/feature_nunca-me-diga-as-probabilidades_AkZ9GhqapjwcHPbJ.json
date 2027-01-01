@@ -2,7 +2,7 @@
  "_id": "AkZ9GhqapjwcHPbJ",
  "name": "Nunca Me Diga as Probabilidades",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/scoundrel.webp",
  "folder": "tKmqUlv9kG6gFOvp",
  "sort": 10,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 3 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/scoundrel.webp",
     "range": "",
     "target": {
      "type": "self",

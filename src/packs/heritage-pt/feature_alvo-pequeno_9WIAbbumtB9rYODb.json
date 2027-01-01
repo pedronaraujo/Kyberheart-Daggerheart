@@ -2,7 +2,7 @@
  "_id": "9WIAbbumtB9rYODb",
  "name": "Alvo Pequeno",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/jawa.webp",
  "folder": "keODt56OVcR8LtAC",
  "sort": 60,
  "system": {
@@ -26,7 +26,7 @@
    "name": "Alvo Pequeno",
    "type": "base",
    "_id": "i3QRDH09D1NtJNog",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ancestries/jawa.webp",
    "system": {
     "changes": [
      {

@@ -2,7 +2,7 @@
  "_id": "QRqU7Hs7HTi093AN",
  "name": "Pele Grossa",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/kel-dor.webp",
  "folder": "keODt56OVcR8LtAC",
  "sort": 70,
  "system": {
@@ -26,7 +26,7 @@
    "name": "Pele Grossa",
    "type": "base",
    "_id": "VNl4KaYIzHoaC4lH",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ancestries/kel-dor.webp",
    "system": {
     "changes": [
      {

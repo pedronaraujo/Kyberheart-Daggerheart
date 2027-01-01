@@ -1,0 +1,209 @@
+{
+ "_id": "GdmvVWJXgLcHid9t",
+ "name": "Sabre de Luz com Punho de Phrik",
+ "type": "weapon",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "folder": "6aU57ZWQownh0spP",
+ "sort": 18700,
+ "system": {
+  "description": "",
+  "actions": {
+   "hCtfvyztb1At2A63": {
+    "type": "damage",
+    "chatDisplay": true,
+    "name": "Perturbadora",
+    "description": "",
+    "img": "icons/magic/death/skull-energy-light-white.webp",
+    "damage": {
+     "resources": {
+      "stress": {
+       "applyTo": "stress",
+       "value": {
+        "multiplier": "flat",
+        "flatMultiplier": 0,
+        "dice": "d6",
+        "bonus": 1,
+        "custom": {
+         "enabled": false,
+         "formula": ""
+        }
+       },
+       "base": false,
+       "resultBased": false,
+       "fullRestore": false,
+       "valueAlt": null,
+       "itemId": null
+      }
+     },
+     "main": null
+    },
+    "_id": "hCtfvyztb1At2A63",
+    "effects": [],
+    "systemPath": "actions",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "actionType": "action",
+    "triggers": [],
+    "areas": [],
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": null,
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    }
+   },
+   "TKfvWIsewz6uBsEd": {
+    "type": "effect",
+    "_id": "TKfvWIsewz6uBsEd",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Sintonizar Cristal",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "tier": 4,
+  "equipped": false,
+  "secondary": false,
+  "burden": "oneHanded",
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "_id": "CIaKDXxmhnRmaTlC",
+   "baseAction": true,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": "instinct",
+    "difficulty": null,
+    "bonus": null,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 10
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "magical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   },
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": []
+  },
+  "rules": {
+   "attack": {
+    "roll": {
+     "trait": null
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 93,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "disturbing": {
+    "value": "disturbing",
+    "effectIds": [],
+    "actionIds": [
+     "hCtfvyztb1At2A63"
+    ],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "phrik-hilted-lightsaber",
+   "attuned": true,
+   "attuneAction": "TKfvWIsewz6uBsEd",
+   "lightsaber": true
+  }
+ },
+ "_key": "!items!GdmvVWJXgLcHid9t"
+}

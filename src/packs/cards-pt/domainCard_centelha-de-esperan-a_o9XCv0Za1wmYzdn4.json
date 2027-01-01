@@ -2,7 +2,7 @@
  "_id": "o9XCv0Za1wmYzdn4",
  "name": "Centelha de Esperança",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/spark-of-hope.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 23000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Recuperar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/spark-of-hope.webp",
     "range": "",
     "target": {
      "type": "any",

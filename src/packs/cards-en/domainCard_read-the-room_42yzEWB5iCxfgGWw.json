@@ -2,7 +2,7 @@
  "_id": "42yzEWB5iCxfgGWw",
  "name": "Read the Room",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/read-the-room.webp",
  "folder": "Wb30ImlrhBYo46Uv",
  "sort": 107000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend X Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/read-the-room.webp",
     "range": "",
     "target": {
      "type": "any",

@@ -2,7 +2,7 @@
  "_id": "Dvn2rFoksELLZfPW",
  "name": "The Force Is With Me",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/guardian.webp",
  "folder": "bz0oSGd0dKs4gfa7",
  "sort": 10,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend 3 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/guardian.webp",
     "range": "",
     "target": {
      "type": "any",

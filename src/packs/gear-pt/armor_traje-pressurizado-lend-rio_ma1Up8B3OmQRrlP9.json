@@ -1,0 +1,47 @@
+{
+ "_id": "ma1Up8B3OmQRrlP9",
+ "name": "Traje Pressurizado Lendário",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "3loFs5sqwrjxe0qP",
+ "sort": 5000,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 6
+  },
+  "description": "<p><em>TIE pilot flight suit</em></p>",
+  "actions": {},
+  "tier": 4,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 13,
+   "severe": 36
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "khSealed": {
+    "value": "khSealed",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "pressure-suit"
+  }
+ },
+ "_key": "!items!ma1Up8B3OmQRrlP9"
+}

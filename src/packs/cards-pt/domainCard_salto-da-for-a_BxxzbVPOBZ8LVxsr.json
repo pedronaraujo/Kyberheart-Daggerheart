@@ -2,7 +2,7 @@
  "_id": "BxxzbVPOBZ8LVxsr",
  "name": "Salto da Força",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/force-leap.webp",
  "folder": "1eShWd6wVmDctBXw",
  "sort": 42000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/force-leap.webp",
     "range": "close",
     "target": {
      "type": "any",

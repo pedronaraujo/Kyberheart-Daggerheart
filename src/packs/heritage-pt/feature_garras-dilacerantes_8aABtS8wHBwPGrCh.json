@@ -2,7 +2,7 @@
  "_id": "8aABtS8wHBwPGrCh",
  "name": "Garras Dilacerantes",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/trandoshan.webp",
  "folder": "keODt56OVcR8LtAC",
  "sort": 141,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Teste de Força",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/trandoshan.webp",
     "range": "melee",
     "target": {
      "type": "any",
@@ -83,7 +83,7 @@
  "effects": [
   {
    "name": "Garras Dilacerantes",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ancestries/trandoshan.webp",
    "_id": "9IW12dqJdRhp0760",
    "type": "base",
    "system": {

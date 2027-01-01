@@ -2,7 +2,7 @@
  "_id": "m225YkqUYcSZaKq9",
  "name": "Exigir Atenção",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/command-attention.webp",
  "folder": "Wb30ImlrhBYo46Uv",
  "sort": 105000,
  "system": {
@@ -61,7 +61,7 @@
      "damageMod": "none"
     },
     "name": "Teste de Foco",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/command-attention.webp",
     "range": "close",
     "baseAction": false,
     "originItem": {
@@ -122,7 +122,7 @@
     },
     "effects": [],
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/command-attention.webp",
     "range": "close",
     "baseAction": false,
     "originItem": {
@@ -149,7 +149,7 @@
  "effects": [
   {
    "name": "Exigir Atenção",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/command-attention.webp",
    "transfer": false,
    "_id": "5WqRa8F9s3yuegP2",
    "type": "base",

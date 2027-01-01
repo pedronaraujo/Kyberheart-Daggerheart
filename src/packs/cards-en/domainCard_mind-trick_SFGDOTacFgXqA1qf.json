@@ -2,7 +2,7 @@
  "_id": "SFGDOTacFgXqA1qf",
  "name": "Mind Trick",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/mind-trick.webp",
  "folder": "1eShWd6wVmDctBXw",
  "sort": 44000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Focus Roll",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/mind-trick.webp",
     "range": "close",
     "target": {
      "type": "any",

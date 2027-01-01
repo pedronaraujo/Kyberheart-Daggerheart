@@ -2,7 +2,7 @@
  "_id": "o4BEVuRK8OrEGDKT",
  "name": "Bons Vizinhos",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/homestead.webp",
  "folder": "eumg9EtV1rOvc2dW",
  "sort": 80,
  "system": {
@@ -91,7 +91,7 @@
     },
     "name": "Gastar X Esperança",
     "range": "far",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp"
+    "img": "modules/kyberheart-daggerheart/assets/art/communities/homestead.webp"
    }
   },
   "featureForm": "action",

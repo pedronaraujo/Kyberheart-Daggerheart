@@ -2,7 +2,7 @@
  "_id": "3q0xYvJq8NcaWHyG",
  "name": "The Tally",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/communities/hunting-lodge.webp",
  "folder": "eumg9EtV1rOvc2dW",
  "sort": 160,
  "system": {
@@ -59,7 +59,7 @@
     "name": "Use",
     "range": "",
     "areas": [],
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp"
+    "img": "modules/kyberheart-daggerheart/assets/art/communities/hunting-lodge.webp"
    }
   },
   "featureForm": "action",
@@ -97,7 +97,7 @@
     ]
    },
    "_id": "dR2fzaqnTKlRm55G",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/communities/hunting-lodge.webp",
    "disabled": false,
    "start": null,
    "duration": {

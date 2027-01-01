@@ -2,7 +2,7 @@
  "_id": "xwE7bKg1hIBYNS7p",
  "name": "Spare Parts",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/technician.webp",
  "folder": "Letb13knekjciqao",
  "sort": 11,
  "system": {
@@ -50,7 +50,7 @@
      "consumeOnSuccess": false
     },
     "name": "Improvise",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/technician.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -88,7 +88,7 @@
      "consumeOnSuccess": false
     },
     "name": "Boost",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/technician.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -126,7 +126,7 @@
      "consumeOnSuccess": false
     },
     "name": "Work Around",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/technician.webp",
     "range": "",
     "target": {
      "type": "any",

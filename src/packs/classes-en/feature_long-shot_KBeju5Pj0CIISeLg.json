@@ -2,7 +2,7 @@
  "_id": "KBeju5Pj0CIISeLg",
  "name": "Long Shot",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
  "folder": "idZOg6Yi9esgyu3x",
  "sort": 12,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
     "range": "",
     "target": {
      "type": "self",
@@ -68,7 +68,7 @@
  "effects": [
   {
    "name": "Long Shot",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
    "_id": "lIhIVMlM4w92Mu1T",
    "type": "base",
    "system": {

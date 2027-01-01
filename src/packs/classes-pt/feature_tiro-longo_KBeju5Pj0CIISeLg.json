@@ -2,7 +2,7 @@
  "_id": "KBeju5Pj0CIISeLg",
  "name": "Tiro Longo",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
  "folder": "idZOg6Yi9esgyu3x",
  "sort": 12,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
     "range": "",
     "target": {
      "type": "self",
@@ -68,7 +68,7 @@
  "effects": [
   {
    "name": "Tiro Longo",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/classes/scout.webp",
    "_id": "lIhIVMlM4w92Mu1T",
    "type": "base",
    "system": {

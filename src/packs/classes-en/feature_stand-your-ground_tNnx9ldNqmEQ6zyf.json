@@ -2,7 +2,7 @@
  "_id": "tNnx9ldNqmEQ6zyf",
  "name": "Stand Your Ground",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/vanguard.webp",
  "folder": "3vIhH3U5uMFOr30n",
  "sort": 10,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend 3 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/vanguard.webp",
     "range": "",
     "target": {
      "type": "any",

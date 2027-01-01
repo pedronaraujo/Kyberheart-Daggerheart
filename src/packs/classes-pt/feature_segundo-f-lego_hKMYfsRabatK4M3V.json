@@ -2,7 +2,7 @@
  "_id": "hKMYfsRabatK4M3V",
  "name": "Segundo Fôlego",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/soldier.webp",
  "folder": "EXGnHLbHlVKitJBY",
  "sort": 10,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 3 Esperança (Estresse)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/soldier.webp",
     "range": "",
     "target": {
      "type": "self",
@@ -117,7 +117,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 3 Esperança (PV)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/soldier.webp",
     "range": "",
     "target": {
      "type": "self",

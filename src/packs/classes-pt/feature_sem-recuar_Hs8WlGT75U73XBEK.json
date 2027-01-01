@@ -2,7 +2,7 @@
  "_id": "Hs8WlGT75U73XBEK",
  "name": "Sem Recuar",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/vanguard.webp",
  "folder": "3vIhH3U5uMFOr30n",
  "sort": 12,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/vanguard.webp",
     "range": "",
     "target": {
      "type": "any",

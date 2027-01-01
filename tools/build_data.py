@@ -280,6 +280,10 @@ def classes():
                     d=feature('classes',f"feat:{sb['name']}:{f['name']}",f['name'],f['html'],simg,fo,c['page']+1,100+q*20+len(SF)); SF.append({'type':st,'item':U('classes',d['_id'])})
             put('classes',{'_id':rid('sub:'+sb['name']),'name':'Pesado' if LANG=='pt' and sb['name']=='Heavy' else tr(sb['name']),'type':'subclass','img':simg,'folder':fo,'sort':1+q,'system':{'description':trh(sb['desc']),'spellcastingTrait':sb['trait'],'features':SF,'featureState':1,'isMulticlass':False,'attribution':attr(c['page']+1),'linkedClass':U('classes',cid),'gmNotes':''}})
 # recursos de armas: reaproveita efeitos/acoes nativos
+def fem(n):
+    w=n.split(' ')[0].split('-')[0]
+    return 'as' if w in('Vestes',) else 'os' if w in('Lançadores',) else 'a' if (w.endswith('a') and '-' not in n.split(' ')[0]) or w in('Bo','Foice') else 'o'
+def tiername(base,pre): return tr(base)+({'Improved':' Aprimorad','Advanced':' Avançad','Legendary':' Lendári'}[pre]+fem(tr(base)) if pre else '')
 LIB={}
 for p in sorted(glob.glob(SYS+'/src/packs/items/**/*.json',recursive=True)):
     d=json.load(open(p)); fe=d.get('system',{}).get('itemFeatures') or {}
@@ -335,8 +339,7 @@ def gear():
         atk={'name':UI[LANG]['attack'],'img':img,'_id':rid(k+':atk'),'baseAction':True,'systemPath':'attack','type':'attack','range':w['range'],'target':{'type':'any','amount':1},'roll':roll('attack','instinct' if at else tr_),
           'damage':{'main':part(dv(w['dice'],'prof',1,w['bonus'] or None),types=['magical' if ty=='frc' else 'physical']),'resources':{}},'description':'','chatDisplay':False,'actionType':'action','cost':[],'uses':{'value':None,'max':None,'recovery':None,'consumeOnSuccess':False},'effects':[],'save':{'trait':None,'difficulty':None,'damageMod':'none'},'originItem':{'type':'itemCollection'},'triggers':[],'areas':[]}
         nm=w['name']; pre=nm[:-len(w['base'])].strip(); tn=tr(w['base'])
-        if LANG=='pt' and pre: tn+={'Improved':' Aprimorado','Advanced':' Avançado','Legendary':' Lendário'}[pre] if tn!=w['base'] or 1 else ''
-        else: tn=nm
+        tn=tiername(w['base'],pre) if LANG=='pt' else nm
         fl={'base':slug(w['base'])}
         if at: fl.update(attuned=True,attuneAction=rid(k+':attune'),lightsaber=True)
         ds=f"<p><em>{w['examples']}</em></p>" if w['examples'] else ''
@@ -347,8 +350,7 @@ def gear():
         if w['tier']==1: WID[w['name']]=(d['_id'],w['secondary'])
     for i,a in enumerate(G['armors']):
         k=f"armor:{a['name']}:{a['tier']}"; fo=folder('gear',f"a{a['tier']}",('Patamar ' if LANG=='pt' else 'Tier ')+str(a['tier']),AR,sort=a['tier']); img=art('items',a['base'],'armor')
-        n,v,E,A=gearfeat('armor',k,a['feature'],img); pre=a['name'][:-len(a['base'])].strip(); tn=a['name'] if LANG=='en' or not pre else tr(a['base'])+{'Improved':' Aprimorada','Advanced':' Avançada','Legendary':' Lendária'}[pre]
-        if LANG=='pt' and not pre: tn=tr(a['base'])
+        n,v,E,A=gearfeat('armor',k,a['feature'],img); pre=a['name'][:-len(a['base'])].strip(); tn=a['name'] if LANG=='en' else tiername(a['base'],pre)
         d=put('gear',{'_id':rid(k),'name':tn,'type':'armor','img':img,'folder':fo,'sort':i*100,'system':{'armor':{'current':0,'max':a['score']},'description':f"<p><em>{a['examples']}</em></p>" if a['examples'] else '','actions':A,'tier':a['tier'],'equipped':False,'baseThresholds':{'major':a['major'],'severe':a['severe']},'attribution':attr(95),'gmNotes':'','resource':None,'quantity':1,'itemFeatures':{n:v}},'effects':E,'flags':{MOD:{'base':slug(a['base'])}}})
         if a['tier']==1: AID[a['name']]=d['_id']
     L=folder('gear','loot',{'en':'Loot','pt':'Saque'}[LANG],sort=3); CO=folder('gear','cons',{'en':'Consumables','pt':'Consumíveis'}[LANG],sort=4); UT=folder('gear','util',{'en':'Utility Items','pt':'Itens Utilitários'}[LANG],sort=5)

@@ -2,7 +2,7 @@
  "_id": "8NuIYnQ3J996hZvW",
  "name": "Fúria Wookiee",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/wookiee.webp",
  "folder": "keODt56OVcR8LtAC",
  "sort": 161,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/wookiee.webp",
     "range": "melee",
     "target": {
      "type": "any",

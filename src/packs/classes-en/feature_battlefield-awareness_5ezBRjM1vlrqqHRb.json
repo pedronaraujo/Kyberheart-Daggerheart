@@ -2,7 +2,7 @@
  "_id": "5ezBRjM1vlrqqHRb",
  "name": "Battlefield Awareness",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/soldier.webp",
  "folder": "EXGnHLbHlVKitJBY",
  "sort": 12,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend 1 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/soldier.webp",
     "range": "close",
     "target": {
      "type": "any",

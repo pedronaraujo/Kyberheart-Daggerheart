@@ -2,7 +2,7 @@
  "_id": "eygFHcUujmQiM4Xa",
  "name": "Wanted Dead or Alive",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/bounty-hunter.webp",
  "folder": "nKSgIZ70cKt5y7NH",
  "sort": 10,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend 3 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/bounty-hunter.webp",
     "range": "",
     "target": {
      "type": "any",

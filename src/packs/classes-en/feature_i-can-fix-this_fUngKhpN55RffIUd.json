@@ -2,7 +2,7 @@
  "_id": "fUngKhpN55RffIUd",
  "name": "I Can Fix This",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/classes/technician.webp",
  "folder": "Letb13knekjciqao",
  "sort": 10,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend 3 Hope (HP)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/technician.webp",
     "range": "melee",
     "target": {
      "type": "any",
@@ -117,7 +117,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend 3 Hope (Armor)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/classes/technician.webp",
     "range": "melee",
     "target": {
      "type": "any",

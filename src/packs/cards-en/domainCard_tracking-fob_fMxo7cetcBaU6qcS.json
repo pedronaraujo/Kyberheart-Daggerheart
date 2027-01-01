@@ -2,7 +2,7 @@
  "_id": "fMxo7cetcBaU6qcS",
  "name": "Tracking Fob",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/tracking-fob.webp",
  "folder": "5ZsNnxr1bbEddDFG",
  "sort": 86000,
  "system": {
@@ -46,7 +46,7 @@
      "amount": null
     },
     "name": "Spend X Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/tracking-fob.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -73,7 +73,7 @@
  "effects": [
   {
    "name": "Tracking Fob",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/tracking-fob.webp",
    "transfer": false,
    "_id": "gh6lfUMmZCQe9wYQ",
    "type": "base",

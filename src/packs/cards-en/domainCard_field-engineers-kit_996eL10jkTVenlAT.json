@@ -2,7 +2,7 @@
  "_id": "996eL10jkTVenlAT",
  "name": "Field Engineer’s Kit",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 189000,
  "system": {
@@ -78,7 +78,7 @@
      "damageMod": "none"
     },
     "name": "Repulsor Blast",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
     "range": "melee",
     "baseAction": false,
     "originItem": {
@@ -121,7 +121,7 @@
      "amount": 1
     },
     "name": "Energy Plating",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -174,7 +174,7 @@
      "damageMod": "none"
     },
     "name": "Sentry Turret",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -249,7 +249,7 @@
      "damageMod": "none"
     },
     "name": "Sentry Turret (2)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -276,7 +276,7 @@
  "effects": [
   {
    "name": "Energy Plating",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/field-engineers-kit.webp",
    "transfer": false,
    "_id": "tfhzJuoMVIg9KTQX",
    "type": "base",

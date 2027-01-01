@@ -2,7 +2,7 @@
  "_id": "biN1I98t2w4pEMSF",
  "name": "Quatro Gargantas",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/ithorian.webp",
  "folder": "keODt56OVcR8LtAC",
  "sort": 51,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Bramido (Força)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/ithorian.webp",
     "range": "veryClose",
     "target": {
      "type": "any",
@@ -103,7 +103,7 @@
      "consumeOnSuccess": false
     },
     "name": "Bramido (Presença)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/ancestries/ithorian.webp",
     "range": "veryClose",
     "target": {
      "type": "any",
