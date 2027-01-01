@@ -1,14 +1,15 @@
 /** Fundos da ficha de personagem: um padrao por jogador e um para cada personagem. */
 import { MOD, L, get, path } from './const.mjs';
+import { themeArt } from './theme.mjs';
 import { esc } from './play.mjs';
 
 export const COVERS = ['outpost', 'hyperspace', 'desert', 'undercity', 'ice', 'forest', 'crystal', 'lava', 'fleet'];
-const file = k => path(k === 'outpost' ? 'assets/art/ui/sheet-cover.webp' : `assets/art/ui/bg-${k}.webp`);
+const file = k0 => { const k = k0 === 'theme' ? themeArt() : k0; return path(k === 'outpost' ? 'assets/art/ui/sheet-cover.webp' : `assets/art/ui/bg-${k}.webp`); };
 const route = s => (/^(https?:|data:|blob:)/.test(s) ? s : foundry.utils.getRoute(s));
 export const coverOf = actor => { const c = actor?.getFlag(MOD, 'cover'); return route(c ? (COVERS.includes(c) ? file(c) : c) : get('cover') || file(get('background'))); };
 
 export const registerCoverSetting = onChange => game.settings.settings.has(`${MOD}.background`) || game.settings.register(MOD, 'background', {
-    name: 'KH.Cover.setting', hint: 'KH.Cover.hint', scope: 'client', config: true, type: String, default: 'outpost', choices: Object.fromEntries(COVERS.map(k => [k, `KH.Cover.${k}`])), onChange
+    name: 'KH.Cover.setting', hint: 'KH.Cover.hint', scope: 'client', config: true, type: String, default: 'theme', choices: Object.fromEntries(['theme', ...COVERS].map(k => [k, `KH.Cover.${k}`])), onChange
 });
 
 export function pickCover(actor) {

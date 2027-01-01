@@ -34,7 +34,8 @@
   content:"";position:absolute;inset:0 0 auto 280px;height:400px;pointer-events:none;
   background:linear-gradient(90deg,#05070b90,#05070b30 60%,#05070b10);-webkit-mask:linear-gradient(#000 55%,#0000);mask:linear-gradient(#000 55%,#0000)}
 .application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh .window-content>*{position:relative;z-index:1}
-.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh>.window-header{position:absolute;z-index:5;right:8px;top:6px;left:auto;width:auto;background:none;border:0;height:28px}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh>.window-header{position:absolute;z-index:5;inset:0 0 auto 0;width:auto;background:none;border:0;height:34px;padding:4px 10px 0 30px;justify-content:flex-end;cursor:grab}
+.application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh>.window-resize-handle{right:13px;bottom:13px;z-index:6;width:18px;height:18px;filter:drop-shadow(0 0 2px #000)}
 .application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh>.window-header .window-title{display:none}
 .application.sheet.daggerheart.actor.dh-style.kh.kh.kh.kh>.window-header button{color:#fff;background:none;border:0;text-shadow:0 0 6px #000}
 

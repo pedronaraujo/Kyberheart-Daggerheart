@@ -1,0 +1,4663 @@
+{
+ "TYPES": {
+  "Item": {
+   "ancestry": "Ancestralidade",
+   "community": "Comunidade",
+   "class": "Classe",
+   "subclass": "Subclasse",
+   "feature": "Característica",
+   "domainCard": "Carta de Domínio",
+   "consumable": "Consumível",
+   "loot": "Item",
+   "weapon": "Arma",
+   "armor": "Armadura",
+   "beastform": "Forma Bestial",
+   "transformation": "Transformação"
+  },
+  "ActiveEffect": {
+   "base": "Padrão",
+   "beastform": "Forma Bestial",
+   "ephemeral": "Efêmero"
+  },
+  "Actor": {
+   "character": "Personagem",
+   "companion": "Companheiro",
+   "adversary": "Adversário",
+   "environment": "Ambiente",
+   "npc": "PNJ",
+   "party": "Grupo"
+  }
+ },
+ "CONTROLS": {
+  "inFront": "Na Frente",
+  "ChangeSceneDarknessLevel": "Mudar Escuridão da Cena"
+ },
+ "SCENE": {
+  "TABS": {
+   "SHEET": {
+    "dh": "Daggerheart"
+   }
+  }
+ },
+ "SETTINGS": {
+  "GridDiagonalsL": "Configure como a distância diagonal é medida em grades quadradas e hexagonais. O número entre parênteses define o comprimento das diagonais em espaços da grade em cada opção. Esta opção não afeta as medições de alcance do daggerheart (próximo/distante/etc.)."
+ },
+ "DAGGERHEART": {
+  "CharacterSheet": "Ficha de Personagem",
+  "ACTIONS": {
+   "TYPES": {
+    "attack": {
+     "name": "Ataque",
+     "tooltip": "Ação ofensiva, como ataque com arma, Conjuração etc."
+    },
+    "beastform": {
+     "name": "Forma Bestial",
+     "tooltip": "Transforma o usuário em outra forma."
+    },
+    "countdown": {
+     "name": "Contagem Regressiva",
+     "tooltip": "Inicia uma contagem regressiva"
+    },
+    "damage": {
+     "name": "Dano",
+     "critical": "Dano (Crítico)",
+     "tooltip": "Dano direto sem rolagem."
+    },
+    "effect": {
+     "name": "Genérica",
+     "tooltip": "Ação genérica que só exibe uma mensagem no chat se nada for configurado."
+    },
+    "healing": {
+     "name": "Cura",
+     "tooltip": "Restaura recursos do alvo. Pode ter uma rolagem configurada."
+    },
+    "macro": {
+     "name": "Macro",
+     "tooltip": "Executa uma macro por UUID."
+    },
+    "summon": {
+     "name": "Invocar",
+     "tooltip": "Cria tokens na cena.",
+     "error": "Você não tem permissão para invocar tokens ou não há cena ativa.",
+     "invalidDrop": "Só é possível soltar entidades de Ator para invocar."
+    },
+    "transform": {
+     "name": "Transformar",
+     "tooltip": "Transforma um ator em outro",
+     "invalidDrop": "Só é possível soltar um Ator no qual se transformar.",
+     "noTransformActor": "Não há ator atribuído no qual se transformar",
+     "transformActorMissing": "O ator atribuído para a transformação não existe. Provavelmente foi excluído ou movido para dentro/fora de um compêndio",
+     "canvasError": "Não há cena ativa.",
+     "prototypeError": "A ação de transformar só pode ser usada a partir de um Token",
+     "linkedSelectedError": "Para transformar um ator vinculado, é preciso haver um único token dele no canvas ou selecionar apenas um deles com clique esquerdo.",
+     "actorLinkError": "Não é possível transformar um token com Vincular Ator ativado"
+    },
+    "evolution": {
+     "name": "Evolução",
+     "tooltip": "Evolui um ator, que ganha novas capacidades",
+     "tokenImage": "Imagem do Token",
+     "tokenScale": "Escala",
+     "dynamicToken": "Token Dinâmico",
+     "dynamicTokenImage": "Imagem do Token Dinâmico",
+     "dynamicTokenRing": "Cor do Anel Dinâmico",
+     "dynamicTokenBackground": "Fundo do Token Dinâmico",
+     "dynamicEffects": "Efeitos Dinâmicos",
+     "tokenError": "A ação de evolução só pode ser usada a partir de um Token",
+     "actorError": "Ator ausente no token. Não é possível voltar ao estado não evoluído.",
+     "deevolveConfirmationTitle": "Remover Evolução",
+     "deevolveConfirmationText": "Tem certeza de que deseja remover a evolução?"
+    },
+    "grouped": {
+     "name": "Grupo",
+     "tooltip": "Agrupa várias ações em um botão. Ações individuais são escolhidas ou sorteadas.",
+     "selectionType": {
+      "label": "Tipo de Seleção de Ação"
+     },
+     "groupedActions": {
+      "label": "Ações Agrupadas"
+     },
+     "missingGroupedActions": "Esta ação não tem ações agrupadas anexadas"
+    }
+   },
+   "Config": {
+    "beastform": {
+     "exact": {
+      "label": "Patamar Máx. de Forma",
+      "hint": "Se vazio, usa o Patamar do Personagem"
+     },
+     "modifications": {
+      "traitBonuses": {
+       "label": {
+        "single": "Bônus de Atributo",
+        "plural": "Bônus de Atributos"
+       },
+       "hint": "Escolha os bônus aplicados a atributos de livre escolha no momento da transformação",
+       "bonus": "Valor do Bônus"
+      }
+     }
+    },
+    "countdown": {
+     "defaultOwnership": "Posse Padrão",
+     "startCountdown": "Iniciar Contagem"
+    },
+    "damage": {
+     "addResource": "Adicionar Recurso",
+     "multiplier": "Multiplicador",
+     "flatMultiplier": "Multiplicador Fixo",
+     "markResources": "Marcar Recursos"
+    },
+    "general": {
+     "customFormula": "Fórmula Própria",
+     "formula": "Fórmula"
+    },
+    "area": {
+     "sectionTitle": "Áreas",
+     "shape": "Forma",
+     "size": "Tamanho",
+     "hasHole": "Furo na Área"
+    },
+    "displayInChat": "Exibir no chat",
+    "deleteTriggerTitle": "Excluir Gatilho",
+    "deleteTriggerContent": "Tem certeza de que deseja excluir o gatilho {trigger}?",
+    "advantageState": "Estado de Vantagem",
+    "damageOnSave": "Dano ao Resistir",
+    "useDefaultItemValues": "Usar valores padrão do Item"
+   },
+   "Reload": {
+    "checkReload": "Testar Recarga",
+    "reloadRequired": "Recarga Necessária!",
+    "notRolled": "Não Rolado",
+    "checkFailed": "Falha no Teste",
+    "checkPassed": "Passou no Teste",
+    "rerollConfirmationTitle": "Rolar Recarga de Novo",
+    "rerollConfirmationText": "Tem certeza de que deseja rolar novamente o teste de recarga?"
+   },
+   "RollField": {
+    "diceRolling": {
+     "compare": "Deve ser",
+     "dice": "Tipo de Dado",
+     "flatMultiplier": "Multiplicador Fixo",
+     "multiplier": "Nº de Dados",
+     "threshold": "Limiar",
+     "custom": "Fórmula Própria"
+    }
+   },
+   "Settings": {
+    "attackModifier": "Mod. de Ataque",
+    "attackName": "Nome do Ataque",
+    "criticalThreshold": "Limiar de Crítico",
+    "includeBase": {
+     "label": "Incluir Dano Base"
+    },
+    "groupAttack": {
+     "label": "Ataque em Grupo"
+    },
+    "multiplier": "Multiplicador",
+    "saveHint": "Defina um Atributo padrão para ativar o Teste de Reação. Pode ser alterado depois na janela do Teste de Reação.",
+    "resultBased": {
+     "label": "Fórmula pelo resultado Esperança/Medo."
+    },
+    "fullRestore": {
+     "label": "Restaura todo o recurso.",
+     "inChatRoll": "Total",
+     "inFormula": "Restauração Total"
+    },
+    "applyTo": {
+     "label": "Recurso Alvo"
+    },
+    "consumeOnSuccess": {
+     "label": "Consumir só em Sucesso",
+     "short": "(só em Sucesso)"
+    },
+    "cost": {
+     "stepTooltip": "+{step} por passo"
+    },
+    "summon": {
+     "dropSummonsHere": "Solte Invocações Aqui"
+    },
+    "transform": {
+     "dropTransformHere": "Solte a Transformação Aqui",
+     "actorIsMissing": "O ator vinculado está ausente. Exclua este vínculo.",
+     "clearHitPoints": "Limpar PV",
+     "clearStress": "Limpar Estresse"
+    },
+    "evolution": {
+     "featureName": "Nome da Característica",
+     "evolutionState": "Estado de Evolução",
+     "clearHitPoints": "Limpar PV",
+     "clearStress": "Limpar Estresse"
+    }
+   }
+  },
+  "ACTIVEEFFECT": {
+   "Config": {
+    "rangeDependence": {
+     "title": "Dependência de Alcance"
+    },
+    "stacking": {
+     "title": "Acúmulo"
+    },
+    "conditionals": {
+     "title": "Condicionais"
+    },
+    "targetDispositions": "Disposições Afetadas",
+    "settingsCreateTitle": "Criar Tipo de Efeito Ativo"
+   },
+   "RangeDependance": {
+    "hint": "Configurações de uma distância opcional na qual este efeito se ativa",
+    "title": "Depende de Alcance"
+   },
+   "immuneStatusText": "Imunidade: {status}",
+   "Base": {
+    "subtitle": "Efeito Ativo",
+    "subtitleTooltip": ""
+   },
+   "Beastform": {
+    "subtitle": "Efeito de Forma Bestial",
+    "subtitleTooltip": "Um efeito de forma bestial no personagem mantém a transformação ativa."
+   },
+   "Ephemeral": {
+    "subtitle": "Efeito Efêmero",
+    "subtitleTooltip": "Efeitos Efêmeros são opções apresentadas nas janelas de rolagem em vez de sempre aplicados. Podem ter custos de uso.",
+    "costTitle": "Custos Efêmeros",
+    "costType": "Tipo de Custo",
+    "multipleCostsLabel": "Múltiplos",
+    "availableAtMainRoll": "Disponível na Rolagem Principal"
+   }
+  },
+  "ACTORS": {
+   "Adversary": {
+    "FIELDS": {
+     "attack": {
+      "name": {
+       "label": "Nome"
+      },
+      "modifier": {
+       "label": "Modificador"
+      },
+      "range": {
+       "label": "Alcance"
+      },
+      "damage": {
+       "value": {
+        "label": "Dano"
+       },
+       "type": {
+        "label": "Tipo de Dano"
+       }
+      }
+     },
+     "damageThresholds": {
+      "major": {
+       "label": "Limiar Maior"
+      },
+      "severe": {
+       "label": "Limiar Severo"
+      }
+     },
+     "description": {
+      "label": "Descrição"
+     },
+     "difficulty": {
+      "label": "Dificuldade"
+     },
+     "experiences": {
+      "element": {
+       "name": {
+        "label": "Nome"
+       },
+       "value": {
+        "label": "Modificador"
+       }
+      }
+     },
+     "motivesAndTactics": {
+      "label": "Motivações e Táticas"
+     },
+     "resources": {
+      "hitPoints": {
+       "value": {
+        "label": "Atual"
+       },
+       "max": {
+        "label": "Máx"
+       }
+      },
+      "stress": {
+       "value": {
+        "label": "Atual"
+       },
+       "max": {
+        "label": "Máx"
+       }
+      }
+     },
+     "subTypes": {
+      "label": "Subtipos"
+     },
+     "tier": {
+      "label": "Patamar"
+     },
+     "type": {
+      "label": "Tipo"
+     }
+    },
+    "confirmDeleteAttack": "Tem certeza de que deseja excluir o ataque deste adversário?",
+    "changeType": {
+     "title": "Mudar Tipo de Adversário",
+     "content": "Você está mudando o tipo de adversário, o que excluirá os dados específicos do tipo. Tem certeza?"
+    },
+    "Embed": {
+     "attack": "ATQ",
+     "thresholds": "Limiares",
+     "hordeHP": "{hp}/PV"
+    },
+    "hordeDamage": "Dano de Horda (Metade dos PV)",
+    "horderHp": "Horda/PV",
+    "colossus": {
+     "FIELDS": {
+      "role": {
+       "label": "Função",
+       "choices": {
+        "framework": "Estrutura",
+        "part": "Parte"
+       }
+      },
+      "parts": {
+       "label": "Partes"
+      },
+      "frameworkUuid": {
+       "label": "Estrutura"
+      },
+      "adjacentParts": "Partes Adjacentes"
+     },
+     "adjacentSegments": "Segmentos Adjacentes",
+     "Notifications": {
+      "AlreadyAddedPart": "Esta parte de Colosso já foi adicionada",
+      "OnlyParts": "Só Partes de Colosso podem ser adicionadas à lista de partes",
+      "OnlyFrameworks": "Só Estruturas de Colosso podem ser adicionadas",
+      "MustBeSameCompendium": "Partes e Estruturas de Colosso devem estar no mesmo compêndio",
+      "MustOwnBoth": "Você precisa ser dono dos dois documentos para criar um vínculo",
+      "FrameworkNotLinked": "Esta parte não está vinculada a esta estrutura, e as atualizações não serão propagadas até ser adicionada à cena.",
+      "AllPartsPlaced": "Todas as partes do colosso já estão presentes"
+     }
+    },
+    "adversaryReactionRoll": {
+     "headerTitle": "Teste de Reação do Adversário"
+    },
+    "stats": "Estatísticas",
+    "adversaryPools": "Reservas",
+    "adversaryPoolsDisabled": "As Reservas do Adversário só podem ser alteradas por um token no canvas"
+   },
+   "Base": {
+    "CannotAddType": "Não é possível adicionar itens {itemType} a atores {actorType}.",
+    "bonusFieldBonusLabel": "Valor de Bônus de {type}",
+    "bonusFieldDiceLabel": "Dados de {type}"
+   },
+   "Character": {
+    "advantageSources": {
+     "label": "Fontes de Vantagem",
+     "hint": "Adicione palavras ou textos curtos como lembretes do que dá vantagem ao personagem."
+    },
+    "age": "Idade",
+    "backgroundQuestions": "Antecedentes",
+    "burden": {
+     "ignore": {
+      "label": "Empunhadura: Ignorar",
+      "hint": "Ignorar regras de carga"
+     }
+    },
+    "comboDieIndex": {
+     "label": "Índice do Dado de Combo",
+     "hint": "Quantos tamanhos seu dado de combo subiu a partir de 1d4. Some +1 para aumentar um tamanho."
+    },
+    "companionFeatures": "Caract. do Companheiro",
+    "connections": "Conexões",
+    "contextMenu": {
+     "consume": "Consumir Item",
+     "equip": "Equipar",
+     "sendToChat": "Enviar ao Chat",
+     "toLoadout": "Enviar à Mão",
+     "toVault": "Enviar para o Cofre",
+     "unequip": "Desequipar",
+     "useItem": "Usar Item"
+    },
+    "defaultHopeDice": "Dado de Esperança Padrão",
+    "defaultFearDice": "Dado de Medo Padrão",
+    "defaultAdvantageDice": "Dado de Vantagem Padrão",
+    "defaultDisadvantageDice": "Dado de Desvantagem Padrão",
+    "disadvantageSources": {
+     "label": "Fontes de Desvantagem",
+     "hint": "Adicione palavras ou textos curtos como lembretes do que dá desvantagem ao personagem."
+    },
+    "faith": "Fé",
+    "levelUp": "Você pode subir de nível",
+    "maxEvasionBonus": "Aumento Máx. de Evasão",
+    "maxHPBonus": "Aumento Máx. de PV",
+    "pronouns": "Pronomes",
+    "roll": {
+     "guaranteedCritical": {
+      "label": "Crítico Garantido",
+      "hint": "Defina 1 para sempre rolar um crítico"
+     }
+    },
+    "story": {
+     "backgroundTitle": "Antecedente",
+     "characteristics": "Características",
+     "connectionsTitle": "Conexões"
+    },
+    "experienceDataRemoveConfirmation": {
+     "title": "Remover Dados de Experiência",
+     "text": "A experiência que você vai remover tem dados de avanço de nível vinculados (provavelmente porque você subiu de nível com a automação 'levelupAuto' ativada). Removê-la também removerá esses dados de automação. Deseja continuar?"
+    },
+    "manualMulticlass": {
+     "title": "Multiclasse",
+     "text": "Deseja adicionar esta classe como sua multiclasse?"
+    },
+    "manualMulticlassSubclass": {
+     "title": "Subclasse de Multiclasse",
+     "text": "Deseja adicionar esta subclasse como a subclasse da sua multiclasse?"
+    },
+    "cannotRemoveCoreExperience": "Você está usando o Levelup Auto. Não é possível remover uma experiência concedida pela progressão das regras.",
+    "companionLevelup": {
+     "confirmTitle": "Nível do Companheiro",
+     "confirmText": "Deseja subir seu companheiro {name} em {levelChange} níveis agora? (Você pode fazer isso manualmente depois)"
+    },
+    "viewLevelups": "Ver Avanços",
+    "resetCharacter": "Redefinir Personagem",
+    "viewParty": "Ver Grupo",
+    "InvalidOldCharacterImportTitle": "Importação Antiga",
+    "InvalidOldCharacterImportText": "Dados de personagem exportados antes da versão 1.1 do sistema não gerarão um personagem completo. Deseja continuar?",
+    "cancelBeastform": "Cancelar Forma Bestial",
+    "resetCharacterConfirmationTitle": "Redefinir Personagem",
+    "resetCharacterConfirmationContent": "Você vai redefinir todos os dados do personagem, exceto nome e retrato. Tem certeza?"
+   },
+   "Companion": {
+    "FIELDS": {
+     "attack": {
+      "name": {
+       "label": "Nome do Ataque"
+      }
+     },
+     "evasion": {
+      "value": {
+       "label": "Evasão"
+      }
+     },
+     "partner": {
+      "label": "Parceiro"
+     },
+     "resources": {
+      "stress": {
+       "value": {
+        "label": "Estresse"
+       },
+       "currentStress": {
+        "label": "Estresse Atual"
+       },
+       "maxStress": {
+        "label": "Estresse Máximo"
+       }
+      }
+     }
+    },
+    "noPartner": "Nenhum Parceiro selecionado"
+   },
+   "Environment": {
+    "FIELDS": {
+     "description": {
+      "label": "Descrição"
+     },
+     "difficulty": {
+      "label": "Dificuldade"
+     },
+     "impulses": {
+      "label": "Impulsos"
+     },
+     "tier": {
+      "label": "Patamar"
+     },
+     "type": {
+      "label": "Tipo"
+     }
+    },
+    "newAdversary": "Novo Adversário",
+    "Embed": {
+     "potentialAdversaries": "Adversários Potenciais",
+     "any": "Qualquer",
+     "special": "Especial"
+    }
+   },
+   "NPC": {
+    "FIELDS": {
+     "motives": {
+      "label": "Motivações"
+     }
+    }
+   },
+   "Party": {
+    "Subtitle": {
+     "character": "{community} {ancestry} | {subclass} {class}",
+     "companion": "Companheiro de {partner}"
+    },
+    "RemoveConfirmation": {
+     "title": "Remover membro {name}",
+     "text": "Tem certeza de que deseja remover {name} do grupo?"
+    },
+    "Thresholds": {
+     "minor": "MEN",
+     "major": "MAI",
+     "severe": "SEV"
+    },
+    "triggerRestContent": "Isto abrirá uma janela para os jogadores fazerem seus movimentos de descanso. Tem certeza?"
+   }
+  },
+  "APPLICATIONS": {
+   "ActiveEffectPathViewer": {
+    "title": "Caminhos de Efeito Ativo",
+    "searchLabel": "Buscar Caminhos",
+    "copyPathNotification": "Caminho de ActiveEffect de {name} copiado",
+    "macroButtonLabel": "Abrir Macro",
+    "macroCopyNotification": "Uma macro para abrir o Visualizador de Caminhos foi copiada. Cole-a em uma macro na sua barra de atalhos."
+   },
+   "Attribution": {
+    "title": "Atribuição",
+    "other": "Outro",
+    "srd": "SRD"
+   },
+   "CharacterCreation": {
+    "buttonTitle": "Criar Personagem",
+    "finishCreation": "Concluir Criação",
+    "setupSkipTitle": "Pulando a Criação",
+    "setupSkipContent": "Você está pulando a Criação de Personagem ao adicionar isto manualmente. A criação é o botão piscando no canto superior direito. Tem certeza de que deseja continuar?",
+    "story": "História",
+    "steps": "Passos",
+    "title": "{actor} - Criação de Personagem",
+    "tabs": {
+     "ancestry": "Ancestralidade",
+     "community": "Comunidade",
+     "class": "Classe e Subclasse",
+     "experience": "Experiência",
+     "traits": "Atributos",
+     "domainCards": "Cartas de Domínio",
+     "equipment": "Equipamento",
+     "story": "História"
+    },
+    "classTab": {
+     "startTitle": "Criador de Personagem",
+     "startSubtitle": "Escolha uma Subclasse para começar",
+     "selectubclass": "Escolha uma Subclasse"
+    },
+    "ancestryTab": {
+     "selectAncestry": "Escolha uma Ancestralidade",
+     "selectPrimaryAncestry": "Escolha a Ancestralidade Primária",
+     "selectSecondaryAncestry": "Escolha a Ancestralidade Secundária",
+     "mixedAncestry": "Ancestralidade Mista"
+    },
+    "communityTab": {
+     "moreInfo": "mais info"
+    },
+    "traitsTab": {
+     "title": "Distribuir Modificadores",
+     "info": "<p>Os <strong>modificadores</strong> são os valores associados a cada atributo. Quando você faz um teste de ação com um desses atributos, o modificador dele é somado à rolagem para definir o resultado final (ou subtraído, se for negativo).</p><p>Distribua os seguintes modificadores iniciais entre os atributos do personagem na ordem que quiser: +2, +1, +1, 0, 0, −1.</p>",
+     "assignTraits": "Atribuir Atributos",
+     "suggestedTraits": "Atributos Sugeridos",
+     "applySuggestedTraits": "Aplicar Sugeridos"
+    },
+    "experienceTab": {
+     "experiencePlaceholder": "Experiência Ausente",
+     "newExperience": "Nova Experiência..",
+     "createYourExperiences": "Crie suas experiências",
+     "exampleExperiences": "Exemplos de Experiências",
+     "paragraph1": "Em Daggerheart, as Experiências do personagem são uma das principais formas de expressar sua história e perícia na mecânica. Uma <b>Experiência</b> é uma palavra ou frase que resume um conjunto de habilidades que o personagem adquiriu ao longo de sua vida agitada.",
+     "paragraph2": "Seu personagem começa com duas Experiências na criação (cada uma com modificador +2) e ganhará mais durante as aventuras. Antes de criar as Experiências, tenha uma boa ideia de quem é o personagem; as perguntas de antecedente ajudam muito. Quando estiver pronto, crie com o Mestre duas Experiências que moldaram seu personagem.",
+     "tip": "<strong>Dica:</strong> <em>Se não souber quais Experiências escolher, considere o estilo da campanha e as ações que vai querer realizar. Em uma campanha padrão, focada em batalhas, nunca é má ideia que a primeira Experiência ajude no combate e a segunda seja útil fora dele.</em>",
+     "exampleList": {
+      "backgrounds": "<strong>Antecedentes:</strong> <em>Assassino, Ferreiro, Guarda-Costas, Caçador de Recompensas, Chef da Família Real, Artista de Circo, Vigarista, Monarca Caído, Médico de Campo, Alta Sacerdotisa, Mercador, Nobre, Pirata, Político, Fugitivo, Erudito, Mercenário, Soldado, Contador de Histórias, Ladrão, Viajante do Mundo</em>",
+      "characteristics": "<strong>Características:</strong> <em>Afável, Calejado em Batalha, Rato de Biblioteca, Charmoso, Covarde, Amigo de Todos, Prestativo, Presença Intimidadora, Líder, Lobo Solitário, Leal, Observador, Brincalhão, Lábia de Prata, Mão Leve, Teimoso ao Extremo, Sobrevivente, Jovem e Ingênuo</em>",
+      "specialties": "<strong>Especialidades:</strong> <em>Acrobata, Apostador, Curandeiro, Inventor, Historiador da Magia, Cartógrafo, Mestre dos Disfarces, Navegador, Atirador de Elite, Sobrevivencialista, Espadachim, Estrategista</em>",
+      "skills": "<strong>Habilidades:</strong> <em>Encantador de Animais, Barganha, Mira Mortal, Aprende Rápido, Força Incrível, Mentiroso, Pés Leves, Negociador, Memória Fotográfica, Mãos Ágeis, Reparos, Catador, Rastreador</em>",
+      "phrases": "<strong>Frases:</strong> <em>Pegue-me se For Capaz, Finja até Conseguir, De Primeira, Segurem a Linha, Não Vou Te Decepcionar, Eu Te Seguro, Estou Contigo, Saber é Poder, Amigo da Natureza, Nunca Mais, Ninguém Fica para Trás, Mexa com Alguém do Seu Tamanho, O Show Deve Continuar, Isto Não é uma Negociação, Lobo em Pele de Cordeiro</em>"
+     }
+    },
+    "equipmentTab": {
+     "selectPrimaryWeapon": "Escolha uma Arma Primária",
+     "selectSecondaryWeapon": "Escolha uma Arma Secundária",
+     "selectArmor": "Escolha uma Armadura",
+     "startingEquipment": "Equipamento Inicial",
+     "equipmentList": "Lista de equipamento",
+     "applySuggested": "Aplicar Sugeridos"
+    },
+    "Notifications": {
+     "classMissingSubclass": "Esta classe não tem subclasses e não pode ser escolhida.",
+     "classMissingDomains": "Esta classe não tem domínios e não pode ser usada na criação de personagem.",
+     "subclassMissingClass": "Esta subclasse não tem classe associada.",
+     "primaryIsTwoHanded": "Não é possível começar com uma arma primária de duas mãos e uma arma secundária.",
+     "domainCardTooHighLevel": "Você não pode escolher carta de domínio acima do nível 1.",
+     "weaponTooHighLevel": "Você não pode escolher arma acima do patamar 1.",
+     "armorTooHighLevel": "Você não pode escolher armadura acima do patamar 1."
+    }
+   },
+   "CharacterReset": {
+    "title": "Redefinir Personagem",
+    "alwaysDeleteSection": "Dados Excluídos",
+    "optionalDeleteSection": "Dados Opcionais",
+    "headerTitle": "Escolha quais dados deseja manter"
+   },
+   "CombatTracker": {
+    "combatStarted": "Ativo",
+    "giveSpotlight": "Dar o Holofote",
+    "requestingSpotlight": "Pedindo o Holofote",
+    "requestSpotlight": "Pedir o Holofote",
+    "openCountdowns": "Contagens",
+    "adversaryCategories": {
+     "friendly": "Amigáveis",
+     "adversaries": "Adversários"
+    }
+   },
+   "CompendiumBrowserSettings": {
+    "title": "Ativar Compêndios",
+    "sources": "Fontes",
+    "campaignFrames": "Quadros de Campanha",
+    "excludedAttributeSources": "Fontes de Atributo Excluídas",
+    "enableSource": "Ativar Fonte",
+    "disableSource": "Desativar Fonte",
+    "worldCompendiums": "Compêndios do Mundo"
+   },
+   "ContextMenu": {
+    "disableEffect": "Desativar Efeito",
+    "enableEffect": "Ativar Efeito",
+    "equip": "Equipar",
+    "sendToChat": "Enviar ao Chat",
+    "toLoadout": "Enviar à Mão",
+    "recall": "Recuperar",
+    "toVault": "Enviar para o Cofre",
+    "unequip": "Desequipar",
+    "useItem": "Usar Item",
+    "toggleVersatile": "Alternar Versátil"
+   },
+   "Countdown": {
+    "addCountdown": "Adicionar Contagem",
+    "loopingTypes": {
+     "noLooping": "Sem Repetição",
+     "looping": "Repetição",
+     "increasing": "Crescente",
+     "decreasing": "Decrescente"
+    },
+    "FIELDS": {
+     "countdowns": {
+      "element": {
+       "name": {
+        "label": "Nome"
+       },
+       "hidden": {
+        "label": "Oculta"
+       },
+       "progress": {
+        "current": {
+         "label": "Atual"
+        },
+        "looping": {
+         "label": "Repetição"
+        },
+        "start": {
+         "label": "Início"
+        },
+        "startFormula": {
+         "label": "Fórmula Inicial"
+        },
+        "type": {
+         "label": {
+          "label": "Rótulo",
+          "hint": "Usado em personalizados"
+         },
+         "value": {
+          "label": "Valor"
+         }
+        }
+       },
+       "type": {
+        "label": "Tipo de Progressão"
+       }
+      }
+     }
+    },
+    "newCountdown": "Nova Contagem",
+    "openOwnership": "Editar Posse dos Jogadores",
+    "removeCountdownText": "Tem certeza de que deseja remover a contagem: {name}?",
+    "removeCountdownTitle": "Remover Contagem",
+    "title": "Contagens: {type}",
+    "toggleSimple": "Alternar Visão Simples",
+    "types": {
+     "narrative": "Narrativa",
+     "encounter": "Encontro"
+    },
+    "hiddenNullLabel": "Usar Padrão da Interface"
+   },
+   "CountdownEdit": {
+    "title": "Edição de Contagem",
+    "viewTitle": "Contagens",
+    "editTitle": "Editar Contagens",
+    "newCountdown": "Nova Contagem",
+    "removeCountdownTitle": "Remover Contagem",
+    "removeCountdownText": "Tem certeza de que deseja remover a contagem: {name}?",
+    "current": "Valor Atual",
+    "start": "Valor Inicial",
+    "startFormula": "Fórmula de Valor Inicial Aleatório",
+    "currentCountdownCurrent": "Atual: {value}",
+    "currentCountdownStart": "Início: {value}",
+    "progressionType": "Progressão",
+    "decreasing": "Decrescente",
+    "looping": "Repetição",
+    "hideNewCountdowns": "Ocultar Novas Contagens"
+   },
+   "CreateItemDialog": {
+    "createItem": "Criar Item",
+    "browseCompendium": "Ver Compêndio"
+   },
+   "DaggerheartMenu": {
+    "title": "Ferramentas do Mestre",
+    "refreshFeatures": "Atualizar Características",
+    "fallingAndCollision": "Dano de Queda e Colisão",
+    "gmRestMenu": "Medo de Descanso",
+    "partSizePrompt": {
+     "inputLabel": "Tamanho do Grupo",
+     "title": "Definir Tamanho do Grupo",
+     "text": "Não há ator de Grupo ativo no mundo ou ele está vazio. Informe o número de personagens dos jogadores."
+    },
+    "chatMessageTitle": "Consequências do Mestre",
+    "chatMessageText": "O Mestre ganha medo",
+    "activeEffectPathViewer": "Caminhos de Efeito Ativo"
+   },
+   "DeleteConfirmation": {
+    "title": "Excluir {type} - {name}",
+    "text": "Tem certeza de que deseja excluir {name}?"
+   },
+   "DamageReduction": {
+    "maxUseableArmor": "Espaços de Armadura Usáveis",
+    "rulesEnabled": "Regras Ativadas",
+    "rulesDisabled": "Regras Desativadas",
+    "armorWithStress": "Gaste 1 estresse para usar uma marca extra",
+    "thresholdImmunities": "Imunidades de Limiar",
+    "stress": "Estresse",
+    "stressReduction": "Reduzir com Estresse",
+    "title": "Redução de Dano",
+    "unncessaryStress": "Você não precisa gastar estresse",
+    "usedMarks": "Marcas Usadas",
+    "reduceSeverity": "Severidade Reduzida em {nr}",
+    "incomingDamageTitle": "Dano Recebido",
+    "additionalRules": "Regras Adicionais",
+    "damageReductionsTitle": "Reduções de Dano",
+    "rollvaluePlaceholder": "Não Rolado",
+    "unfinishedReductionsTitle": "",
+    "unfinishedReductionsDialog": {
+     "title": "Reduções Pendentes",
+     "content": "Nem todas as reduções de dano foram roladas. Deseja continuar?"
+    }
+   },
+   "DeathMove": {
+    "selectMove": "Escolher Movimento",
+    "takeMove": "Fazer Movimento de Morte",
+    "title": "{actor} - Movimento de Morte"
+   },
+   "Downtime": {
+    "longRest": {
+     "title": "Descanso Longo",
+     "moves": "Movimentos de Descanso Longo ({current}/{max})",
+     "clearStress": {
+      "description": "Descreva como você desabafa ou se recompõe e limpe todo o Estresse marcado.",
+      "name": "Limpar Estresse"
+     },
+     "prepare": {
+      "description": "Descreva como você se prepara para a aventura do dia seguinte e ganhe uma Esperança.",
+      "name": "Preparar-se"
+     },
+     "prepareWithFriends": {
+      "description": "Você se prepara com um ou mais membros do grupo, e cada um ganha 2 Esperanças.",
+      "name": "Preparar-se (juntos)"
+     },
+     "repairArmor": {
+      "description": "Descreva como você passa um tempo consertando sua armadura e limpe todos os Espaços de Armadura dela. Você pode fazer isso na armadura de um aliado.",
+      "name": "Consertar Armadura"
+     },
+     "tendToWounds": {
+      "description": "Descreva como você se remenda e remova todos os Pontos de Vida marcados. Você pode fazer isso em um aliado.",
+      "name": "Tratar Ferimentos"
+     },
+     "workOnAProject": {
+      "description": "Comece ou continue o trabalho em um projeto.",
+      "name": "Trabalhar em um Projeto"
+     }
+    },
+    "shortRest": {
+     "title": "Descanso Curto",
+     "moves": "Movimentos de Descanso Curto ({current}/{max})",
+     "tendToWounds": {
+      "name": "Tratar Ferimentos",
+      "description": "Descreva como você se remenda às pressas e limpe Pontos de Vida iguais a 1d4 + seu patamar. Você pode fazer isso em um aliado."
+     },
+     "clearStress": {
+      "name": "Limpar Estresse",
+      "description": "Descreva como você desabafa ou se recompõe e limpe Estresse igual a 1d4 + seu patamar."
+     },
+     "repairArmor": {
+      "name": "Consertar Armadura",
+      "description": "Descreva como você conserta rapidamente sua armadura e limpe Espaços de Armadura iguais a 1d4 + seu patamar. Você pode fazer isso na armadura de um aliado."
+     },
+     "prepare": {
+      "name": "Preparar-se",
+      "description": "Descreva como você se prepara para o caminho à frente e ganhe uma Esperança."
+     },
+     "prepareWithFriends": {
+      "name": "Preparar-se (juntos)",
+      "description": "Você se prepara com um ou mais membros do grupo, e cada um ganha 2 Esperanças."
+     }
+    },
+    "extendedDowntime": {
+     "title": "Descanso Estendido"
+    },
+    "refreshable": {
+     "title": "Recuperando Recursos"
+    },
+    "takeDowntime": "Descansar"
+   },
+   "FolderConfig": {
+    "defaultEntity": "{entity} Padrão"
+   },
+   "HUD": {
+    "tokenHUD": {
+     "genericEffects": "Efeitos do Foundry",
+     "depositPartyTokens": "Depositar Tokens do Grupo",
+     "retrievePartyTokens": "Recolher Tokens do Grupo",
+     "depositCompanionTokens": "Depositar Token do Companheiro",
+     "retrieveCompanionTokens": "Recolher Token do Companheiro",
+     "depositColossiParts": "Posicionar Partes do Colosso",
+     "retrieveColossiParts": "Recolher Partes do Colosso",
+     "retrieveColossi": {
+      "title": "Recolher Partes do Colosso",
+      "content": "Recolher as partes do colosso apaga todos os pontos de vida marcados, efeitos ativos e características., Esses dados não podem ser recuperados. Tem certeza?"
+     }
+    }
+   },
+   "ImageSelect": {
+    "title": "Selecionar Imagem",
+    "selectImage": "Selecionar Imagem"
+   },
+   "ItemTransfer": {
+    "transfer": "Transferir"
+   },
+   "Levelup": {
+    "actions": {
+     "creatureComfort": {
+      "name": "Conforto Animal",
+      "description": "Uma vez por descanso, quando você dedica um momento de calma para dar amor e atenção ao seu companheiro, você pode ganhar uma Esperança ou ambos podem limpar um Estresse."
+     },
+     "armored": {
+      "name": "Blindado",
+      "description": "Quando seu companheiro sofre dano, você pode marcar um dos seus Espaços de Armadura em vez de marcar um Estresse dele."
+     },
+     "bonded": {
+      "name": "Vinculado",
+      "description": "Quando você marca seu último Ponto de Vida, seu companheiro corre para confortar você. Role uma quantidade de d6 igual aos espaços de Estresse não marcados dele e marque-os. Se algum der 6, seu companheiro ajuda você a levantar. Limpe seu último Ponto de Vida e volte à cena."
+     }
+    },
+    "choiceDescriptions": {
+     "attributes": "Ganhe +1 em dois atributos não marcados e marque-os.",
+     "hitPointSlots": "Ganhe permanentemente um espaço de Ponto de Vida.",
+     "stressSlots": "Ganhe permanentemente um espaço de Estresse.",
+     "experiences": "Ganhe permanentemente +1 em duas experiências.",
+     "domainCard": "Escolha uma carta de domínio adicional do seu nível ou inferior, de um domínio ao qual você tem acesso (até o nível {maxLevel})",
+     "evasion": "Ganhe permanentemente +1 em Evasão.",
+     "proficiency": "Aumente sua Proficiência em +1.",
+     "subclass": "Pegue uma carta de subclasse aprimorada. Depois, risque a opção de multiclasse deste patamar.",
+     "multiclass": "Multiclasse: escolha uma classe adicional para o personagem e risque uma opção “Pegue uma carta de subclasse aprimorada” não usada e a outra opção de multiclasse nesta ficha."
+    },
+    "delevel": {
+     "content": "Voltar à seleção do nível anterior removerá todas as escolhas feitas neste nível. Deseja continuar?",
+     "title": "Voltar ao nível anterior"
+    },
+    "navigateLevel": "Ao Nível {level}",
+    "navigateToLevelup": "Voltar ao Avanço",
+    "finishLevelup": "Concluir Avanço",
+    "navigateToSummary": "Ao Resumo",
+    "options": {
+     "trait": "Ganhe +1 em dois atributos não marcados e marque-os.",
+     "hitPoint": "Ganhe permanentemente um espaço de Ponto de Vida.",
+     "stress": "Ganhe permanentemente um espaço de Estresse.",
+     "experience": "Ganhe permanentemente +1 em duas experiências.",
+     "domainCard": "Escolha uma carta de domínio adicional do seu nível ou inferior, de um domínio ao qual você tem acesso (até o nível {maxLevel})",
+     "evasion": "Ganhe permanentemente +1 em Evasão.",
+     "subclass": "Pegue uma carta de subclasse aprimorada. Depois, risque a opção de multiclasse deste patamar.",
+     "proficiency": "Aumente sua Proficiência em +1.",
+     "multiclass": "Multiclasse: escolha uma classe adicional para o personagem e risque uma opção “Pegue uma carta de subclasse aprimorada” não usada e a outra opção de multiclasse nesta ficha.",
+     "intelligent": "Seu companheiro ganha permanentemente +1 em uma Experiência de Companheiro à sua escolha.",
+     "lightInTheDark": "Ganhe um espaço de Esperança adicional para o personagem.",
+     "creatureComfort": "Uma vez por descanso, quando você dedica um momento de calma para dar amor e atenção ao seu companheiro, você pode ganhar uma Esperança ou ambos podem limpar um Estresse.",
+     "armored": "Quando seu companheiro sofre dano, você pode marcar um dos seus Espaços de Armadura em vez de marcar um Estresse dele.",
+     "vicious": "Aumente em um passo os dados de dano ou o alcance do companheiro (d6 para d8, Próximo para Distante etc.)",
+     "resilient": "Seu companheiro ganha um espaço de Estresse adicional.",
+     "bonded": "Quando você marca seu último Ponto de Vida, seu companheiro corre para confortar você. Role uma quantidade de d6 igual aos espaços de Estresse não marcados dele e marque-os. Se algum der 6, seu companheiro ajuda você a levantar. Limpe seu último Ponto de Vida e volte à cena.",
+     "aware": "Seu companheiro ganha permanentemente +2 em Evasão."
+    },
+    "selections": {
+     "emptyDomainCardHint": "{domain} nível {level} ou inferior",
+     "viciousDamage": "Dano",
+     "viciousRange": "Alcance"
+    },
+    "summary": {
+     "levelAchievements": "Conquistas de Nível",
+     "levelAdvancements": "Avanços de Nível",
+     "proficiencyIncrease": "Proficiência Aumentada: {proficiency}",
+     "hpIncrease": "Pontos de Vida Aumentados: {hitPoints}",
+     "stressIncrease": "Estresse Aumentado: {stress}",
+     "evasionIncrease": "Evasão Aumentada: {evasion}",
+     "damageThresholdMajorIncrease": "Maior: {threshold}",
+     "damageThresholdSevereIncrease": "Severo: {threshold}",
+     "newExperiences": "Novas Experiências",
+     "experiencePlaceholder": "Uma nova experiência..",
+     "domainCards": "Cartas de Domínio",
+     "subclass": "Subclasse",
+     "multiclass": "Multiclasse",
+     "traits": "Atributos Aumentados",
+     "experienceIncreases": "Aumentos de Experiência",
+     "damageThresholds": "Limiares de Dano",
+     "vicious": "Feroz",
+     "damageIncreased": "Dano Aumentado: {damage}",
+     "rangeIncreased": "Alcance Aumentado: {range}",
+     "simpleFeature": "Característica: {feature}"
+    },
+    "takeLevelUp": "Concluir Avanço",
+    "tier2": {
+     "name": "Patamar 2",
+     "label": "Níveis 2-4",
+     "infoLabel": "No Nível 2, ganhe uma Experiência adicional com +2 e +1 em Proficiência.",
+     "pretext": "Escolha duas opções da lista abaixo",
+     "posttext": "Pegue uma carta de domínio adicional do seu nível ou inferior, de um domínio ao qual você tem acesso."
+    },
+    "tier3": {
+     "name": "Patamar 3",
+     "label": "Níveis 5-7",
+     "infoLabel": "No Nível 5, pegue uma Experiência adicional e limpe todas as marcas nos Atributos.",
+     "pretext": "Ao subir de nível, anote na ficha e escolha duas opções da lista abaixo ou quaisquer não marcadas do patamar anterior.",
+     "posttext": "Pegue uma carta de domínio adicional do seu nível ou inferior, de um domínio ao qual você tem acesso."
+    },
+    "tier4": {
+     "name": "Patamar 4",
+     "label": "Níveis 8-10",
+     "infoLabel": "No Nível 8, pegue uma Experiência adicional e limpe todas as marcas nos Atributos.",
+     "pretext": "Ao subir de nível, anote na ficha e escolha duas opções da lista abaixo ou quaisquer não marcadas do patamar anterior.",
+     "posttext": "Pegue uma carta de domínio adicional do seu nível ou inferior, de um domínio ao qual você tem acesso."
+    },
+    "title": "{actor}: Subir de Nível",
+    "viewModeTitle": "{actor}: Subir de Nível (Visualização)"
+   },
+   "LevelupOptionsDialog": {
+    "title": "Opções de Avanço: {name}"
+   },
+   "MulticlassChoice": {
+    "title": "Multiclasse - {actor}",
+    "explanation": "Você está adicionando {class} como multiclasse",
+    "selectDomainPrompt": "Escolha seu novo domínio"
+   },
+   "CountdownPermissions": {
+    "HiddenOptions": {
+     "true": "Oculta",
+     "false": "Revelada"
+    },
+    "title": "Permissões da Contagem - {name}",
+    "noPlayers": "Não há jogadores para atribuir posse",
+    "defaultPermission": "Visibilidade Base",
+    "inheritLabeled": "Base ({base})"
+   },
+   "PendingReactionsDialog": {
+    "title": "Testes de Reação Pendentes",
+    "unfinishedRolls": "Alguns Tokens não concluíram seus Testes de Reação.",
+    "warning": "Testes de reação não concluídos contarão como falha.",
+    "confirmation": "Tem certeza de que deseja continuar?"
+   },
+   "ReactionRoll": {
+    "title": "Teste de Reação: {trait}"
+   },
+   "ResourceDice": {
+    "title": "Recurso de {name}",
+    "rerollDice": "Rolar Dados de Novo"
+   },
+   "RiskItAllDialog": {
+    "title": "{name} - Arriscar Tudo",
+    "subtitle": "Limpar Estresse e PV",
+    "remainingTitle": "Pontos Restantes",
+    "clearResource": "Limpar {resource}",
+    "finalTitle": "Recursos Finais do Personagem"
+   },
+   "TagTeamSelect": {
+    "title": "Teste em Dupla",
+    "FIELDS": {
+     "initiator": {
+      "memberId": {
+       "label": "Personagem Iniciador"
+      },
+      "cost": {
+       "label": "Custo de Esperança"
+      }
+     }
+    },
+    "leaderTitle": "Personagem Iniciador",
+    "membersTitle": "Participantes",
+    "partyTeam": "Equipe do Grupo",
+    "hopeCost": "Custo de Esperança",
+    "initiatingCharacter": "Personagem Iniciador",
+    "selectParticipants": "Selecione os dois participantes",
+    "startTagTeamRoll": "Iniciar Teste em Dupla",
+    "openDialogForAll": "Abrir Janela para Todos",
+    "rollType": "Tipo de Teste",
+    "makeYourRoll": "Faça sua rolagem",
+    "cancelTagTeamRoll": "Cancelar Teste em Dupla",
+    "finishTagTeamRoll": "Concluir Teste em Dupla",
+    "linkMessageHint": "Faça um teste pela sua ficha para vinculá-lo ao Teste em Dupla",
+    "damageNotRolled": "Dano ainda não rolado na mensagem do chat",
+    "insufficientHope": "O personagem iniciador não tem Esperança suficiente",
+    "createTagTeam": "Criar Teste em Dupla",
+    "chatMessageRollTitle": "Teste",
+    "cancelConfirmTitle": "Cancelar Teste em Dupla",
+    "cancelConfirmText": "Tem certeza de que deseja cancelar o Teste em Dupla? Ele também será fechado para os outros jogadores.",
+    "hints": {
+     "completeRolls": "Prepare e conclua os testes dos personagens",
+     "selectRoll": "Selecione o valor de teste a usar no Teste em Dupla"
+    }
+   },
+   "GroupRollSelect": {
+    "cancelConfirmText": "Tem certeza de que deseja cancelar o Teste em Grupo? Ele também será fechado para os outros jogadores.",
+    "cancelConfirmTitle": "Cancelar Teste em Grupo",
+    "initializationTitle": "Seleção de Personagens",
+    "finishGroupRoll": "Concluir Teste em Grupo",
+    "leader": "Líder",
+    "leaderRoll": "Teste do Líder",
+    "members": "Membros",
+    "openDialogForAll": "Abrir Janela para Todos",
+    "removeRoll": "Remover Teste",
+    "resultsHint": "Os resultados aparecem quando os personagens rolarem",
+    "selectLeaderHint": "Selecione um Personagem como líder",
+    "selectParticipantsHint": "Selecione os Personagens que participarão do teste",
+    "startGroupRoll": "Iniciar Teste em Grupo",
+    "title": "Teste em Grupo"
+   },
+   "TokenConfig": {
+    "actorSizeUsed": "Tamanho do ator definido; ele determina as dimensões",
+    "tokenSize": "Tamanho do Token",
+    "sizeCategory": "Categoria de Tamanho"
+   },
+   "MultiActionSelect": {
+    "instructionText": "Selecione a Ação a Usar"
+   },
+   "SettingsSidebar": {
+    "systemLabel": "Sistema de Jogo",
+    "versionLabel": "Versão {version}",
+    "wikiLink": "Wiki",
+    "discordLink": "Discord"
+   }
+  },
+  "CLASS": {
+   "Feature": {
+    "rallyDice": "Dado de Inspiração do Bardo",
+    "short": "Inspiração"
+   }
+  },
+  "CONFIG": {
+   "ActiveEffectDuration": {
+    "temporary": "Temporário",
+    "act": "Próximo Holofote",
+    "scene": "Próxima Cena",
+    "shortRest": "Próximo Descanso",
+    "longRest": "Próximo Descanso Longo",
+    "session": "Próxima Sessão",
+    "custom": "Personalizado"
+   },
+   "ActiveEffectExtraPaths": {
+    "allCategory": "Todos os Atores",
+    "cast": {
+     "label": "Modificador de Conjuração"
+    },
+    "fear": {
+     "label": "Quantidade de Medo"
+    },
+    "partySize": {
+     "label": "Tamanho do Grupo"
+    }
+   },
+   "ActionAutomationChoices": {
+    "never": "Nunca",
+    "showDialog": "Abrir Janela Auto"
+   },
+   "AdversaryTrait": {
+    "relentless": {
+     "name": "Implacável",
+     "description": "Um inimigo Implacável pode ser ativado até X vezes durante um movimento do Mestre, desde que haja marcadores de ação suficientes.",
+     "tip": "O movimento Implacável é útil se você quer um adversário que possa ser ativado mais de uma vez num único movimento do Mestre. Costuma funcionar melhor com inimigos extremamente rápidos ou perigosos, ou com adversários que provavelmente enfrentarão o grupo sozinhos."
+    },
+    "slow": {
+     "name": "Lento",
+     "description": "Um inimigo Lento custa X marcadores de ação para ser ativado.",
+     "tip": "O movimento Lento é útil se você quer um adversário que, na narrativa, demora mais para agir que os outros, como uma criatura-lesma ou um ogro colossal. Costuma ser mais eficaz quando a criatura é muito poderosa ao agir, mas consome muitos marcadores de ação para isso."
+    },
+    "minion": {
+     "name": "Lacaio",
+     "description": "A cada X de dano que um PJ causa a este adversário, ele também causa 1 PV a um lacaio adicional dentro do alcance do ataque.",
+     "tip": "O movimento Lacaio é útil quando você quer lançar muitos inimigos pequenos no campo de batalha, sabendo que o grupo pode passar por eles com facilidade. Com ele, se um PJ atinge um lacaio e causa dano suficiente, também atinge outros que estejam ao seu alcance. Por isso, costuma ser melhor que os lacaios cerquem um PJ: parecerá esmagador e perigoso até que ele consiga atacá-los. Se você quer aquela sensação cinematográfica de PJs derrubando ondas de inimigos com um único teste de ataque, os lacaios são uma ótima ferramenta."
+    }
+   },
+   "AdversaryType": {
+    "bruiser": {
+     "label": "Brutamontes",
+     "description": "Adversários resistentes com ataques poderosos."
+    },
+    "colossus": {
+     "label": "Colosso",
+     "description": "Adversários grandes que usam vários blocos de estatísticas."
+    },
+    "horde": {
+     "label": "Horda",
+     "description": "Uma Horda representa vários inimigos agindo em grupo."
+    },
+    "leader": {
+     "label": "Líder",
+     "description": "Adversários que comandam e convocam outros adversários."
+    },
+    "minion": {
+     "label": "Lacaio",
+     "description": "Inimigos básicos, fáceis de derrubar, mas perigosos em grande número."
+    },
+    "ranged": {
+     "label": "À Distância",
+     "description": "Adversários que atacam de longe."
+    },
+    "skulk": {
+     "label": "Espreitador",
+     "description": "Adversários que manobram e exploram oportunidades para emboscar os oponentes."
+    },
+    "social": {
+     "label": "Social",
+     "description": "Adversários que são principalmente ameaças ou desafios interpessoais."
+    },
+    "solo": {
+     "label": "Solo",
+     "description": "Feito para desafiar um grupo inteiro."
+    },
+    "standard": {
+     "label": "Padrão",
+     "description": "Adversários comuns."
+    },
+    "support": {
+     "label": "Suporte",
+     "description": "Inimigos que fortalecem aliados e/ou atrapalham oponentes."
+    }
+   },
+   "AdversaryTypeCost": {
+    "minion": "para cada grupo de Lacaios do tamanho do grupo de PJs.",
+    "support": "para cada adversário Social ou Suporte.",
+    "standard": "para cada adversário Horda, À Distância, Espreitador ou Padrão.",
+    "leader": "para cada adversário Líder.",
+    "bruiser": "para cada adversário Brutamontes.",
+    "solo": "para cada adversário Solo."
+   },
+   "AreaTypes": {
+    "attached": {
+     "label": "Preso ao Token"
+    },
+    "placed": {
+     "label": "Posto na Cena"
+    }
+   },
+   "ArmorInteraction": {
+    "none": {
+     "label": "Ignora Armadura"
+    },
+    "active": {
+     "label": "Ativo c/ Armadura"
+    },
+    "inactive": {
+     "label": "Inativo c/ Armadura"
+    }
+   },
+   "ArmorFeature": {
+    "absorbing": {
+     "name": "Absorvente",
+     "description": "Uma vez por cena, ao sofrer dano mágico, você pode limpar um Espaço de Armadura.",
+     "actions": {
+      "heal": {
+       "name": "Limpar Armadura",
+       "description": "Uma vez por cena, ao sofrer dano mágico, você pode limpar um Espaço de Armadura."
+      }
+     }
+    },
+    "accursed": {
+     "name": "Amaldiçoada",
+     "description": "Quando você marcar qualquer quantidade de Pontos de Vida por um ataque, role um d4. Com resultado 4, o atacante deve marcar a mesma quantidade de Estresse.",
+     "actions": {
+      "accursed": {
+       "name": "Amaldiçoada",
+       "description": "Quando você marcar qualquer quantidade de Pontos de Vida por um ataque, role um d4. Com resultado 4, o atacante deve marcar a mesma quantidade de Estresse."
+      }
+     }
+    },
+    "aquatic": {
+     "name": "Aquática",
+     "description": "Você pode respirar debaixo d’água e tem vantagem em Testes de Agilidade enquanto submerso.",
+     "effects": {
+      "aquatic": {
+       "name": "Aquática",
+       "description": "Você pode respirar debaixo d’água e tem vantagem em Testes de Agilidade enquanto submerso."
+      }
+     }
+    },
+    "attuned": {
+     "name": "Sintonizada",
+     "description": "O máximo de cartas de domínio na sua mão é reduzido em um, mas você ganha um bônus nos limiares de dano igual ao seu patamar.",
+     "effects": {
+      "attuned": {
+       "name": "Sintonizada",
+       "description": "O máximo de cartas de domínio na sua mão é reduzido em um, mas você ganha um bônus nos limiares de dano igual ao seu patamar."
+      }
+     }
+    },
+    "blessed": {
+     "name": "Abençoada",
+     "description": "Uma vez por descanso longo, você pode gastar qualquer quantidade de Esperança antes de fazer o movimento de morte Arriscar Tudo. Você ganha um bônus no resultado do Dado de Esperança igual à quantidade de Esperança gasta.",
+     "actions": {
+      "blessed": {
+       "name": "Abençoada",
+       "description": "Uma vez por descanso longo, você pode gastar qualquer quantidade de Esperança antes de fazer o movimento de morte Arriscar Tudo. Você ganha um bônus no resultado do Dado de Esperança igual à quantidade de Esperança gasta."
+      }
+     }
+    },
+    "bloodthirsty": {
+     "name": "Sedenta de Sangue",
+     "description": "Ao obter um sucesso crítico em um ataque com arma em alcance Adjacente, limpe um Ponto de Vida.",
+     "actions": {
+      "heal": {
+       "name": "Limpar PV",
+       "description": "Ao obter um sucesso crítico em um ataque com arma em alcance Adjacente, limpe um Ponto de Vida."
+      }
+     }
+    },
+    "bulky": {
+     "name": "Volumosa",
+     "description": "−1 em Evasão; ao sofrer dano Severo, você deve marcar um Estresse.",
+     "effects": {
+      "bulky": {
+       "name": "Volumosa",
+       "description": "−1 em Evasão; ao sofrer dano Severo, você deve marcar um Estresse."
+      }
+     }
+    },
+    "burning": {
+     "name": "Ardente",
+     "description": "Quando um adversário atacar você em alcance Adjacente, ele marca um Estresse.",
+     "actions": {
+      "burn": {
+       "name": "Queimar",
+       "description": "Quando um adversário atacar você em alcance Adjacente, ele marca um Estresse."
+      }
+     }
+    },
+    "channeling": {
+     "name": "Canalizadora",
+     "description": "+1 em Testes de Conjuração",
+     "effects": {
+      "channeling": {
+       "name": "Canalizadora",
+       "description": "+1 em Testes de Conjuração"
+      }
+     }
+    },
+    "cumbersome": {
+     "name": "Incômoda",
+     "description": "-1 em Finesse",
+     "effects": {
+      "cumbersome": {
+       "name": "Incômoda",
+       "description": "-1 em Finesse"
+      }
+     }
+    },
+    "difficult": {
+     "name": "Difícil",
+     "description": "-1 em todos os atributos do personagem e na Evasão",
+     "effects": {
+      "difficult": {
+       "name": "Difícil",
+       "description": "-1 em todos os atributos do personagem e na Evasão"
+      }
+     }
+    },
+    "divine": {
+     "name": "Divina",
+     "description": "Ao marcar um Espaço de Armadura, ganhe uma Esperança.",
+     "actions": {
+      "heal": {
+       "name": "Ganhar Esperança",
+       "description": "Ao marcar um Espaço de Armadura, ganhe uma Esperança."
+      }
+     }
+    },
+    "enchanted": {
+     "name": "Encantada",
+     "description": "Ganhe um bônus nos limiares de dano igual ao seu atributo de Conjuração.",
+     "effects": {
+      "enchanted": {
+       "name": "Encantada",
+       "description": "Ganhe um bônus nos limiares de dano igual ao seu atributo de Conjuração."
+      }
+     }
+    },
+    "flexible": {
+     "name": "Flexível",
+     "description": "+1 em Evasão",
+     "effects": {
+      "flexible": {
+       "name": "Flexível",
+       "description": "+1 em Evasão"
+      }
+     }
+    },
+    "fortified": {
+     "name": "Fortificada",
+     "description": "Ao marcar um Espaço de Armadura, você reduz a gravidade de um ataque em dois limiares, em vez de um.",
+     "effects": {
+      "fortified": {
+       "name": "Fortificada",
+       "description": "Ao marcar um Espaço de Armadura, você reduz a gravidade de um ataque em dois limiares, em vez de um."
+      }
+     }
+    },
+    "fortuneFavored": {
+     "name": "Favorecida pela Sorte",
+     "description": "Uma vez por cena, você pode transformar uma falha com Esperança em um sucesso com Medo.",
+     "actions": {
+      "fortuneFavored": {
+       "name": "Favorecida pela Sorte",
+       "description": "Uma vez por cena, você pode transformar uma falha com Esperança em um sucesso com Medo."
+      }
+     }
+    },
+    "ghostwalker": {
+     "name": "Andarilho Fantasma",
+     "description": "Uma vez por descanso, marque um Estresse para se mover até alcance Próximo através de objetos sólidos.",
+     "actions": {
+      "ghostwalker": {
+       "name": "Andarilho Fantasma",
+       "description": "Uma vez por descanso, marque um Estresse para se mover até alcance Próximo através de objetos sólidos."
+      }
+     }
+    },
+    "gilded": {
+     "name": "Dourada",
+     "description": "+1 em Presença",
+     "effects": {
+      "gilded": {
+       "name": "Dourada",
+       "description": "+1 em Presença"
+      }
+     }
+    },
+    "gliding": {
+     "name": "Planadora",
+     "description": "Você pode planar até alcance Distante e é imune a dano de queda.",
+     "actions": {
+      "gliding": {
+       "name": "Planadora",
+       "description": "Você pode planar até alcance Distante e é imune a dano de queda."
+      }
+     }
+    },
+    "heavy": {
+     "name": "Pesada",
+     "description": "-1 em Evasão",
+     "effects": {
+      "heavy": {
+       "name": "Pesada",
+       "description": "-1 em Evasão"
+      }
+     }
+    },
+    "hopeful": {
+     "name": "Esperançosa",
+     "description": "Quando for gastar uma Esperança, você pode marcar um Espaço de Armadura no lugar.",
+     "actions": {
+      "hope": {
+       "name": "Esperança",
+       "description": "Quando for gastar uma Esperança, você pode marcar um Espaço de Armadura no lugar."
+      }
+     }
+    },
+    "impenetrable": {
+     "name": "Impenetrável",
+     "description": "Uma vez por descanso curto, quando for marcar seu último Ponto de Vida, você pode marcar um Estresse no lugar.",
+     "actions": {
+      "impenetrable": {
+       "name": "Impenetrável",
+       "description": "Uma vez por descanso curto, quando for marcar seu último Ponto de Vida, você pode marcar um Estresse no lugar."
+      }
+     }
+    },
+    "lined": {
+     "name": "Forrada",
+     "description": "Marque um Estresse para anular dano Menor.",
+     "effects": {
+      "lined": {
+       "name": "Forrada",
+       "description": "Marque um Estresse para anular dano Menor."
+      }
+     }
+    },
+    "magical": {
+     "name": "Mágica",
+     "description": "Você não pode marcar um Espaço de Armadura para reduzir dano físico.",
+     "effects": {
+      "magical": {
+       "name": "Mágica",
+       "description": "Você não pode marcar um Espaço de Armadura para reduzir dano físico."
+      }
+     }
+    },
+    "magnificent": {
+     "name": "Magnífica",
+     "description": "Ganhe um bônus no Valor de Armadura igual à sua Presença.",
+     "effects": {
+      "magnificent": {
+       "name": "Magnífica",
+       "description": "Ganhe um bônus no Valor de Armadura igual à sua Presença."
+      }
+     }
+    },
+    "mnemonic": {
+     "name": "Mnemônica",
+     "description": "Uma vez por cena, você pode recuperar uma carta de domínio do cofre sem pagar o Custo de Recuperação.",
+     "actions": {
+      "mnemonic": {
+       "name": "Mnemônica",
+       "description": "Uma vez por cena, você pode recuperar uma carta de domínio do cofre sem pagar o Custo de Recuperação."
+      }
+     }
+    },
+    "painful": {
+     "name": "Dolorosa",
+     "description": "Sempre que marcar um Espaço de Armadura, você deve marcar um Estresse.",
+     "actions": {
+      "pain": {
+       "name": "Dor",
+       "description": "Sempre que marcar um Espaço de Armadura, você deve marcar um Estresse."
+      }
+     }
+    },
+    "physical": {
+     "name": "Física",
+     "description": "Você não pode marcar um Espaço de Armadura para reduzir dano mágico.",
+     "effects": {
+      "physical": {
+       "name": "Física",
+       "description": "Você não pode marcar um Espaço de Armadura para reduzir dano mágico."
+      }
+     }
+    },
+    "quiet": {
+     "name": "Silenciosa",
+     "description": "Você ganha +2 de bônus em testes para se mover em silêncio.",
+     "actions": {
+      "quiet": {
+       "name": "Silenciosa",
+       "description": "Você ganha +2 de bônus em testes para se mover em silêncio."
+      }
+     }
+    },
+    "quickStriding": {
+     "name": "Passos Rápidos",
+     "description": "Você não pode ser Imobilizado e pode se mover até alcance Distante como parte de um teste de ação.",
+     "actions": {
+      "quickStriding": {
+       "name": "Passos Rápidos",
+       "description": "Você não pode ser Imobilizado e pode se mover até alcance Distante como parte de um teste de ação."
+      }
+     }
+    },
+    "reinforced": {
+     "name": "Reforçada",
+     "description": "Ao marcar seu último Espaço de Armadura, aumente seus limiares de dano em +2 até limpar ao menos 1 Espaço de Armadura.",
+     "actions": {
+      "reinforce": {
+       "name": "Reforçar",
+       "description": "Ao marcar seu último Espaço de Armadura, aumente seus limiares de dano em +2 até limpar ao menos 1 Espaço de Armadura."
+      }
+     },
+     "effects": {
+      "reinforced": {
+       "name": "Reforçada",
+       "description": "Ao marcar seu último Espaço de Armadura, aumente seus limiares de dano em +2 até limpar ao menos 1 Espaço de Armadura."
+      }
+     }
+    },
+    "resilient": {
+     "name": "Resiliente",
+     "description": "Antes de marcar seu último Espaço de Armadura, role um d6. Com resultado 6, reduza a gravidade em um limiar sem marcar um Espaço de Armadura.",
+     "actions": {
+      "resilient": {
+       "name": "Resiliente",
+       "description": "Antes de marcar seu último Espaço de Armadura, role um d6. Com resultado 6, reduza a gravidade em um limiar sem marcar um Espaço de Armadura."
+      }
+     }
+    },
+    "resplendent": {
+     "name": "Resplandecente",
+     "description": "Uma vez por cena, ao gastar Esperança, você pode limpar um Espaço de Armadura.",
+     "actions": {
+      "heal": {
+       "name": "Resplandecente",
+       "description": "Uma vez por cena, ao gastar Esperança, você pode limpar um Espaço de Armadura."
+      }
+     }
+    },
+    "selfHealing": {
+     "name": "Autorreparadora",
+     "description": "Ao descansar, limpe um Espaço de Armadura.",
+     "actions": {
+      "heal": {
+       "name": "Autorreparadora",
+       "description": "Ao descansar, limpe um Espaço de Armadura."
+      }
+     }
+    },
+    "sharp": {
+     "name": "Afiada",
+     "description": "Em um ataque bem-sucedido contra um alvo em alcance Adjacente, adicione um d4 à rolagem de dano.",
+     "effects": {
+      "sharp": {
+       "name": "Afiada",
+       "description": "Em um ataque bem-sucedido contra um alvo em alcance Adjacente, adicione um d4 à rolagem de dano."
+      }
+     }
+    },
+    "shifting": {
+     "name": "Cambiante",
+     "description": "Quando for alvo de um ataque, você pode marcar um Espaço de Armadura para impor desvantagem ao teste de ataque contra você.",
+     "actions": {
+      "shift": {
+       "name": "Deslocar",
+       "description": "Quando for alvo de um ataque, você pode marcar um Espaço de Armadura para impor desvantagem ao teste de ataque contra você."
+      }
+     }
+    },
+    "stellar": {
+     "name": "Estelar",
+     "description": "Marque um Estresse para ganhar vantagem em um Teste de Conjuração.",
+     "actions": {
+      "stellar": {
+       "name": "Estelar",
+       "description": "Marque um Estresse para ganhar vantagem em um Teste de Conjuração."
+      }
+     }
+    },
+    "timeslowing": {
+     "name": "Retardadora do Tempo",
+     "description": "Marque um Espaço de Armadura para rolar um d4 e somar o resultado como bônus na Evasão contra um ataque.",
+     "actions": {
+      "slowTime": {
+       "name": "Retardar Tempo",
+       "description": "Marque um Espaço de Armadura para rolar um d4 e somar o resultado como bônus na Evasão contra um ataque."
+      }
+     }
+    },
+    "truthseeking": {
+     "name": "Buscadora da Verdade",
+     "description": "Esta armadura brilha quando outra criatura em alcance Próximo conta uma mentira.",
+     "actions": {
+      "truthseeking": {
+       "name": "Buscadora da Verdade",
+       "description": "Esta armadura brilha quando outra criatura em alcance Próximo conta uma mentira."
+      }
+     }
+    },
+    "veryHeavy": {
+     "name": "Muito Pesada",
+     "description": "-2 em Evasão; -1 em Agilidade",
+     "effects": {
+      "veryHeavy": {
+       "name": "Muito Pesada",
+       "description": "-2 em Evasão; -1 em Agilidade"
+      }
+     }
+    },
+    "vigilant": {
+     "name": "Vigilante",
+     "description": "+2 em Evasão.",
+     "effects": {
+      "vigilant": {
+       "name": "Vigilante",
+       "description": "+2 em Evasão."
+      }
+     }
+    },
+    "vitreous": {
+     "name": "Vítrea",
+     "description": "Quando for sofrer dano Severo ou maior, você pode marcar 2 Espaços de Armadura para anular esse dano. Se fizer isso, sofre -5 nos limiares de dano até decidir consertar a armadura como um movimento de descanso.",
+     "actions": {
+      "vitreous": {
+       "name": "Vítrea",
+       "description": "Quando for sofrer dano Severo ou maior, você pode marcar 2 Espaços de Armadura para anular esse dano. Se fizer isso, sofre -5 nos limiares de dano até decidir consertar a armadura como um movimento de descanso."
+      }
+     },
+     "effects": {
+      "vitreous": {
+       "name": "Vítrea",
+       "description": "Você sofre -5 nos limiares de dano até decidir consertar a armadura como um movimento de descanso"
+      }
+     }
+    },
+    "wallCrawling": {
+     "name": "Escalaparedes",
+     "description": "+1 em Evasão; você anda em paredes com a mesma facilidade que no chão.",
+     "effects": {
+      "wallCrawling": {
+       "name": "Escalaparedes",
+       "description": "+1 em Evasão; você anda em paredes com a mesma facilidade que no chão."
+      }
+     }
+    },
+    "warded": {
+     "name": "Protegida",
+     "description": "Você reduz o dano mágico recebido pelo seu Valor de Armadura antes de aplicá-lo aos limiares de dano.",
+     "effects": {
+      "warded": {
+       "name": "Protegida",
+       "description": "Você reduz o dano mágico recebido pelo seu Valor de Armadura antes de aplicá-lo aos limiares de dano."
+      }
+     }
+    }
+   },
+   "BeastformType": {
+    "normal": "Normal",
+    "evolved": "Evoluída",
+    "hybrid": "Híbrida"
+   },
+   "BPModifiers": {
+    "increaseDamage": {
+     "description": "se você somar +1d4 (ou +2 fixo) às rolagens de dano de todos os adversários (para aumentar o desafio sem alongar a batalha)",
+     "effect": {
+      "name": "Aumentar Dano",
+      "description": "Somar 1d4 ao dano"
+     }
+    },
+    "lessDifficult": {
+     "description": "se a luta deve ser menos difícil ou mais curta."
+    },
+    "lowerTier": {
+     "description": "se você escolher um adversário de patamar inferior."
+    },
+    "manySolos": {
+     "description": "se você usar 2 ou mais adversários Solo."
+    },
+    "moreDangerous": {
+     "description": "se a luta deve ser mais perigosa ou durar mais"
+    },
+    "noToughies": {
+     "description": "se você não incluir Brutamontes, Hordas, Líderes nem Solos"
+    }
+   },
+   "Burden": {
+    "oneHanded": "Uma Mão",
+    "twoHanded": "Duas Mãos"
+   },
+   "RangeInclusion": {
+    "withinRange": "No Alcance",
+    "outsideRange": "Fora do Alcance"
+   },
+   "Condition": {
+    "deathMove": {
+     "name": "Movimento de Morte",
+     "description": "O personagem está prestes a fazer um Movimento de Morte"
+    },
+    "dead": {
+     "name": "Morto",
+     "description": "O personagem está morto"
+    },
+    "defeated": {
+     "name": "Derrotado",
+     "description": "Este adversário foi derrotado."
+    },
+    "hidden": {
+     "name": "Escondido",
+     "description": "Enquanto Escondido, não é possível atacá-lo diretamente e todos os testes contra ele têm desvantagem.\nQuando uma criatura Escondida se move ou ataca, ela deixa de estar Escondida. Porém, se estiver Escondida ao iniciar um ataque, o teste tem vantagem; a condição Escondido só é removida após a resolução do ataque."
+    },
+    "restrained": {
+     "name": "Imobilizado",
+     "description": "Quando um efeito deixa uma criatura Imobilizada, ela não pode se mover até que a condição seja removida.\nEla ainda pode agir da posição atual."
+    },
+    "unconscious": {
+     "name": "Inconsciente",
+     "description": "Seu personagem não pode se mover nem agir enquanto inconsciente, e não pode ser alvo de ataques."
+    },
+    "vulnerable": {
+     "name": "Vulnerável",
+     "description": "Enquanto uma criatura está Vulnerável, todos os testes contra ela têm vantagem.\nUma criatura já Vulnerável não pode receber a condição de novo.",
+     "autoAppliedByLabel": "Estresse Máximo"
+    }
+   },
+   "ConditionalComparator": {
+    "less": "Menor Que",
+    "lessEquals": "Menor ou Igual",
+    "equals": "Igual",
+    "greaterEquals": "Maior ou Igual",
+    "greater": "Maior Que",
+    "truthy": "É Verdadeiro",
+    "falsy": "É Falso"
+   },
+   "ConditionalFailureMode": {
+    "suppress": "Suprimir",
+    "hide": "Ocultar"
+   },
+   "ConditionalPhase": {
+    "preparation": "Preparação",
+    "roll": "Teste"
+   },
+   "ConditionalType": {
+    "dataCompare": "Comparar Dados",
+    "weaponRestriction": "Restrição de Arma",
+    "actionType": "Tipo de Ação",
+    "damageType": "Tipo de Dano",
+    "duality": "Dualidade"
+   },
+   "ConditionalWeaponRestrictionType": {
+    "sameWeapon": "Mesma Arma",
+    "anyWeapon": "Qualquer Arma"
+   },
+   "CountdownProgressType": {
+    "actionRoll": "Teste de Ação",
+    "characterAttack": "Ataque de Personagem",
+    "characterSpotlight": "Holofote do Personagem",
+    "custom": "Personalizado",
+    "fear": "Medo",
+    "spotlight": "Holofote"
+   },
+   "CountdownType": {
+    "encounter": {
+     "label": "Curto Prazo",
+     "shortLabel": "Curto"
+    },
+    "narrative": {
+     "label": "Longo Prazo",
+     "shortLabel": "Longo"
+    },
+    "misc": {
+     "label": "Diversos",
+     "shortLabel": "Outros"
+    }
+   },
+   "DaggerheartDiceAnimationEvents": {
+    "critical": {
+     "name": "Crítico"
+    },
+    "higher": {
+     "name": "Maior Resultado"
+    }
+   },
+   "DamageOnSave": {
+    "none": {
+     "name": "Nada no Sucesso"
+    },
+    "half": {
+     "name": "Metade no Sucesso"
+    },
+    "full": {
+     "name": "Total no Sucesso"
+    },
+    "doubleOnFail": {
+     "name": "Dobro na Falha"
+    }
+   },
+   "DamageType": {
+    "physical": {
+     "name": "Física",
+     "lowercase": "físico",
+     "abbreviation": "Fís"
+    },
+    "magical": {
+     "name": "Mágica",
+     "lowercase": "mágico",
+     "abbreviation": "Mág"
+    },
+    "direct": {
+     "name": "Dano Direto",
+     "short": "Direto",
+     "abbreviation": "Dir"
+    }
+   },
+   "DeathMoves": {
+    "avoidDeath": {
+     "name": "Evitar a Morte",
+     "description": "Seu personagem evita a morte e encara as consequências. Ele cai inconsciente temporariamente e, então, você trabalha com o Mestre para descrever como a situação piora. Enquanto inconsciente, seu personagem não pode se mover nem agir, e não pode ser alvo de ataques. Ele recobra a consciência quando um aliado limpa 1 ou mais dos Pontos de Vida marcados ou quando o grupo termina um descanso longo. Depois que seu personagem cair inconsciente, role seu Dado de Esperança. Se o valor for igual ou menor que o nível do personagem, ele ganha uma cicatriz: risque permanentemente um espaço de Esperança e defina com o Mestre o impacto narrativo duradouro e como, se possível, ele pode ser recuperado. Se você riscar seu último espaço de Esperança, a jornada do seu personagem termina."
+    },
+    "riskItAll": {
+     "name": "Arriscar Tudo",
+     "description": "Role seus Dados de Dualidade. Se o Dado de Esperança for maior, seu personagem continua de pé e limpa Pontos de Vida ou Estresse em quantidade igual ao valor do Dado de Esperança (você pode dividir esse valor entre Pontos de Vida e Estresse como quiser). Se o Dado de Medo for maior, seu personagem atravessa o véu da morte. Se os Dados de Dualidade mostrarem resultados iguais, seu personagem continua de pé e limpa todos os Pontos de Vida e Estresse."
+    },
+    "blazeOfGlory": {
+     "name": "Chama de Glória",
+     "description": "Seu personagem abraça a morte e parte numa chama de glória. Faça uma última ação. Ela é automaticamente um sucesso crítico (com aprovação do Mestre) e, então, você atravessa o véu da morte. NOTA: um efeito de Chama de Glória foi adicionado ao seu personagem. Qualquer Teste de Dualidade será automaticamente um crítico."
+    }
+   },
+   "DiceSoNice": {
+    "colorsets": {
+     "hope": "Esperança Padrão",
+     "fear": "Medo Padrão",
+     "advantage": "Vantagem Padrão",
+     "disadvantage": "Desvantagem Padrão"
+    },
+    "diceRoles": {
+     "hope": "Dados de Esperança",
+     "fear": "Dados de Medo",
+     "advantage": "Dados de Vantagem",
+     "disadvantage": "Dados de Desvantagem"
+    },
+    "triggers": {
+     "dualityRoll": {
+      "label": "Teste de Dualidade",
+      "results": {
+       "hope": "Com Esperança",
+       "fear": "Com Medo",
+       "critical": "Crítico"
+      }
+     },
+     "gmRoll": {
+      "label": "Teste do Mestre",
+      "results": {
+       "critical": "Crítico"
+      }
+     }
+    }
+   },
+   "DomainCardTypes": {
+    "ability": "Habilidade",
+    "spell": "Feitiço",
+    "grimoire": "Grimório"
+   },
+   "EnvironmentType": {
+    "exploration": {
+     "label": "Exploração",
+     "description": ""
+    },
+    "social": {
+     "label": "Social",
+     "description": ""
+    },
+    "traversal": {
+     "label": "Travessia",
+     "description": ""
+    },
+    "event": {
+     "label": "Evento",
+     "description": ""
+    }
+   },
+   "EvolutionState": {
+    "unevolved": "Não Evoluída",
+    "evolved": "Evoluída"
+   },
+   "fallAndCollision": {
+    "veryClose": {
+     "label": "Muito Próximo",
+     "chatTitle": "Dano de Queda: Muito Próximo"
+    },
+    "close": {
+     "label": "Próximo",
+     "chatTitle": "Dano de Queda: Próximo"
+    },
+    "far": {
+     "label": "Distante",
+     "chatTitle": "Dano de Queda: Distante"
+    },
+    "collision": {
+     "label": "Colisão",
+     "chatTitle": "Colisão Perigosa"
+    }
+   },
+   "FeatureForm": {
+    "label": "Forma da Característica",
+    "passive": "Passiva",
+    "action": "Ação",
+    "reaction": "Reação",
+    "evolution": "Evolução"
+   },
+   "Gold": {
+    "title": "Ouro",
+    "coins": "Moedas",
+    "handfuls": "Punhados",
+    "bags": "Bolsas",
+    "chests": "Baús"
+   },
+   "HealingType": {
+    "hitPoints": {
+     "name": "Pontos de Vida",
+     "abbreviation": "PV",
+     "inChatRoll": "Dano"
+    },
+    "stress": {
+     "name": "Estresse",
+     "abbreviation": "EST",
+     "inChatRoll": "Estresse"
+    },
+    "hope": {
+     "name": "Esperança",
+     "abbreviation": "ES",
+     "inChatRoll": "Esperança"
+    },
+    "armor": {
+     "name": "Espaço de Armadura",
+     "abbreviation": "EA",
+     "inChatRoll": "Espaço de Armadura"
+    },
+    "fear": {
+     "name": "Medo",
+     "abbreviation": "MD",
+     "inChatRoll": "Medo"
+    },
+    "resource": {
+     "name": "Recurso de Item",
+     "abbreviation": "RI",
+     "inChatRoll": "Recurso de Item"
+    }
+   },
+   "ItemResourceProgression": {
+    "increasing": "Crescente",
+    "decreasing": "Decrescente"
+   },
+   "ItemResourceType": {
+    "simple": "Simples",
+    "diceValue": "Valor do Dado",
+    "die": "Dado"
+   },
+   "LevelupData": {
+    "checkboxSelections": "Caixas de Seleção",
+    "minCost": "Mín. de Caixas Marcadas"
+   },
+   "Range": {
+    "self": {
+     "name": "Pessoal",
+     "description": "significa você mesmo.",
+     "short": "Pessoal"
+    },
+    "melee": {
+     "name": "Adjacente",
+     "description": "significa que o personagem está a uma distância de toque do alvo. PJs geralmente podem tocar alvos a até cerca de um metro, mas o alcance Adjacente pode ser maior para PdMs especialmente grandes.",
+     "short": "Adjacente"
+    },
+    "veryClose": {
+     "name": "Muito Próximo",
+     "description": "significa uma distância em que se veem os detalhes finos de um alvo, alcançável em instantes, se preciso. Costuma ser algo entre 1,5 e 3 metros. Em perigo, um PJ geralmente consegue chegar a qualquer coisa muito próxima como parte de outra ação. No mapa de batalha, o que estiver dentro do menor lado de uma carta de jogo (~5-7 cm) costuma ser considerado muito próximo.",
+     "short": "M. Próx."
+    },
+    "close": {
+     "name": "Próximo",
+     "description": "significa uma distância em que se veem os detalhes marcantes de um alvo: do outro lado de uma sala ou numa barraca vizinha do mercado, geralmente de 3 a 9 metros. Em perigo, um PJ geralmente consegue chegar a qualquer coisa próxima como parte de outra ação. No mapa de batalha, o que estiver dentro do comprimento de uma caneta ou lápis (~13-15 cm) costuma ser considerado próximo.",
+     "short": "Próximo"
+    },
+    "far": {
+     "name": "Distante",
+     "description": "significa uma distância em que se vê a aparência de uma pessoa ou objeto, mas provavelmente sem muitos detalhes: do outro lado de um pequeno campo de batalha ou ao longo de um grande corredor. Costuma ser de 9 a 30 metros. Em perigo, um PJ provavelmente terá de fazer um teste de Agilidade para chegar lá em segurança. No mapa de batalha, o que estiver dentro do comprimento de uma folha de papel comum (~25-28 cm) costuma ser considerado distante.",
+     "short": "Distante"
+    },
+    "veryFar": {
+     "name": "Muito Distante",
+     "description": "significa uma distância em que se vê o contorno de uma pessoa ou objeto, mas provavelmente sem detalhes: do outro lado de um grande campo de batalha ou ao longo de uma rua comprida, geralmente de 30 a 90 metros. Em perigo, um PJ provavelmente terá de fazer um teste de Agilidade para chegar lá em segurança. No mapa de batalha, o que estiver além do alcance distante, mas ainda à vista dos personagens, costuma ser considerado muito distante.",
+     "short": "M. Dist."
+    }
+   },
+   "ReloadChoices": {
+    "off": {
+     "label": "Não Usar"
+    },
+    "manual": {
+     "label": "Manual"
+    },
+    "auto": {
+     "label": "Automático"
+    }
+   },
+   "Resources": {
+    "optionalResources": {
+     "favor": "Favor",
+     "focus": "Foco"
+    }
+   },
+   "RollTypes": {
+    "trait": {
+     "name": "Atributo"
+    },
+    "attack": {
+     "name": "Ataque"
+    },
+    "spellcast": {
+     "name": "Conjuração"
+    },
+    "reaction": {
+     "name": "Reação"
+    },
+    "diceSet": {
+     "name": "Conjunto de Dados"
+    }
+   },
+   "RuleChoice": {
+    "off": "Desligado",
+    "offWithToggle": "Desligado com Alternância",
+    "on": "Ligado",
+    "onWithToggle": "Ligado com Alternância"
+   },
+   "SceneRangeMeasurementTypes": {
+    "disable": "Desativar Medição de Alcance Daggerheart",
+    "default": "Padrão",
+    "custom": "Personalizado"
+   },
+   "SelectAction": {
+    "selectType": "Selecione o Tipo de Ação",
+    "selectAction": "Seleção de Ação"
+   },
+   "GroupActionSelectionType": {
+    "selected": "Selecionado",
+    "randomized": "Aleatório"
+   },
+   "TagTeamRollTypes": {
+    "trait": "Atributo",
+    "ability": "Habilidade",
+    "damageAbility": "Habilidade de Dano"
+   },
+   "TargetTypes": {
+    "any": "Qualquer",
+    "friendly": "Amistoso",
+    "hostile": "Hostil",
+    "self": "Pessoal",
+    "other": "Outro"
+   },
+   "TemplateTypes": {
+    "circle": "Círculo",
+    "cone": "Cone",
+    "emanation": "Emanação",
+    "inFront": "À Frente",
+    "rectangle": "Retângulo",
+    "line": "Linha"
+   },
+   "TokenSize": {
+    "tiny": "Minúsculo",
+    "small": "Pequeno",
+    "medium": "Médio",
+    "large": "Grande",
+    "huge": "Enorme",
+    "gargantuan": "Imenso"
+   },
+   "Traits": {
+    "agility": {
+     "name": "Agilidade",
+     "short": "AGI",
+     "verb": {
+      "sprint": "Correr",
+      "leap": "Saltar",
+      "maneuver": "Manobrar"
+     },
+     "description": "Agilidade alta significa que você é ligeiro, ágil em terreno difícil e rápido para reagir ao perigo. Você fará um Teste de Agilidade para subir depressa por uma corda, correr até uma cobertura ou saltar de telhado em telhado."
+    },
+    "strength": {
+     "name": "Força",
+     "short": "FOR",
+     "verb": {
+      "lift": "Erguer",
+      "smash": "Esmagar",
+      "grapple": "Agarrar"
+     },
+     "description": "Força alta significa que você se sai melhor em façanhas que testam vigor físico e resistência. Você fará um Teste de Força para arrombar uma porta, erguer objetos pesados ou manter sua posição contra um inimigo em investida."
+    },
+    "finesse": {
+     "name": "Finesse",
+     "short": "FIN",
+     "verb": {
+      "control": "Controlar",
+      "hide": "Esconder",
+      "tinker": "Consertar"
+     },
+     "description": "Finesse alta significa que você é hábil em tarefas que exigem precisão, furtividade ou controle absoluto. Você fará um Teste de Finesse para usar ferramentas delicadas, passar despercebido ou golpear com precisão."
+    },
+    "instinct": {
+     "name": "Instinto",
+     "short": "INS",
+     "verb": {
+      "perceive": "Perceber",
+      "sense": "Pressentir",
+      "navigate": "Navegar"
+     },
+     "description": "Instinto alto significa que você tem um senso aguçado do ambiente e uma intuição natural. Você fará um Teste de Instinto para pressentir o perigo, notar detalhes ao redor ou rastrear um inimigo esquivo."
+    },
+    "presence": {
+     "name": "Presença",
+     "short": "PRE",
+     "verb": {
+      "charm": "Encantar",
+      "perform": "Atuar",
+      "deceive": "Enganar"
+     },
+     "description": "Presença alta significa que você tem uma personalidade marcante e facilidade em situações sociais. Você fará um Teste de Presença para defender seu caso, intimidar um inimigo ou prender a atenção de uma multidão."
+    },
+    "knowledge": {
+     "name": "Conhecimento",
+     "short": "CON",
+     "verb": {
+      "recall": "Lembrar",
+      "analyze": "Analisar",
+      "comprehend": "Compreender"
+     },
+     "description": "Conhecimento alto significa que você sabe o que outros não sabem e entende como usar a mente por dedução e inferência. Você fará um Teste de Conhecimento para interpretar fatos, enxergar padrões ou lembrar informações importantes."
+    }
+   },
+   "TraitsSpecial": {
+    "spellcast": {
+     "label": "Atrib. de Conjuração",
+     "short": "Atrib. de Conjuração"
+    },
+    "highest": {
+     "label": "Melhor Atributo",
+     "short": "Melhor Atributo"
+    }
+   },
+   "Triggers": {
+    "postDamageReduction": {
+     "label": "Após Redução de Dano"
+    },
+    "preDamageReduction": {
+     "label": "Antes da Redução de Dano"
+    },
+    "dualityRoll": {
+     "label": "Teste de Dualidade"
+    },
+    "fearRoll": {
+     "label": "Teste de Medo"
+    },
+    "triggerTexts": {
+     "strangePatternsContentTitle": "Igualados {nr} vezes.",
+     "strangePatternsContentSubTitle": "Aumente esperança e estresse até um total de {nr}.",
+     "strangePatternsActionExplanation": "Clique esquerdo aumenta, clique direito diminui",
+     "ferocityContent": "Gastar 2 Esperanças para ganhar {bonus} de Evasão até depois do próximo ataque contra você?",
+     "ferocityEffectDescription": "Sua evasão aumenta em {bonus}. Esse bônus dura até depois do próximo ataque feito contra você."
+    },
+    "triggerType": "Tipo de Gatilho",
+    "triggeringActorType": "Tipo de Ator do Gatilho",
+    "triggerError": "O gatilho {trigger} em {item}({itemUuid}) falhou para {actor}. Provavelmente está mal configurado."
+   },
+   "WeaponFeature": {
+    "accelerator": {
+     "name": "Acelerador",
+     "description": "Uma vez por cena, marque um Estresse para se mover até alcance Distante e então atacar. Ganhe +1 de bônus na Proficiência neste ataque.",
+     "actions": {
+      "accelerator": {
+       "name": "Acelerador",
+       "description": "Uma vez por cena, marque um Estresse para se mover até alcance Distante e então atacar. Ganhe +1 de bônus na Proficiência neste ataque."
+      }
+     },
+     "effects": {
+      "accelerator": {
+       "name": "Acelerador",
+       "description": "Receba +1 de bônus na sua Proficiência neste ataque."
+      }
+     }
+    },
+    "aimed": {
+     "name": "Precisa",
+     "description": "Seu ataque tem desvantagem se o alvo estiver em alcance Muito Próximo de você ou em alcance Adjacente a um dos seus aliados. Você pode marcar um Estresse para ignorar essa penalidade.",
+     "actions": {
+      "aimed": {
+       "name": "Precisa",
+       "description": "Seu ataque tem desvantagem se o alvo estiver em alcance Muito Próximo de você ou em alcance Adjacente a um dos seus aliados. Você pode marcar um Estresse para ignorar essa penalidade."
+      }
+     }
+    },
+    "barrier": {
+     "name": "Barreira",
+     "description": "@Resolve[@item.tier + 1|sign]{Ganhe o Patamar da Arma + 1} no Valor de Armadura; -1 em Evasão",
+     "effects": {
+      "barrier": {
+       "name": "Barreira",
+       "description": "Receba o patamar da arma + 1 no Valor de Armadura; -1 em Evasão"
+      }
+     }
+    },
+    "braced": {
+     "name": "Firmada",
+     "description": "Quando um adversário no alcance desta arma causar dano a você, você pode marcar 2 Estresses para forçá-lo a marcar um Ponto de Vida.",
+     "actions": {
+      "braced": {
+       "name": "Firmada",
+       "description": "Quando um adversário no alcance desta arma causar dano a você, você pode marcar 2 Estresses para forçá-lo a marcar um Ponto de Vida."
+      }
+     }
+    },
+    "bolstering": {
+     "name": "Encorajadora",
+     "description": "Quando você tiver um sucesso crítico em um ataque, todos os PJs em alcance Próximo recebem uma Esperança.",
+     "actions": {
+      "bolstering": {
+       "name": "Encorajadora",
+       "description": "Quando você tiver um sucesso crítico em um ataque, todos os PJs em alcance Próximo recebem uma Esperança."
+      }
+     }
+    },
+    "bonded": {
+     "name": "Vinculada",
+     "description": "Receba um bônus nas suas rolagens de dano igual ao seu nível.",
+     "effects": {
+      "damage": {
+       "name": "Vínculo com a Arma",
+       "description": "Receba um bônus nas suas rolagens de dano igual ao seu nível."
+      }
+     }
+    },
+    "bouncing": {
+     "name": "Saltitante",
+     "description": "Marque 1 ou mais Estresses para atingir essa quantidade de alvos no alcance do ataque.",
+     "actions": {
+      "bounce": {
+       "name": "Saltar",
+       "description": "Marque 1 ou mais Estresses para atingir essa quantidade de alvos no alcance do ataque."
+      }
+     }
+    },
+    "brave": {
+     "name": "Brava",
+     "description": "-1 em Evasão; + patamar da arma no limiar de dano Severo",
+     "effects": {
+      "brave": {
+       "name": "Brava",
+       "description": "-1 em Evasão; + patamar da arma no limiar de dano Severo"
+      }
+     }
+    },
+    "brutal": {
+     "name": "Brutal",
+     "description": "Quando rolar o valor máximo em um dado de dano, role um dado de dano adicional."
+    },
+    "burning": {
+     "name": "Ardente",
+     "description": "Quando rolar o resultado máximo em um dado de dano, o alvo deve marcar um Estresse.",
+     "actions": {
+      "burn": {
+       "name": "Queimar",
+       "description": "Quando rolar o resultado máximo em um dado de dano, o alvo deve marcar um Estresse."
+      }
+     }
+    },
+    "catalytic": {
+     "name": "Catalisadora",
+     "description": "Em um ataque bem-sucedido, você pode marcar um Estresse para dar a um aliado em alcance Próximo +3 de bônus no próximo teste de ataque dele.",
+     "actions": {
+      "catalytic": {
+       "name": "Catalisadora",
+       "description": "Em um ataque bem-sucedido, você pode marcar um Estresse para dar a um aliado em alcance Próximo +3 de bônus no próximo teste de ataque dele."
+      }
+     },
+     "effects": {
+      "catalytic": {
+       "name": "Catalisadora",
+       "description": "Você tem +3 de bônus no seu próximo teste de ataque."
+      }
+     }
+    },
+    "charged": {
+     "name": "Carregada",
+     "description": "Marque um Estresse para receber +1 de bônus na sua Proficiência em um ataque com arma primária.",
+     "actions": {
+      "markStress": {
+       "name": "Carregar",
+       "description": "Marque um Estresse para receber +1 de bônus na sua Proficiência em um ataque com arma primária."
+      }
+     },
+     "effects": {
+      "charged": {
+       "name": "Carregada",
+       "description": "Receba +1 de bônus na sua Proficiência em um ataque com arma primária."
+      }
+     }
+    },
+    "concussive": {
+     "name": "Concussiva",
+     "description": "Em um ataque bem-sucedido, você pode gastar uma Esperança para lançar o alvo para trás até o alcance Distante.",
+     "actions": {
+      "attack": {
+       "name": "Concussão",
+       "description": "Em um ataque bem-sucedido, você pode gastar uma Esperança para lançar o alvo para trás até o alcance Distante."
+      }
+     }
+    },
+    "cumbersome": {
+     "name": "Desajeitada",
+     "description": "-1 em Finesse",
+     "effects": {
+      "cumbersome": {
+       "name": "Desajeitada",
+       "description": "-1 em Finesse"
+      }
+     }
+    },
+    "deadly": {
+     "name": "Mortal",
+     "description": "Quando você causar dano Severo, o alvo deve marcar 1 PV adicional.",
+     "actions": {
+      "extraDamage": {
+       "name": "Mortal",
+       "description": "Quando você causar dano Severo, o alvo deve marcar 1 PV adicional."
+      }
+     }
+    },
+    "deflecting": {
+     "name": "Defletora",
+     "description": "Quando você for atacado, pode marcar um Espaço de Armadura para receber um bônus na Evasão contra o ataque igual aos seus Espaços de Armadura disponíveis.",
+     "actions": {
+      "deflect": {
+       "name": "Defletir",
+       "description": "Quando você for atacado, pode marcar um Espaço de Armadura para receber um bônus na Evasão contra o ataque igual aos seus Espaços de Armadura disponíveis."
+      }
+     },
+     "effects": {
+      "deflecting": {
+       "name": "Defletora",
+       "description": "Receba um bônus na Evasão contra o ataque igual aos seus Espaços de Armadura disponíveis"
+      }
+     }
+    },
+    "destructive": {
+     "name": "Destrutiva",
+     "description": "-1 em Agilidade; em um ataque bem-sucedido, todos os adversários em alcance Muito Próximo devem marcar um Estresse.",
+     "actions": {
+      "attack": {
+       "name": "Destruição",
+       "description": "Em um ataque bem-sucedido, todos os adversários em alcance Muito Próximo devem marcar um Estresse."
+      }
+     },
+     "effects": {
+      "agility": {
+       "name": "Destrutiva",
+       "description": "-1 em Agilidade"
+      }
+     }
+    },
+    "devastating": {
+     "name": "Devastadora",
+     "description": "Antes de fazer um teste de ataque, você pode marcar um Estresse para usar um d20 como dado de dano.",
+     "actions": {
+      "devastate": {
+       "name": "Devastar",
+       "description": "Antes de fazer um teste de ataque, você pode marcar um Estresse para usar um d20 como dado de dano."
+      }
+     }
+    },
+    "disturbing": {
+     "name": "Perturbadora",
+     "description": "Quando você derrotar uma criatura com esta arma, todos os adversários em alcance Próximo devem marcar um Estresse.",
+     "actions": {
+      "disturbing": {
+       "name": "Perturbadora",
+       "description": "Quando você derrotar uma criatura com esta arma, todos os adversários em alcance Próximo devem marcar um Estresse."
+      }
+     }
+    },
+    "doubleDuty": {
+     "name": "Dupla Função",
+     "description": "+1 no Valor de Armadura; +1 no dano da arma primária em alcance Adjacente",
+     "effects": {
+      "doubleDuty": {
+       "name": "Dupla Função",
+       "description": "+1 no Valor de Armadura; +1 no dano da arma primária em alcance Adjacente"
+      }
+     }
+    },
+    "doubledUp": {
+     "name": "Dobrada",
+     "description": "Quando atacar com sua arma primária, você pode causar dano a outro alvo em alcance Adjacente.",
+     "actions": {
+      "doubleUp": {
+       "name": "Dobrar",
+       "description": "Quando atacar com sua arma primária, você pode causar dano a outro alvo em alcance Adjacente."
+      }
+     }
+    },
+    "draining": {
+     "name": "Drenante",
+     "description": "Em um ataque bem-sucedido, você pode gastar uma Esperança para forçar o alvo a marcar um Estresse. Se ele o fizer, você limpa um Estresse.",
+     "actions": {
+      "draining": {
+       "name": "Drenante",
+       "description": "Em um ataque bem-sucedido, você pode gastar uma Esperança para forçar o alvo a marcar um Estresse. Se ele o fizer, você limpa um Estresse."
+      }
+     }
+    },
+    "dueling": {
+     "name": "Duelista",
+     "description": "Quando não houver outras criaturas em alcance Próximo do alvo, tenha vantagem no seu teste de ataque contra ele.",
+     "actions": {
+      "duel": {
+       "name": "Duelar",
+       "description": "Quando não houver outras criaturas em alcance Próximo do alvo, tenha vantagem no seu teste de ataque contra ele."
+      }
+     }
+    },
+    "entangling": {
+     "name": "Enredante",
+     "description": "Em um ataque bem-sucedido com sua arma primária contra um alvo em alcance Muito Próximo, você pode gastar uma Esperança para deixá-lo temporariamente Vulnerável.",
+     "actions": {
+      "entangling": {
+       "name": "Enredante",
+       "description": "Em um ataque bem-sucedido com sua arma primária contra um alvo em alcance Muito Próximo, você pode gastar uma Esperança para deixá-lo temporariamente Vulnerável."
+      }
+     },
+     "effects": {
+      "entangling": {
+       "name": "Enredante",
+       "description": ""
+      }
+     }
+    },
+    "eruptive": {
+     "name": "Eruptiva",
+     "description": "Em um ataque bem-sucedido contra um alvo em alcance Adjacente, todos os outros adversários em alcance Muito Próximo devem ter sucesso em um teste de reação (14) ou sofrer metade do dano.",
+     "actions": {
+      "erupt": {
+       "name": "Irromper",
+       "description": "Em um ataque bem-sucedido contra um alvo em alcance Adjacente, todos os outros adversários em alcance Muito Próximo devem ter sucesso em um teste de reação (14) ou sofrer metade do dano."
+      }
+     }
+    },
+    "ethereal": {
+     "name": "Etérea",
+     "description": "Você deve marcar um Estresse para conjurar esta arma. Ela dura até o fim da cena.",
+     "actions": {
+      "ethereal": {
+       "name": "Etérea",
+       "description": "Você deve marcar um Estresse para conjurar esta arma. Ela dura até o fim da cena."
+      }
+     },
+     "effects": {
+      "ethereal": {
+       "name": "Etérea",
+       "description": "Esta arma dura até o fim da cena."
+      }
+     }
+    },
+    "extending": {
+     "name": "Extensível",
+     "description": "Você pode aumentar o alcance desta arma até Muito Distante. Você recebe -1 de penalidade nos testes de ataque para cada passo de alcance aumentado (como de Adjacente para Muito Próximo, de Muito Próximo para Próximo ou de Próximo para Distante)."
+    },
+    "focused": {
+     "name": "Focada",
+     "description": "+1 no dano da arma primária contra alvos em alcance Muito Próximo.",
+     "effects": {
+      "focused": {
+       "name": "Focada",
+       "description": "+1 no dano da arma primária contra alvos em alcance Muito Próximo."
+      }
+     }
+    },
+    "followUp": {
+     "name": "Sequência",
+     "description": "Em um ataque bem-sucedido com sua arma primária em alcance Adjacente, você pode marcar um Estresse para receber +1 de bônus na sua Proficiência neste ataque.",
+     "actions": {
+      "followUp": {
+       "name": "Sequência",
+       "description": "Em um ataque bem-sucedido com sua arma primária em alcance Adjacente, você pode marcar um Estresse para receber +1 de bônus na sua Proficiência neste ataque."
+      }
+     },
+     "effects": {
+      "followUp": {
+       "name": "Sequência",
+       "description": "Você tem +1 de bônus na sua Proficiência neste ataque."
+      }
+     }
+    },
+    "freezing": {
+     "name": "Congelante",
+     "description": "Quando um ataque desta arma fizer um alvo marcar 2 PV ou mais, ele fica temporariamente Imobilizado.",
+     "actions": {
+      "freezing": {
+       "name": "Congelante",
+       "description": "Quando um ataque desta arma fizer um alvo marcar 2 PV ou mais, ele fica temporariamente Imobilizado."
+      }
+     },
+     "effects": {
+      "freezing": {
+       "name": "Congelante",
+       "description": ""
+      }
+     }
+    },
+    "grappling": {
+     "name": "Agarradora",
+     "description": "Em um ataque bem-sucedido, você pode gastar uma Esperança para deixar o alvo Imobilizado ou puxá-lo até o alcance Adjacente a você.",
+     "actions": {
+      "grapple": {
+       "name": "Agarrar",
+       "description": "Em um ataque bem-sucedido, você pode gastar uma Esperança para deixar o alvo Imobilizado ou puxá-lo até o alcance Adjacente a você."
+      }
+     }
+    },
+    "greedy": {
+     "name": "Gananciosa",
+     "description": "Gaste um punhado de Ouro para receber +1 de bônus na sua Proficiência em uma rolagem de dano.",
+     "actions": {
+      "greed": {
+       "name": "Ganância",
+       "description": "Gaste um punhado de Ouro para receber +1 de bônus na sua Proficiência em uma rolagem de dano."
+      }
+     }
+    },
+    "healing": {
+     "name": "Cura",
+     "description": "Durante o descanso, limpe automaticamente um Ponto de Vida.",
+     "actions": {
+      "heal": {
+       "name": "Curar",
+       "description": "Durante o descanso, limpe automaticamente um Ponto de Vida."
+      }
+     }
+    },
+    "heavy": {
+     "name": "Pesada",
+     "description": "-1 em Evasão",
+     "effects": {
+      "heavy": {
+       "name": "Pesada",
+       "description": "-1 em Evasão"
+      }
+     }
+    },
+    "hooked": {
+     "name": "Gancho",
+     "description": "Em um ataque bem-sucedido, você pode puxar o alvo até o alcance Adjacente.",
+     "actions": {
+      "hook": {
+       "name": "Fisgar",
+       "description": "Em um ataque bem-sucedido, você pode puxar o alvo até o alcance Adjacente."
+      }
+     }
+    },
+    "hot": {
+     "name": "Quente",
+     "description": "Esta arma corta materiais sólidos.",
+     "actions": {
+      "hot": {
+       "name": "Quente",
+       "description": "Esta arma corta materiais sólidos."
+      }
+     }
+    },
+    "incendiary": {
+     "name": "Incendiária",
+     "description": "-1 em Agilidade; em um ataque bem-sucedido, todas as criaturas em alcance Muito Próximo do alvo devem marcar um Ponto de Vida.",
+     "actions": {
+      "incendiary": {
+       "name": "Incendiária",
+       "description": "Em um ataque bem-sucedido, todas as criaturas em alcance Muito Próximo do alvo devem marcar um Ponto de Vida."
+      }
+     },
+     "effects": {
+      "incendiary": {
+       "name": "Incendiária",
+       "description": "-1 em Agilidade."
+      }
+     }
+    },
+    "inverted": {
+     "name": "Invertida",
+     "description": "Quando rolar um ataque com arma com Medo, você recebe uma Esperança.",
+     "effects": {
+      "inverted": {
+       "name": "Invertida",
+       "description": "Quando rolar um ataque com arma com Medo, você recebe uma Esperança."
+      }
+     }
+    },
+    "invigorating": {
+     "name": "Revigorante",
+     "description": "Em um ataque bem-sucedido, role um d4. Em um resultado 4, limpe um Estresse.",
+     "actions": {
+      "invigorate": {
+       "name": "Revigorar",
+       "description": "Em um ataque bem-sucedido, role um d4. Em um resultado 4, limpe um Estresse."
+      }
+     }
+    },
+    "lifestealing": {
+     "name": "Vampírica",
+     "description": "Em um ataque bem-sucedido, role um d6. Em um resultado 6, limpe um Ponto de Vida ou um Estresse.",
+     "actions": {
+      "lifesteal": {
+       "name": "Roubar Vida",
+       "description": "Em um ataque bem-sucedido, role um d6. Em um resultado 6, limpe um Ponto de Vida ou um Estresse."
+      }
+     }
+    },
+    "lockedOn": {
+     "name": "Mira Travada",
+     "description": "Em um ataque bem-sucedido, seu próximo ataque com a arma primária contra o mesmo alvo é um sucesso automático.",
+     "actions": {
+      "lockOn": {
+       "name": "Travar Mira",
+       "description": "Em um ataque bem-sucedido, seu próximo ataque com a arma primária contra o mesmo alvo é um sucesso automático."
+      }
+     }
+    },
+    "long": {
+     "name": "Longa",
+     "description": "O ataque desta arma tem como alvo todos os adversários em linha dentro do alcance.",
+     "actions": {
+      "long": {
+       "name": "Longa",
+       "description": "O ataque desta arma tem como alvo todos os adversários em linha dentro do alcance."
+      }
+     }
+    },
+    "lucky": {
+     "name": "Sortuda",
+     "description": "Em um ataque malsucedido, você pode marcar um Estresse para rolar o ataque novamente.",
+     "actions": {
+      "luck": {
+       "name": "Sorte",
+       "description": "Em um ataque malsucedido, você pode marcar um Estresse para rolar o ataque novamente."
+      }
+     }
+    },
+    "magnetic": {
+     "name": "Magnética",
+     "description": "Quando atacar com esta arma, você pode gastar uma Esperança para forçar todos os adversários em alcance Muito Próximo do alvo a fazer um Teste de Reação (16). Criaturas que falharem devem marcar um Estresse e são puxadas até o alcance Adjacente ao alvo.",
+     "actions": {
+      "magnetic": {
+       "name": "Magnética",
+       "description": "Quando atacar com esta arma, você pode gastar uma Esperança para forçar todos os adversários em alcance Muito Próximo do alvo a fazer um Teste de Reação (16). Criaturas que falharem devem marcar um Estresse e são puxadas até o alcance Adjacente ao alvo."
+      }
+     }
+    },
+    "massive": {
+     "name": "Maciça",
+     "description": "-1 em Evasão; em um ataque bem-sucedido, role um dado de dano adicional e descarte o menor resultado.",
+     "effects": {
+      "massive": {
+       "name": "Maciça",
+       "description": "-1 em Evasão"
+      }
+     }
+    },
+    "nonlethal": {
+     "name": "Não Letal",
+     "description": "Quando um alvo fosse marcar qualquer quantidade de Pontos de Vida por um ataque desta arma, ele marca a mesma quantidade de Estresse no lugar."
+    },
+    "omnipresent": {
+     "name": "Onipresente",
+     "description": "Você pode atacar alvos em alcance Muito Distante, mas deve fazê-lo com desvantagem."
+    },
+    "padded": {
+     "name": "Acolchoada",
+     "description": "Receba o patamar desta arma + 1 nos limiares de dano.",
+     "effects": {
+      "padded": {
+       "name": "Acolchoada",
+       "description": "Receba o patamar desta arma + 1 nos limiares de dano."
+      }
+     }
+    },
+    "otherwordly": {
+     "name": "Sobrenatural",
+     "description": "Em um ataque bem-sucedido, você pode causar dano físico ou mágico.",
+     "effects": {
+      "otherwordly": {
+       "name": "Sobrenatural",
+       "description": "Em um ataque bem-sucedido, você pode causar dano físico ou mágico."
+      }
+     }
+    },
+    "painful": {
+     "name": "Dolorosa",
+     "description": "Cada vez que fizer um ataque bem-sucedido, você deve marcar um Estresse.",
+     "actions": {
+      "pain": {
+       "name": "Dor",
+       "description": "Cada vez que fizer um ataque bem-sucedido, você deve marcar um Estresse."
+      }
+     }
+    },
+    "paired": {
+     "name": "Pareada",
+     "description": "@Resolve[@item.tier + 1|sign]{Some o patamar desta Arma Secundária + 1} no dano da arma primária contra alvos em alcance Adjacente",
+     "actions": {
+      "paired": {
+       "name": "Pareada",
+       "description": "Some o patamar desta arma secundária + 1 à sua arma primária contra alvos em alcance Adjacente"
+      }
+     },
+     "effects": {
+      "paired": {
+       "name": "Pareada",
+       "description": "Some o patamar desta arma secundária + 1 à sua arma primária contra alvos em alcance Adjacente"
+      }
+     }
+    },
+    "parry": {
+     "name": "Aparar",
+     "description": "Quando você for atacado, role os dados de dano desta arma. Se algum dado de dano do atacante tiver o mesmo valor que os seus, os resultados iguais são descartados dos dados do atacante antes de somar o dano que você sofre.",
+     "actions": {
+      "parry": {
+       "name": "Aparar",
+       "description": "Quando você for atacado, role os dados de dano desta arma. Se algum dado de dano do atacante tiver o mesmo valor que os seus, os resultados iguais são descartados dos dados do atacante antes de somar o dano que você sofre."
+      }
+     }
+    },
+    "persuasive": {
+     "name": "Persuasiva",
+     "description": "Antes de fazer um Teste de Presença, você pode marcar um Estresse para receber +2 de bônus no resultado.",
+     "actions": {
+      "persuade": {
+       "name": "Persuadir",
+       "description": "Antes de fazer um Teste de Presença, você pode marcar um Estresse para receber +2 de bônus no resultado."
+      }
+     },
+     "effects": {
+      "persuasive": {
+       "name": "Persuasiva",
+       "description": "Receba +2 de bônus no teste de Presença"
+      }
+     }
+    },
+    "piercing": {
+     "name": "Perfurante",
+     "description": "O dano causado com esta arma trata o limiar Maior do alvo como se tivesse -2 de penalidade.",
+     "effects": {
+      "piercing": {
+       "name": "Perfurante",
+       "description": "O dano causado com esta arma trata o limiar Maior do alvo como se tivesse -2 de penalidade."
+      }
+     }
+    },
+    "poisonous": {
+     "name": "Venenosa",
+     "description": "Quando um alvo marcar qualquer quantidade de Pontos de Vida por um ataque que você rolou com Medo, ele marca a mesma quantidade de Estresse."
+    },
+    "pompous": {
+     "name": "Pomposa",
+     "description": "Você precisa ter Presença 0 ou menor para usar esta arma.",
+     "actions": {
+      "pompous": {
+       "name": "Pomposa",
+       "description": "Você precisa ter Presença 0 ou menor para usar esta arma."
+      }
+     }
+    },
+    "powerful": {
+     "name": "Poderosa",
+     "description": "Em um ataque bem-sucedido, role um dado de dano adicional e descarte o menor resultado."
+    },
+    "protective": {
+     "name": "Protetora",
+     "description": "@Resolve[@item.itemFeatures.protective.config.value|sign]{Some o Patamar do item} no Valor de Armadura",
+     "effects": {
+      "protective": {
+       "name": "Protetora",
+       "description": "Some @Resolve[@item.itemFeatures.protective.config.value|sign]{o Patamar do item} ao seu Valor de Armadura"
+      }
+     }
+    },
+    "quick": {
+     "name": "Rápida",
+     "description": "Quando atacar, você pode marcar um Estresse para ter como alvo outra criatura no alcance.",
+     "actions": {
+      "quick": {
+       "name": "Rápida",
+       "description": "Quando atacar, você pode marcar um Estresse para ter como alvo outra criatura no alcance."
+      }
+     }
+    },
+    "rebounding": {
+     "name": "Rebatedora",
+     "description": "Quando você arremessa esta arma, ela retorna à sua mão. Em um ataque malsucedido, você pode rolar o ataque novamente com desvantagem."
+    },
+    "recursive": {
+     "name": "Recursiva",
+     "description": "Quando rolar o valor máximo em um dado de dano, role um dado de dano adicional e some o resultado ao dano total. Esta característica pode ativar repetidamente.",
+     "effects": {
+      "recursive": {
+       "name": "Recursiva",
+       "description": "Quando rolar o valor máximo em um dado de dano, role um dado de dano adicional e some o resultado ao dano total. Esta característica pode ativar repetidamente."
+      }
+     }
+    },
+    "reliable": {
+     "name": "Confiável",
+     "description": "+1 nos testes de ataque",
+     "effects": {
+      "reliable": {
+       "name": "Confiável",
+       "description": "+1 nos testes de ataque"
+      }
+     }
+    },
+    "reloading": {
+     "name": "Recarga",
+     "description": "Depois de fazer um ataque, role um d6. Em um resultado 1, você deve marcar um Estresse para recarregar esta arma antes de poder dispará-la novamente.",
+     "actions": {
+      "reload": {
+       "name": "Recarregar",
+       "description": "Depois de fazer um ataque, role um d6. Em um resultado 1, você deve marcar um Estresse para recarregar esta arma antes de poder dispará-la novamente."
+      }
+     },
+     "errors": {
+      "missingResource": "Recarga exige que a arma tenha um Recurso definido com máximo de 1 ou mais."
+     }
+    },
+    "retractable": {
+     "name": "Retrátil",
+     "description": "A lâmina pode ser escondida no cabo para evitar detecção."
+    },
+    "returning": {
+     "name": "Retornável",
+     "description": "Quando esta arma é arremessada dentro do alcance dela, reaparece na sua mão logo após o ataque.",
+     "actions": {
+      "return": {
+       "name": "Retornar",
+       "description": "Quando esta arma é arremessada dentro do alcance dela, reaparece na sua mão logo após o ataque."
+      }
+     }
+    },
+    "ricochet": {
+     "name": "Ricochete",
+     "description": "Quando você arremessa esta arma, ela retorna à sua mão. Quando atacar, você pode marcar um Estresse para ter como alvo outra criatura em alcance Muito Próximo do primeiro alvo desse ataque.",
+     "actions": {
+      "ricochet": {
+       "name": "Ricochete",
+       "description": "Quando atacar, você pode marcar um Estresse para ter como alvo outra criatura em alcance Muito Próximo do primeiro alvo desse ataque."
+      }
+     }
+    },
+    "scary": {
+     "name": "Assustadora",
+     "description": "Em um ataque bem-sucedido, o alvo deve marcar um Estresse.",
+     "actions": {
+      "scare": {
+       "name": "Assustar",
+       "description": "Em um ataque bem-sucedido, o alvo deve marcar um Estresse."
+      }
+     }
+    },
+    "selfCorrecting": {
+     "name": "Autocorretiva",
+     "description": "Quando rolar 1 em um dado de dano, ele causa 6 de dano no lugar."
+    },
+    "serrated": {
+     "name": "Serrilhada",
+     "description": "Quando rolar 1 em um dado de dano, ele causa 8 de dano no lugar."
+    },
+    "sharpwing": {
+     "name": "Asa Afiada",
+     "description": "Receba um bônus nas suas rolagens de dano igual à sua Agilidade.",
+     "effects": {
+      "sharpwing": {
+       "name": "Asa Afiada",
+       "description": "Receba um bônus nas suas rolagens de dano igual à sua Agilidade."
+      }
+     }
+    },
+    "sheltering": {
+     "name": "Abrigo",
+     "description": "Quando você marcar um Espaço de Armadura, ele reduz o dano para você e para todos os aliados em alcance Adjacente a você que sofreram o mesmo dano.",
+     "actions": {
+      "shelter": {
+       "name": "Abrigar",
+       "description": "Quando você marcar um Espaço de Armadura, ele reduz o dano para você e para todos os aliados em alcance Adjacente a você que sofreram o mesmo dano."
+      }
+     }
+    },
+    "startling": {
+     "name": "Alarmante",
+     "description": "Marque um Estresse para estalar o chicote e forçar todos os adversários em alcance Adjacente a recuarem até o alcance Próximo.",
+     "actions": {
+      "startle": {
+       "name": "Alarmar",
+       "description": "Marque um Estresse para estalar o chicote e forçar todos os adversários em alcance Adjacente a recuarem até o alcance Próximo."
+      }
+     }
+    },
+    "stockpiled": {
+     "name": "Abastecida",
+     "description": "Você pode arremessar esta arma em alcance @Lookup[@item.attack.range|type:range|adjustment:2]. Não é preciso recuperá-la, pois você sempre tem outra à mão."
+    },
+    "targeted": {
+     "name": "Direcionada",
+     "description": "Quando falhar em um ataque com arma, você pode gastar uma Esperança para ter sucesso no seu próximo ataque com arma.",
+     "actions": {
+      "targeted": {
+       "name": "Direcionada",
+       "description": "Quando falhar em um ataque com arma, você pode gastar uma Esperança para ter sucesso no seu próximo ataque com arma."
+      }
+     }
+    },
+    "timebending": {
+     "name": "Temporal",
+     "description": "Você pode escolher o alvo do ataque depois de fazer o teste de ataque.",
+     "actions": {
+      "bendTime": {
+       "name": "Dobrar o Tempo",
+       "description": "Você pode escolher o alvo do ataque depois de fazer o teste de ataque."
+      }
+     }
+    },
+    "trusty": {
+     "name": "Fiel",
+     "description": "+1 nos testes de ataque feitos com sua arma primária.",
+     "effects": {
+      "trusty": {
+       "name": "Fiel",
+       "description": "+1 nos testes de ataque feitos com sua arma primária."
+      }
+     }
+    },
+    "venomous": {
+     "name": "Peçonhenta",
+     "description": "Quando você causar dano Maior ou superior com esta arma, o alvo fica temporariamente Vulnerável.",
+     "actions": {
+      "venomous": {
+       "name": "Peçonhenta",
+       "description": "Quando você causar dano Maior ou superior com esta arma, o alvo fica temporariamente Vulnerável."
+      }
+     },
+     "effects": {
+      "venomous": {
+       "name": "Peçonhenta",
+       "description": ""
+      }
+     }
+    },
+    "versatile": {
+     "name": "Versátil",
+     "description": "Esta arma também pode ser usada com estas estatísticas — @Lookup[@item.itemFeatures.versatile.config.trait|type:trait]{Atributo}, @Lookup[@item.itemFeatures.versatile.config.range|type:range]{Alcance}, @Lookup[@item.itemFeatures.versatile.config.damage]{Dano}"
+    },
+    "volleyed": {
+     "name": "Rajada",
+     "description": "Gaste uma Esperança para ter como alvo um grupo de criaturas no alcance. Alvos em que você tiver sucesso sofrem metade do dano."
+    }
+   }
+  },
+  "EFFECTS": {
+   "AddChange": "Adicionar Mudança",
+   "AddConditional": "Adicionar Condicional",
+   "ApplyLocations": {
+    "attackRoll": {
+     "name": "Teste de Ataque"
+    },
+    "damageRoll": {
+     "name": "Rolagem de Dano"
+    },
+    "healingRoll": {
+     "name": "Rolagem de Cura"
+    }
+   },
+   "ChangeTypes": {
+    "armor": {
+     "name": "Armadura",
+     "FIELDS": {
+      "value": {
+       "current": {
+        "label": "Espaços de Armadura Marcados"
+       },
+       "max": {
+        "label": "Valor de Armadura"
+       }
+      },
+      "interaction": {
+       "label": "Interação de Armadura"
+      }
+     }
+    },
+    "bonus": {
+     "name": "Bônus",
+     "FIELDS": {
+      "affects": {
+       "label": "Afeta",
+       "choices": {
+        "roll": "Teste",
+        "damage": "Dano",
+        "healing": "Cura"
+       }
+      },
+      "identifier": {
+       "label": "Identificador"
+      },
+      "damageType": {
+       "label": "Tipo de Dano"
+      }
+     }
+    },
+    "bonusAdjustment": {
+     "name": "Ajuste de Bônus",
+     "FIELDS": {
+      "mode": {
+       "label": "Modo"
+      },
+      "identifier": {
+       "label": "Identificador"
+      },
+      "change": {
+       "type": {
+        "label": "Propriedade"
+       }
+      }
+     }
+    },
+    "standardAttack": {
+     "name": "Ataque Padrão",
+     "FIELDS": {
+      "damageFormula": "Fórmula de Dano",
+      "damageTypes": "Tipos de Dano",
+      "attackRange": "Alcance do Ataque",
+      "img": "Imagem do Ataque",
+      "name": "Nome do Ataque",
+      "trait": "Atributo do Ataque"
+     }
+    },
+    "damageReduction": {
+     "name": "Redução de Dano"
+    }
+   },
+   "Conditionals": {
+    "phase": "Fase",
+    "failureMode": "Modo de Falha",
+    "role": {
+     "title": "Papel Avaliado",
+     "origin": "Origem",
+     "target": "Alvo"
+    },
+    "dataCompare": {
+     "comparator": "Comparador"
+    },
+    "weaponRestriction": {
+     "weaponType": "Tipo de Arma"
+    },
+    "actionType": {
+     "actionTypes": "Tipos de Ação"
+    },
+    "damageType": {
+     "damageType": "Tipo de Dano"
+    },
+    "duality": {
+     "dualityType": "Resultado de Dualidade"
+    }
+   },
+   "Duration": {
+    "passive": "Passivo",
+    "temporary": "Temporário"
+   },
+   "Types": {
+    "damage": {
+     "name": "Dano"
+    },
+    "hitPoints": {
+     "name": "Pontos de Vida"
+    },
+    "reach": {
+     "name": "Alcance"
+    },
+    "stress": {
+     "name": "Estresse"
+    }
+   },
+   "Attachments": {
+    "attachHint": "Solte itens aqui para anexá-los",
+    "transferHint": "Se marcado, este efeito será aplicado a qualquer ator que possua o Item pai deste Efeito. O efeito é sempre aplicado se este Item estiver anexado a outro."
+   },
+   "OriginTag": "Origem: {name}"
+  },
+  "GENERAL": {
+   "Ability": {
+    "single": "Habilidade",
+    "plural": "Habilidades"
+   },
+   "Action": {
+    "single": "Ação",
+    "plural": "Ações"
+   },
+   "Advantage": {
+    "full": "Vantagem",
+    "plural": "Vantagens",
+    "short": "Van"
+   },
+   "Adversary": {
+    "singular": "Adversário",
+    "plural": "Adversários"
+   },
+   "Attack": {
+    "hpDamageMultiplier": {
+     "label": "Multiplicador de Dano em PV",
+     "hint": "Multiplica o dano que você causa por este número"
+    },
+    "hpDamageTakenMultiplier": {
+     "label": "Multiplicador de Dano Sofrido em PV",
+     "hint": "Multiplica o dano causado a você por este número"
+    }
+   },
+   "Battlepoints": {
+    "full": "Pontos de Batalha",
+    "short": "PB"
+   },
+   "Bonuses": {
+    "rest": {
+     "downtimeAction": "Ação de Descanso",
+     "shortRest": {
+      "shortRestMoves": {
+       "label": "Descanso Curto: Movimentos Curtos Extras",
+       "hint": "Quantidade de Movimentos de Descanso Curto extras que o personagem pode fazer durante um Descanso Curto."
+      },
+      "longRestMoves": {
+       "label": "Descanso Curto: Movimentos Longos Extras",
+       "hint": "Quantidade de Movimentos de Descanso Longo extras que o personagem pode fazer durante um Descanso Curto."
+      }
+     },
+     "longRest": {
+      "shortRestMoves": {
+       "label": "Descanso Longo: Movimentos Curtos Extras",
+       "hint": "Quantidade de Movimentos de Descanso Curto extras que o personagem pode fazer durante um Descanso Longo."
+      },
+      "longRestMoves": {
+       "label": "Descanso Longo: Movimentos Longos Extras",
+       "hint": "Quantidade de Movimentos de Descanso Longo extras que o personagem pode fazer durante um Descanso Longo."
+      }
+     },
+     "target": "Alvo",
+     "targetSelf": "Próprio"
+    },
+    "maxLoadout": {
+     "label": "Bônus de Máx. de Cartas na Mão"
+    }
+   },
+   "Character": {
+    "singular": "Personagem",
+    "plural": "Personagens"
+   },
+   "Cost": {
+    "single": "Custo",
+    "plural": "Custos"
+   },
+   "Damage": {
+    "massive": "Maciço",
+    "severe": "Severo",
+    "major": "Maior",
+    "minor": "Menor",
+    "none": "Nenhum",
+    "allDamage": "Todo Dano",
+    "physicalDamage": "Dano Físico",
+    "magicalDamage": "Dano Mágico",
+    "primaryWeapon": "Dano da Arma Primária",
+    "secondaryWeapon": "Dano da Arma Secundária"
+   },
+   "DamageResistance": {
+    "none": "Nenhum",
+    "physicalResistance": {
+     "label": "Resistência a Dano: Físico",
+     "hint": "O Dano Físico é reduzido à metade se definido como 1"
+    },
+    "magicalResistance": {
+     "label": "Resistência a Dano: Mágico",
+     "hint": "O Dano Mágico é reduzido à metade se definido como 1"
+    },
+    "physicalImmunity": {
+     "label": "Imunidade a Dano: Físico",
+     "hint": "Imune a Dano Físico se definido como 1"
+    },
+    "magicalImmunity": {
+     "label": "Imunidade a Dano: Mágico",
+     "hint": "Imune a Dano Mágico se definido como 1"
+    },
+    "physicalReduction": {
+     "label": "Redução de Dano: Físico",
+     "hint": "O Dano Físico é reduzido no valor definido aqui"
+    },
+    "magicalReduction": {
+     "label": "Redução de Dano: Mágico",
+     "hint": "O Dano Mágico é reduzido no valor definido aqui"
+    }
+   },
+   "DamageThresholds": {
+    "title": "Limiares de Dano",
+    "minor": "Menor",
+    "major": "Maior",
+    "severe": "Severo",
+    "majorThreshold": "Limiar de Dano Maior",
+    "severeThreshold": "Limiar de Dano Severo",
+    "with": "Limiar de Dano {threshold}"
+   },
+   "Dice": {
+    "single": "Dado",
+    "plural": "Dados"
+   },
+   "Difficulty": {
+    "all": "Dificuldade: todos",
+    "reaction": "Dificuldade: reação"
+   },
+   "Disadvantage": {
+    "full": "Desvantagem",
+    "short": "Des"
+   },
+   "Domain": {
+    "single": "Domínio",
+    "plural": "Domínios",
+    "arcana": {
+     "label": "Arcano",
+     "description": "Arcano é o domínio da magia inata e instintiva. Quem escolhe esse caminho acessa as forças brutas e enigmáticas dos reinos para manipular a própria energia e os elementos. O Arcano oferece a quem o empunha um poder volátil, mas incrivelmente potente quando canalizado corretamente."
+    },
+    "blade": {
+     "label": "Lâmina",
+     "description": "Lâmina é o domínio da maestria em armas. Seja com aço, arco ou talvez uma arma mais especializada, quem segue esse caminho tem a habilidade de abreviar a vida dos outros. Quem empunha a Lâmina se dedica a alcançar um poder inexorável sobre a morte."
+    },
+    "bone": {
+     "label": "Osso",
+     "description": "Osso é o domínio da tática e do corpo. Praticantes deste domínio têm um controle extraordinário das próprias capacidades físicas e um olhar para prever o comportamento dos outros em combate. Adeptos do Osso adquirem uma compreensão sem igual dos corpos e de seus movimentos."
+    },
+    "codex": {
+     "label": "Códice",
+     "description": "Códice é o domínio do estudo mágico intensivo. Quem busca conhecimento mágico recorre às equações de poder registradas em livros, escritas em pergaminhos, gravadas em paredes ou tatuadas em corpos. O Códice oferece uma compreensão imponente e versátil da magia aos devotos que buscam conhecimento além dos limites da sabedoria comum."
+    },
+    "dread": {
+     "label": "Pavor",
+     "description": "Pavor é o domínio dos pesadelos e do medo. Quem escolhe esse caminho pode invocar monstruosidades, enfraquecer inimigos e canalizar uma magia aterrorizante para destruí-los. O Pavor concede a seus adeptos poder sobre forças que a maioria teme demais usar."
+    },
+    "grace": {
+     "label": "Graça",
+     "description": "Graça é o domínio do carisma. Por meio de narrativas arrebatadoras, feitiços encantadores ou um véu de mentiras, quem canaliza esse poder define a realidade de seus adversários, dobrando a percepção à própria vontade. A Graça oferece a quem a empunha um magnetismo puro e o domínio da linguagem."
+    },
+    "midnight": {
+     "label": "Meia-noite",
+     "description": "Meia-noite é o domínio das sombras e dos segredos. Seja com truques astutos, magia hábil ou o manto da noite, quem canaliza essas forças pratica a arte da obscuridade e pode desvendar tesouros escondidos. A Meia-noite oferece a seus praticantes o poder de controlar e criar enigmas."
+    },
+    "sage": {
+     "label": "Sabedoria",
+     "description": "Sabedoria é o domínio do mundo natural. Quem trilha este caminho acessa o poder indomado da terra e de suas criaturas para liberar magia bruta. Sabedoria concede a seus adeptos a vitalidade de uma flor que desabrocha e a ferocidade de um predador voraz."
+    },
+    "splendor": {
+     "label": "Esplendor",
+     "description": "Esplendor é o domínio da vida. Por meio desta magia, seus seguidores ganham a capacidade de curar e, até certo ponto, controlar a morte. Esplendor oferece a seus discípulos o magnífico dom de dar e tirar a vida."
+    },
+    "valor": {
+     "label": "Valor",
+     "description": "Valor é o domínio da proteção. Seja atacando ou defendendo, quem escolhe esta disciplina canaliza uma força formidável para proteger os aliados em batalha. Valor oferece grande poder a quem ergue o escudo em defesa dos outros."
+    }
+   },
+   "Effect": {
+    "single": "Efeito",
+    "plural": "Efeitos"
+   },
+   "Experience": {
+    "single": "Experiência",
+    "plural": "Experiências"
+   },
+   "Healing": {
+    "healingAmount": "Valor de Cura"
+   },
+   "MarkVerbage": {
+    "fullClear": "Limpar Todo {resource}",
+    "fullGain": "Ganhar Máximo de {resource}",
+    "clear": "Limpe {quantity} {resource}",
+    "gain": "Ganhe {quantity} {resource}",
+    "lose": "Perca {quantity} {resource}",
+    "mark": "Marque {quantity} {resource}"
+   },
+   "Modifier": {
+    "single": "Modificador",
+    "plural": "Modificadores"
+   },
+   "Neutral": {
+    "full": "Nenhum",
+    "short": "não"
+   },
+   "Range": {
+    "other": "Alcance Extra: Outro",
+    "spell": "Alcance Extra: Feitiço",
+    "weapon": "Alcance Extra: Arma"
+   },
+   "RefreshType": {
+    "scene": "Cena",
+    "session": "Sessão",
+    "shortrest": "Descanso Curto",
+    "longrest": "Descanso Longo"
+   },
+   "Resource": {
+    "single": "Recurso",
+    "plural": "Recursos",
+    "unloaded": "A arma está descarregada",
+    "loaded": "A arma está carregada"
+   },
+   "Roll": {
+    "attack": "Teste de Ataque",
+    "basic": "Rolar",
+    "difficulty": "Rolar (Dificuldade {difficulty})",
+    "primaryWeaponAttack": "Ataque com Arma Primária",
+    "secondaryWeaponAttack": "Ataque com Arma Secundária",
+    "spellcast": "Teste de Conjuração",
+    "trait": "Teste de Atributo",
+    "action": "Teste de Ação",
+    "reaction": "Teste de Reação"
+   },
+   "Rules": {
+    "attack": {
+     "damage": {
+      "modifyDamageThresholds": {
+       "major": {
+        "label": "Mudar limiares do alvo no ataque: Maior",
+        "hint": "O dano causado considera o limiar Maior do alvo já ajustado"
+       },
+       "severe": {
+        "label": "Mudar limiares do alvo no ataque: Severo",
+        "hint": "O dano causado considera o limiar Severo do alvo já ajustado"
+       }
+      }
+     }
+    },
+    "conditionImmunities": {
+     "hidden": "Imune a Condição: Escondido",
+     "restrained": "Imune a Condição: Imobilizado",
+     "vulnerable": "Imune a Condição: Vulnerável"
+    },
+    "damageReduction": {
+     "disabledArmor": {
+      "label": "Espaços de Armadura Desativados"
+     },
+     "increasePerArmorMark": {
+      "label": "Redução de Dano por Espaço",
+      "hint": "Um Espaço de Armadura usado normalmente reduz o dano em um grau. Este valor aumenta quantos graus o dano é reduzido."
+     },
+     "magical": {
+      "label": "Redução de Dano: Só Mágico",
+      "hint": "A armadura só pode ser usada para reduzir dano mágico"
+     },
+     "maxArmorMarkedBonus": "Máx. de Armadura Usada",
+     "maxArmorMarkedStress": {
+      "label": "Máx. de Armadura com Estresse",
+      "hint": "Se este valor for definido, você pode usar até essa quantidade de Estresse para gastar Espaços de Armadura além do seu máximo normal."
+     },
+     "reduceSeverity": {
+      "label": "Reduzir Severidade do Dano",
+      "hint": "Reduz todo dano recebido na quantidade definida de graus de severidade"
+     },
+     "physical": {
+      "label": "Redução de Dano: Só Físico",
+      "hint": "A armadura só pode ser usada para reduzir dano físico"
+     },
+     "stress": {
+      "any": {
+       "label": "Redução por Estresse: Qualquer",
+       "hint": "O custo em Estresse que você pode pagar para reduzir o dano recebido em um limiar"
+      },
+      "severe": {
+       "label": "Redução por Estresse: Severo",
+       "hint": "O custo em Estresse que você pode pagar para reduzir dano Severo a Maior."
+      },
+      "major": {
+       "label": "Redução por Estresse: Maior",
+       "hint": "O custo em Estresse que você pode pagar para reduzir dano Maior a Menor."
+      },
+      "minor": {
+       "label": "Redução por Estresse: Menor",
+       "hint": "O custo em Estresse que você pode pagar para reduzir dano Menor a nenhum."
+      }
+     },
+     "thresholdImmunities": {
+      "minor": {
+       "label": "Imunidade a Limiar: Menor",
+       "hint": "Ignora automaticamente dano Menor quando definido como 1"
+      }
+     }
+    }
+   },
+   "SpotlightRequests": {
+    "singular": "Pedido de Holofote",
+    "plural": "Pedidos de Holofote"
+   },
+   "Tabs": {
+    "actions": "Ações",
+    "advanced": "Avançado",
+    "advancement": "Avanço de Nível",
+    "adversaries": "Adversários",
+    "attachments": "Anexos",
+    "attack": "Ataque",
+    "base": "Base",
+    "biography": "Biografia",
+    "colossus": "Colosso",
+    "compendiumPacks": "Compêndios",
+    "conditionals": "Condicionais",
+    "configuration": "Configuração",
+    "deathMoves": "Mov. de Morte",
+    "description": "Descrição",
+    "details": "Detalhes",
+    "domains": "Domínios",
+    "downtime": "Descanso",
+    "effects": "Efeitos",
+    "equipment": "Equipamento",
+    "experiences": "Experiências",
+    "features": "Caract.",
+    "foundation": "Fundação",
+    "general": "Geral",
+    "heritage": "Herança",
+    "information": "Informações",
+    "inventory": "Inventário",
+    "itemFeatures": "Caract. do Item",
+    "loadout": "Mão",
+    "main": "Dados",
+    "mastery": "Maestria",
+    "notes": "Notas",
+    "optional": "Opcional",
+    "packs": "Pacotes",
+    "partyMembers": "Membros do Grupo",
+    "potentialAdversaries": "Possíveis Adversários",
+    "projects": "Projetos",
+    "questions": "Perguntas",
+    "recovery": "Recuperação",
+    "resources": "Recursos",
+    "roll": "Rolagem",
+    "rules": "Regras",
+    "selections": "Escolhas de Avanço",
+    "settings": "Ajustes",
+    "setup": "Preparo",
+    "sources": "Fontes",
+    "specialization": "Especialização",
+    "story": "História",
+    "summary": "Resumo",
+    "tier1": "Patamar 1",
+    "tier2": "Patamar 2",
+    "tier3": "Patamar 3",
+    "tier4": "patamar 4",
+    "triggers": "Gatilhos",
+    "types": "Tipos",
+    "vault": "Cofre"
+   },
+   "Tiers": {
+    "singular": "Patamar",
+    "typed": "{type} de Patamar {tier}",
+    "1": "Patamar 1",
+    "2": "Patamar 2",
+    "3": "Patamar 3",
+    "4": "Patamar 4"
+   },
+   "Trait": {
+    "single": "Atributo",
+    "plural": "Atributos"
+   },
+   "Transformation": {
+    "single": "Transformação",
+    "plural": "Transformações"
+   },
+   "actorName": "Nome do Ator",
+   "amount": "Quantia",
+   "any": "Qualquer",
+   "armor": "Armadura",
+   "armorFeatures": "Caract. de Armadura",
+   "armors": "Armaduras",
+   "armorScore": "Valor de Armadura",
+   "activeEffects": "Efeitos Ativos",
+   "armorSlots": "Espaços de Armadura",
+   "artistAttribution": "Arte de: {artist}",
+   "attack": "Ataque",
+   "automation": "Automação",
+   "basics": "Básico",
+   "bonus": "Bônus",
+   "burden": "Empunhadura",
+   "condition": "Condição",
+   "continue": "Continuar",
+   "criticalSuccess": "Sucesso Crítico",
+   "criticalShort": "Crítico",
+   "currentLevel": "Nível Atual",
+   "custom": "Personalizado",
+   "customModifier": "Modificador Personalizado",
+   "d20Roll": "Rolagem de D20",
+   "damage": "Dano",
+   "damageModifier": "Modificador Base",
+   "damageRoll": "Rolagem de Dano",
+   "damageTakenMultiplier": "{damage}X Dano",
+   "damageType": "Tipo de Dano",
+   "description": "Descrição",
+   "difficulty": "Dificuldade",
+   "disabled": "Desativado",
+   "downtime": "Descanso",
+   "dropActorsHere": "Solte Atores aqui",
+   "dropFeaturesHere": "Solte Características aqui",
+   "duality": "Dualidade",
+   "dualityDice": "Dados de Dualidade",
+   "dualityRoll": "Teste de Dualidade",
+   "effect": "Efeito",
+   "ephemeralEffects": "Efeitos Efêmeros",
+   "enabled": "Ativado",
+   "evasion": "Evasão",
+   "equipment": "Equipamento",
+   "experience": {
+    "single": "Experiência",
+    "plural": "Experiências"
+   },
+   "failure": "Falha",
+   "fate": "Destino",
+   "fateRoll": "Teste do Destino",
+   "fear": "Medo",
+   "features": "Características",
+   "formula": "Fórmula",
+   "general": "Geral",
+   "gm": "Mestre",
+   "guaranteedCriticalSuccess": "Sucesso Crítico Garantido",
+   "healing": "Cura",
+   "healingRoll": "Rolagem de Cura",
+   "hit": {
+    "single": "Acerto",
+    "plural": "Acertos"
+   },
+   "HitPoints": {
+    "single": "Ponto de Vida",
+    "plural": "Pontos de Vida",
+    "short": "PV"
+   },
+   "hope": "Esperança",
+   "hordeHp": "PV da Horda",
+   "icon": "Ícone",
+   "identify": "Identidade",
+   "imagePath": "Caminho da Imagem",
+   "immune": "Imune",
+   "inactiveEffects": "Efeitos Inativos",
+   "initial": "Inicial",
+   "inventory": "Inventário",
+   "itemResource": "Recurso do Item",
+   "itemQuantity": "Quantidade do Item",
+   "items": "Itens",
+   "key": "Chave",
+   "label": "Rótulo",
+   "level": "Nível",
+   "levelShort": "Nv",
+   "levelUp": "Subir de Nível",
+   "loadout": "Mão",
+   "max": "Máx.",
+   "miss": {
+    "single": "Erro",
+    "plural": "Erro"
+   },
+   "missingX": "Falta {x}",
+   "missingItemDescription": "O item referenciado não existe mais",
+   "maxWithThing": "Máx. de {thing}",
+   "missingDragDropThing": "Solte {thing} aqui",
+   "multiclass": "Multiclasse",
+   "name": "Nome",
+   "newCategory": "Nova Categoria",
+   "newThing": "Novo(a) {thing}",
+   "next": "Próximo",
+   "none": "Nenhum",
+   "noTarget": "Sem Alvos no Momento",
+   "opacity": "Opacidade",
+   "or": "ou",
+   "optionalThing": "{thing} Opcional",
+   "partner": "Parceiro",
+   "player": {
+    "single": "Jogador",
+    "plural": "Jogadores"
+   },
+   "portrait": "Retrato",
+   "preview": "Prévia",
+   "proficiency": "Proficiência",
+   "quantity": "Quantidade",
+   "range": "Alcance",
+   "reactionRoll": "Teste de Reação",
+   "recovery": "Recuperação",
+   "refresh": "Recarga",
+   "reroll": "Rolar de Novo",
+   "rerolled": "Rolado de Novo",
+   "rerollThing": "Rolar {thing} de Novo",
+   "resistant": "Resistente",
+   "result": {
+    "single": "Resultado",
+    "plural": "Resultados"
+   },
+   "roll": "Rolar",
+   "rollAll": "Rolar Tudo",
+   "rollDamage": "Rolar Dano",
+   "rollWith": "Teste de {roll}",
+   "save": "Salvar",
+   "saveSettings": "Salvar Ajustes",
+   "scalable": "Escalável",
+   "scars": "Cicatrizes",
+   "situationalBonus": "Bônus Situacional",
+   "searchPlaceholder": "Buscar...",
+   "spellcastTrait": "Atributo de Conjuração",
+   "spent": "Gasto",
+   "step": "Passo",
+   "stress": "Estresse",
+   "subclasses": "Subclasses",
+   "subType": "Subtipo",
+   "success": "Sucesso",
+   "summon": {
+    "single": "Invocação",
+    "plural": "Invocações"
+   },
+   "tag": {
+    "single": "Marcador",
+    "plural": "Marcadores"
+   },
+   "take": "Sofrer",
+   "Target": {
+    "single": "Alvo",
+    "plural": "Alvos"
+   },
+   "thingsAndThing": "{things} e {thing}",
+   "title": "Título",
+   "tokenSize": "Tamanho do Token",
+   "total": "Total",
+   "traitModifier": "Mod. de Atributo",
+   "true": "Verdadeiro",
+   "type": "Tipo",
+   "typeSheet": "Ficha de {type} do Sistema",
+   "unarmed": "Desarmado",
+   "unarmedAttack": "Ataque Desarmado",
+   "unarmored": "Sem Armadura",
+   "use": "Usar",
+   "used": "Usado",
+   "uses": "Usos",
+   "value": "Valor",
+   "weaponFeatures": "Caract. de Arma",
+   "weapons": "Armas",
+   "withThing": "Com {thing}"
+  },
+  "ITEMS": {
+   "FIELDS": {
+    "attribution": {
+     "source": {
+      "label": "Fonte"
+     },
+     "page": {
+      "label": "Página"
+     },
+     "campaignFrame": {
+      "label": "Moldura de Campanha"
+     },
+     "artist": {
+      "label": "Artista"
+     },
+     "srd": {
+      "label": "É do SRD?"
+     }
+    },
+    "resource": {
+     "amount": {
+      "label": "Quantia"
+     },
+     "dieFaces": {
+      "label": "Faces do Dado"
+     },
+     "icon": {
+      "label": "Ícone"
+     },
+     "max": {
+      "label": "Máx."
+     },
+     "progression": {
+      "label": "Progressão"
+     },
+     "recovery": {
+      "label": "Recuperação"
+     },
+     "type": {
+      "label": "Tipo"
+     },
+     "value": {
+      "label": "Valor"
+     }
+    },
+    "identifier": {
+     "label": "Identificador"
+    },
+    "gmNotes": {
+     "label": "Notas do Mestre"
+    },
+    "quantity": {
+     "label": "Quantidade"
+    },
+    "loreReference": {
+     "label": "Referência de Lore",
+     "hint": "Caminho ou id da página de diário com a descrição completa"
+    },
+    "tier": {
+     "label": "Patamar"
+    }
+   },
+   "Ancestry": {
+    "primaryFeature": "Característica Primária",
+    "secondaryFeature": "Característica Secundária",
+    "featuresLabel": "Caract. de Ancestralidade"
+   },
+   "Armor": {
+    "baseScore": "Valor Base",
+    "scoreShort": "Valor",
+    "header": "Armadura de Patamar {tier}",
+    "baseThresholds": {
+     "base": "Limiares Base",
+     "major": "Limiar Maior",
+     "severe": "Limiar Severo"
+    }
+   },
+   "Base": {
+    "addGMNote": "Adicionar Nota do Mestre",
+    "viewReference": "Ver Detalhes",
+    "Refresh": {
+     "Title": "Atualizar do Compêndio",
+     "AreYouSure": "Tem certeza de que deseja atualizar este item com o novo conteúdo?",
+     "Error": {
+      "doesNotExist": "Este documento não tem cópia no compêndio",
+      "invalidTier": "Este documento é de um patamar diferente da fonte e provavelmente teve o patamar alterado",
+      "invalidType": "O documento de origem é do tipo incorreto"
+     }
+    }
+   },
+   "Beastform": {
+    "FIELDS": {
+     "beastformType": {
+      "label": "Tipo de Forma de Fera"
+     },
+     "tier": {
+      "label": "Patamar"
+     },
+     "mainTrait": {
+      "label": "Atributo Principal"
+     },
+     "examples": {
+      "label": "Exemplos"
+     },
+     "advantageOn": {
+      "label": "Ganha Vantagem Em"
+     },
+     "tokenImg": {
+      "label": "Imagem do Token"
+     },
+     "tokenRingImg": {
+      "label": "Textura do Sujeito"
+     },
+     "tokenSize": {
+      "placeholder": "Tamanho do Token",
+      "disabledPlaceholder": "Tamanho do Token",
+      "height": {
+       "label": "Altura"
+      },
+      "width": {
+       "label": "Largura"
+      },
+      "depth": {
+       "label": "Profundidade"
+      },
+      "scale": {
+       "label": "Escala do Token"
+      }
+     },
+     "evolved": {
+      "maximumTier": {
+       "label": "Patamar Máximo"
+      },
+      "mainTraitBonus": {
+       "label": "Bônus de Atributo Principal"
+      },
+      "damageBonus": {
+       "label": "Bônus de Dano"
+      },
+      "evasionBonus": {
+       "label": "Bônus de Evasão"
+      },
+      "increaseDamageDice": {
+       "label": "Aumentos do Dado de Dano"
+      }
+     },
+     "hybrid": {
+      "beastformOptions": {
+       "label": "Nº de Formas"
+      },
+      "advantages": {
+       "label": "Nº de Vantagens"
+      },
+      "features": {
+       "label": "Nº de Caract."
+      }
+     }
+    },
+    "attackName": "Ataque Bestial",
+    "beastformEffect": "Transformação em Fera",
+    "dialogTitle": "Seleção de Forma de Fera",
+    "tokenTitle": "Token de Forma de Fera",
+    "transform": "Transformar",
+    "evolve": "Evoluir",
+    "evolvedFeatureTitle": "Evoluída",
+    "evolvedDrag": "Arraste uma forma aqui para evoluí-la.",
+    "hybridize": "Hibridizar",
+    "hybridizeFeatureTitle": "Caract. Híbridas",
+    "hybridizeDrag": "Arraste uma forma aqui para hibridizá-la.",
+    "mainTrait": "Atributo Principal",
+    "traitBonus": "Bônus de Atributo",
+    "evolvedTokenHint": "O token de uma forma de fera evoluída se baseia no da forma que você evolui",
+    "evolvedImagePlaceholder": "Será usada a imagem da forma selecionada para evoluir"
+   },
+   "Class": {
+    "startingEvasionScore": "Evasão Inicial",
+    "startingHitPoints": "Pontos de Vida Iniciais",
+    "classItems": "Itens de Classe",
+    "hopeFeatureLabel": "Caract. de Esperança de {class}",
+    "hopeFeatures": "Caract. de Esperança",
+    "classFeature": "Caract. de Classe",
+    "classFeatures": "Caract. de Classe",
+    "guide": {
+     "suggestedEquipment": "Equipamento Sugerido",
+     "suggestedPrimaryWeaponTitle": "Arma Primária",
+     "suggestedSecondaryWeaponTitle": "Arma Secundária",
+     "suggestedArmorTitle": "Armadura",
+     "inventory": {
+      "thenChoose": "Depois Escolha Entre",
+      "andEither": "E Um Destes"
+     }
+    }
+   },
+   "Community": {
+    "featuresLabel": "Caract. de Comunidade"
+   },
+   "Consumable": {
+    "FIELDS": {
+     "consumeOnUse": {
+      "label": "Consumir ao Usar"
+     }
+    }
+   },
+   "DomainCard": {
+    "type": "Tipo",
+    "recallCost": "Custo de Recuperação",
+    "vaultActive": "Ativa no Cofre",
+    "loadoutIgnore": "Ignora Limites da Mão",
+    "domainTouched": "Toque do Domínio",
+    "foundationTitle": "Fundação",
+    "specializationTitle": "Especialização",
+    "masteryTitle": "Maestria"
+   },
+   "Feature": {
+    "activeWhenEvolved": "Ativa Quando Evoluída",
+    "evolutionFeature": "Caract. de Evolução",
+    "evolutionLocked": "Características com ação de evolução devem ser do tipo evolução",
+    "actorResources": "Recursos do Ator",
+    "adversaryPools": "Reservas de Adversário",
+    "characterVariables": "Variáveis de Personagem",
+    "characterVariablesTooltip": "Variáveis são valores definidos, adicionados a personagens e depois usados por outras características",
+    "variableProperty": "Propriedade",
+    "variableInitialValue": "Valor Inicial"
+   },
+   "Item": {
+    "FIELDS": {
+     "category": {
+      "label": "Categoria"
+     }
+    }
+   },
+   "Subclass": {
+    "spellcastingTrait": "Atributo de Conjuração",
+    "spellcastTrait": "Atributo de Conjuração",
+    "foundationFeatures": "Caract. de Fundação",
+    "specializationFeature": "Caract. de Especialização",
+    "masteryFeature": "Caract. de Maestria",
+    "rank": {
+     "foundation": "Fundação",
+     "specialization": "Especialização",
+     "mastery": "Maestria"
+    }
+   },
+   "Transformation": {
+    "featuresLabel": "Caract. de Transformação"
+   },
+   "Weapon": {
+    "weaponType": "Tipo de Arma",
+    "configureAttack": "Configurar Ataque",
+    "header": "Arma de Patamar {tier} ({type})",
+    "primaryWeapon": {
+     "full": "Arma Primária",
+     "short": "Primária"
+    },
+    "secondaryWeapon": {
+     "full": "Arma Secundária",
+     "short": "Secundária"
+    }
+   }
+  },
+  "MACROS": {
+   "Spotlight": {
+    "errors": {
+     "noTokenSelected": "Um token na cena precisa estar selecionado ou sob o cursor para receber o holofote"
+    }
+   }
+  },
+  "ROLLTABLES": {
+   "FIELDS": {
+    "formulaName": {
+     "label": "Nome da Fórmula"
+    }
+   },
+   "formula": "Fórmula"
+  },
+  "SETTINGS": {
+   "Appearance": {
+    "FIELDS": {
+     "displayFear": {
+      "label": "Exibir Medo"
+     },
+     "fearPosition": {
+      "label": "Posição do Medo"
+     },
+     "displayCountdownUI": {
+      "label": "Exibir Contagens"
+     },
+     "showTokenDistance": {
+      "label": "Mostrar Distância do Token ao Destacar",
+      "choices": {
+       "always": "Sempre",
+       "encounters": "Encontros",
+       "never": "Nunca"
+      }
+     },
+     "expandedTitle": "Expandir Descrições",
+     "extendCharacterDescriptions": {
+      "label": "Personagens"
+     },
+     "extendAdversaryDescriptions": {
+      "label": "Adversários"
+     },
+     "extendEnvironmentDescriptions": {
+      "label": "Ambientes"
+     },
+     "extendItemDescriptions": {
+      "label": "Itens"
+     },
+     "expandRollMessage": {
+      "title": "Expandir Seções de Mensagem",
+      "desc": {
+       "label": "Descrição"
+      },
+      "roll": {
+       "label": "Fórmula"
+      },
+      "damage": {
+       "label": "Dano/Cura"
+      },
+      "target": {
+       "label": "Alvo"
+      }
+     },
+     "useResourcePips": {
+      "label": "Recursos em Marcadores"
+     },
+     "tooltipCardTheme": {
+      "label": "Tema dos Cartões de Dica"
+     }
+    },
+    "fearDisplay": {
+     "token": "Marcadores",
+     "bar": "Barra",
+     "hide": "Ocultar"
+    },
+    "fearPosition": {
+     "free": "Livre",
+     "topCenter": "Topo + Centro",
+     "bottomCenter": "Base + Centro",
+     "rightTop": "Direita + Topo",
+     "leftBottom": "Esquerda + Base"
+    }
+   },
+   "Automation": {
+    "fear": {
+     "name": "Medo",
+     "hint": "Aumenta automaticamente a reserva de Medo do Mestre quando um teste de dualidade resulta com Medo."
+    },
+    "FIELDS": {
+     "autoExpireActiveEffects": {
+      "label": "Expirar Efeitos Ativos",
+      "hint": "Efeitos Ativos com duração definida são removidos automaticamente quando a duração termina"
+     },
+     "damageReductionRulesDefault": {
+      "label": "Regras de Redução de Dano Padrão",
+      "hint": "Se o uso de armadura e reduções tem as regras ativas por padrão"
+     },
+     "defeated": {
+      "enabled": {
+       "label": "Ativado"
+      },
+      "overlay": {
+       "label": "Efeito de Sobreposição"
+      },
+      "characterDefault": {
+       "label": "Status de Derrota de Personagem"
+      },
+      "adversaryDefault": {
+       "label": "Status de Derrota de Adversário"
+      },
+      "companionDefault": {
+       "label": "Status de Derrota de Companheiro"
+      },
+      "deathMove": {
+       "label": "Movimento de Morte"
+      },
+      "dead": {
+       "label": "Morto"
+      },
+      "defeated": {
+       "label": "Derrotado"
+      },
+      "unconscious": {
+       "label": "Inconsciente"
+      }
+     },
+     "hopeFear": {
+      "label": "Esperança e Medo",
+      "gm": {
+       "label": "Mestre"
+      },
+      "players": {
+       "label": "Jogadores"
+      }
+     },
+     "vulnerableAutomation": {
+      "label": "Automação de Vulnerável",
+      "hint": "Aplica automaticamente a condição Vulnerável quando um ator atinge o máximo de Estresse"
+     },
+     "countdownAutomation": {
+      "label": "Automação de Contagens",
+      "hint": "Avança automaticamente as contagens regressivas conforme os ajustes de progressão"
+     },
+     "levelupAuto": {
+      "label": "Automação de Subida de Nível",
+      "hint": "Quando você faz as escolhas e conclui a subida de nível, as mudanças numéricas são aplicadas automaticamente ao personagem."
+     },
+     "hordeDamage": {
+      "label": "Dano de Horda Automático",
+      "hint": "Ativa automaticamente o efeito de Horda para reduzir o dano ao chegar à metade dos PV ou menos."
+     },
+     "effects": {
+      "rangeDependent": {
+       "label": "Efeitos Dependentes de Alcance",
+       "hint": "Efeitos com dependência de alcance definida ligam/desligam automaticamente conforme o alcance"
+      }
+     },
+     "reload": {
+      "label": "Checagem de Recarga",
+      "hint": "Se o sistema deve rolar a recarga automaticamente ou esperar o clique em um botão no chat"
+     },
+     "resourceScrollTexts": {
+      "label": "Texto de Mudança de Recursos",
+      "hint": "Quando um personagem sofre dano, usa armadura etc., um texto flutuante aparece brevemente junto ao token para indicar isso."
+     },
+     "roll": {
+      "damage": {
+       "label": "Rolagem de Dano/Cura",
+       "hint": "Comportamento automático das rolagens de Dano e Cura após o Ataque/Conjuração."
+      },
+      "save": {
+       "label": "Teste de Reação",
+       "hint": "Comportamento automático quando um Teste de Reação é necessário. Os alvos devem ser selecionados antes da ação"
+      }
+     },
+     "triggers": {
+      "enabled": {
+       "label": "Ativado",
+       "hint": "Automação avançada, como abrir uma janela para os Padrões Estranhos de um mago"
+      }
+     },
+     "summaryMessages": {
+      "label": "Mensagens de Resumo"
+     }
+    },
+    "defeated": {
+     "title": "Gestão de Derrota"
+    },
+    "roll": {
+     "title": "Ações"
+    },
+    "trigger": {
+     "title": "Gatilhos"
+    }
+   },
+   "Metagaming": {
+    "FIELDS": {
+     "hideObserverPermissionInChat": {
+      "label": "Ocultar Info do Chat dos Jogadores",
+      "hint": "Informações como acerto/erro em testes de ataque contra adversários serão ocultadas"
+     },
+     "hidePartyStats": {
+      "label": "Ocultar Dados do Grupo",
+      "hint": "Recursos e dados na lista de membros da ficha de grupo serão ocultados dos usuários a seguir, mesmo que façam parte do grupo",
+      "choices": {
+       "never": "Nunca, sempre mostrar",
+       "players": "Ocultar dos Jogadores",
+       "always": "Ocultar de Todos"
+      }
+     }
+    }
+   },
+   "Homebrew": {
+    "newDowntimeMove": "Mov. de Descanso",
+    "downtimeMove": "Mov. de Descanso",
+    "armorFeature": "Caract. de Armadura",
+    "weaponFeature": "Caract. de Arma",
+    "newFeature": "Nova Caract. de Item",
+    "downtimeMoves": "Mov. de Descanso",
+    "itemFeatures": "Caract. de Item",
+    "nrChoices": "Nº Mov. por Descanso",
+    "resetMovesTitle": "Redefinir Mov. de Descanso: {type}",
+    "resetItemFeaturesTitle": "Redefinir {type}",
+    "resetMovesText": "Tem certeza de que deseja redefinir?",
+    "deleteItemTitle": "Excluir Item Homebrew",
+    "deleteItemText": "Tem certeza de que deseja excluir o item?",
+    "deleteResourceTitle": "Excluir Recurso Homebrew",
+    "deleteResourceText": "Tem certeza de que deseja excluir o recurso?",
+    "deleteAdversaryTypeTitle": "Excluir Tipo de Adversário",
+    "deleteAdversaryTypeText": "Tem certeza de que deseja excluir o tipo de adversário?",
+    "reset": "Redefinir",
+    "FIELDS": {
+     "domains": {
+      "color": {
+       "label": "Cor do Estandarte"
+      },
+      "invertText": {
+       "label": "Inverter Cor do Texto"
+      }
+     },
+     "maxFear": {
+      "label": "Medo Máx."
+     },
+     "maxHope": {
+      "label": "Esperança Máx."
+     },
+     "traitArray": {
+      "label": "Mod. Iniciais de Atributo"
+     },
+     "maxLoadout": {
+      "label": "Máx. de Cartas na Mão",
+      "hint": "Deixe em branco ou 0 para máximo ilimitado"
+     },
+     "resources": {
+      "resources": {
+       "value": {
+        "label": "Ícone"
+       },
+       "isIcon": {
+        "label": "Ícone FA"
+       },
+       "noColorFilter": {
+        "label": "Sem Filtro"
+       },
+       "global": {
+        "label": "Recurso Global"
+       }
+      }
+     },
+     "maxDomains": {
+      "label": "Máx. de Domínios de Classe",
+      "hint": "Máximo de domínios que podem ser definidos em uma classe"
+     },
+     "tokenSizes": {
+      "label": "Tamanhos de Token"
+     },
+     "adversaryTypes": {
+      "defaultImage": {
+       "img": "Retrato Padrão do Ator",
+       "token": "Imagem Padrão do Token",
+       "dynamicToken": "Imagem Padrão do Token Dinâmico"
+      }
+     }
+    },
+    "currency": {
+     "title": "Alterar Moedas",
+     "changeIcon": "Mudar Ícone da Moeda",
+     "currencyName": "Nome do Dinheiro",
+     "coinName": "Nome da Moeda",
+     "handfulName": "Nome do Punhado",
+     "iconName": "Nome do Ícone",
+     "iconNameHint": "Os ícones são do fontawesome",
+     "bagName": "Nome da Bolsa",
+     "chestName": "Nome do Baú",
+     "denomination": "Denominação",
+     "initialAmount": "Quantia Inicial"
+    },
+    "damageTypes": {
+     "title": "Alterar Tipos de Dano",
+     "changeIcon": "Mudar Ícone do Tipo de Dano",
+     "abbreviation": "Abrev."
+    },
+    "domains": {
+     "domainsTitle": "Domínios Base",
+     "homebrewDomains": "Domínios Homebrew",
+     "newDomain": "Novo Domínio",
+     "newDomainInputTitle": "Criar Domínio Homebrew",
+     "newDomainInputLabel": "Nome do Novo Domínio",
+     "newDomainInputHint": "Não poderá ser alterado depois",
+     "editDomain": "Domínio Ativo",
+     "deleteDomain": "Excluir Domínio",
+     "deleteDomainText": "Tem certeza de que deseja excluir o domínio {name}? Ele será removido imediatamente de todos os Atores deste mundo em que é usado. Os compêndios não são limpos.",
+     "duplicateDomain": "Já existe um domínio com essa identificação."
+    },
+    "adversaryType": {
+     "title": "Tipos de Adversário Personalizados",
+     "newType": "Tipo de Adversário"
+    },
+    "resources": {
+     "typeTitle": "Recursos: {type}",
+     "filledIcon": "Ícone Cheio",
+     "emptyIcon": "Ícone Vazio",
+     "resourceIdentifier": "Identificador do Recurso",
+     "setResourceIdentifier": "Definir Identificador do Recurso"
+    }
+   },
+   "Keybindings": {
+    "partySheet": {
+     "name": "Abrir/Fechar Ficha do Grupo",
+     "hint": "Abre ou fecha a ficha do grupo ativo"
+    },
+    "spotlight": {
+     "name": "Holofote no Combatente",
+     "hint": "Move o holofote para o token sob o cursor ou selecionado"
+    }
+   },
+   "Menu": {
+    "title": "Ajustes do Daggerheart",
+    "automation": {
+     "name": "Ajustes de Automação",
+     "label": "Configurar Automação",
+     "hint": "Vários ajustes que automatizam a gestão de recursos e mais"
+    },
+    "metagaming": {
+     "name": "Ajustes de Metagaming",
+     "label": "Configurar Metagaming",
+     "hint": "Vários ajustes que controlam o fluxo de informação para os jogadores"
+    },
+    "homebrew": {
+     "name": "Ajustes de Homebrew",
+     "label": "Configurar Homebrew",
+     "hint": "Vários ajustes para estender tipos ou alterar regras do jogo"
+    },
+    "range": {
+     "name": "Ajustes de Alcance",
+     "label": "Configurar Alcances",
+     "hint": "Ajuste da régua do sistema para exibir alcances no Daggerheart"
+    },
+    "appearance": {
+     "label": "Ajustes de Aparência",
+     "hint": "Mude o visual de várias partes do sistema",
+     "duality": "Testes de Dualidade"
+    },
+    "variantRules": {
+     "title": "Regras Variantes",
+     "label": "Regras Variantes",
+     "hint": "Aplique regras variantes do sistema Daggerheart",
+     "name": "Regras Variantes",
+     "actionTokens": "Marcadores de Ação"
+    },
+    "ShowGenericStatusEffects": {
+     "name": "Mostrar Efeitos do Foundry",
+     "label": "Mostrar Efeitos do Foundry",
+     "hint": "Adiciona os efeitos de status genéricos do Foundry à seleção de status do token na cena"
+    },
+    "SpotlightRequestQueue": {
+     "name": "Fila de Holofote",
+     "label": "Fila de Holofote",
+     "hint": "Organiza os pedidos de holofote, ordenando do mais antigo ao mais novo"
+    }
+   },
+   "Resources": {
+    "fear": {
+     "name": "Medo",
+     "hint": "A reserva de Medo do Mestre."
+    }
+   },
+   "VariantRules": {
+    "FIELDS": {
+     "actionTokens": {
+      "enabled": {
+       "label": "Ativado"
+      },
+      "tokens": {
+       "label": "Marcadores"
+      },
+      "automation": {
+       "label": "Automação",
+       "hint": "Dá e retira Pontos de Ação automaticamente conforme os combatentes agem em seus turnos."
+      }
+     },
+     "massiveDamage": {
+      "title": "Dano Massivo",
+      "enabled": {
+       "label": "Ativado"
+      }
+     }
+    }
+   },
+   "ResetSettings": {
+    "resetConfirmationTitle": "Redefinir Ajustes",
+    "resetConfirmationText": "Tem certeza de que deseja redefinir {settings}?"
+   },
+   "Scene": {
+    "FIELDS": {
+     "rangeMeasurement": {
+      "setting": {
+       "label": "Ajuste"
+      }
+     }
+    },
+    "disabledText": "As medições do Daggerheart estão desativadas em Ajustes do Sistema - Regras Variantes",
+    "rangeMeasurement": "Medição de Alcance",
+    "sceneEnvironments": "Ambientes da Cena",
+    "dragEnvironmentHere": "Arraste ambientes aqui"
+   }
+  },
+  "UI": {
+   "Chat": {
+    "action": {
+     "title": "Ação"
+    },
+    "appliedTo": "Aplicado a",
+    "applyEffect": {
+     "title": "Aplicar Efeitos - {name}"
+    },
+    "attackRoll": {
+     "title": "Ataque - {attack}",
+     "rollDamage": "Rolar Dano",
+     "rollHealing": "Rolar Cura",
+     "applyEffect": "Aplicar Efeitos"
+    },
+    "blind": "Às Cegas",
+    "clearResource": "Limpe {quantity} {resource}",
+    "clearResourceFully": "Limpar Todo {resource}",
+    "damageSummary": {
+     "title": "Dano Aplicado",
+     "healingTitle": "Cura Aplicada",
+     "undoDamage": "Desfazer {type}"
+    },
+    "damageRoll": {
+     "title": "Dano - {damage}",
+     "dealDamageToTargets": "Ferir Alvos Atingidos",
+     "dealDamage": "Causar Dano",
+     "rollDamage": "Rolar Dano",
+     "hitTarget": "Atingido",
+     "targetingInitial": "Alvos",
+     "targetingSelected": "Selecionados",
+     "totalTargetedTokens": "{total} Selecionados",
+     "noTokensSelected": "Nenhum Token Selecionado",
+     "setSelectedAsTargets": "Definir Seleção como Alvos"
+    },
+    "deathMove": {
+     "title": "Movimento de Morte",
+     "gainScar": "Você ganhou uma cicatriz.",
+     "avoidScar": "Você evitou uma nova cicatriz.",
+     "journeysEnd": "Você tem {scars} Cicatrizes e riscou seu último espaço de Esperança. A jornada do seu personagem termina.",
+     "riskItAllCritical": "Crítico! Todo o Estresse e os Pontos de Vida marcados são limpos.",
+     "riskItAllFailure": "O Dado de Medo foi maior. Você atravessou o véu da morte.",
+     "blazeOfGlory": "Efeito Chama de Glória adicionado!",
+     "riskItAllDialogButton": "Limpar Estresse e PV.",
+     "riskItAllSuccessWithEnoughHope": "O valor de Esperança supera o Estresse e os Pontos de Vida marcados. Ambos são totalmente limpos.",
+     "riskItAllSuccess": "O Dado de Esperança foi maior: limpe até {hope} de Estresse e Pontos de Vida."
+    },
+    "dicePool": {
+     "title": "Reserva de Dados"
+    },
+    "domainCard": {
+     "title": "Carta de Domínio"
+    },
+    "dualityRoll": {
+     "abilityCheckTitle": "Teste de {ability}"
+    },
+    "effectSummary": {
+     "title": "Efeitos Aplicados",
+     "immunityTo": "Imunidade: {immunities}"
+    },
+    "featureTitle": "Caract. de Classe",
+    "healingRoll": {
+     "title": "Cura - {damage}",
+     "heal": "Curar",
+     "applyHealing": "Aplicar Cura"
+    },
+    "markResource": "Marque {quantity} {resource}",
+    "reloadWeapon": "Recarregar {weapon}",
+    "restoreWeaponResource": "Restaurar {quantity} em {weapon}",
+    "refreshMessage": {
+     "title": "Recarga de Característica",
+     "header": "Recarregado"
+    },
+    "reroll": {
+     "confirmTitle": "Rolar Dados de Novo",
+     "confirmText": "Tem certeza de que deseja rolar novamente?"
+    },
+    "resourceRoll": {
+     "playerMessage": "{user} rolou novamente: {name}",
+     "title": "Rolagem de Recurso"
+    },
+    "saveRoll": {
+     "reactionRollAllTargets": "Reação de Todos os Alvos"
+    },
+    "tagTeam": {
+     "title": "Dupla",
+     "membersTitle": "Membros"
+    }
+   },
+   "ChatLog": {
+    "rerollActionRoll": "Rolar Ação de Novo",
+    "rerollDamage": "Rolar Dano de Novo",
+    "assignTagRoll": "Definir como Teste em Dupla"
+   },
+   "ConsoleLogs": {
+    "triggerRun": "DH TRIGGER | Item '{item}' no ator '{actor}' executou um gatilho '{trigger}'."
+   },
+   "Countdowns": {
+    "title": "Contagens",
+    "toggleIconMode": "Alternar Só Ícones",
+    "hidden": "Esta contagem está oculta para todos os jogadores.",
+    "hiddenPartial": "Esta contagem está oculta para os jogadores, exceto {players}.",
+    "reveal": "Revelar Contagem",
+    "hide": "Ocultar Contagem",
+    "loop": "Cíclica",
+    "decreasingLoop": "Cíclica Decrescente",
+    "increasingLoop": "Cíclica Crescente",
+    "inherit": "Base"
+   },
+   "EffectsDisplay": {
+    "removeThing": "[Clique Direito] Remover {thing}",
+    "increaseStacks": "[Clique Esquerdo] Aumentar Acúmulos",
+    "decreaseStacks": "[Clique Direito] Reduzir Acúmulos",
+    "appliedBy": "Aplicado por: {by}"
+   },
+   "ItemBrowser": {
+    "title": "Navegador de Compêndios do Daggerheart",
+    "windowTitle": "Navegador de Compêndios",
+    "hint": "Selecione uma Pasta na barra lateral para navegar pelo compêndio",
+    "browserSettings": "Ajustes do Navegador",
+    "columnName": "Nome",
+    "tooltipFilters": "Filtros",
+    "tooltipErase": "Apagar",
+    "difficultyMin": "Dificuldade (Mín.)",
+    "difficultyMax": "Dificuldade (Máx.)",
+    "hitPointsMin": "Pontos de Vida (Mín.)",
+    "hitPointsMax": "Pontos de Vida (Máx.)",
+    "stressMin": "Estresse (Mín.)",
+    "stressMax": "Estresse (Máx.)",
+    "armorScoreMin": "Valor de Armadura (Mín.)",
+    "armorScoreMax": "Valor de Armadura (Máx.)",
+    "levelMin": "Nível (Mín.)",
+    "levelMax": "Nível (Máx.)",
+    "recallCostMin": "Custo de Recup. (Mín.)",
+    "recallCostMax": "Custo de Recup. (Máx.)",
+    "evasionMin": "Evasão (Mín.)",
+    "evasionMax": "Evasão (Máx.)",
+    "spellcasting": "Conjuração",
+    "thresholds": "Limiares",
+    "subtype": "Subtipo",
+    "missing": "<i>Ausente</i>",
+    "folders": {
+     "characters": "Personagens",
+     "adversaries": "Adversários",
+     "ancestries": "Ancestralidades",
+     "equipment": "Equipamento",
+     "classes": "Classes",
+     "subclasses": "Subclasses",
+     "domainCards": "Cartas de Domínio",
+     "communities": "Comunidades",
+     "environments": "Ambientes",
+     "beastforms": "Formas de Fera",
+     "features": "Características",
+     "items": "Itens",
+     "weapons": "Armas",
+     "armors": "Armaduras",
+     "consumables": "Consumíveis",
+     "loots": "Itens",
+     "transformations": "Transformações"
+    }
+   },
+   "Notifications": {
+    "adversaryMissing": "O adversário vinculado não existe no mundo.",
+    "beastformInapplicable": "Uma forma de fera só pode ser aplicada a um Personagem.",
+    "beastformAlreadyApplied": "O personagem já tem uma forma de fera aplicada!",
+    "noTargetsSelected": "Nenhum alvo selecionado.",
+    "noTargetsHit": "Nenhum alvo foi atingido",
+    "attackTargetDoesNotExist": "O token alvo não existe mais",
+    "insufficentAdvancements": "Você não tem avanços suficientes.",
+    "noAssignedPlayerCharacter": "Você não tem personagem atribuído.",
+    "noSelectedToken": "Você não tem token selecionado",
+    "onlyUseableByPC": "Isto só pode ser usado com um token de PJ",
+    "dualityParsing": "Teste de dualidade mal formatado",
+    "fateParsing": "Teste do destino mal formatado",
+    "fateTypeParsing": "Teste do destino mal formatado: tipo de destino inválido. Os tipos válidos são 'Hope' e 'Fear'",
+    "attributeFaulty": "O Atributo informado não existe",
+    "documentDoesNotExist": "O documento não existe.",
+    "domainCardWrongDomain": "Você não tem acesso a esse Domínio",
+    "domainCardToHighLevel": "O nível da Carta de Domínio é alto demais para selecioná-la",
+    "domainCardDuplicate": "Você já tem essa carta de domínio!",
+    "noSelectionsLeft": "Nada mais a selecionar!",
+    "alreadySelectedClass": "Você já tem essa classe!",
+    "classAlreadySelected": "O personagem já tem uma classe",
+    "subclassAlreadySelected": "O personagem já tem uma subclasse para essa classe.",
+    "noClassSelected": "Seu personagem não tem classe selecionada!",
+    "lacksDomain": "Seu personagem não tem o domínio da carta!",
+    "duplicateDomainCard": "Você já tem uma carta de domínio com esse nome!",
+    "missingClassOrSubclass": "O personagem não tem classe e subclasse",
+    "tooHighLevel": "Não é possível passar do nível máximo",
+    "tooLowLevel": "Não é possível ficar abaixo do nível inicial",
+    "subclassNotInClass": "Esta subclasse não pertence à classe selecionada.",
+    "subclassNotInMulticlass": "Esta subclasse não pertence à multiclasse selecionada.",
+    "missingClass": "Você ainda não selecionou uma classe.",
+    "missingMulticlass": "Falta a multiclasse",
+    "wrongDomain": "A carta não é de um dos domínios da sua classe.",
+    "cardTooHighLevel": "O nível da carta é alto demais!",
+    "duplicateCard": "Você não pode selecionar a mesma carta mais de uma vez.",
+    "duplicateCharacter": "Este ator já está na lista de membros do grupo.",
+    "limitedActorsInPartySheet": "Só é possível arrastar atores do tipo {allowedTypes} para a ficha de grupo.",
+    "notPrimary": "A arma não é uma arma primária!",
+    "notSecondary": "A arma não é uma arma secundária!",
+    "itemTooHighTier": "O item deve ser de Patamar 1",
+    "noMoreMoves": "Você não pode selecionar mais movimentos de descanso",
+    "damageAlreadyNone": "O dano já foi reduzido a nenhum",
+    "noAvailableArmorMarks": "Você não tem mais Espaços de Armadura disponíveis",
+    "notEnoughStress": "Você não tem Estresse suficiente",
+    "damageIgnore": "{character} não sofreu dano",
+    "featureIsMissing": "Característica ausente",
+    "actionIsMissing": "Ação ausente",
+    "attackIsMissing": "Ataque ausente",
+    "unownedActionMacro": "Não é possível criar uma macro de Uso para uma Ação que não é do seu personagem",
+    "unownedAttackMacro": "Não é possível criar uma macro de Uso para um Ataque que não pertence a um de seus personagens",
+    "featureNotHope": "Esta característica é usada como algo diferente de uma característica de Esperança e não pode ser usada aqui.",
+    "featureNotClass": "Esta característica é usada como algo diferente de uma característica de Classe e não pode ser usada aqui.",
+    "featureNotPrimary": "Esta característica é usada como algo diferente de uma característica Primária e não pode ser usada aqui.",
+    "featureNotSecondary": "Esta característica é usada como algo diferente de uma característica Secundária e não pode ser usada aqui.",
+    "featureNotFoundation": "Esta característica é usada como algo diferente de uma característica de Fundação e não pode ser usada aqui.",
+    "featureNotSpecialization": "Esta característica é usada como algo diferente de uma característica de Especialização e não pode ser usada aqui.",
+    "featureNotMastery": "Esta característica é usada como algo diferente de uma característica de Maestria e não pode ser usada aqui.",
+    "beastformMissingEffect": "Falta o Efeito de Forma de Fera na forma. Não pode ser usada.",
+    "beastformToManyAdvantages": "Você não pode selecionar mais vantagens.",
+    "beastformToManyFeatures": "Você não pode selecionar mais características.",
+    "beastformEquipWeapon": "Você não pode usar armas em Forma de Fera.",
+    "loadoutMaxReached": "Você atingiu o tamanho máximo da mão. Para adicionar mais, mova ao menos uma carta de domínio para o cofre.",
+    "domainMaxReached": "Você atingiu o máximo de domínios da classe. Aumente o limite nos ajustes de homebrew, se quiser.",
+    "insufficientResources": "Você não tem recursos suficientes para usar essa ação.",
+    "actionNoUsesRemaining": "Essa ação não tem mais usos.",
+    "multiclassAlreadyPresent": "Você já tem classe e multiclasse",
+    "subclassesAlreadyPresent": "Você já tem subclasse de classe e de multiclasse",
+    "noDiceSystem": "O sistema de dados selecionado, {system}, não tem um dado de {faces} faces",
+    "gmMenuRefresh": "Você recarregou todas as ações e recursos {types}",
+    "gmRequired": "Esta ação requer um Mestre conectado",
+    "gmOnly": "Só o Mestre pode acessar isto",
+    "noActorOwnership": "Você não tem permissão para este personagem",
+    "documentIsMissing": "O documento {documentType} não existe no mundo.",
+    "tokenActorMissing": "{name} está sem Ator",
+    "tokenActorsMissing": "[{names}] sem Atores",
+    "domainTouchRequirement": "Esta carta de domínio requer {nr} cartas de {domain} na mão para ser usada",
+    "knowTheTide": "Conhecer a Maré ganhou um marcador",
+    "lackingItemTransferPermission": "O usuário {user} não tem a permissão de proprietário necessária para transferir itens para {target}",
+    "noTokenTargeted": "Nenhum token marcado como alvo",
+    "behaviorRegionRequiresGM": "Criar uma Região com Comportamento anexado requer um Mestre conectado",
+    "comboDiceOnlyTwoDiceError": "Os dados de combo só funcionam com um único par de dois dados",
+    "reloadRequired": "É preciso recarregar {weapon} para usar!",
+    "partnerRequired": "É preciso atribuir um parceiro para usar esta ação.",
+    "actorMissing": "O ator {actorName} não pôde sofrer dano porque não existe mais",
+    "outdatedModules": "Alguns de seus módulos são incompatíveis e causarão problemas no sistema. Desative os seguintes módulos: {modules}",
+    "damageReductionDialogOpened": "A janela de Redução de Dano foi aberta para {user}"
+   },
+   "Progress": {
+    "migrationLabel": "Migrando o sistema. Aguarde e não feche o Foundry."
+   },
+   "Sidebar": {
+    "actorDirectory": {
+     "tier": "{type} de Patamar {tier}",
+     "character": "Personagem de Nível {level}",
+     "companion": "Nível {level} - {partner}",
+     "companionNoPartner": "Sem Parceiro",
+     "duplicateToNewTier": "Duplicar em Novo Patamar",
+     "activateParty": "Tornar Grupo Ativo",
+     "partyIsActive": "Ativo",
+     "createAdversary": "Criar Adversário",
+     "pickTierTitle": "Escolha um novo patamar para este adversário"
+    },
+    "daggerheartMenu": {
+     "title": "Menu Daggerheart",
+     "startSession": "Iniciar Sessão",
+     "startScene": "Iniciar Cena"
+    }
+   },
+   "Tooltip": {
+    "disableEffect": "Desativar Efeito",
+    "enableEffect": "Ativar Efeito",
+    "edit": "Editar",
+    "openItemWorld": "Abrir Item do Mundo",
+    "openActorWorld": "Abrir Ator do Mundo",
+    "sendToChat": "Enviar ao Chat",
+    "maxEvasionClassBound": "Sua Evasão base é definida pela classe. Este é o aumento além disso.",
+    "maxHPClassBound": "Seu máximo de PV base é definido pela classe. Este é o aumento além disso.",
+    "moreOptions": "Mais Opções",
+    "equip": "Equipar",
+    "unequip": "Desequipar",
+    "sendToVault": "Enviar ao Cofre",
+    "sendToLoadout": "Enviar à Mão",
+    "makeDeathMove": "Fazer Movimento de Morte",
+    "rangeAndTarget": "Alcance e Alvo",
+    "dragApplyEffect": "Arraste o efeito para aplicá-lo a um ator",
+    "appliedEvenIfSuccessful": "Aplicado mesmo se o teste for bem-sucedido",
+    "pendingSaves": "Testes de Reação Pendentes",
+    "openSheetSettings": "Abrir Ajustes",
+    "compendiumBrowser": "Navegador de Compêndios",
+    "rulesOn": "Regras Ativas",
+    "rulesOff": "Regras Inativas",
+    "remainingUses": "Usos recarregam em: {type}",
+    "rightClickExtend": "Clique Direito para expandir",
+    "companionPartnerLevelBlock": "O companheiro precisa de um parceiro atribuído para subir de nível.",
+    "configureAttribution": "Configurar Atribuição",
+    "configureLevelupOptions": "Configurar Subida de Nível",
+    "deleteItem": "Excluir Item",
+    "immune": "Imune",
+    "middleClick": "[Clique do Meio] Manter a dica aberta",
+    "tokenSize": "O tamanho do token usado na cena",
+    "previewTokenHelp": "Clique esquerdo posiciona, direito cancela",
+    "suppressedEffect": {
+     "general": "Este efeito está suprimido",
+     "invalid": "Este efeito está suprimido por causa de condicionais",
+     "unequipped": "Este efeito está suprimido porque o item não está equipado"
+    },
+    "toggleVersatile": "Alternar Versátil"
+   }
+  }
+ }
+}

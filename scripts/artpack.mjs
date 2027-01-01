@@ -21,7 +21,22 @@ export function swap(img) {
     const m = typeof img === 'string' && RX.exec(img), k = m && kinds().find(x => x.startsWith(m[1]));
     return k ? `${DIR}/${m[1]}/${m[2]}.webp?${k.split(':')[1]}` : img;
 }
-export const registerArtSetting = () => game.settings.settings.has(`${MOD}.artpack`) || game.settings.register(MOD, 'artpack', { scope: 'world', config: false, type: String, default: '', requiresReload: true });
+export function registerArtSetting() {
+    if (!game.settings.menus.has(`${MOD}.art`)) {
+        class ArtMenu extends foundry.applications.api.ApplicationV2 { async render() { openArt(); return this; } }
+        game.settings.registerMenu(MOD, 'art', { name: 'KH.Art.title', label: 'KH.Art.go', hint: 'KH.Art.text', icon: 'fa-solid fa-image', type: ArtMenu, restricted: true });
+        game.settings.register(MOD, 'artAsked', { scope: 'world', config: false, type: Boolean, default: false });
+    }
+    artSetting();
+}
+/** Uma vez por mundo, lembra o Mestre de importar os cartazes. */
+export async function remind() {
+    if (!game.user.isActiveGM || !isKH() || kinds().length > 1 || get('artAsked')) return;
+    const yes = await foundry.applications.api.DialogV2.confirm({ window: { title: L('Art.title') }, classes: ['kh-app'], rejectClose: false, content: `<p>${L('Art.remind')}</p>`, yes: { label: L('Art.now') }, no: { label: L('Art.later') } });
+    await game.settings.set(MOD, 'artAsked', true);
+    if (yes) openArt();
+}
+const artSetting = () => game.settings.settings.has(`${MOD}.artpack`) || game.settings.register(MOD, 'artpack', { scope: 'world', config: false, type: String, default: '', requiresReload: true });
 
 export function install() {
     const proto = CONFIG.Item.documentClass.prototype, original = proto.__khPrep ?? proto.prepareBaseData;

@@ -50,7 +50,7 @@ const RULES = {
     ],
     pt: [
         [/\b(?:de |da )?Conjura[cç][aã]o\b/g, m => (/^d/.test(m) ? 'de Foco' : 'Foco')], [/\bconjura[cç][aã]o\b/g, 'foco'],
-        [/\bMágic[oa]s?\b/g, 'da Força'], [/\bmágic[oa]s?\b/g, 'da Força'], [/\bMagia\b/g, 'Técnica'], [/\bmagia\b/g, 'técnica'], [/^Mág$/g, 'For'],
+        [/^Mágic[oa]$/g, 'Força'], [/^mágic[oa]$/g, 'da Força'], [/\bMágic[oa]s?\b/g, 'da Força'], [/\bmágic[oa]s?\b/g, 'da Força'], [/\bMagia\b/g, 'Técnica'], [/\bmagia\b/g, 'técnica'], [/^Mág$/g, 'For'],
         [/\bGrimórios\b/g, 'Kits'], [/\bGrimório\b/g, 'Kit'], [/\bgrimório\b/g, 'kit'],
         [/\bFeitiços\b/g, 'Técnicas'], [/\bFeitiço\b/g, 'Técnica'], [/\bfeitiços\b/g, 'técnicas'], [/\bfeitiço\b/g, 'técnica'],
         [/\bOuro\b/g, 'Créditos'], [/\bouro\b/g, 'créditos']
