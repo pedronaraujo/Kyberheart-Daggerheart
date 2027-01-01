@@ -11,6 +11,9 @@ Módulo para o sistema **Daggerheart (Foundryborne)** que transforma a mesa em *
 - 8 droides companheiros com melhorias e peculiaridades
 - Painel de Operações: perseguição, salto, invasão de sistemas, caçada, abordagem, Calor, esquadrão, contrabando, dívidas, projetos kyber e tabelas
 - Lado sombrio e cristais kyber automatizados
+- Nove fundos para a ficha (menu ⋮ da ficha, Fundo da ficha) e padrão por jogador nas configurações
+- Traits e equipamento sugeridos mudam conforme a subclasse escolhida
+- Artes dos Criadores: recorta os cartazes de classes e ancestralidades e guarda as imagens só no servidor da mesa
 - Tradutor de Aurebesh: chat, journal e holograma
 
 Instalação: cole no Foundry `https://github.com/pedronaraujo/kyberheart-daggerheart/releases/latest/download/module.json`
