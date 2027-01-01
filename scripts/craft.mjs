@@ -372,8 +372,10 @@ export function createCraftSheet() {
             await super._onRender?.(ctx, opts);
             const el = this.element, a = this.document;
             el.classList.toggle('kh-light', get('frame') === 'light');
-            const q = (s, ev, f) => el.querySelectorAll(s).forEach(n => n.addEventListener(ev, e => f(n, e)));
+            const q0 = s => el.querySelectorAll(s), q = (s, ev, f) => el.querySelectorAll(s).forEach(n => n.addEventListener(ev, e => f(n, e)));
             const c = () => craftOf(a);
+            // quem ocupa um posto age mesmo sem ser dono da nave; o sistema trava o formulario inteiro
+            if (!this.isEditable) q0('[data-tab2],[data-act],[data-fire]').forEach(b => (b.disabled = false));
             q('[data-tab2]', 'click', n => { this.tab = n.dataset.tab2; this.render(); });
             q('[data-img]', 'click', () => this.isEditable && new (foundry.applications.apps.FilePicker.implementation)({ type: 'image', current: a.img, callback: p => a.update({ img: p, 'prototypeToken.texture.src': p }) }).render({ force: true }));
             q('.pips i', 'click', (n) => {
