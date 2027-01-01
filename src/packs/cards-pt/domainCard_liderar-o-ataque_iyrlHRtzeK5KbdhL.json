@@ -1,0 +1,117 @@
+{
+ "_id": "iyrlHRtzeK5KbdhL",
+ "name": "Liderar o Ataque",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 39000,
+ "system": {
+  "description": "<p><em>Você acerta primeiro, e o esquadrão entra atrás de você.</em></p><p>Quando você causar dano a um adversário, pode <strong>marcar um Estresse</strong> e descrever como incentiva seus aliados. O próximo PJ a fazer um ataque contra esse adversário pode limpar um Estresse ou ganhar uma Esperança.</p>",
+  "domain": "kh-command",
+  "recallCost": 3,
+  "level": 9,
+  "type": "ability",
+  "actions": {
+   "ovN0Wi3zCKxrZJhR": {
+    "type": "effect",
+    "_id": "ovN0Wi3zCKxrZJhR",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "iKjh995wH64rg4MT",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 44,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Liderar o Ataque",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+   "transfer": false,
+   "_id": "iKjh995wH64rg4MT",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!iyrlHRtzeK5KbdhL.iKjh995wH64rg4MT"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "lead-the-charge"
+  }
+ },
+ "_key": "!items!iyrlHRtzeK5KbdhL"
+}

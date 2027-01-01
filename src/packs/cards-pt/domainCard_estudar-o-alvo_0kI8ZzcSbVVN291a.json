@@ -1,0 +1,45 @@
+{
+ "_id": "0kI8ZzcSbVVN291a",
+ "name": "Estudar o Alvo",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "5ZsNnxr1bbEddDFG",
+ "sort": 102000,
+ "system": {
+  "description": "<p><em>Você observa de um esconderijo até saber como eles se movem.</em></p><p>Quando você passar alguns minutos observando uma criatura sem ser notado, coloque nesta carta uma quantidade de marcadores igual ao seu Instinto. Quando fizer um teste de ação contra essa criatura, você pode gastar qualquer quantidade de marcadores depois do teste para ganhar um bônus de +1 para cada marcador gasto. Quando começar a observar uma criatura diferente ou fizer um descanso longo, remova todos os marcadores não gastos.</p>",
+  "domain": "kh-hunt",
+  "recallCost": 2,
+  "level": 9,
+  "type": "ability",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 53,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": {
+   "type": "simple",
+   "value": 0,
+   "max": "@system.traits.instinct.value",
+   "icon": "fa-solid fa-circle-dot",
+   "recovery": "longRest",
+   "progression": "decreasing",
+   "diceStates": {},
+   "dieFaces": "d4"
+  },
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "study-the-target"
+  }
+ },
+ "_key": "!items!0kI8ZzcSbVVN291a"
+}

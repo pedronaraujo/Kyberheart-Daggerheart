@@ -1,0 +1,29 @@
+{
+ "_id": "rfvImjPu5rhPUDxb",
+ "name": "Lote",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 2000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 34,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Fazer parte de um Lote significa que você foi cultivado e treinado ao lado de irmãos idênticos nas instalações de clonagem de Kamino, ou criado em um programa militar igualmente rígido. Desde os primeiros dias, você fez exercícios, estudou táticas e aprendeu a agir como parte de uma unidade. Seus companheiros de lote eram sua única família, e você conhece o preço de cumprir ordens como ninguém. Muitos dos que deixaram o programa ainda verificam os cantos, contam as saídas e ficam em posição de sentido sem perceber.</p><p>Os membros do Lote costumam ser diligentes, eficientes, leais, pragmáticos, firmes e cansados.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.YUEvTFmjpaTN42Gn"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "batch"
+  }
+ },
+ "effects": [],
+ "_key": "!items!rfvImjPu5rhPUDxb"
+}

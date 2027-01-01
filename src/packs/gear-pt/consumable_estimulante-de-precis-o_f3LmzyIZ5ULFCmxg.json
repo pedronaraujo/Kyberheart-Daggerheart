@@ -1,0 +1,30 @@
+{
+ "_id": "f3LmzyIZ5ULFCmxg",
+ "name": "Estimulante de Precisão",
+ "type": "consumable",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "folder": "E4pVMb7lECYvquS9",
+ "sort": 3400,
+ "system": {
+  "description": "<p>Ganhe +1 de bônus na Proficiência no seu próximo ataque bem-sucedido.</p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "consumeOnUse": true
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 35,
+   "rarity": "rare"
+  }
+ },
+ "_key": "!items!f3LmzyIZ5ULFCmxg"
+}

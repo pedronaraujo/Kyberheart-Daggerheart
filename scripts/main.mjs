@@ -95,7 +95,16 @@ function menuButton(el) {
 
 Hooks.once('init', () => start());
 Hooks.once('i18nInit', () => Mode.applyTerms());
+/** O modulo do Core Book tambem se registra como ficha padrao: no modo Kyberheart, a nossa vem primeiro. */
+function claimDefault() {
+    if (!isKH()) return;
+    const C = CONFIG.Actor.sheetClasses.character, mine = Object.keys(C).find(k => k.startsWith(`${MOD}.`));
+    const chosen = game.settings.get('core', 'sheetClasses')?.Actor?.character;
+    if (mine && (!chosen || !C[chosen])) for (const k in C) C[k].default = k === mine;
+}
+Hooks.once('setup', claimDefault);
 Hooks.once('ready', () => {
+    claimDefault();
     game.socket.on(`module.${MOD}`, d => d?.type === 'holo' && showHolo(d));
     console.log(`${MOD} | pronto (${get('mode')})`);
 });
@@ -108,4 +117,5 @@ export async function devBoot(base) {
     for (const css of ['styles/kh-sheet.css', 'styles/kh.css']) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = path(css); document.head.append(l); }
     start(true);
     Mode.applyTerms();
+    claimDefault();
 }

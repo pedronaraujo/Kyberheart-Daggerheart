@@ -1,0 +1,436 @@
+{
+ "_id": "PVqVnuFtOdeWP01S",
+ "name": "Médico de Campo",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 192000,
+ "system": {
+  "description": "<p><em>Você trabalha rápido, sob fogo, com o que houver no kit.</em></p><p>Faça um <strong>Teste de Foco (13)</strong> tendo como alvo uma criatura ou droide em alcance Adjacente que não seja você. Em um sucesso, <strong>marque um Estresse</strong> para limpar 2 Pontos de Vida ou 2 de Estresse no alvo. Em uma falha, <strong>marque um Estresse</strong> para limpar um Ponto de Vida ou um Estresse no alvo. Você não pode tratar o mesmo alvo novamente até o seu próximo descanso longo.</p>",
+  "domain": "kh-tech",
+  "recallCost": 1,
+  "level": 2,
+  "type": "spell",
+  "actions": {
+   "hRwyRcqlpUCIE8Kl": {
+    "type": "attack",
+    "_id": "hRwyRcqlpUCIE8Kl",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "FMpJ7LpakARMFUee",
+      "onSave": false
+     }
+    ],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 13,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "melee",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "8huIEL80Lw0qB3VJ": {
+    "type": "healing",
+    "_id": "8huIEL80Lw0qB3VJ",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "consumeOnSuccess": true,
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "hitPoints": {
+       "resultBased": false,
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "hitPoints",
+       "base": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "melee",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "58Aw1D6FLnfHP8CA": {
+    "type": "healing",
+    "_id": "58Aw1D6FLnfHP8CA",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "hitPoints": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "2"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "hitPoints",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "melee",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "hH0HXrpJhefbd0a7": {
+    "type": "healing",
+    "_id": "hH0HXrpJhefbd0a7",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "stress": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "stress",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "b9RcGpNhhlbziLWl": {
+    "type": "healing",
+    "_id": "b9RcGpNhhlbziLWl",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "stress": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "2"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "stress",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "melee",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 66,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Médico de Campo",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "transfer": false,
+   "_id": "FMpJ7LpakARMFUee",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!PVqVnuFtOdeWP01S.FMpJ7LpakARMFUee"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "field-medic"
+  }
+ },
+ "_key": "!items!PVqVnuFtOdeWP01S"
+}

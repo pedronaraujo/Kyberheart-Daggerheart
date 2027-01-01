@@ -1,0 +1,27 @@
+{
+ "_id": "i38KUTKoHkUVSMzf",
+ "name": "Linguagem de Lekku",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 151,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Seus lekku transmitem emoções e mensagens simples por movimentos sutis. Você pode se comunicar em silêncio com aliados em alcance Próximo que consigam ver você, e tem vantagem em Testes de Instinto para ler as emoções de qualquer um cuja linguagem corporal você consiga observar.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!i38KUTKoHkUVSMzf"
+}

@@ -1,0 +1,75 @@
+{
+ "_id": "uNLLLlcDqYsvRR3r",
+ "name": "Ler o Voo Deles",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 130000,
+ "system": {
+  "description": "<p><em>Você os observou por tempo suficiente para saber qual será o próximo movimento deles.</em></p><p>Depois que uma nave ou veículo inimigo que você consiga ver fizer um ataque ou uma manobra, você pode <strong>marcar um Estresse</strong> para ler o voo dele. Até o fim da cena, sua nave ou veículo ganha +2 de bônus na Evasão contra os ataques desse inimigo. Esse bônus não acumula consigo mesmo.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 1,
+  "level": 2,
+  "type": "ability",
+  "actions": {
+   "DRTYRfsVNAjSlu3w": {
+    "type": "effect",
+    "_id": "DRTYRfsVNAjSlu3w",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 57,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "read-their-flying"
+  }
+ },
+ "_key": "!items!uNLLLlcDqYsvRR3r"
+}

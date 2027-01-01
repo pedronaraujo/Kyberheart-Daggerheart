@@ -1,0 +1,29 @@
+{
+ "_id": "UJZN4pVoAPDHHydm",
+ "name": "Sindicato do Crime",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 14000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Fazer parte de um Sindicato do Crime significa que você cresceu no submundo da galáxia, entre os cartéis Hutt e os bandos menores que respondem a eles. Rotas de especiaria, esquemas de extorsão e contrabando eram o negócio da família. Um membro do sindicato pode ser qualquer um, do herdeiro de um chefão do crime a um mensageiro de rua, mas todos vivem sob códigos cobrados com rapidez e sem piedade.</p><p>Os membros do Sindicato do Crime costumam ser calculistas, charmosos, implacáveis, oportunistas, astutos e tenazes.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.c5nW4ufyzlUFcqBz"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "syndicate"
+  }
+ },
+ "effects": [],
+ "_key": "!items!UJZN4pVoAPDHHydm"
+}

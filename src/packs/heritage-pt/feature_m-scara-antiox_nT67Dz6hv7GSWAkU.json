@@ -1,0 +1,27 @@
+{
+ "_id": "nT67Dz6hv7GSWAkU",
+ "name": "Máscara Antiox",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 71,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Enquanto você usar sua máscara e seus óculos, gás tóxico e venenos no ar não afetam você, e fumaça, poeira e luz intensa nunca impõem desvantagem aos seus testes.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!nT67Dz6hv7GSWAkU"
+}

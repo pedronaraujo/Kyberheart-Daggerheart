@@ -1,0 +1,123 @@
+{
+ "_id": "9dVUCK7W5GXrMptN",
+ "name": "Eletrovara Avançado",
+ "type": "weapon",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "folder": "AbRJsvdgnAUBwDFQ",
+ "sort": 13000,
+ "system": {
+  "description": "<p><em>Gungan electropole</em></p>",
+  "actions": {},
+  "tier": 3,
+  "equipped": false,
+  "secondary": false,
+  "burden": "twoHanded",
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "_id": "lxs3Sc4fGfDjYZbU",
+   "baseAction": true,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryClose",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": "presence",
+    "difficulty": null,
+    "bonus": null,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 9
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   },
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": []
+  },
+  "rules": {
+   "attack": {
+    "roll": {
+     "trait": null
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 93,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "khStunning": {
+    "value": "khStunning",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "electropole"
+  }
+ },
+ "_key": "!items!9dVUCK7W5GXrMptN"
+}

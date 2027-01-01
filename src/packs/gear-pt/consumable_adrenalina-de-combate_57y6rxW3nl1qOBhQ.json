@@ -1,0 +1,107 @@
+{
+ "_id": "57y6rxW3nl1qOBhQ",
+ "name": "Adrenalina de Combate",
+ "type": "consumable",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "folder": "E4pVMb7lECYvquS9",
+ "sort": 1400,
+ "system": {
+  "description": "<p>Limpe 1d6 de Estresse.</p>",
+  "quantity": 1,
+  "actions": {
+   "4sZog6UdvuNFWUXP": {
+    "type": "healing",
+    "_id": "4sZog6UdvuNFWUXP",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "quantity",
+      "value": 1,
+      "step": null,
+      "itemId": "57y6rxW3nl1qOBhQ",
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Recuperar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "range": "",
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {
+      "stress": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1d6"
+        },
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "stress",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "consumeOnUse": true
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 15,
+   "rarity": "uncommon"
+  }
+ },
+ "_key": "!items!57y6rxW3nl1qOBhQ"
+}

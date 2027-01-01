@@ -1,0 +1,29 @@
+{
+ "_id": "hI0CXZKOVubWIV9B",
+ "name": "Mar de Dunas",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 11000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Fazer parte do Mar de Dunas significa que você cresceu em um mundo desértico como Tatooine ou Geonosis, onde a água é escassa e os sóis são implacáveis. Fazendeiros de umidade, catadores, mercadores e nômades aprendem as mesmas lições: leia o vento, racione cada gota e depene os destroços antes que outro o faça. O povo do deserto desconfia de estranhos e sabe a que distância fica o próximo povoado.</p><p>O povo do Mar de Dunas costuma ser resistente, independente, paciente, engenhoso, teimoso e de poucas palavras.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.tv7YAqutRXPYfLqA"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "dune-sea"
+  }
+ },
+ "effects": [],
+ "_key": "!items!hI0CXZKOVubWIV9B"
+}

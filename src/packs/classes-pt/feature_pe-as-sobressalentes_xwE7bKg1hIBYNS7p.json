@@ -1,0 +1,151 @@
+{
+ "_id": "xwE7bKg1hIBYNS7p",
+ "name": "Peças Sobressalentes",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "Letb13knekjciqao",
+ "sort": 11,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 28,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você começa com uma quantidade de marcadores de Peças igual ao seu Conhecimento (mínimo 1) e ganha essa mesma quantidade no fim de cada descanso. Quando dedicar alguns minutos a desmontar um droide, veículo ou máquina destroçada, ganhe mais um. Você pode ter até 6. Gaste um marcador para fazer uma das opções a seguir:</p><p><strong>Improvisar:</strong> Monte na gambiarra uma ferramenta, peça ou dispositivo comum que a situação exija. O item quebra após um uso.</p><p><strong>Impulso:</strong> Ajuste uma arma empunhada por você ou por um aliado em alcance Adjacente. O próximo ataque bem-sucedido dela antes do seu próximo descanso adiciona um <strong>d6</strong> à rolagem de dano. No nível 5, é um <strong>d8</strong>. Uma arma só pode ter um Impulso por vez.</p><p><strong>Dar a Volta no Problema:</strong> Ganhe vantagem em um teste para consertar, modificar, desativar ou invadir tecnologia.</p>",
+  "gmNotes": "",
+  "resource": {
+   "type": "simple",
+   "value": 0,
+   "max": "6",
+   "icon": "fa-solid fa-gears",
+   "recovery": null,
+   "progression": "decreasing",
+   "diceStates": {},
+   "dieFaces": "d4"
+  },
+  "actions": {
+   "2bm0eUdKFFrX8T2h": {
+    "type": "effect",
+    "_id": "2bm0eUdKFFrX8T2h",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "resource",
+      "value": 1,
+      "step": null,
+      "itemId": "xwE7bKg1hIBYNS7p",
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Improvisar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "Uurdy8viUniADiM2": {
+    "type": "effect",
+    "_id": "Uurdy8viUniADiM2",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "resource",
+      "value": 1,
+      "step": null,
+      "itemId": "xwE7bKg1hIBYNS7p",
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Impulso",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "IUsMC0BcpNBJ1v6e": {
+    "type": "effect",
+    "_id": "IUsMC0BcpNBJ1v6e",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "resource",
+      "value": 1,
+      "step": null,
+      "itemId": "xwE7bKg1hIBYNS7p",
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Dar a Volta no Problema",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!xwE7bKg1hIBYNS7p"
+}

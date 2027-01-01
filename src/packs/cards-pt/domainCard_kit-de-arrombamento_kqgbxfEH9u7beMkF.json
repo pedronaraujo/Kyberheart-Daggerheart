@@ -1,0 +1,143 @@
+{
+ "_id": "kqgbxfEH9u7beMkF",
+ "name": "Kit de Arrombamento",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 202000,
+ "system": {
+  "description": "<p><em>Nenhuma porta fica fechada por muito tempo.</em></p><p><strong><em>Cortador de Plasma:</em></strong> Faça um <strong>Teste de Foco (13)</strong>. Uma vez por descanso, em um sucesso, você abre a fogo uma brecha em uma parede, porta ou casco em alcance Próximo, mesmo no meio de um combate. Ela é larga o bastante para a tripulação inteira, e cada adversário em alcance Muito Próximo da brecha marca um Estresse.</p><p><strong><em>Anulação Mestra:</em></strong> Faça um <strong>Teste de Foco (14)</strong>. Uma vez por descanso longo, em um sucesso, abra todas as portas trancadas, escotilhas e sistemas de segurança em alcance Próximo. Eles permanecem abertos até o seu próximo descanso.</p>",
+  "domain": "kh-tech",
+  "recallCost": 0,
+  "level": 7,
+  "type": "grimoire",
+  "actions": {
+   "34TKVOyQS6ql7jxh": {
+    "type": "attack",
+    "_id": "34TKVOyQS6ql7jxh",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Cortador de Plasma",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 13,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   },
+   "wsHcSiuTfG5o6gnu": {
+    "type": "attack",
+    "_id": "wsHcSiuTfG5o6gnu",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Anulação Mestra",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 14,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 68,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "breaching-kit"
+  }
+ },
+ "_key": "!items!kqgbxfEH9u7beMkF"
+}

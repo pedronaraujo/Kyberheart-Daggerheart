@@ -1,0 +1,27 @@
+{
+ "_id": "6P4AVv4lWBNKL5Ej",
+ "name": "Sigam-me",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "S2ewTxxoUZ52vUf5",
+ "sort": 120,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 15,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você tiver um sucesso com Esperança em um Teste de Presença durante o combate, escolha um aliado. Ele pode se mover imediatamente para qualquer ponto em alcance Distante sem teste.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!6P4AVv4lWBNKL5Ej"
+}

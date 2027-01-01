@@ -1,0 +1,90 @@
+{
+ "_id": "SFGDOTacFgXqA1qf",
+ "name": "Truque Mental",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 44000,
+ "system": {
+  "description": "<p><em>Uma voz calma, um pequeno gesto, e o guarda do posto de controle manda você passar.</em></p><p>Faça um <strong>Teste de Foco</strong> contra um alvo em alcance Próximo que possa ouvir você. Em um sucesso, ele aceita temporariamente uma afirmação ou sugestão simples sua, desde que ela não coloque a ele ou aos aliados dele em perigo evidente. Quando o efeito termina, ele não percebe que foi influenciado.</p><p>Droides são imunes a esta Técnica, e o Mestre pode decidir que alguns seres de vontade forte também são.</p>",
+  "domain": "kh-force",
+  "recallCost": 0,
+  "level": 1,
+  "type": "spell",
+  "actions": {
+   "5vQ4SlZGV8Ds7gvs": {
+    "type": "attack",
+    "_id": "5vQ4SlZGV8Ds7gvs",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 45,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "mind-trick"
+  }
+ },
+ "_key": "!items!SFGDOTacFgXqA1qf"
+}

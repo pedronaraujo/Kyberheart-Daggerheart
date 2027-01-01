@@ -1,0 +1,67 @@
+{
+ "_id": "sfJ1naFeepnbRVSj",
+ "name": "Mochila a Jato",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "FIv0H5acXdU65r4o",
+ "sort": 1700,
+ "system": {
+  "description": "<p>Marque um Estresse para voar até um ponto em alcance Distante.</p><p><em>1 bolsa</em></p>",
+  "quantity": 1,
+  "actions": {
+   "mtWFrgAuOol4QNZM": {
+    "type": "effect",
+    "_id": "mtWFrgAuOol4QNZM",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "price": "1 bag"
+  }
+ },
+ "_key": "!items!sfJ1naFeepnbRVSj"
+}

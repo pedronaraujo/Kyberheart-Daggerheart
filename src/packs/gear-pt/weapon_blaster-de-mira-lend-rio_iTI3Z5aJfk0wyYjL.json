@@ -1,0 +1,123 @@
+{
+ "_id": "iTI3Z5aJfk0wyYjL",
+ "name": "Blaster de Mira Lendário",
+ "type": "weapon",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "folder": "6aU57ZWQownh0spP",
+ "sort": 14300,
+ "system": {
+  "description": "<p><em>DLT-19x</em></p>",
+  "actions": {},
+  "tier": 4,
+  "equipped": false,
+  "secondary": false,
+  "burden": "twoHanded",
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "_id": "ESZ9dsJbCkZG9306",
+   "baseAction": true,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryFar",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": "knowledge",
+    "difficulty": null,
+    "bonus": null,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": 9
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   },
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": []
+  },
+  "rules": {
+   "attack": {
+    "roll": {
+     "trait": null
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 93,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "powerful": {
+    "value": "powerful",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "targeting-blaster"
+  }
+ },
+ "_key": "!items!iTI3Z5aJfk0wyYjL"
+}

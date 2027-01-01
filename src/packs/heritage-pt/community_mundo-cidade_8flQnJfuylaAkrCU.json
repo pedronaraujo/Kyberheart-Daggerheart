@@ -1,0 +1,29 @@
+{
+ "_id": "8flQnJfuylaAkrCU",
+ "name": "Mundo-Cidade",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 7000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Vir de um Mundo-Cidade significa que você cresceu em um planeta-cidade como Coruscant, onde os prédios cobrem todos os continentes e o nível do solo não vê a luz do sol há séculos. Você aprendeu a ler as rotas de tráfego, os mapas de turboelevadores e o humor instável de um bilhão de desconhecidos. Alguns habitantes dos mundos-cidade vivem em torres acima das nuvens; outros nunca saem dos níveis inferiores. De um jeito ou de outro, você sabe que dá para encontrar qualquer coisa na cidade, desde que saiba a quem perguntar.</p><p>Quem vive na cidade costuma ser cosmopolita, calejado, rápido, sagaz, malandro e incansável.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.Z8KeUTU8zM9Qe5WZ"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "city-world"
+  }
+ },
+ "effects": [],
+ "_key": "!items!8flQnJfuylaAkrCU"
+}

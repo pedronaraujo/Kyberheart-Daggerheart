@@ -1,0 +1,59 @@
+{
+ "_id": "nOyW6kRjha5QsNSE",
+ "name": "Bloqueador de Sinal",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "awy7gvyLmGR3ceLP",
+ "sort": 6200,
+ "system": {
+  "description": "<p>Uma vez por descanso longo, ligue o aparelho: comunicadores em alcance Próximo não conseguem transmitir nem receber até o fim da cena, inclusive os seus.</p>",
+  "quantity": 1,
+  "actions": {
+   "r2mp2OwOvfMLubuu": {
+    "type": "effect",
+    "_id": "r2mp2OwOvfMLubuu",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 3,
+   "table": "more"
+  }
+ },
+ "_key": "!items!nOyW6kRjha5QsNSE"
+}

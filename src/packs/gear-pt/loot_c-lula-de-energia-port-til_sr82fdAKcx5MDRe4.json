@@ -1,0 +1,28 @@
+{
+ "_id": "sr82fdAKcx5MDRe4",
+ "name": "Célula de Energia Portátil",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "FIv0H5acXdU65r4o",
+ "sort": 1400,
+ "system": {
+  "description": "<p>Equipamento de energia</p><p><em>1 punhado</em></p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "price": "1 handful"
+  }
+ },
+ "_key": "!items!sr82fdAKcx5MDRe4"
+}

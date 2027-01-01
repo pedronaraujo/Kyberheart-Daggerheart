@@ -1,0 +1,84 @@
+{
+ "_id": "657Iqg9ptTPsdADA",
+ "name": "Surto de Adrenalina",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 160000,
+ "system": {
+  "description": "<p><em>Seu coração dispara, e o mundo desacelera.</em></p><p>Uma vez por descanso longo, <strong>marque um Estresse</strong> para se lançar em uma explosão de instinto e adrenalina. Coloque um <strong>d6</strong> nesta carta com o valor 1 virado para cima.</p><p>Enquanto o Dado de Surto estiver ativo, você soma o valor dele a todo teste de ação que fizer. Depois de somar o valor a um teste, aumente o valor do Dado de Surto em um. Quando o valor do dado fosse passar de 6 ou você fizer um descanso, o surto termina e você precisa <strong>marcar um Estresse adicional</strong>.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 2,
+  "level": 7,
+  "type": "spell",
+  "actions": {
+   "P5B6YIOzTS3R0Q5U": {
+    "type": "effect",
+    "_id": "P5B6YIOzTS3R0Q5U",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 62,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": {
+   "type": "simple",
+   "value": 0,
+   "max": "6",
+   "icon": "",
+   "recovery": null,
+   "progression": "increasing",
+   "diceStates": {},
+   "dieFaces": "d4"
+  },
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "adrenaline-surge"
+  }
+ },
+ "_key": "!items!657Iqg9ptTPsdADA"
+}

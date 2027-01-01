@@ -1,0 +1,27 @@
+{
+ "_id": "heHcfPBbWBnWZrWw",
+ "name": "Inescapável",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "nKSgIZ70cKt5y7NH",
+ "sort": 101,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 11,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Um adversário que você Imobilizar precisa marcar um Estresse quando se livrar da condição.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!heHcfPBbWBnWZrWw"
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "wO8aywWtisuTfQCq",
+ "name": "Estaleiros Orbitais",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 13000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Fazer parte dos Estaleiros Orbitais significa que você cresceu entre os grandes construtores de naves de mundos como Kuat, Mon Cala e Corellia. Você foi criado entre diques secos, estúdios de projeto e voos de teste, onde engenheiros discutiam blindagem de casco no jantar e qualquer criança sabia a classe de uma nave pela silhueta. A gente dos estaleiros é boa em encontrar os pontos fracos no projeto de uma nave.</p><p>O povo dos estaleiros costuma ser inventivo, metódico, meticuloso, orgulhoso, técnico e visionário.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.eQ0Fr7yti1EKZXt2"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "orbital-shipyards"
+  }
+ },
+ "effects": [],
+ "_key": "!items!wO8aywWtisuTfQCq"
+}

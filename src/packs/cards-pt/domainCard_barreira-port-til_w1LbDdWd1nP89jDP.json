@@ -1,0 +1,108 @@
+{
+ "_id": "w1LbDdWd1nP89jDP",
+ "name": "Barreira Portátil",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "8xT4ReqrysmgqFQ1",
+ "sort": 178000,
+ "system": {
+  "description": "<p><em>Dois pilones, um toque no interruptor e uma muralha de energia.</em></p><p>Faça um <strong>Teste de Foco (15)</strong>. Uma vez por descanso em um sucesso, <strong>gaste uma Esperança</strong> para projetar uma barreira de energia temporária entre dois pontos em alcance Distante. Ela pode ter até 15 metros de altura e se formar em qualquer ângulo. Criaturas ou objetos no caminho dela são empurrados para um lado à sua escolha. A barreira permanece até o seu próximo descanso ou até você usar Barreira Portátil novamente.</p>",
+  "domain": "kh-shield",
+  "recallCost": 2,
+  "level": 5,
+  "type": "spell",
+  "actions": {
+   "THcBg3besQlWbBff": {
+    "type": "attack",
+    "_id": "THcBg3besQlWbBff",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "consumeOnSuccess": true,
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": true
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 15,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "range": "",
+    "areas": [
+     {
+      "name": "Manifest Wall",
+      "type": "placed",
+      "shape": "line",
+      "size": "far",
+      "effects": [],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 64,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "deployable-barrier"
+  }
+ },
+ "_key": "!items!w1LbDdWd1nP89jDP"
+}

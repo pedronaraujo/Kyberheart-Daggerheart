@@ -1,0 +1,27 @@
+{
+ "_id": "fGNtX8VkyULg1C4X",
+ "name": "Porta dos Fundos",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "Letb13knekjciqao",
+ "sort": 121,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 29,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você tiver sucesso com Esperança em um teste para invadir um sistema, pode deixar uma porta dos fundos. Uma vez antes do fim da sessão, você pode acessar esse sistema de novo de qualquer lugar com sinal de comunicador, sem teste.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!fGNtX8VkyULg1C4X"
+}

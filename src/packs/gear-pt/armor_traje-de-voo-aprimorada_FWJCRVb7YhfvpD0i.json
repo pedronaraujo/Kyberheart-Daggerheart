@@ -1,0 +1,93 @@
+{
+ "_id": "FWJCRVb7YhfvpD0i",
+ "name": "Traje de Voo Aprimorada",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "0DH3iKr4d1UoZICu",
+ "sort": 100,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 4
+  },
+  "description": "",
+  "actions": {},
+  "tier": 2,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 7,
+   "severe": 16
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "flexible": {
+    "value": "flexible",
+    "effectIds": [
+     "z6xO8GxDYq8pPaBf"
+    ],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [
+  {
+   "name": "Flexível",
+   "description": "",
+   "img": "icons/magic/movement/abstract-ribbons-red-orange.webp",
+   "_id": "z6xO8GxDYq8pPaBf",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.evasion",
+      "type": "add",
+      "value": 1,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!FWJCRVb7YhfvpD0i.z6xO8GxDYq8pPaBf"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "flight-suit"
+  }
+ },
+ "_key": "!items!FWJCRVb7YhfvpD0i"
+}

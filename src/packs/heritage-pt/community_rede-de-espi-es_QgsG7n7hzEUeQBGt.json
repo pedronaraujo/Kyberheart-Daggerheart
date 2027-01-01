@@ -1,0 +1,29 @@
+{
+ "_id": "QgsG7n7hzEUeQBGt",
+ "name": "Rede de Espiões",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 15000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Fazer parte de uma Rede de Espiões significa que você foi criado entre negociantes de informação, em um dos círculos de espionagem da galáxia, onde segredos são moeda e todos vigiam todos. Você aprendeu a ouvir mais do que falar, a negociar boatos com cuidado e a nunca revelar suas fontes. Os membros da Rede de Espiões servem a quem pagar melhor, ou a qualquer causa em que acreditem em silêncio.</p><p>Os membros da Rede de Espiões costumam ser curiosos, discretos, observadores, paranoicos, persuasivos e ardilosos.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.DkXyIdw3ImPnjwMx"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "spynet"
+  }
+ },
+ "effects": [],
+ "_key": "!items!QgsG7n7hzEUeQBGt"
+}

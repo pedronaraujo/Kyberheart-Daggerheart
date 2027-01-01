@@ -1,0 +1,66 @@
+{
+ "_id": "DkXyIdw3ImPnjwMx",
+ "name": "Central de Boatos",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 150,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você chegar a um povoado ou encontrar uma facção, pode <strong>gastar uma Esperança</strong> para fazer ao Mestre uma pergunta sobre os boatos, segredos ou poderes ocultos do lugar ou do grupo. O Mestre responde com sinceridade.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "nAb626ONLScOEAgp": {
+    "type": "effect",
+    "_id": "nAb626ONLScOEAgp",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!DkXyIdw3ImPnjwMx"
+}

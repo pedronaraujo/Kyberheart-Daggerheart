@@ -1,0 +1,75 @@
+{
+ "_id": "YGM57uQRTpVjbPKE",
+ "name": "Atirador Treinado",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 75000,
+ "system": {
+  "description": "<p><em>Treino após treino, até cada disparo cair onde você mira.</em></p><p>Quando você rolar dano de um ataque com uma arma à distância, pode rolar novamente quaisquer resultados 1 ou 2. Além disso, uma vez por descanso, quando um ataque que você fizer com uma arma à distância falhar, pode <strong>marcar um Estresse</strong> para rolar novamente seus Dados de Dualidade.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 1,
+  "level": 6,
+  "type": "ability",
+  "actions": {
+   "nLRlZoYPZCvwCqDT": {
+    "type": "effect",
+    "_id": "nLRlZoYPZCvwCqDT",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 49,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "trained-marksman"
+  }
+ },
+ "_key": "!items!YGM57uQRTpVjbPKE"
+}

@@ -1,0 +1,113 @@
+{
+ "_id": "LStlWOSUvsp7EYrS",
+ "name": "Sinalizador de Extração",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 156000,
+ "system": {
+  "description": "<p><em>Sempre há uma saída, se você a planejou com antecedência.</em></p><p><strong>Gaste uma Esperança</strong> para plantar um sinalizador de extração onde você está. <strong>Gaste outra Esperança</strong> a qualquer momento antes do seu próximo descanso para escapar de onde estiver e reaparecer no sinalizador, se houver um modo de você chegar até lá, e então descreva a rota de fuga que você planejou. Este efeito termina depois que você reaparece.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 2,
+  "level": 5,
+  "type": "spell",
+  "actions": {
+   "h8ephUsB5BOfu3lF": {
+    "type": "effect",
+    "_id": "h8ephUsB5BOfu3lF",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "Wc1W0j5PGnUBt66E": {
+    "type": "effect",
+    "_id": "Wc1W0j5PGnUBt66E",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 61,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "exfil-beacon"
+  }
+ },
+ "_key": "!items!LStlWOSUvsp7EYrS"
+}

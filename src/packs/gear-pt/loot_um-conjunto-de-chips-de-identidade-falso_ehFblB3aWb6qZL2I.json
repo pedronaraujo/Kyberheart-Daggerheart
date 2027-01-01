@@ -1,0 +1,23 @@
+{
+ "_id": "ehFblB3aWb6qZL2I",
+ "name": "Um conjunto de chips de identidade falsos",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "jqE38QKzaVZWM9me",
+ "system": {
+  "description": "",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 18,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!ehFblB3aWb6qZL2I"
+}

@@ -1,0 +1,83 @@
+{
+ "_id": "sDe8q2xx4ZSvdaBW",
+ "name": "Tiro Fatal",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "JOOoREMjHHJJfL2U",
+ "sort": 120,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 19,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando tiver sucesso em um ataque contra um adversário que não tenha percebido você, como um do qual você esteja Escondido, adicione à rolagem de dano uma quantidade de <strong>d8s</strong> igual ao seu patamar.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "lMVuxQZWrN4q778z": {
+    "type": "damage",
+    "_id": "lMVuxQZWrN4q778z",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Dano Extra",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": {
+      "value": {
+       "custom": {
+        "enabled": true,
+        "formula": "(@tier)d8"
+       },
+       "multiplier": "prof",
+       "flatMultiplier": 1,
+       "dice": "d6",
+       "bonus": null
+      },
+      "applyTo": "hitPoints",
+      "base": false,
+      "resultBased": false,
+      "valueAlt": null,
+      "fullRestore": false,
+      "itemId": null,
+      "type": [
+       "physical"
+      ],
+      "includeBase": false,
+      "direct": false
+     },
+     "resources": {}
+    }
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!sDe8q2xx4ZSvdaBW"
+}

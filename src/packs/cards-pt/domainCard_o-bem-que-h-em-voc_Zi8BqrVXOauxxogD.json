@@ -1,0 +1,75 @@
+{
+ "_id": "Zi8BqrVXOauxxogD",
+ "name": "O Bem que Há em Você",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 60000,
+ "system": {
+  "description": "<p><em>Você ainda sente o bem nele.</em></p><p>Uma vez por descanso longo, você pode <strong>gastar 3 Esperanças</strong> para alcançar o bem em você ou em um aliado em alcance Distante. Escolha um:</p><p>Quando essa pessoa fosse rolar para ver se cai para o lado sombrio, ela não rola e remove um marcador de Escuridão. Quando ela já tiver caído e escolher compaixão ou misericórdia em vez de poder, ela remove um marcador de Escuridão.</p><p>Além disso, você tem vantagem em testes para alcançar o bem que há em alguém que se voltou para o lado sombrio.</p>",
+  "domain": "kh-force",
+  "recallCost": 2,
+  "level": 9,
+  "type": "spell",
+  "actions": {
+   "jDkxeK0hSmDErci6": {
+    "type": "effect",
+    "_id": "jDkxeK0hSmDErci6",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 3,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 3 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 47,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "the-good-in-them"
+  }
+ },
+ "_key": "!items!Zi8BqrVXOauxxogD"
+}

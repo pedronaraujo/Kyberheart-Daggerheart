@@ -1,0 +1,99 @@
+{
+ "_id": "400ax1WJgQku4r8t",
+ "name": "Andem, Andem, Andem",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 36000,
+ "system": {
+  "description": "<p><em>Você empurra, arrasta e grita até todos estarem em posição.</em></p><p>Faça um <strong>Teste de Agilidade</strong> contra todos os alvos em alcance Próximo. <strong>Gaste uma Esperança</strong> para mover os alvos contra os quais você tiver sucesso, e quaisquer aliados voluntários em alcance Próximo, para outro ponto em alcance Próximo.</p>",
+  "domain": "kh-command",
+  "recallCost": 1,
+  "level": 8,
+  "type": "ability",
+  "actions": {
+   "GGFnrt38CDRcTW8l": {
+    "type": "attack",
+    "_id": "GGFnrt38CDRcTW8l",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "trait",
+     "trait": "agility",
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "close",
+    "areas": [
+     {
+      "name": "Wrangle",
+      "type": "placed",
+      "shape": "emanation",
+      "size": "close",
+      "effects": [],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 44,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "move-move-move"
+  }
+ },
+ "_key": "!items!400ax1WJgQku4r8t"
+}

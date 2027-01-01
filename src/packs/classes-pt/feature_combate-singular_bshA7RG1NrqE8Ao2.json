@@ -1,0 +1,27 @@
+{
+ "_id": "bshA7RG1NrqE8Ao2",
+ "name": "Combate Singular",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "bz0oSGd0dKs4gfa7",
+ "sort": 121,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 17,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você estiver em alcance Adjacente de apenas um adversário, ganha um bônus de +1 nos seus testes de ataque contra ele.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!bshA7RG1NrqE8Ao2"
+}

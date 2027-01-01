@@ -1,0 +1,75 @@
+{
+ "_id": "lsiXWM2Sl2TndboE",
+ "name": "Passo Fantasma",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 155000,
+ "system": {
+  "description": "<p><em>As patrulhas passam direto por você, e direto pela sua equipe.</em></p><p>Quando você rolar com Medo ao tentar passar despercebido por uma área perigosa, pode <strong>marcar um Estresse</strong> para rolar com Esperança em vez disso.</p><p>Se um aliado em alcance Próximo também estiver tentando se mover sem ser notado e rolar com Medo, você pode <strong>marcar um Estresse</strong> para mudar o resultado dele para um teste com Esperança.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 0,
+  "level": 4,
+  "type": "ability",
+  "actions": {
+   "6pvR4EIFuK2THTsm": {
+    "type": "effect",
+    "_id": "6pvR4EIFuK2THTsm",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "close",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 61,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "ghost-walk"
+  }
+ },
+ "_key": "!items!lsiXWM2Sl2TndboE"
+}

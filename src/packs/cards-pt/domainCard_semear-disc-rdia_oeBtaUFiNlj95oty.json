@@ -1,0 +1,90 @@
+{
+ "_id": "oeBtaUFiNlj95oty",
+ "name": "Semear Discórdia",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 113000,
+ "system": {
+  "description": "<p><em>Algumas palavras sobre quem manda de verdade, e a lealdade deles racha.</em></p><p>Faça um <strong>Teste de Foco</strong> contra um adversário Líder em alcance Próximo cujos seguidores possam ouvir você. Em um sucesso, eles deixam de confiar nas ordens dele: até o fim da cena, cada vez que ele usar uma característica que comande ou convoque outros adversários, o Mestre deve gastar um Medo adicional.</p><p>Se não houver um Líder na cena, você pode fazer o teste contra um grupo de Lacaios em alcance Próximo que consigam ouvir você. Em um sucesso, eles perdem a coragem e fogem.</p>",
+  "domain": "kh-influence",
+  "recallCost": 1,
+  "level": 4,
+  "type": "spell",
+  "actions": {
+   "zSrV9mfQy5LFfI2z": {
+    "type": "attack",
+    "_id": "zSrV9mfQy5LFfI2z",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 55,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "sow-dissent"
+  }
+ },
+ "_key": "!items!oeBtaUFiNlj95oty"
+}

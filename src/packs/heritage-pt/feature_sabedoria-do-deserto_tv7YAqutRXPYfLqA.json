@@ -1,0 +1,27 @@
+{
+ "_id": "tv7YAqutRXPYfLqA",
+ "name": "Sabedoria do Deserto",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 110,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você tem vantagem em testes para sobreviver e se orientar em terras devastadas, ou para catar peças e suprimentos aproveitáveis em destroços.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!tv7YAqutRXPYfLqA"
+}

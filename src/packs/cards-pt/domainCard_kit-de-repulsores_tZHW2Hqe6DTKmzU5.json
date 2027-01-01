@@ -1,0 +1,225 @@
+{
+ "_id": "tZHW2Hqe6DTKmzU5",
+ "name": "Kit de Repulsores",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 195000,
+ "system": {
+  "description": "<p><em>Repulsores de levitação, um apagador de memória e um campo que morde.</em></p><p><strong><em>Repulsor de Levitação:</em></strong> Faça um <strong>Teste de Foco</strong> para erguer temporariamente no ar, com um campo repulsor, um alvo que você consiga ver e movê-lo para um ponto em alcance Próximo da posição original dele.</p><p><strong><em>Limpeza de Memória:</em></strong> <strong>Gaste uma Esperança</strong> para forçar um droide em alcance Adjacente a fazer um Teste de Reação (15). Em uma falha, uma rápida limpeza de memória o faz esquecer o último minuto.</p><p><strong><em>Campo de Choque:</em></strong> <strong>Marque um Estresse</strong> para instalar um campo de choque temporário no chão onde você está. Todos os adversários em alcance Adjacente, ou que entrarem em alcance Adjacente, sofrem <strong>2d12+4</strong> de dano físico e são arremessados de volta para o alcance Muito Próximo.</p>",
+  "domain": "kh-tech",
+  "recallCost": 2,
+  "level": 3,
+  "type": "grimoire",
+  "actions": {
+   "eOWrax0VoS3cc4XM": {
+    "type": "attack",
+    "_id": "eOWrax0VoS3cc4XM",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Repulsor de Levitação",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "close",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "SrcIRVIIxJQWoH4R": {
+    "type": "attack",
+    "_id": "SrcIRVIIxJQWoH4R",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": "presence",
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Limpeza de Memória",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "melee",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "ZkIM3Hf5c3WD8cxm": {
+    "type": "damage",
+    "_id": "ZkIM3Hf5c3WD8cxm",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": {
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "flat",
+       "flatMultiplier": 2,
+       "dice": "d12",
+       "bonus": 4
+      },
+      "applyTo": "hitPoints",
+      "type": [
+       "physical"
+      ],
+      "base": false,
+      "resultBased": false,
+      "valueAlt": null,
+      "includeBase": false,
+      "direct": false,
+      "fullRestore": false,
+      "itemId": null
+     },
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "name": "Campo de Choque",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "",
+    "areas": [
+     {
+      "name": "Book of Korvax",
+      "type": "placed",
+      "shape": "emanation",
+      "size": "melee",
+      "effects": [],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 67,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "repulsor-kit"
+  }
+ },
+ "_key": "!items!tZHW2Hqe6DTKmzU5"
+}

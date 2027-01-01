@@ -1,0 +1,121 @@
+{
+ "_id": "nLJjejDO5ThgZgsA",
+ "name": "Foguetes de Pulso",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 67000,
+ "system": {
+  "description": "<p><em>Um zumbido agudo no seu avambraço, e um enxame de minimísseis encontra todos os alvos.</em></p><p><strong>Gaste uma Esperança</strong> para fazer um <strong>Teste de Foco</strong> e lançar uma saraivada de micromísseis em todos os alvos em alcance Muito Próximo. Os alvos contra os quais você tiver sucesso sofrem <strong>d8+2</strong> de dano físico usando sua Proficiência. Se um alvo que você atingir estiver Vulnerável, ele sofre <strong>d8</strong> de dano extra.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 1,
+  "level": 2,
+  "type": "spell",
+  "actions": {
+   "H8usadF60xFiNzmj": {
+    "type": "attack",
+    "_id": "H8usadF60xFiNzmj",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": {
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "prof",
+       "flatMultiplier": 1,
+       "dice": "d8",
+       "bonus": 2
+      },
+      "applyTo": "hitPoints",
+      "base": false,
+      "resultBased": false,
+      "valueAlt": null,
+      "fullRestore": false,
+      "itemId": null,
+      "type": [
+       "physical"
+      ],
+      "includeBase": false,
+      "direct": false
+     },
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 48,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "wrist-rockets"
+  }
+ },
+ "_key": "!items!nLJjejDO5ThgZgsA"
+}

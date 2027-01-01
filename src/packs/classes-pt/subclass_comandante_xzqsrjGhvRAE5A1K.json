@@ -1,0 +1,40 @@
+{
+ "_id": "xzqsrjGhvRAE5A1K",
+ "name": "Comandante",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "S2ewTxxoUZ52vUf5",
+ "sort": 2,
+ "system": {
+  "description": "<p>Jogue com o Comandante se quiser liderar seus aliados em meio ao caos da batalha.</p>",
+  "spellcastingTrait": "presence",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.6P4AVv4lWBNKL5Ej"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.lP8sEiY7lgp479g4"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.YSb23baKZ0Pd4uqL"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 15,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-pt.Item.BDrDaTcXPgIw9sAi",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!xzqsrjGhvRAE5A1K"
+}

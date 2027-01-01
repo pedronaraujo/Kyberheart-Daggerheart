@@ -1,0 +1,47 @@
+{
+ "_id": "796hPIHtdr6h4n9S",
+ "name": "Traje Furtivo",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "0DH3iKr4d1UoZICu",
+ "sort": 5100,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 4
+  },
+  "description": "",
+  "actions": {},
+  "tier": 2,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 9,
+   "severe": 20
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "shifting": {
+    "value": "shifting",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "stealth-suit"
+  }
+ },
+ "_key": "!items!796hPIHtdr6h4n9S"
+}

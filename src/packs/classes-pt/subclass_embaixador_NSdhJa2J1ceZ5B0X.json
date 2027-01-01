@@ -1,0 +1,40 @@
+{
+ "_id": "NSdhJa2J1ceZ5B0X",
+ "name": "Embaixador",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "S2ewTxxoUZ52vUf5",
+ "sort": 1,
+ "system": {
+  "description": "<p>Jogue com o Embaixador se você quer encerrar conflitos na mesa de negociação.</p>",
+  "spellcastingTrait": "presence",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.pjxl0L0BaRbBT4LA"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.KrKyDxsykNAbdKcm"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.lEy6m9yWlH07b8fM"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 15,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-pt.Item.BDrDaTcXPgIw9sAi",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!NSdhJa2J1ceZ5B0X"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "KyZm4VHan1IiDBFN",
+ "name": "Coloração Natural",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 131,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>A coloração da sua pele ajuda você a se camuflar. Enquanto permanecer parado, você tem vantagem em testes para se esconder.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!KyZm4VHan1IiDBFN"
+}

@@ -108,9 +108,7 @@
    "lockedOn": {
     "value": "lockedOn",
     "effectIds": [],
-    "actionIds": [
-     "dNN2KOfUxGzQ2yjY"
-    ],
+    "actionIds": [],
     "config": {}
    }
   }

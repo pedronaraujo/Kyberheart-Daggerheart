@@ -1,0 +1,30 @@
+{
+ "_id": "WxWcfWqCSEogXyV5",
+ "name": "Motivador de Hiperpropulsor",
+ "type": "consumable",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "folder": "E4pVMb7lECYvquS9",
+ "sort": 1900,
+ "system": {
+  "description": "<p>Em um momento de calma, substitua o Sistema Crítico Hiperpropulsor de uma nave que tenha falhado. Ele volta a funcionar sem teste.</p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "consumeOnUse": true
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 20,
+   "rarity": "uncommon"
+  }
+ },
+ "_key": "!items!WxWcfWqCSEogXyV5"
+}

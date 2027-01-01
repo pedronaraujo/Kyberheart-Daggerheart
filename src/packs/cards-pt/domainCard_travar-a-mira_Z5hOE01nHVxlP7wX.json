@@ -1,0 +1,75 @@
+{
+ "_id": "Z5hOE01nHVxlP7wX",
+ "name": "Travar a Mira",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/lock-on.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 64000,
+ "system": {
+  "description": "<p><em>O computador de mira apita. Peguei você.</em></p><p><strong>Gaste uma Esperança</strong> para travar a mira em um alvo que você possa ver em alcance Muito Distante. Seu próximo ataque contra esse alvo, feito com a sua própria arma ou com a arma de um veículo disparada por você, tem vantagem.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 1,
+  "level": 1,
+  "type": "ability",
+  "actions": {
+   "GeDlaWQf91GERR3u": {
+    "type": "effect",
+    "_id": "GeDlaWQf91GERR3u",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/lock-on.webp",
+    "range": "veryFar",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 48,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "lock-on"
+  }
+ },
+ "_key": "!items!Z5hOE01nHVxlP7wX"
+}

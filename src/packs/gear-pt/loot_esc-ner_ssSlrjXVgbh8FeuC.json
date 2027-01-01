@@ -1,0 +1,58 @@
+{
+ "_id": "ssSlrjXVgbh8FeuC",
+ "name": "Escâner",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "FIv0H5acXdU65r4o",
+ "sort": 800,
+ "system": {
+  "description": "<p>Uma vez por cena, faça ao Mestre uma pergunta sobre as formas de vida, a atmosfera ou as fontes de energia em alcance Distante.</p><p><em>2 punhados</em></p>",
+  "quantity": 1,
+  "actions": {
+   "qtntZYgVlgTQQnmU": {
+    "type": "effect",
+    "_id": "qtntZYgVlgTQQnmU",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "scene",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "price": "2 handfuls"
+  }
+ },
+ "_key": "!items!ssSlrjXVgbh8FeuC"
+}

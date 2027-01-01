@@ -1,0 +1,23 @@
+{
+ "_id": "jNu8LJR4rpuBticc",
+ "name": "Um amuleto da sorte que fica pendurado em toda cabine que você pilota",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "jqE38QKzaVZWM9me",
+ "system": {
+  "description": "",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 20,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!jNu8LJR4rpuBticc"
+}

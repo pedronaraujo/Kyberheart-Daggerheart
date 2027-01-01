@@ -1,0 +1,47 @@
+{
+ "_id": "v4MgbA5VBzg0VW7f",
+ "name": "Jaqueta Espacial Lendária",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "3loFs5sqwrjxe0qP",
+ "sort": 1500,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 6
+  },
+  "description": "",
+  "actions": {},
+  "tier": 4,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 12,
+   "severe": 34
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "khHiddenPockets": {
+    "value": "khHiddenPockets",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "spacers-jacket"
+  }
+ },
+ "_key": "!items!v4MgbA5VBzg0VW7f"
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "gcA58OrHEGZEtW4d",
+ "name": "Lar na Fronteira",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 8000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Vir de um Lar na Fronteira significa que você cresceu em um povoado de fazendeiros ou criadores, como os das pradarias de Naboo, onde pastam os shaaks. A maioria das propriedades é pequena, e algumas são apenas uma família e seus droides, a uma longa distância do espaçoporto mais próximo. O trabalho segue as estações. Os vizinhos dividem ferramentas, trocam parte das colheitas e se ajudam a reconstruir depois de uma tempestade ou de um ataque. Sob o Império, alguns colonos foram expulsos de terras em que suas famílias trabalhavam há gerações. Muitos veem poucos estranhos e recebem tarde as notícias da galáxia, mas viajantes quase sempre podem contar com uma refeição e um lugar para dormir.</p><p>Colonos da fronteira costumam ser generosos, trabalhadores, modestos, bons vizinhos, sinceros e confiantes nos outros.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.o4BEVuRK8OrEGDKT"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "homestead"
+  }
+ },
+ "effects": [],
+ "_key": "!items!gcA58OrHEGZEtW4d"
+}

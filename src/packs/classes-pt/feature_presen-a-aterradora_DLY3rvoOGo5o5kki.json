@@ -1,0 +1,27 @@
+{
+ "_id": "DLY3rvoOGo5o5kki",
+ "name": "Presença Aterradora",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "YAhXkjL5yAs5toFv",
+ "sort": 122,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 13,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você tiver sucesso em um Teste de Presença para intimidar um adversário, ele precisa marcar um Estresse.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!DLY3rvoOGo5o5kki"
+}

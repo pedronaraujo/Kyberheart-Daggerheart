@@ -1,0 +1,27 @@
+{
+ "_id": "pjxl0L0BaRbBT4LA",
+ "name": "Lábia de Prata",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "S2ewTxxoUZ52vUf5",
+ "sort": 100,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 15,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Antes de fazer um teste para negociar, você pode perguntar ao Mestre o que a outra parte mais quer. O Mestre responde com sinceridade.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!pjxl0L0BaRbBT4LA"
+}

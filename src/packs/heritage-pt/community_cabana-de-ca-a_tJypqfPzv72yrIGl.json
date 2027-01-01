@@ -1,0 +1,29 @@
+{
+ "_id": "tJypqfPzv72yrIGl",
+ "name": "Cabana de Caça",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 16000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Fazer parte de uma Cabana de Caça significa que você foi criado em uma cultura que mede o valor de alguém pela caçada, como os clãs Trandoshan que acumulam pontos para a Scorekeeper, as tradições de caça dos Rodian ou os guias de caça grossa em mundos selvagens. Você aprendeu paciência, rastreamento e os hábitos de todo tipo de presa, inclusive as sencientes.</p><p>Caçadores costumam ser competitivos, pacientes, predatórios, orgulhosos, implacáveis e vigilantes.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.3q0xYvJq8NcaWHyG"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "hunting-lodge"
+  }
+ },
+ "effects": [],
+ "_key": "!items!tJypqfPzv72yrIGl"
+}

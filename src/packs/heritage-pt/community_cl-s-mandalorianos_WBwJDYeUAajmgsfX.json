@@ -1,0 +1,29 @@
+{
+ "_id": "WBwJDYeUAajmgsfX",
+ "name": "Clãs Mandalorianos",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 5000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Fazer parte dos Clãs Mandalorianos significa que você foi criado na cultura guerreira de Mandalore, por sangue ou como um enjeitado acolhido e instruído em seus costumes. Alguns clãs vivem abertamente em Mandalore e em outros mundos mandalorianos; outros se mantêm em refúgios ocultos. Você aprendeu a lutar, caçar e cuidar da armadura e das armas assim que conseguiu erguê-las, e a armadura de um guerreiro, feita de beskar, o ferro mandaloriano, é passada adiante ou forjada de novo. Nem todo mandaloriano usa armadura ou segue o Credo: alguns são pilotos, ferreiros ou caçadores de recompensas, e outros cresceram nas cidades pacíficas de Mandalore. A maioria tem orgulho do nome do seu clã.</p><p>Mandalorianos costumam ser devotados, ferozes, reservados, honrados, engenhosos e estoicos.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.ReMLcxCUV7qdlr2g"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "mandalorian-clans"
+  }
+ },
+ "effects": [],
+ "_key": "!items!WBwJDYeUAajmgsfX"
+}

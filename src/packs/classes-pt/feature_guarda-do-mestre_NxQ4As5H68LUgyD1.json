@@ -1,0 +1,27 @@
+{
+ "_id": "NxQ4As5H68LUgyD1",
+ "name": "Guarda do Mestre",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "bz0oSGd0dKs4gfa7",
+ "sort": 104,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 17,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você pode usar Defesa com Sabre de Luz contra ataques corpo a corpo, além de ataques à distância. Além disso, enquanto empunhar um sabre de luz, aliados em alcance Muito Próximo recebem um bônus de +1 na Evasão deles contra ataques à distância.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!NxQ4As5H68LUgyD1"
+}

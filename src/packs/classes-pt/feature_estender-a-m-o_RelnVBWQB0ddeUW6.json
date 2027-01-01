@@ -1,0 +1,27 @@
+{
+ "_id": "RelnVBWQB0ddeUW6",
+ "name": "Estender a Mão",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "YAhXkjL5yAs5toFv",
+ "sort": 12,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 12,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você pode falar de mente para mente com uma criatura voluntária que conheça bem, em qualquer lugar no mesmo mundo ou nave. Ela ouve suas palavras, mas apenas uma criatura sensível à Força pode responder da mesma forma.</p><p>Como qualquer usuário da Força, você pode tentar feitos da Força sem ter uma carta para eles, como mover um objeto com a mente (veja Feitos da Força em A Força e os Tipos de Dano).</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!RelnVBWQB0ddeUW6"
+}

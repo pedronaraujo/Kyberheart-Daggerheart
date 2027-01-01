@@ -1,0 +1,48 @@
+{
+ "_id": "X699l7LcwcvPoVlv",
+ "name": "Arauto",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "YAhXkjL5yAs5toFv",
+ "sort": 2,
+ "system": {
+  "description": "<p>Jogue de Arauto se quiser colocar o peso da Força por trás das suas palavras.</p>",
+  "spellcastingTrait": "presence",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.23z7bcJey6D0frwN"
+   },
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.2brcpEa3rJ0clKUO"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.DLY3rvoOGo5o5kki"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.3b0T8IUtGTAjPMX3"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.eZbR3hQyGCMDcaFn"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 13,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-pt.Item.63yXWQbyqyGRznmG",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!X699l7LcwcvPoVlv"
+}

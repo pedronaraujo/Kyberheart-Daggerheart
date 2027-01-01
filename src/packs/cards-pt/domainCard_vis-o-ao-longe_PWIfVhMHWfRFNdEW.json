@@ -1,0 +1,90 @@
+{
+ "_id": "PWIfVhMHWfRFNdEW",
+ "name": "Visão ao Longe",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 59000,
+ "system": {
+  "description": "<p><em>Você vê um lugar distante como se estivesse nele.</em></p><p>Uma vez por descanso, faça um <strong>Teste de Foco (15)</strong>. Em um sucesso, sua visão deixa o corpo, e você vê e ouve claramente qualquer lugar onde já tenha estado, como se estivesse lá neste momento. Você pode se mover livremente por lá e não está preso a um corpo físico. Esta Técnica não pode ser detectada por meios mundanos. Sua visão retorna ao corpo quando você sofre dano ou usa outra Técnica.</p>",
+  "domain": "kh-force",
+  "recallCost": 0,
+  "level": 9,
+  "type": "spell",
+  "actions": {
+   "cF4e4iYaCc0z2NKW": {
+    "type": "attack",
+    "_id": "cF4e4iYaCc0z2NKW",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 15,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 47,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "far-sight"
+  }
+ },
+ "_key": "!items!PWIfVhMHWfRFNdEW"
+}

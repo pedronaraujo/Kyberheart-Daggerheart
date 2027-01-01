@@ -47,7 +47,7 @@ num=lambda s:NUM.get(s.lower()) or (int(s) if s.isdigit() else None)
 RNG={'melee':'melee','very close':'veryClose','close':'close','far':'far','very far':'veryFar'}
 UI={'en':{'use':'Use','spend':'Spend {n} Hope','mark':'Mark {n} Stress','roll':'Focus Roll','troll':'{t} Roll','attack':'Attack','heal':'Recover','apply':'Apply'},
     'pt':{'use':'Usar','spend':'Gastar {n} Esperança','mark':'Marcar {n} Estresse','roll':'Teste de Foco','troll':'Teste de {t}','attack':'Atacar','heal':'Recuperar','apply':'Aplicar'}}
-TPT={'agility':'Agilidade','strength':'Força','finesse':'Acuidade','instinct':'Instinto','presence':'Presença','knowledge':'Conhecimento'}
+TPT={'agility':'Agilidade','strength':'Força','finesse':'Finesse','instinct':'Instinto','presence':'Presença','knowledge':'Conhecimento'}
 def label(a_cost,rl,dmgd,heal):
     U=UI[LANG]
     for c in a_cost:
@@ -278,13 +278,15 @@ def classes():
             for st in('foundation','specialization','mastery'):
                 for f in sb['features'][st]:
                     d=feature('classes',f"feat:{sb['name']}:{f['name']}",f['name'],f['html'],simg,fo,c['page']+1,100+q*20+len(SF)); SF.append({'type':st,'item':U('classes',d['_id'])})
-            put('classes',{'_id':rid('sub:'+sb['name']),'name':tr(sb['name']),'type':'subclass','img':simg,'folder':fo,'sort':1+q,'system':{'description':trh(sb['desc']),'spellcastingTrait':sb['trait'],'features':SF,'featureState':1,'isMulticlass':False,'attribution':attr(c['page']+1),'linkedClass':U('classes',cid),'gmNotes':''}})
+            put('classes',{'_id':rid('sub:'+sb['name']),'name':'Pesado' if LANG=='pt' and sb['name']=='Heavy' else tr(sb['name']),'type':'subclass','img':simg,'folder':fo,'sort':1+q,'system':{'description':trh(sb['desc']),'spellcastingTrait':sb['trait'],'features':SF,'featureState':1,'isMulticlass':False,'attribution':attr(c['page']+1),'linkedClass':U('classes',cid),'gmNotes':''}})
 # recursos de armas: reaproveita efeitos/acoes nativos
 LIB={}
 for p in sorted(glob.glob(SYS+'/src/packs/items/**/*.json',recursive=True)):
     d=json.load(open(p)); fe=d.get('system',{}).get('itemFeatures') or {}
     for k,v in fe.items():
-        LIB.setdefault((d['type'],k),(v,[e for e in d['effects'] if e['_id'] in v.get('effectIds',[])],{i:a for i,a in d['system']['actions'].items() if i in v.get('actionIds',[])}))
+        E_=[e for e in d['effects'] if e['_id'] in v.get('effectIds',[])]; A_={i:a for i,a in d['system']['actions'].items() if i in v.get('actionIds',[])}
+        whole=len(E_)==len(v.get('effectIds',[])) and len(A_)==len(v.get('actionIds',[]))
+        if (d['type'],k) not in LIB or (whole and not LIB[(d['type'],k)][3]): LIB[(d['type'],k)]=(v,E_,A_,whole)
 WF={'Aimed':'aimed','Barrier':'barrier','Bolstering':'bolstering','Braced':'braced','Brutal':'brutal','Burning':'burning','Charged':'charged','Concussive':'concussive','Cumbersome':'cumbersome','Deflecting':'deflecting','Devastating':'devastating','Disturbing':'disturbing','Double Duty':'doubleDuty','Dueling':'dueling','Heavy':'heavy','Hooked':'hooked','Incendiary':'incendiary','Locked On':'lockedOn','Padded':'padded','Paired':'paired','Piercing':'piercing','Powerful':'powerful','Protective':'protective','Quick':'quick','Reliable':'reliable','Reloading':'reloading','Scary':'scary','Sheltering':'sheltering','Stockpiled':'stockpiled','Versatile':'versatile'}
 AF={'Channeling':'channeling','Cumbersome':'cumbersome','Difficult':'difficult','Flexible':'flexible','Gilded':'gilded','Heavy':'heavy','Hopeful':'hopeful','Quick-Striding':'quickStriding','Reinforced':'reinforced','Resilient':'resilient','Shifting':'shifting','Very Heavy':'veryheavy','Warded':'warded'}
 CUSTOM={'weapon':{},'armor':{}}
@@ -292,12 +294,13 @@ camel=lambda s:'kh'+''.join(w.capitalize() for w in re.split(r'[^A-Za-z]+',s) if
 def gearfeat(kind,key,full,img):
     base=re.sub(r' \(.*','',full); m=(WF if kind=='weapon' else AF).get(base)
     if m and (kind,m) in LIB:
-        v,E,A=copy.deepcopy(LIB[(kind,m)]); raw=json.dumps([v,E,A])
+        v,E,A,ok=copy.deepcopy(LIB[(kind,m)])
+        raw=json.dumps([v,E,A])
         for i in [e['_id'] for e in E]+list(A): raw=raw.replace(i,rid(f'{key}:{i}'))
         v,E,A=json.loads(raw)
         for e in E: e.pop('_key',None); e['name']=tr(base); e['description']=''
         for a in A.values(): a['name']=tr(base); a['description']=''
-        v.setdefault('config',{})
+        v.setdefault('config',{}); v['effectIds']=[i for i in v.get('effectIds',[]) if any(e['_id']==i for e in E)]; v['actionIds']=[i for i in v.get('actionIds',[]) if i in A]
         if m=='versatile':
             z=re.search(r'\((\w+), ([\w ]+), (d\d+)\+(\d+) (\w+)\)',full); v['config']={'trait':'instinct' if z[1]=='Attuned' else z[1].lower(),'range':RNG[z[2].lower()],'damage':{'dice':z[3],'bonus':int(z[4]),'type':['magical' if z[5]=='frc' else 'physical']}}
         return m,v,E,A

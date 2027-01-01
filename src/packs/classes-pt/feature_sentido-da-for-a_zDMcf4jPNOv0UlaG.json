@@ -1,0 +1,66 @@
+{
+ "_id": "zDMcf4jPNOv0UlaG",
+ "name": "Sentido da Força",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "YAhXkjL5yAs5toFv",
+ "sort": 11,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 12,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><strong>Gaste uma Esperança</strong> para sentir seres vivos e fortes perturbações na Força em alcance Distante. O Mestre diz onde eles estão e se são hostis ou sensíveis à Força.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "VMR6O2CH91CohI8d": {
+    "type": "effect",
+    "_id": "VMR6O2CH91CohI8d",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!zDMcf4jPNOv0UlaG"
+}

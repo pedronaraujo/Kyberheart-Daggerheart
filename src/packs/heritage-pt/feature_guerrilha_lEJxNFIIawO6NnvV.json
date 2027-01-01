@@ -1,0 +1,27 @@
+{
+ "_id": "lEJxNFIIawO6NnvV",
+ "name": "Guerrilha",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 30,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 34,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você tem vantagem em testes para armar emboscadas, sabotar equipamentos ou se misturar aos civis.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!lEJxNFIIawO6NnvV"
+}

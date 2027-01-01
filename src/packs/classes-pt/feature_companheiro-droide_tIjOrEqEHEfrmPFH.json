@@ -1,0 +1,27 @@
+{
+ "_id": "tIjOrEqEHEfrmPFH",
+ "name": "Companheiro Droide",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "Letb13knekjciqao",
+ "sort": 100,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 29,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você tem um companheiro droide montado a partir de um chassi à sua escolha. Pegue uma carta de droide (veja Companheiros Droides). Quando subir o nível do seu personagem, escolha também uma melhoria para o seu droide.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!tIjOrEqEHEfrmPFH"
+}

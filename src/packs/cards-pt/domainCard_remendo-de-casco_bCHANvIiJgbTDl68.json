@@ -1,0 +1,66 @@
+{
+ "_id": "bCHANvIiJgbTDl68",
+ "name": "Remendo de Casco",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 137000,
+ "system": {
+  "description": "<p><em>Espuma selante, um maçarico de solda e uma prece a seja lá o que mantém as naves inteiras.</em></p><p>Uma vez por descanso, durante um combate espacial ou uma perseguição, use sua ação em qualquer estação para remendar o casco: recupere um Casco na sua nave sem precisar de teste, e a nave marca um Estresse.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 1,
+  "level": 6,
+  "type": "ability",
+  "actions": {
+   "hM7xqB8poC5TFBRQ": {
+    "type": "effect",
+    "_id": "hM7xqB8poC5TFBRQ",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 58,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "hull-patch"
+  }
+ },
+ "_key": "!items!bCHANvIiJgbTDl68"
+}

@@ -1,0 +1,85 @@
+{
+ "_id": "j8cSjcdQleUcuIeC",
+ "name": "Técnico",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "Letb13knekjciqao",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 28,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Jogue com esta classe se você quer consertar, construir ou invadir qualquer coisa e manter as máquinas da sua tripulação vivas.</em></p><p>Técnicos são os engenheiros, mecânicos e fatiadores que mantêm as máquinas da galáxia funcionando e seus sistemas trancados abertos. Hiperpropulsores queimam, droides desenvolvem hábitos estranhos, e a maioria das portas protegidas é controlada por um computador que pode ser invadido.</p><p>Alguns técnicos cresceram em ferros-velhos e lojas de sucata, reconstruindo o que quer que os catadores arrastassem para dentro, enquanto outros aprenderam em estaleiros, garagens militares ou nos fundos onde os fatiadores trocam seus segredos. Membros desta classe tendem a ver o mundo como uma série de problemas com soluções.</p><p>Muitos falam com droides como colegas e com suas naves como velhas amigas, e não são poucos os que viajam com um droide que eles mesmos construíram ou resgataram. A maioria das tripulações valoriza um bom técnico acima de quase qualquer outra pessoa a bordo.</p><p><strong>Roupas:</strong> Macacão manchado de graxa, um cinto de ferramentas pesado, óculos de aumento, um datapad preso ao antebraço, uma jaqueta coberta de remendos</p><p><strong>Personalidade:</strong> Um inventor de garagem, um guaxinim, uma caixa quebra-cabeça, um velho astromecânico, uma colmeia</p><p><strong>Experiências:</strong> Negociou com os Jawas, Especialista em Hiperpropulsores, Invadiu o Clã Bancário, Defensor dos Direitos dos Droides, Bata Até Funcionar, Desligue Todos Eles</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-navigation",
+   "kh-tech"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.EclMrnYBYL0Q0B2M",
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.6vnf8ip0qzMiV1Id"
+  ],
+  "hitPoints": 5,
+  "evasion": 11,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.fUngKhpN55RffIUd"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.xwE7bKg1hIBYNS7p"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.EclMrnYBYL0Q0B2M",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.6vnf8ip0qzMiV1Id"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 0,
+    "strength": -1,
+    "finesse": 1,
+    "instinct": 1,
+    "presence": 0,
+    "knowledge": 2
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.VMYFWNRwaI5yAwTZ",
+   "suggestedSecondaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.TfwS3qsknGfCVwMZ",
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-pt.Item.njQcxUHJWn7dkmK3"
+  },
+  "backgroundQuestions": [
+   "Que máquina você construiu da qual mais se orgulha, e onde ela está agora?",
+   "Que sistema você invadiu e deveria ter deixado em paz?",
+   "Qual droide é seu amigo mais antigo, e como vocês se conheceram?"
+  ],
+  "connections": [
+   "O que eu quebrei que você teve de consertar?",
+   "Por que confio minha vida ao seu trabalho?",
+   "O que você construiu para mim, e por que ainda não usei?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "technician"
+  }
+ },
+ "effects": [],
+ "_key": "!items!j8cSjcdQleUcuIeC"
+}

@@ -1,0 +1,81 @@
+{
+ "_id": "ZX5vNVsp21af1qL9",
+ "name": "Olhos à Frente",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "idZOg6Yi9esgyu3x",
+ "sort": 11,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 24,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando fizer o reconhecimento de uma área antes que o grupo entre nela, faça um <strong>Teste de Instinto (12)</strong>. Em um sucesso, ganhe uma quantidade de marcadores de Reconhecimento igual ao seu Instinto + 1 (mínimo 2). Em uma falha, ganhe um. Você só pode fazer o reconhecimento de cada área uma vez, e só pode ter marcadores de uma área por vez. Até o grupo deixar a área, você pode gastar um marcador para fazer uma das seguintes coisas:</p><p>Faça ao Mestre uma pergunta sobre ameaças, terreno útil ou rotas escondidas. O Mestre responde com honestidade.</p><p>Dê a si ou a um aliado que possa ouvir você vantagem em um teste para se esgueirar, escalar, rastrear ou atravessar o terreno dali.</p><p>Quando um ataque tiver como alvo você ou um aliado que possa ouvir você, aponte uma cobertura. O ataque tem desvantagem.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "RMLVrDQ2NSdIfwNF": {
+    "type": "attack",
+    "_id": "RMLVrDQ2NSdIfwNF",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Teste de Instinto",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "trait",
+     "trait": "instinct",
+     "difficulty": 12,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!ZX5vNVsp21af1qL9"
+}

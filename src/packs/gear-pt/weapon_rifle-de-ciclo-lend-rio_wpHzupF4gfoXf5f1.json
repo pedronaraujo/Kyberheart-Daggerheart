@@ -1,0 +1,169 @@
+{
+ "_id": "wpHzupF4gfoXf5f1",
+ "name": "Rifle de Ciclo Lendário",
+ "type": "weapon",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "folder": "6aU57ZWQownh0spP",
+ "sort": 8700,
+ "system": {
+  "description": "",
+  "actions": {},
+  "tier": 4,
+  "equipped": false,
+  "secondary": false,
+  "burden": "twoHanded",
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "_id": "pMyYvigm44pag4JH",
+   "baseAction": true,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryFar",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": "finesse",
+    "difficulty": null,
+    "bonus": null,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 12
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   },
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": []
+  },
+  "rules": {
+   "attack": {
+    "roll": {
+     "trait": null
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 93,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "cumbersome": {
+    "value": "cumbersome",
+    "effectIds": [
+     "HoZldjVXAC4y3lF4"
+    ],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [
+  {
+   "name": "Desajeitada",
+   "description": "",
+   "img": "icons/commodities/metal/mail-plate-steel.webp",
+   "_id": "HoZldjVXAC4y3lF4",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.traits.finesse.value",
+      "type": "add",
+      "value": -1,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!wpHzupF4gfoXf5f1.HoZldjVXAC4y3lF4"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "cycler-rifle"
+  }
+ },
+ "_key": "!items!wpHzupF4gfoXf5f1"
+}

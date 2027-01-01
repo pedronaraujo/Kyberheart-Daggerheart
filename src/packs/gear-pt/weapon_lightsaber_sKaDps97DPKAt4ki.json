@@ -31,7 +31,7 @@
      "recovery": null,
      "consumeOnSuccess": false
     },
-    "name": "Parry",
+    "name": "Aparar",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
     "range": "",
     "target": {
@@ -192,7 +192,7 @@
  },
  "effects": [
   {
-   "name": "Parry",
+   "name": "Aparar",
    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
    "_id": "HVgbWfNNJcr6E2si",
    "type": "base",

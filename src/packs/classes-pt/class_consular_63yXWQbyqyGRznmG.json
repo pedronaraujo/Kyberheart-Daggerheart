@@ -13,7 +13,7 @@
    "artist": "",
    "srd": false
   },
-  "description": "<p><em>Play this class if you want to sense what others can’t, read and sway minds, and use the Force to change a situation before it becomes a fight.</em></p><p>Consulars are Force users whose strongest gifts are of the mind. They feel emotions others try to hide, sense danger before it arrives, and can sometimes put a thought in another person’s head with a few quiet words. In the days of the Republic, Jedi were often sent as ambassadors and mediators to settle disputes between worlds before they turned into wars. Other Jedi spent their lives in study and meditation, searching the Force for visions of what was to come.</p><p>Consulars carry lightsabers and know how to use them, but most would rather end a fight before it starts. Since the fall of the Jedi, many have learned to keep their abilities hidden, using a light touch on a guard’s mind or a quiet word in the right ear. While some follow the teachings of the Jedi, others use the same gifts to frighten, deceive, and control the people around them, as the Sith did.</p><p><strong>Clothes:</strong> Flowing robes, a diplomat’s formal wear, layered wraps, a hooded cloak, a plain traveler’s coat</p><p><strong>Personality:</strong> A monk, a hermit, a lighthouse, a still pool, a whisper</p><p><strong>Experiences:</strong> Republic Mediator, Taught the Younglings, Desert Hermit, Student of Old Prophecies, A Word in the Right Ear, Your Eyes Can Deceive You</p>",
+  "description": "<p><em>Jogue com esta classe se você quer sentir o que os outros não sentem, ler e influenciar mentes e usar a Força para mudar uma situação antes que ela vire briga.</em></p><p>Consulares são usuários da Força cujos maiores dons são os da mente. Eles sentem as emoções que os outros tentam esconder, pressentem o perigo antes que chegue e às vezes conseguem colocar um pensamento na cabeça de alguém com poucas palavras ditas em voz baixa. Nos tempos da República, os Jedi eram frequentemente enviados como embaixadores e mediadores para resolver disputas entre mundos antes que virassem guerras. Outros Jedi passavam a vida em estudo e meditação, buscando na Força visões do que estava por vir.</p><p>Os Consulares carregam sabres de luz e sabem usá-los, mas a maioria prefere encerrar uma luta antes que ela comece. Desde a queda dos Jedi, muitos aprenderam a esconder suas habilidades, usando um toque leve na mente de um guarda ou uma palavra discreta no ouvido certo. Enquanto alguns seguem os ensinamentos dos Jedi, outros usam os mesmos dons para amedrontar, enganar e controlar as pessoas ao redor, como faziam os Sith.</p><p><strong>Roupas:</strong> Mantos esvoaçantes, o traje formal de um diplomata, camadas envoltas, uma capa com capuz, um casaco simples de viajante</p><p><strong>Personalidade:</strong> Um monge, um eremita, um farol, um lago sereno, um sussurro</p><p><strong>Experiências:</strong> Mediador da República, Ensinou os Younglings, Eremita do Deserto, Estudioso de Antigas Profecias, Uma Palavra no Ouvido Certo, Seus Olhos Podem Enganar Você</p>",
   "gmNotes": "",
   "domains": [
    "kh-influence",
@@ -68,14 +68,14 @@
    "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-pt.Item.TELyfbSO6gH2BNWF"
   },
   "backgroundQuestions": [
-   "You’ve had the same vision more than once. What do you see, and why do you fear it will come true?",
-   "What did you leave behind when you chose your path, and do you ever regret it?",
-   "Whose mind did you once touch without their permission, and what did you find there?"
+   "Você já teve a mesma visão mais de uma vez. O que você vê, e por que teme que ela se torne realidade?",
+   "O que você deixou para trás quando escolheu seu caminho, e você se arrepende disso às vezes?",
+   "Em que mente você já tocou sem permissão, e o que encontrou lá?"
   ],
   "connections": [
-   "What did I sense in you the first time we met?",
-   "Why don’t you fully trust me when I call on the Force?",
-   "What did I tell you about your future that you’ve tried to forget?"
+   "O que eu senti em você na primeira vez que nos encontramos?",
+   "Por que você não confia totalmente em mim quando invoco a Força?",
+   "O que eu lhe disse sobre seu futuro que você tem tentado esquecer?"
   ],
   "isMulticlass": false
  },

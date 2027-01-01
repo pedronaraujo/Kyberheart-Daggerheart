@@ -1,0 +1,75 @@
+{
+ "_id": "idvWRerlj1pje1k2",
+ "name": "Salto Audacioso",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 133000,
+ "system": {
+  "description": "<p><em>Você salta do seu speeder para o deles em plena aceleração.</em></p><p><strong>Marque um Estresse</strong> para saltar, sem teste, de um veículo em movimento para outro em alcance Próximo, ou do chão para um que esteja passando. Se você cair sobre um veículo inimigo, seu próximo ataque contra o motorista ou condutor dele tem vantagem e, em um sucesso, você pode jogá-lo para fora e assumir os controles.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 1,
+  "level": 4,
+  "type": "ability",
+  "actions": {
+   "o40VYtNqMxjqLN7L": {
+    "type": "effect",
+    "_id": "o40VYtNqMxjqLN7L",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 58,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "daredevil-leap"
+  }
+ },
+ "_key": "!items!idvWRerlj1pje1k2"
+}

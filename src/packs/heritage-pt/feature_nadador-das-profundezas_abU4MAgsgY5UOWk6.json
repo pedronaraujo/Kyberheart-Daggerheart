@@ -1,0 +1,27 @@
+{
+ "_id": "abU4MAgsgY5UOWk6",
+ "name": "Nadador das Profundezas",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 100,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você consegue respirar e se mover naturalmente debaixo d’água, e enxerga na água mais escura tão bem quanto à luz do dia.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!abU4MAgsgY5UOWk6"
+}

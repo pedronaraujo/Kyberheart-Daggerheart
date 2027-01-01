@@ -126,94 +126,94 @@
     "Feature": {
       "weapon": {
         "khOverheats": {
-          "name": "Overheats",
-          "text": "After you make an attack with this weapon, roll a d6. On a 1, you must mark a Stress to vent the weapon before you can fire it again."
+          "name": "Superaquece",
+          "text": "Depois de fazer um ataque com esta arma, role um d6. Em um 1, você precisa marcar um Estresse para ventilar a arma antes de poder dispará-la de novo."
         },
         "khSplash": {
-          "name": "Splash",
-          "text": "On a successful attack, you can mark a Stress to deal half the damage to each other adversary within Very Close range of the target."
+          "name": "Respingo",
+          "text": "Em um ataque bem-sucedido, você pode marcar um Estresse para causar metade do dano a cada outro adversário em alcance Muito Próximo do alvo."
         },
         "khStunning": {
-          "name": "Stunning",
-          "text": "When you succeed with Hope on an attack, the target has disadvantage on its next attack roll."
+          "name": "Atordoante",
+          "text": "Quando você tiver um sucesso com Esperança em um ataque, o alvo tem desvantagem no próximo teste de ataque dele."
         },
         "khIon": {
-          "name": "Ion",
-          "text": "On a successful attack, a droid, vehicle, or starship must mark a Stress. Anyone this weapon defeats is knocked out."
+          "name": "Íon",
+          "text": "Em um ataque bem-sucedido, um droide, veículo ou nave deve marcar um Estresse. Quem for derrotado por esta arma fica Nocauteado."
         },
         "khSlinger": {
-          "name": "Slinger",
-          "text": "When you throw a consumable at a point within Far range, you can choose a point within Very Far range instead."
+          "name": "Fundeiro",
+          "text": "Quando arremessar um consumível em um ponto em alcance Distante, você pode escolher um ponto em alcance Muito Distante."
         },
         "khQuiet": {
-          "name": "Quiet",
-          "text": "When you make an attack with this weapon while Hidden, you stay Hidden on a success with Hope."
+          "name": "Silenciosa",
+          "text": "Quando você fizer um ataque com esta arma enquanto estiver Escondido, continua Escondido em um sucesso com Esperança."
         },
         "khConcealed": {
-          "name": "Concealed",
-          "text": "You have advantage on rolls to hide this weapon, and a casual search won’t find it."
+          "name": "Oculta",
+          "text": "Você tem vantagem em testes para esconder esta arma, e uma revista superficial não a encontra."
         },
         "khParry": {
-          "name": "Parry",
-          "text": "When a ranged attack targets you, you can spend a Hope to gain a +2 bonus to your Evasion against it."
+          "name": "Aparar",
+          "text": "Quando um ataque à distância tiver você como alvo, você pode gastar uma Esperança para ganhar +2 de bônus na Evasão contra ele."
         },
         "khFlexible": {
-          "name": "Flexible",
-          "text": "+1 to Evasion."
+          "name": "Flexível",
+          "text": "+1 em Evasão."
         },
         "khLowPower": {
-          "name": "Low-Power",
-          "text": "When a target would mark any number of Hit Points from an attack with this weapon, they mark that many Stress instead."
+          "name": "Baixa Potência",
+          "text": "Quando um alvo fosse marcar qualquer quantidade de Pontos de Vida por causa de um ataque com esta arma, ele marca essa mesma quantidade de Estresse no lugar."
         },
         "khCommanding": {
-          "name": "Commanding",
-          "text": "Before you make a Presence Roll, you can mark a Stress to gain a +2 bonus to the result."
+          "name": "Imponente",
+          "text": "Antes de fazer um Teste de Presença, você pode marcar um Estresse para ganhar +2 de bônus no resultado."
         },
         "khRaking": {
-          "name": "Raking",
-          "text": "When you make an attack, you can mark any number of Stress to target that many additional creatures within range."
+          "name": "Varredura de Fogo",
+          "text": "Quando fizer um ataque, você pode marcar qualquer quantidade de Estresse para ter como alvo essa mesma quantidade de criaturas adicionais dentro do alcance."
         },
         "khUnreliable": {
-          "name": "Unreliable",
-          "text": "When you roll with Fear on an attack with this weapon, it jams: you have disadvantage on your next attack."
+          "name": "Não Confiável",
+          "text": "Quando você rolar com Medo em um ataque com esta arma, ela emperra: você tem desvantagem no próximo ataque."
         },
         "khSnaring": {
-          "name": "Snaring",
-          "text": "On a successful attack, you can spend a Hope to make the target temporarily Restrained."
+          "name": "Enlaçante",
+          "text": "Em um ataque bem-sucedido, você pode gastar uma Esperança para deixar o alvo temporariamente Imobilizado."
         }
       },
       "armor": {
         "khRecon": {
-          "name": "Recon",
-          "text": "You gain a +2 bonus to rolls you make to scout ahead, spot an ambush, or track a target."
+          "name": "Reconhecimento",
+          "text": "Você recebe um bônus de +2 nos testes para bater o terreno à frente, perceber uma emboscada ou rastrear um alvo."
         },
         "khHiddenPockets": {
-          "name": "Hidden Pockets",
-          "text": "You have advantage on rolls to hide a small item or a One-Handed weapon on your body, and a casual search won’t find it."
+          "name": "Bolsos Ocultos",
+          "text": "Você tem vantagem em testes para esconder no corpo um item pequeno ou uma arma de Uma Mão, e uma revista superficial não vai encontrá-lo."
         },
         "khWeathered": {
-          "name": "Weathered",
-          "text": "You have advantage on rolls to endure scorching heat, driving rain, and sandstorms."
+          "name": "Curtido pelo Tempo",
+          "text": "Você tem vantagem em testes para suportar calor escaldante, chuva torrencial e tempestades de areia."
         },
         "khCamouflaged": {
-          "name": "Camouflaged",
-          "text": "You gain a +2 bonus to rolls you make to hide or move unseen in forests, jungles, and brush."
+          "name": "Camuflado",
+          "text": "Você ganha +2 de bônus nos testes que fizer para se esconder ou se mover sem ser visto em florestas, selvas e matagais."
         },
         "khInsulated": {
-          "name": "Insulated",
-          "text": "You have advantage on rolls to endure extreme cold, snow, and ice."
+          "name": "Isolada",
+          "text": "Você tem vantagem em testes para suportar frio extremo, neve e gelo."
         },
         "khFiltered": {
-          "name": "Filtered",
-          "text": "You can breathe safely in smoke, toxic gas, or thin atmosphere while the helmet is on."
+          "name": "Filtrada",
+          "text": "Você pode respirar com segurança em fumaça, gás tóxico ou atmosfera rarefeita enquanto estiver com o capacete."
         },
         "khSealed": {
-          "name": "Sealed",
-          "text": "You can survive in vacuum or a hazardous atmosphere while the armor is intact."
+          "name": "Vedada",
+          "text": "Você consegue sobreviver no vácuo ou em uma atmosfera perigosa enquanto a armadura estiver intacta."
         },
         "khMuffled": {
-          "name": "Muffled",
-          "text": "You gain a +2 bonus to rolls you make to move silently."
+          "name": "Abafada",
+          "text": "Você ganha um bônus de +2 nos testes que fizer para se mover em silêncio."
         }
       }
     }

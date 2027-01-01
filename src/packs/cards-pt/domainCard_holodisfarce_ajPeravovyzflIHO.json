@@ -1,0 +1,262 @@
+{
+ "_id": "ajPeravovyzflIHO",
+ "name": "Holodisfarce",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 147000,
+ "system": {
+  "description": "<p><em>Um lampejo de luz, e você está usando o rosto de um estranho.</em></p><p>Quando você tiver alguns minutos para se preparar, pode <strong>marcar um Estresse</strong> para ativar um disfarce holográfico e assumir a aparência de qualquer humanoide que consiga imaginar claramente. Enquanto estiver disfarçado, você tem vantagem em Testes de Presença para evitar ser examinado.</p><p>Coloque nesta carta uma quantidade de marcadores igual ao seu atributo de Foco. Quando você realizar uma ação enquanto estiver disfarçado, gaste um marcador desta carta. Depois que a ação que gastar o último marcador for resolvida, o disfarce cai.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 0,
+  "level": 1,
+  "type": "spell",
+  "actions": {
+   "0aptB7kbQAJwTpC0": {
+    "type": "healing",
+    "_id": "0aptB7kbQAJwTpC0",
+    "systemPath": "actions",
+    "baseAction": false,
+    "description": "",
+    "chatDisplay": true,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "actionType": "action",
+    "triggers": [],
+    "areas": [],
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "itemId": null,
+      "step": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "resource": {
+       "base": false,
+       "itemId": "ajPeravovyzflIHO",
+       "applyTo": "resource",
+       "resultBased": false,
+       "fullRestore": false,
+       "value": {
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null,
+        "custom": {
+         "enabled": true,
+         "formula": "@cast"
+        }
+       },
+       "valueAlt": null
+      }
+     }
+    },
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "swGsaN6tWPlOA7ww",
+      "onSave": false
+     }
+    ],
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "name": "Marcar 1 Estresse",
+    "range": "self",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp"
+   },
+   "Wr3HT7bvIRTKG02V": {
+    "type": "effect",
+    "_id": "Wr3HT7bvIRTKG02V",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "resource",
+      "itemId": "ajPeravovyzflIHO",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 60,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": {
+   "type": "simple",
+   "value": 0,
+   "max": "@cast",
+   "icon": "",
+   "recovery": null,
+   "progression": "increasing",
+   "diceStates": {},
+   "dieFaces": "d4"
+  },
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Holodisfarce",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "transfer": false,
+   "_id": "d3YP5gsT0AlU72Sz",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.advantageSources",
+      "type": "add",
+      "value": "Presence Rolls to avoid scrutiny",
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!ajPeravovyzflIHO.d3YP5gsT0AlU72Sz"
+  },
+  {
+   "name": "Holodisfarce",
+   "disabled": false,
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "description": "",
+   "transfer": false,
+   "statuses": [],
+   "system": {
+    "changes": [
+     {
+      "key": "system.advantageSources",
+      "type": "add",
+      "value": "Presence Rolls to avoid scrutiny",
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": "",
+     "type": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "_id": "swGsaN6tWPlOA7ww",
+   "type": "base",
+   "start": {
+    "time": 0,
+    "combat": null,
+    "combatant": null,
+    "initiative": null,
+    "round": null,
+    "turn": null
+   },
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "tint": "#ffffff",
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!ajPeravovyzflIHO.swGsaN6tWPlOA7ww"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "holo-disguise"
+  }
+ },
+ "_key": "!items!ajPeravovyzflIHO"
+}

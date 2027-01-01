@@ -1,0 +1,36 @@
+{
+ "_id": "UUiOFe6Q9dJNno82",
+ "name": "Reparo Relâmpago",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 129000,
+ "system": {
+  "description": "<p><em>Reabastecido, rearmado e de volta ao ar antes que o caf esfrie.</em></p><p>Durante um descanso curto, quando você usar o movimento de descanso Remendar na sua nave ou veículo, recupere mais 2 de Estresse, Espaços de Escudo ou Espaços de Armadura dele, em qualquer combinação.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 1,
+  "level": 2,
+  "type": "ability",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 57,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "quick-turnaround"
+  }
+ },
+ "_key": "!items!UUiOFe6Q9dJNno82"
+}

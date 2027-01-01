@@ -1,0 +1,27 @@
+{
+ "_id": "sGIODY0rn3GVv1cj",
+ "name": "Táticas de Esquadrão",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "EXGnHLbHlVKitJBY",
+ "sort": 11,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 26,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você Ajudar um Aliado, pode rolar um <strong>d8</strong> como seu dado de vantagem.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!sGIODY0rn3GVv1cj"
+}

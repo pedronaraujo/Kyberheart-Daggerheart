@@ -1,0 +1,26 @@
+{
+ "_id": "Lx9aewItJ4lzVbps",
+ "name": "Holocron Sith",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "FIv0H5acXdU65r4o",
+ "sort": 3000,
+ "system": {
+  "description": "<p>Contém saber perigoso sobre a Força. Veja Projetos Durante o Descanso para abrir um.</p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {}
+ },
+ "_key": "!items!Lx9aewItJ4lzVbps"
+}

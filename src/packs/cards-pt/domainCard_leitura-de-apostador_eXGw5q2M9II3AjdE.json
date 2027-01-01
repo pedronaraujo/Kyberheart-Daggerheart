@@ -1,0 +1,75 @@
+{
+ "_id": "eXGw5q2M9II3AjdE",
+ "name": "Leitura de Apostador",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 110000,
+ "system": {
+  "description": "<p><em>Você lê os sinais de um oponente num relance.</em></p><p>Quando estiver apostando, pechinchando ou negociando com alguém, você pode <strong>gastar uma Esperança</strong> para ler os sinais da pessoa. Pergunte ao Mestre se ela está blefando; o Mestre deve responder com a verdade. Se estiver, você tem vantagem no próximo teste contra ela.</p>",
+  "domain": "kh-influence",
+  "recallCost": 1,
+  "level": 3,
+  "type": "ability",
+  "actions": {
+   "fFYccAHXIO8j4v69": {
+    "type": "effect",
+    "_id": "fFYccAHXIO8j4v69",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 54,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "gamblers-read"
+  }
+ },
+ "_key": "!items!eXGw5q2M9II3AjdE"
+}

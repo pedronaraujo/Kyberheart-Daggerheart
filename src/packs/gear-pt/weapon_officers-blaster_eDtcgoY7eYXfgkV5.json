@@ -31,7 +31,7 @@
      "recovery": null,
      "consumeOnSuccess": false
     },
-    "name": "Commanding",
+    "name": "Imponente",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
     "range": "",
     "target": {
@@ -163,7 +163,7 @@
  },
  "effects": [
   {
-   "name": "Commanding",
+   "name": "Imponente",
    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
    "_id": "5EevevUhyzNSbZMf",
    "type": "base",

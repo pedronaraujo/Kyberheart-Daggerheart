@@ -31,7 +31,7 @@
      "recovery": null,
      "consumeOnSuccess": false
     },
-    "name": "Snaring",
+    "name": "Enlaçante",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
     "range": "",
     "target": {
@@ -163,7 +163,7 @@
  },
  "effects": [
   {
-   "name": "Snaring",
+   "name": "Enlaçante",
    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
    "_id": "KE6PjFIAB8XzBXcB",
    "type": "base",

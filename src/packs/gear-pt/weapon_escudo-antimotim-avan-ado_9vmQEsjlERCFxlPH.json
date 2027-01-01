@@ -1,0 +1,176 @@
+{
+ "_id": "9vmQEsjlERCFxlPH",
+ "name": "Escudo Antimotim Avançado",
+ "type": "weapon",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "folder": "AbRJsvdgnAUBwDFQ",
+ "sort": 22700,
+ "system": {
+  "description": "",
+  "actions": {},
+  "tier": 3,
+  "equipped": false,
+  "secondary": true,
+  "burden": "oneHanded",
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "_id": "nsJ3xu9nSJolNrM5",
+   "baseAction": true,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": "strength",
+    "difficulty": null,
+    "bonus": null,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d4",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   },
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": []
+  },
+  "rules": {
+   "attack": {
+    "roll": {
+     "trait": null
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 93,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "protective": {
+    "value": "protective",
+    "effectIds": [
+     "m9IRl1RP1nVchzqk"
+    ],
+    "actionIds": [],
+    "config": {
+     "value": "@item.tier"
+    }
+   }
+  }
+ },
+ "effects": [
+  {
+   "name": "Protective",
+   "description": "",
+   "img": "icons/skills/melee/shield-block-gray-orange.webp",
+   "system": {
+    "changes": [
+     {
+      "type": "armor",
+      "value": {
+       "max": "@item.itemFeatures.protective.config.value",
+       "current": 0,
+       "damageThresholds": null,
+       "interaction": "none"
+      },
+      "priority": 20,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "_id": "m9IRl1RP1nVchzqk",
+   "type": "base",
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!9vmQEsjlERCFxlPH.m9IRl1RP1nVchzqk"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "riot-shield"
+  }
+ },
+ "_key": "!items!9vmQEsjlERCFxlPH"
+}

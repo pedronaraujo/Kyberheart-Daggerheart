@@ -1,0 +1,75 @@
+{
+ "_id": "kaUn7X2E3OLtxwr7",
+ "name": "Corrida na Trincheira",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 145000,
+ "system": {
+  "description": "<p><em>Um único disparo em linha reta por toda a extensão das defesas deles.</em></p><p>Uma vez por descanso longo, quando voar contra uma nave capital ou uma estação de batalha, <strong>gaste 3 Esperanças</strong> para fazer uma única investida contra o ponto fraco dela. O ataque ignora a escala. Em um sucesso, o alvo marca 5 Pontos de Vida em vez de você rolar o dano.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 2,
+  "level": 10,
+  "type": "ability",
+  "actions": {
+   "4oOlgtLeczXpMzba": {
+    "type": "effect",
+    "_id": "4oOlgtLeczXpMzba",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 3,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 3 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 59,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "trench-run"
+  }
+ },
+ "_key": "!items!kaUn7X2E3OLtxwr7"
+}

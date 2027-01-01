@@ -108,9 +108,7 @@
    "dueling": {
     "value": "dueling",
     "effectIds": [],
-    "actionIds": [
-     "KcmlvkOW0EbdCxTz"
-    ],
+    "actionIds": [],
     "config": {}
    }
   }

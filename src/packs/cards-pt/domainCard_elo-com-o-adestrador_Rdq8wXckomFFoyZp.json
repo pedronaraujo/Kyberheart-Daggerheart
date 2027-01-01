@@ -1,0 +1,99 @@
+{
+ "_id": "Rdq8wXckomFFoyZp",
+ "name": "Elo com o Adestrador",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 200000,
+ "system": {
+  "description": "<p><em>Um fone secreto e um contato que nunca para de escutar.</em></p><p>Você pode falar com qualquer pessoa com quem tenha tido contato físico, por meio de um comunicador secreto que plantou nela. Depois que você abre um canal com ela, ela pode responder.</p><p>Além disso, você pode <strong>marcar um Estresse</strong> para fazer um <strong>Teste de Foco</strong> contra o alvo. Em um sucesso, você pode fazer uma das seguintes perguntas ao Mestre e receber uma resposta:</p><p>Onde está? O que está fazendo? Quem está junto? O que acabou de dizer?</p>",
+  "domain": "kh-tech",
+  "recallCost": 0,
+  "level": 6,
+  "type": "spell",
+  "actions": {
+   "LZ9kgEdghhkOJ2WS": {
+    "type": "attack",
+    "_id": "LZ9kgEdghhkOJ2WS",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 67,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "handler-link"
+  }
+ },
+ "_key": "!items!Rdq8wXckomFFoyZp"
+}

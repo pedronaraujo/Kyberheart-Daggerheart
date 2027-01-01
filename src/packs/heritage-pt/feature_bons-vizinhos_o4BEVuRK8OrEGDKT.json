@@ -1,0 +1,104 @@
+{
+ "_id": "o4BEVuRK8OrEGDKT",
+ "name": "Bons Vizinhos",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 80,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Uma vez por descanso longo, você pode <strong>gastar qualquer quantidade de Esperança</strong> para conceder a um aliado em alcance Distante a mesma quantidade de Esperança.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "YD4VgNuERodT8AkC": {
+    "type": "healing",
+    "_id": "YD4VgNuERodT8AkC",
+    "systemPath": "actions",
+    "baseAction": false,
+    "description": "",
+    "chatDisplay": true,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "actionType": "action",
+    "triggers": [],
+    "areas": [],
+    "cost": [
+     {
+      "scalable": true,
+      "key": "hope",
+      "value": 1,
+      "step": 1,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "hope": {
+       "base": false,
+       "applyTo": "hope",
+       "resultBased": false,
+       "fullRestore": false,
+       "value": {
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null,
+        "custom": {
+         "enabled": true,
+         "formula": "@scale"
+        }
+       },
+       "valueAlt": null,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "name": "Gastar X Esperança",
+    "range": "far",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp"
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!o4BEVuRK8OrEGDKT"
+}

@@ -1,0 +1,81 @@
+{
+ "_id": "VMPq3oipXeYxJMeE",
+ "name": "Adaptar e Superar",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 34000,
+ "system": {
+  "description": "<p><em>Você sempre tem um plano reserva pronto.</em></p><p>Quando você falhar em um teste de ação, seu próximo teste de ação tem vantagem.</p>",
+  "domain": "kh-command",
+  "recallCost": 1,
+  "level": 7,
+  "type": "ability",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 43,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Adaptar e Superar",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.advantageSources",
+      "type": "add",
+      "value": "If you failed your previous action roll",
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "_id": "MLajp1l67JyBMpZ1",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!VMPq3oipXeYxJMeE.MLajp1l67JyBMpZ1"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "adapt-and-overcome"
+  }
+ },
+ "_key": "!items!VMPq3oipXeYxJMeE"
+}

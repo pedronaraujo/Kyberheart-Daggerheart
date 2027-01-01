@@ -1,0 +1,27 @@
+{
+ "_id": "VpPB5Aw5nb59W9pG",
+ "name": "Dois Corações",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 170,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você tem vantagem em testes para suportar ambientes hostis ou esforço prolongado, como calor ou frio extremos, atmosfera rarefeita ou uma longa perseguição.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!VpPB5Aw5nb59W9pG"
+}

@@ -11,7 +11,7 @@
    "0yl0YsYZ1swLA92S": {
     "type": "damage",
     "chatDisplay": true,
-    "name": "Incendiary",
+    "name": "Incendiária",
     "description": "",
     "img": "icons/magic/fire/explosion-fireball-large-orange.webp",
     "areas": [
@@ -180,7 +180,7 @@
  },
  "effects": [
   {
-   "name": "Incendiary",
+   "name": "Incendiária",
    "description": "",
    "img": "icons/commodities/metal/ingot-stamped-steel.webp",
    "system": {

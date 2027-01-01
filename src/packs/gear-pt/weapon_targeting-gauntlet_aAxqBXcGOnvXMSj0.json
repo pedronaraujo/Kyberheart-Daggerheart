@@ -11,7 +11,7 @@
    "zr8c0okER7Kx6viT": {
     "type": "effect",
     "chatDisplay": true,
-    "name": "Charged",
+    "name": "Carregada",
     "description": "",
     "img": "icons/magic/lightning/claws-unarmed-strike-teal.webp",
     "target": {
@@ -162,7 +162,7 @@
  },
  "effects": [
   {
-   "name": "Charged",
+   "name": "Carregada",
    "description": "",
    "img": "icons/magic/lightning/claws-unarmed-strike-teal.webp",
    "system": {

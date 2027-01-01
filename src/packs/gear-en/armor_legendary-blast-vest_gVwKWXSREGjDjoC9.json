@@ -32,9 +32,7 @@
    "resilient": {
     "value": "resilient",
     "effectIds": [],
-    "actionIds": [
-     "IzM88FIxQ35P5VB2"
-    ],
+    "actionIds": [],
     "config": {}
    }
   }

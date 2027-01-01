@@ -1,0 +1,57 @@
+{
+ "_id": "0ZAuwOXR1g5tz4V2",
+ "name": "Mestre Duelista",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "bz0oSGd0dKs4gfa7",
+ "sort": 124,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 17,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>A Ferocidade adiciona <strong>d8s</strong> em vez de <strong>d6s</strong>. Além disso, uma vez por descanso, você pode usar Ferocidade sem marcar nenhum Estresse.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "DAPu9onDYFUXm4CP": {
+    "type": "effect",
+    "_id": "DAPu9onDYFUXm4CP",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!0ZAuwOXR1g5tz4V2"
+}

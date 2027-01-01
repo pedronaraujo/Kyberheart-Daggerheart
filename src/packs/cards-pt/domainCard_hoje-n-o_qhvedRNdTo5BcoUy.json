@@ -1,0 +1,90 @@
+{
+ "_id": "qhvedRNdTo5BcoUy",
+ "name": "Hoje Não",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "8xT4ReqrysmgqFQ1",
+ "sort": 187000,
+ "system": {
+  "description": "<p><em>Você se levanta quando todos pensam que está acabado.</em></p><p>Quando marcar seu último Ponto de Vida, em vez de fazer um movimento de morte, você pode rolar um <strong>d6</strong> e recuperar uma quantidade de Pontos de Vida igual ao resultado. Depois, coloque esta carta no seu cofre.</p>",
+  "domain": "kh-shield",
+  "recallCost": 4,
+  "level": 10,
+  "type": "ability",
+  "actions": {
+   "JqeMKPhN6fYsofJN": {
+    "type": "attack",
+    "_id": "JqeMKPhN6fYsofJN",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "diceSet",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 65,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "not-today"
+  }
+ },
+ "_key": "!items!qhvedRNdTo5BcoUy"
+}

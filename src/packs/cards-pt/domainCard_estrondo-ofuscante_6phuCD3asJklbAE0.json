@@ -1,0 +1,170 @@
+{
+ "_id": "6phuCD3asJklbAE0",
+ "name": "Estrondo Ofuscante",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 69000,
+ "system": {
+  "description": "<p><em>Um clarão ofuscante deixa seus inimigos atordoados.</em></p><p>Faça um <strong>Teste de Foco</strong> contra todos os adversários à sua frente em alcance Próximo. Uma vez por descanso em um sucesso, um clarão ofuscante deixa temporariamente Atordoados os alvos contra os quais você teve sucesso e os força a marcar um Estresse. Enquanto estiverem Atordoados, não podem usar reações nem realizar quaisquer outras ações até se livrarem desta condição.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 1,
+  "level": 3,
+  "type": "spell",
+  "actions": {
+   "LisifOLdbYiCreLi": {
+    "type": "attack",
+    "_id": "LisifOLdbYiCreLi",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": true
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "stress": {
+       "resultBased": false,
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "stress",
+       "base": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "AkbLC1A46gbxHcbv",
+      "onSave": false
+     }
+    ],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "range": "close",
+    "areas": [
+     {
+      "name": "Hypnotic Shimmer",
+      "type": "placed",
+      "shape": "inFront",
+      "size": "close",
+      "effects": [],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 48,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Estrondo Ofuscante",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "transfer": false,
+   "_id": "AkbLC1A46gbxHcbv",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "type": "temporary",
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [
+    "stun"
+   ],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": {
+    "time": 0,
+    "combat": null,
+    "combatant": null,
+    "initiative": null,
+    "round": null,
+    "turn": null
+   },
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!6phuCD3asJklbAE0.AkbLC1A46gbxHcbv"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "flash-bang"
+  }
+ },
+ "_key": "!items!6phuCD3asJklbAE0"
+}

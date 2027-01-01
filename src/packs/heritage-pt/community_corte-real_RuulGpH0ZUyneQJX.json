@@ -1,0 +1,29 @@
+{
+ "_id": "RuulGpH0ZUyneQJX",
+ "name": "Corte Real",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 6000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Fazer parte de uma Corte Real significa que você cresceu na casa de uma família governante ou de um monarca eleito, como o Palácio Real de Theed ou o palácio dos Organa em Alderaan. Você pode ter sido herdeiro, dama de companhia, filho de um guarda ou pajem que levava mensagens entre conselheiros. A vida na corte é movida a cerimônia, e as crianças de lá aprendem cedo como se dirigir a um senador visitante, quando ficar caladas e quem realmente toma as decisões. Sob o Império, algumas cortes mantêm seus títulos enquanto ajudam discretamente os inimigos dele.</p><p>Os membros de uma Corte Real costumam ser serenos, diplomáticos, zelosos de seus deveres, corteses, observadores e protegidos do mundo.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.eJCNUgHM1l7o5Kd0"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "royal-court"
+  }
+ },
+ "effects": [],
+ "_key": "!items!RuulGpH0ZUyneQJX"
+}

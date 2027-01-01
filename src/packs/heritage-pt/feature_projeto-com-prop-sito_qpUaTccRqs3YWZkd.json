@@ -1,0 +1,27 @@
+{
+ "_id": "qpUaTccRqs3YWZkd",
+ "name": "Projeto com Propósito",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/droid.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Decida quem construiu você e com qual propósito, e escolha sua classe de droide: <strong>Classe 1, especialista:</strong> médico, cirurgião, navegador, analista. <strong>Classe 2, técnico:</strong> astromecânico, mecânico, artesão. <strong>Classe 3, protocolo:</strong> diplomata, tradutor, porta-voz. <strong>Classe 4, combate:</strong> soldado, comando, estrategista, piloto de combate. <strong>Classe 5, trabalho:</strong> carregador, energia, empilhador.</p><p>Na criação de personagem, receba uma Experiência adicional com +2 que reflita sua classe e seu propósito.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!qpUaTccRqs3YWZkd"
+}

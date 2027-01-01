@@ -1,0 +1,29 @@
+{
+ "_id": "EVG3csJhzAWyOIAA",
+ "name": "Ordem Jedi",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 34,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Fazer parte da Ordem Jedi significa que você foi criado em um de seus templos ou postos avançados, seja o grande Templo em Coruscant, um enclave de fronteira ou um refúgio escondido após a queda da Ordem. A vida ali girava em torno de disciplina, meditação, estudo nos arquivos e serviço ao próximo. Os Iniciados aprendiam a deixar de lado o medo e o apego, a defender em vez de atacar e a buscar primeiro soluções pacíficas. Nem todos os criados em um enclave se tornam Cavaleiros: muitos servem nos arquivos, nos salões de cura ou nos corpos agrícolas e de exploração. Desde a queda da Ordem, quem foi criado em seus salões muitas vezes carrega seus ensinamentos em segredo.</p><p>Membros da Ordem Jedi costumam ser calmos, compassivos, disciplinados, sinceros, pacientes e reservados.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.In188MPxNPahNjGD"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "jedi-order"
+  }
+ },
+ "effects": [],
+ "_key": "!items!EVG3csJhzAWyOIAA"
+}

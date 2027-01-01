@@ -1,0 +1,205 @@
+{
+ "_id": "W6nN2RFPOVitTkO5",
+ "name": "Kit de Segurança",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 193000,
+ "system": {
+  "description": "<p><em>Fechaduras, maçaricos e sensores: tudo de que você precisa para entrar ou manter os outros do lado de fora.</em></p><p><strong><em>Fechadura Criptografada:</em></strong> Faça um <strong>Teste de Foco (15)</strong> em um objeto que você esteja tocando e que possa ser fechado (como uma porta, escotilha ou recipiente). Uma vez por descanso, em um sucesso, você pode trancar o objeto de modo que só possa ser aberto por criaturas à sua escolha. Alguém com ferramentas de invasão e uma hora de tempo consegue romper a tranca.</p><p><strong><em>Maçarico de Corte:</em></strong> Quando não houver adversários em alcance Adjacente, faça um <strong>Teste de Foco (13)</strong>. Em um sucesso, <strong>gaste uma Esperança</strong> para cortar uma abertura em uma parede, porta ou casco em alcance Adjacente. Ela é grande o bastante para uma criatura por vez.</p><p><strong><em>Varredura de Sensores:</em></strong> Faça um <strong>Teste de Foco</strong>. Se houver algo escondido por tecnologia em alcance Próximo (como um holograma, um campo de camuflagem, um compartimento oculto ou uma escuta), isso é revelado.</p>",
+  "domain": "kh-tech",
+  "recallCost": 2,
+  "level": 2,
+  "type": "grimoire",
+  "actions": {
+   "DZYzNeqMiOu8aH8a": {
+    "type": "attack",
+    "_id": "DZYzNeqMiOu8aH8a",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": true
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 15,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Fechadura Criptografada",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "gvkCcHKueBymEYcg": {
+    "type": "attack",
+    "_id": "gvkCcHKueBymEYcg",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "consumeOnSuccess": true,
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 13,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Maçarico de Corte",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "far",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "9Y3QXvTtlA1Yt0z6": {
+    "type": "attack",
+    "_id": "9Y3QXvTtlA1Yt0z6",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Varredura de Sensores",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "close",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 66,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "security-kit"
+  }
+ },
+ "_key": "!items!W6nN2RFPOVitTkO5"
+}

@@ -1,0 +1,57 @@
+{
+ "_id": "Zyyx7QcPtPGpkmZI",
+ "name": "Muitas Faces",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "JOOoREMjHHJJfL2U",
+ "sort": 102,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 19,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Uma vez por sessão, você pode revelar que esteve na cena atual o tempo todo, disfarçado de um personagem secundário, como um guarda, um criado ou um técnico. Com a aprovação do Mestre, saia desse disfarce onde quer que esse personagem esteja.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "TUpK3xTmry7XdAUp": {
+    "type": "effect",
+    "_id": "TUpK3xTmry7XdAUp",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "session",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!Zyyx7QcPtPGpkmZI"
+}

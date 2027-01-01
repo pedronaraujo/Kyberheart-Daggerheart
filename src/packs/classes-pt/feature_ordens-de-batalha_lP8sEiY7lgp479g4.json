@@ -1,0 +1,27 @@
+{
+ "_id": "lP8sEiY7lgp479g4",
+ "name": "Ordens de Batalha",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "S2ewTxxoUZ52vUf5",
+ "sort": 121,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 15,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você usa Sigam-me, o aliado escolhido também tem vantagem no próximo teste de ataque dele.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!lP8sEiY7lgp479g4"
+}

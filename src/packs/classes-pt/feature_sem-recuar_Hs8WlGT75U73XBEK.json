@@ -1,0 +1,57 @@
+{
+ "_id": "Hs8WlGT75U73XBEK",
+ "name": "Sem Recuar",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "3vIhH3U5uMFOr30n",
+ "sort": 12,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 30,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Uma vez por descanso, você pode se recusar a ceder terreno. Coloque um <strong>d4</strong> na sua ficha de personagem com o 1 virado para cima. No nível 5, use um <strong>d6</strong>. Aumente o valor do dado em um depois de fazer uma rolagem de dano que leve um alvo a marcar 1 ou mais Pontos de Vida, e depois de usar Protetor para se tornar o alvo de um ataque. Quando o valor fosse ultrapassar o número mais alto do dado, ou quando a cena terminar, remova o dado. Enquanto tiver o dado:</p><p>Adicione o valor do dado às suas rolagens de dano.</p><p>Você não pode ficar Imobilizado nem Vulnerável.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "zRzbwrqPfPLxm3dR": {
+    "type": "effect",
+    "_id": "zRzbwrqPfPLxm3dR",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!Hs8WlGT75U73XBEK"
+}

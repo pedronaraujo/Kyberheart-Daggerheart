@@ -1,0 +1,27 @@
+{
+ "_id": "ReMLcxCUV7qdlr2g",
+ "name": "Este É o Caminho",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 50,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Você tem vantagem em testes para avaliar um combatente ou um campo de batalha, cuidar de armaduras e armas ou reconhecer o sinete, as cores e a história de um clã.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!ReMLcxCUV7qdlr2g"
+}

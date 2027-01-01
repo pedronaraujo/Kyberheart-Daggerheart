@@ -1,0 +1,36 @@
+{
+ "_id": "dlIZiBQlRQatViFl",
+ "name": "Raspão",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 1000,
+ "system": {
+  "description": "<p><em>Até um erro deixa sua marca.</em></p><p>Quando você falha em um ataque com uma arma corpo a corpo, o alvo ainda marca um Estresse.</p>",
+  "domain": "kh-blade",
+  "recallCost": 0,
+  "level": 1,
+  "type": "ability",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 39,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "graze"
+  }
+ },
+ "_key": "!items!dlIZiBQlRQatViFl"
+}

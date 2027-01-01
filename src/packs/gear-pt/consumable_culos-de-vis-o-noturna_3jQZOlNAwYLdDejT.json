@@ -1,0 +1,30 @@
+{
+ "_id": "3jQZOlNAwYLdDejT",
+ "name": "Óculos de Visão Noturna",
+ "type": "consumable",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "folder": "E4pVMb7lECYvquS9",
+ "sort": 600,
+ "system": {
+  "description": "<p>Enxergue na escuridão total até o seu próximo descanso, quando a célula de energia acaba.</p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "consumeOnUse": true
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 7,
+   "rarity": "common"
+  }
+ },
+ "_key": "!items!3jQZOlNAwYLdDejT"
+}

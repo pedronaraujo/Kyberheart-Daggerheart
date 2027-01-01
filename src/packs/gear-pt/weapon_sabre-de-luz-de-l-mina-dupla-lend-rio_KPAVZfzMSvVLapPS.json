@@ -1,0 +1,195 @@
+{
+ "_id": "KPAVZfzMSvVLapPS",
+ "name": "Sabre de Luz de Lâmina Dupla Lendário",
+ "type": "weapon",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "folder": "6aU57ZWQownh0spP",
+ "sort": 16700,
+ "system": {
+  "description": "",
+  "actions": {
+   "JNKWsHo2T6R7SNjJ": {
+    "type": "effect",
+    "chatDisplay": true,
+    "name": "Veloz",
+    "description": "",
+    "img": "icons/skills/movement/arrow-upward-yellow.webp",
+    "cost": [
+     {
+      "key": "stress",
+      "value": 1,
+      "itemId": null,
+      "scalable": false,
+      "step": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "_id": "JNKWsHo2T6R7SNjJ",
+    "effects": [],
+    "systemPath": "actions",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "actionType": "action",
+    "triggers": [],
+    "areas": [],
+    "uses": {
+     "value": null,
+     "max": null,
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    }
+   },
+   "LCnpbhq7BQIUMiUX": {
+    "type": "effect",
+    "_id": "LCnpbhq7BQIUMiUX",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Sintonizar Cristal",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "tier": 4,
+  "equipped": false,
+  "secondary": false,
+  "burden": "twoHanded",
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "_id": "RznRXSgh3VpBuUax",
+   "baseAction": true,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": "instinct",
+    "difficulty": null,
+    "bonus": null,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 12
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "magical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   },
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": []
+  },
+  "rules": {
+   "attack": {
+    "roll": {
+     "trait": null
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 93,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "quick": {
+    "value": "quick",
+    "effectIds": [],
+    "actionIds": [
+     "JNKWsHo2T6R7SNjJ"
+    ],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "double-bladed-lightsaber",
+   "attuned": true,
+   "attuneAction": "LCnpbhq7BQIUMiUX",
+   "lightsaber": true
+  }
+ },
+ "_key": "!items!KPAVZfzMSvVLapPS"
+}

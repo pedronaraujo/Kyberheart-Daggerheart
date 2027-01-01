@@ -1,0 +1,75 @@
+{
+ "_id": "42yzEWB5iCxfgGWw",
+ "name": "Ler o Ambiente",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 107000,
+ "system": {
+  "description": "<p><em>Um olhar para a câmara do senado, e você sabe quem manda de verdade.</em></p><p>Quando você entrar em uma cena social, pode <strong>gastar qualquer quantidade de Esperança</strong> e fazer ao Mestre essa mesma quantidade de perguntas da lista a seguir:</p><p>Quem detém o verdadeiro poder aqui? Quem está mentindo ou escondendo algo? O que uma pessoa à minha escolha teme? Quem aqui pode nos ajudar, e a que preço?</p><p>Até o fim da cena, ganhe um bônus de +1 em Testes de Presença contra qualquer pessoa sobre quem você aprendeu algo dessa forma.</p>",
+  "domain": "kh-influence",
+  "recallCost": 0,
+  "level": 1,
+  "type": "ability",
+  "actions": {
+   "6HFBSayHihpkWb3g": {
+    "type": "effect",
+    "_id": "6HFBSayHihpkWb3g",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": true,
+      "key": "hope",
+      "value": 1,
+      "step": 1,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar X Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 54,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "read-the-room"
+  }
+ },
+ "_key": "!items!42yzEWB5iCxfgGWw"
+}

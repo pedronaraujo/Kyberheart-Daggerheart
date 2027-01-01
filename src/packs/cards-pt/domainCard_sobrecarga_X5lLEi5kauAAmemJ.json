@@ -1,0 +1,75 @@
+{
+ "_id": "X5lLEi5kauAAmemJ",
+ "name": "Sobrecarga",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 209000,
+ "system": {
+  "description": "<p><em>Force cada sistema além dos limites, só mais uma vez.</em></p><p>Uma vez por descanso longo, <strong>marque 2 de Estresse</strong> para escolher um:</p><p>Use de novo a característica de uma carta de Tecnologia que você já tenha esgotado no descanso ou na sessão. Sua nave, ou um droide que você consiga tocar, recupera todo o Estresse.</p>",
+  "domain": "kh-tech",
+  "recallCost": 3,
+  "level": 10,
+  "type": "spell",
+  "actions": {
+   "banJEjlhBYNAX4sa": {
+    "type": "effect",
+    "_id": "banJEjlhBYNAX4sa",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 2,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 2 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 68,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "overclock"
+  }
+ },
+ "_key": "!items!X5lLEi5kauAAmemJ"
+}

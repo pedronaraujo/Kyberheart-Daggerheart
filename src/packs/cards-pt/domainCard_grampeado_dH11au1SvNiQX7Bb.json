@@ -1,0 +1,36 @@
+{
+ "_id": "dH11au1SvNiQX7Bb",
+ "name": "Grampeado",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 154000,
+ "system": {
+  "description": "<p><em>Um tapinha amigável no ombro, e agora você ouve tudo.</em></p><p>Escolha um alvo em alcance Muito Distante que carregue uma escuta que você plantou, ou coloque uma agora em um alvo em alcance Adjacente. Você pode ver e ouvir o que ele vê e ouve por meio da escuta, alternando livremente entre os sentidos dele e os seus, até usar outra Técnica ou até o seu próximo descanso.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 1,
+  "level": 4,
+  "type": "spell",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 61,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "bugged"
+  }
+ },
+ "_key": "!items!dH11au1SvNiQX7Bb"
+}

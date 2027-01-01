@@ -1,0 +1,75 @@
+{
+ "_id": "8eGMtcBVMy9WkZge",
+ "name": "Corrida de Evacuação",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 139000,
+ "system": {
+  "description": "<p><em>“Todo mundo para dentro! Agora!”</em></p><p>Uma vez por descanso longo, quando sua tripulação precisar sair, <strong>marque um Estresse</strong> para descer com sua nave ou veículo até alcance Próximo deles, onde quer que estejam na cena. Cada aliado em alcance Próximo pode subir a bordo como parte do mesmo movimento, e a nave ou veículo decola antes que qualquer adversário possa agir.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 1,
+  "level": 7,
+  "type": "ability",
+  "actions": {
+   "KVZ2VTKB3aCx3KXN": {
+    "type": "effect",
+    "_id": "KVZ2VTKB3aCx3KXN",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 58,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "evac-run"
+  }
+ },
+ "_key": "!items!8eGMtcBVMy9WkZge"
+}

@@ -6,7 +6,7 @@
  "folder": "E4pVMb7lECYvquS9",
  "sort": 1500,
  "system": {
-  "description": "<p>Choose a point within Far range. Each target within Very Close range of it must succeed on an Agility Reaction Roll (14) or be caught in the blast: living targets take 1d8 physical damage, and droids mark 2 Stress instead.</p>",
+  "description": "<p>Escolha um ponto em alcance Distante. Cada alvo em alcance Muito Próximo desse ponto precisa ter sucesso em um Teste de Reação de Agilidade (14) ou é pego na explosão: alvos vivos sofrem 1d8 de dano físico, e droides, em vez disso, marcam 2 de Estresse.</p>",
   "quantity": 1,
   "actions": {
    "upeflEJK1Kz4mO8d": {

@@ -1,0 +1,75 @@
+{
+ "_id": "hK3rgZSKbcAIOIxS",
+ "name": "No Meu Alvo!",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 22000,
+ "system": {
+  "description": "<p><em>“Atenção, esquadrão! Façam cada tiro valer!”</em></p><p><strong>Marque um Estresse</strong> para bradar uma ordem a todos os aliados em alcance Próximo que possam ouvir você. Cada um deles recebe um bônus de +1 no próximo teste de ataque.</p>",
+  "domain": "kh-command",
+  "recallCost": 0,
+  "level": 1,
+  "type": "ability",
+  "actions": {
+   "w645wLVYHeoov4uI": {
+    "type": "effect",
+    "_id": "w645wLVYHeoov4uI",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 42,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "on-my-target"
+  }
+ },
+ "_key": "!items!hK3rgZSKbcAIOIxS"
+}

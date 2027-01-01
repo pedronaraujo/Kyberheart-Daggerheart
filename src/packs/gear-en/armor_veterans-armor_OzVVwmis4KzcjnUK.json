@@ -32,9 +32,7 @@
    "hopeful": {
     "value": "hopeful",
     "effectIds": [],
-    "actionIds": [
-     "QRTnCYxJfuJHdnyV"
-    ],
+    "actionIds": [],
     "config": {}
    }
   }

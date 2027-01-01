@@ -1,0 +1,75 @@
+{
+ "_id": "ArZ2MZFYzF6UpxZE",
+ "name": "Implante Sensorial",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "awy7gvyLmGR3ceLP",
+ "sort": 4300,
+ "system": {
+  "description": "<p>+1 em Instinto. Conta como o seu único implante.</p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [
+  {
+   "name": "Implante Sensorial",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+   "_id": "gKa9ODEldVMEWeXG",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.traits.instinct.value",
+      "type": "add",
+      "value": 1,
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": "",
+     "type": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!ArZ2MZFYzF6UpxZE.gKa9ODEldVMEWeXG"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 44,
+   "table": "loot"
+  }
+ },
+ "_key": "!items!ArZ2MZFYzF6UpxZE"
+}

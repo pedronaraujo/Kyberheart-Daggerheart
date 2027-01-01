@@ -1,0 +1,75 @@
+{
+ "_id": "QikbZn0JSBEbm1bg",
+ "name": "Me Dê Cobertura",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 28000,
+ "system": {
+  "description": "<p><em>O fogo supressivo compra uma segunda chance para seu colega de esquadrão.</em></p><p>Quando um aliado em alcance Próximo falhar em um teste, você pode <strong>gastar 2 Esperanças</strong> para permitir que ele role novamente o Dado de Esperança ou o Dado de Medo.</p>",
+  "domain": "kh-command",
+  "recallCost": 2,
+  "level": 4,
+  "type": "ability",
+  "actions": {
+   "gkbE8cEhMp4shU7K": {
+    "type": "effect",
+    "_id": "gkbE8cEhMp4shU7K",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 2,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "friendly",
+     "amount": 1
+    },
+    "name": "Gastar 2 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "close",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 43,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "cover-me"
+  }
+ },
+ "_key": "!items!QikbZn0JSBEbm1bg"
+}

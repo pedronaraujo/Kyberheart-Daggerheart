@@ -1,0 +1,125 @@
+{
+ "_id": "VjH8x5crlfTwl5lv",
+ "name": "Desaparecer",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 56000,
+ "system": {
+  "description": "<p><em>Você recolhe sua presença na Força até que ninguém consiga sentir você.</em></p><p>Quando você tiver sucesso em um Teste de Foco para usar uma Técnica diferente, pode <strong>gastar uma Esperança</strong> para ficar Encoberto. Encoberto funciona como Escondido, e, enquanto Encoberto, você continua sem ser visto se estiver parado quando um adversário se mover para onde normalmente veria você. Quando você entrar ou se mover dentro da linha de visão de um adversário ou fizer um ataque, deixa de estar Encoberto.</p>",
+  "domain": "kh-force",
+  "recallCost": 2,
+  "level": 7,
+  "type": "spell",
+  "actions": {
+   "u78OI8ZTzDAefbZi": {
+    "type": "effect",
+    "_id": "u78OI8ZTzDAefbZi",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": true,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "EvME3dUI2P4Dtvib",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "name": "Gastar X Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "self",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 46,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Desaparecer",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+   "transfer": false,
+   "_id": "EvME3dUI2P4Dtvib",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "type": "temporary",
+     "description": "<p>When you move into or within an adversary's line of sight or make an attack, you are no longer Cloaked.</p>"
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": {
+    "time": 0,
+    "combat": null,
+    "combatant": null,
+    "initiative": null,
+    "round": null,
+    "turn": null
+   },
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!VjH8x5crlfTwl5lv.EvME3dUI2P4Dtvib"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "vanish"
+  }
+ },
+ "_key": "!items!VjH8x5crlfTwl5lv"
+}

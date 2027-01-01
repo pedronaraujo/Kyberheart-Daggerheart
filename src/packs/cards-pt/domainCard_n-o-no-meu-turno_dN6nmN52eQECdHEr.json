@@ -1,0 +1,90 @@
+{
+ "_id": "dN6nmN52eQECdHEr",
+ "name": "Não no Meu Turno",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 37000,
+ "system": {
+  "description": "<p><em>“Você não vai desistir de mim. Hoje não.”</em></p><p>Uma vez por descanso longo, quando você ou um aliado em alcance Distante marcar o último Ponto de Vida ou o último Estresse, faça um <strong>Teste de Foco (14)</strong>. Em um sucesso, cada aliado em alcance Distante ganha uma Esperança e limpa 2 Estresses.</p>",
+  "domain": "kh-command",
+  "recallCost": 2,
+  "level": 8,
+  "type": "spell",
+  "actions": {
+   "JIs6ocKmOpsbABjw": {
+    "type": "attack",
+    "_id": "JIs6ocKmOpsbABjw",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 14,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 44,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "not-on-my-watch"
+  }
+ },
+ "_key": "!items!dN6nmN52eQECdHEr"
+}

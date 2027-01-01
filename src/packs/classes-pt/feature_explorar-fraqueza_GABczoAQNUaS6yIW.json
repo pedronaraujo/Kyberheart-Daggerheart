@@ -1,0 +1,27 @@
+{
+ "_id": "GABczoAQNUaS6yIW",
+ "name": "Explorar Fraqueza",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "JOOoREMjHHJJfL2U",
+ "sort": 12,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 18,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando atacar um adversário que não tenha percebido você, ou que tenha um dos seus aliados em alcance Adjacente a ele, você recebe um bônus de +2 no teste de ataque. Um adversário do qual você esteja Escondido não percebeu você.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!GABczoAQNUaS6yIW"
+}

@@ -1,0 +1,66 @@
+{
+ "_id": "xkXNzQ7hXsilSmSm",
+ "name": "Mochilão Espacial",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 120,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Adicione um Mochilão Espacial ao seu inventário. Uma vez por sessão, você pode <strong>gastar uma Esperança</strong> para vasculhá-lo e tirar dele um item comum que seja útil para a sua situação. Decida com o Mestre o que é.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "r1xRZnlDAODtrDfw": {
+    "type": "effect",
+    "_id": "r1xRZnlDAODtrDfw",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "session",
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!xkXNzQ7hXsilSmSm"
+}

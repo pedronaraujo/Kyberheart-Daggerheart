@@ -1,0 +1,89 @@
+{
+ "_id": "ch9Mdu8MGGGZfqr5",
+ "name": "Soldado",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "EXGnHLbHlVKitJBY",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 26,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Jogue com esta classe se você quer lutar com disciplina e poder de fogo e ser a pessoa de quem o plano depende.</em></p><p>Soldados são combatentes treinados para agir como parte de uma unidade, com a disciplina e o poder de fogo para manter uma posição ou tomá-la. A guerra moldou a galáxia por uma geração. As Guerras Clônicas encheram mundos inteiros de soldados clones e droides de batalha, e o Império que veio depois ergueu legiões de stormtroopers para mantê-los, enquanto a Rebelião respondia com qualquer um disposto a pegar um blaster.</p><p>Um soldado pode ser um clone que sobreviveu à guerra para a qual foi criado, um desertor das fileiras imperiais ou um voluntário que se alistou no dia em que uma ocupação chegou ao seu mundo natal. Seja qual for sua história, os membros desta classe compartilham o mesmo treinamento: como se mover sob fogo, como executar um plano e como se adaptar quando esse plano desmorona. Muitos soldados carregam o peso das ordens que receberam, e a maioria cuida dos soldados que servem ao seu lado.</p><p><strong>Roupas:</strong> Armadura de plastoide com as marcações cobertas de tinta, farda verde-oliva, um capacete amassado com as listras da unidade, uma bandoleira de munição, um uniforme de desertor sem insígnias</p><p><strong>Personalidade:</strong> Um sargento instrutor, um cão pastor, uma formiga-soldado, um tijolo, um veterano</p><p><strong>Experiências:</strong> Veterano de Geonosis, Milícia do Mundo Natal, Guarnição de Armas Pesadas, Atrás das Linhas Inimigas, Sabe Todas as Canções de Marcha, Bons Soldados Seguem Ordens</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-shield",
+   "kh-command"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.H6lWSngYNQsShDHc",
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.KWBIVxSJiQEGFh8q"
+  ],
+  "hitPoints": 7,
+  "evasion": 10,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.hKMYfsRabatK4M3V"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.sGIODY0rn3GVv1cj"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.5ezBRjM1vlrqqHRb"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.H6lWSngYNQsShDHc",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.KWBIVxSJiQEGFh8q"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 1,
+    "strength": 2,
+    "finesse": 1,
+    "instinct": 0,
+    "presence": 0,
+    "knowledge": -1
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.5xx858ERq3jfeP7D",
+   "suggestedSecondaryWeapon": null,
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-pt.Item.FeLkw4RbojtbSihM"
+  },
+  "backgroundQuestions": [
+   "Em que exército você serviu, e por que o deixou?",
+   "Com que batalha você ainda sonha?",
+   "Quem da sua antiga unidade ainda está por aí, e essa pessoa atiraria em você assim que o visse?"
+  ],
+  "connections": [
+   "Que ordem eu desobedeci para salvar sua vida?",
+   "Por que você insiste em me chamar pela minha antiga patente?",
+   "Ao que sobrevivemos juntos e sobre o qual nunca falamos?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "soldier"
+  }
+ },
+ "effects": [],
+ "_key": "!items!ch9Mdu8MGGGZfqr5"
+}

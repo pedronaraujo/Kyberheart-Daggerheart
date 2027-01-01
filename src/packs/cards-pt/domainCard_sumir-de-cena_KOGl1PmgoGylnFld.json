@@ -1,0 +1,119 @@
+{
+ "_id": "KOGl1PmgoGylnFld",
+ "name": "Sumir de Cena",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 161000,
+ "system": {
+  "description": "<p><em>O tiro erra, e você já está em outro lugar.</em></p><p>Quando um ataque contra você que causaria dano físico falhar, você pode <strong>gastar uma Esperança</strong> para sumir nas sombras, ficando Escondido e movendo-se para um ponto em alcance Próximo do atacante. Você permanece Escondido até a próxima vez que fizer um teste de ação.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 1,
+  "level": 7,
+  "type": "spell",
+  "actions": {
+   "Aa9wHKeEhhK8QDzk": {
+    "type": "effect",
+    "_id": "Aa9wHKeEhhK8QDzk",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "3I6lNPkplZ3LtpL6",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "close",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 62,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Sumir de Cena",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "transfer": false,
+   "_id": "3I6lNPkplZ3LtpL6",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [
+    "hidden"
+   ],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!KOGl1PmgoGylnFld.3I6lNPkplZ3LtpL6"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "fade-out"
+  }
+ },
+ "_key": "!items!KOGl1PmgoGylnFld"
+}

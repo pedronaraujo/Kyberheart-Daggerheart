@@ -1,0 +1,122 @@
+{
+ "_id": "MhGkPLeT2cHcIAX3",
+ "name": "Névoa de Bacta",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 206000,
+ "system": {
+  "description": "<p><em>Um jato de bacta varre a fileira de feridos.</em></p><p>Faça um <strong>Teste de Foco (16)</strong>. Em um sucesso, <strong>marque qualquer quantidade de Estresse</strong> para escolher como alvo uma fileira de aliados em alcance Distante. Você pode limpar nos alvos uma quantidade de Pontos de Vida igual ao Estresse marcado, dividida entre eles como quiser.</p>",
+  "domain": "kh-tech",
+  "recallCost": 2,
+  "level": 9,
+  "type": "spell",
+  "actions": {
+   "HsO30cXfXkXfkEYS": {
+    "type": "healing",
+    "_id": "HsO30cXfXkXfkEYS",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "consumeOnSuccess": true,
+      "scalable": true,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "hitPoints": {
+       "resultBased": false,
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "@scale"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "hitPoints",
+       "base": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 16,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "name": "Marcar X Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "far",
+    "areas": [
+     {
+      "name": "Salvation Beam",
+      "type": "placed",
+      "shape": "line",
+      "size": "far",
+      "effects": [],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 68,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "bacta-mist"
+  }
+ },
+ "_key": "!items!MhGkPLeT2cHcIAX3"
+}

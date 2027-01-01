@@ -1,0 +1,188 @@
+{
+ "_id": "blkQOe5QyX7FhsAJ",
+ "name": "Kit de Contramedidas",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 158000,
+ "system": {
+  "description": "<p><em>Cada saída coberta, cada ameaça sob controle.</em></p><p><strong><em>Pulso Defletor:</em></strong> Uma vez por descanso longo, <strong>gaste uma Esperança</strong> para anular o dano de um ataque que tenha como alvo você ou um aliado em alcance Muito Próximo.</p><p><strong><em>Grampo Magnético:</em></strong> Escolha como alvo um objeto em alcance Distante que você conseguiria carregar. O objeto fica travado exatamente onde está até o seu próximo descanso. Se uma criatura tentar movê-lo, faça um <strong>Teste de Foco</strong> contra ela para mantê-lo travado.</p><p><strong><em>Fio Laser de Armadilha:</em></strong> Faça um <strong>Teste de Foco (15)</strong>. Em um sucesso, crie uma cerca de fios laser entre dois pontos em alcance Distante. Todas as criaturas no caminho dela precisam escolher um lado para ficar, e qualquer coisa que depois atravesse a cerca sofre <strong>4d10+3</strong> de dano físico.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 2,
+  "level": 6,
+  "type": "grimoire",
+  "actions": {
+   "ihNTNibyxOZDazEe": {
+    "type": "effect",
+    "_id": "ihNTNibyxOZDazEe",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Pulso Defletor",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "veryClose",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "kWg62OjVr8Xwrehb": {
+    "type": "effect",
+    "_id": "kWg62OjVr8Xwrehb",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Grampo Magnético",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "far",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "DPGEjFXyVGg0XkVJ": {
+    "type": "attack",
+    "_id": "DPGEjFXyVGg0XkVJ",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": {
+      "resultBased": false,
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "flat",
+       "flatMultiplier": 4,
+       "dice": "d10",
+       "bonus": 3
+      },
+      "applyTo": "hitPoints",
+      "type": [
+       "physical"
+      ],
+      "base": false,
+      "valueAlt": null,
+      "includeBase": false,
+      "direct": false,
+      "fullRestore": false,
+      "itemId": null
+     },
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 15,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Fio Laser de Armadilha",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "",
+    "areas": [
+     {
+      "name": "Book of Grynn",
+      "type": "placed",
+      "shape": "line",
+      "size": "far",
+      "effects": [],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 61,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "countermeasures-kit"
+  }
+ },
+ "_key": "!items!blkQOe5QyX7FhsAJ"
+}

@@ -1,0 +1,66 @@
+{
+ "_id": "2U2h6kozeOS7thH5",
+ "name": "Supressão",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "EXGnHLbHlVKitJBY",
+ "sort": 120,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 27,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando você tiver sucesso em um ataque à distância, pode <strong>marcar um Estresse</strong> para suprimir o alvo. Ele temporariamente não pode se aproximar de você nem dos seus aliados e faz o próximo teste de ataque com desvantagem.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "5HTUwGpHKUqzTF0u": {
+    "type": "effect",
+    "_id": "5HTUwGpHKUqzTF0u",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!2U2h6kozeOS7thH5"
+}

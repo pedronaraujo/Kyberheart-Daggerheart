@@ -1,0 +1,75 @@
+{
+ "_id": "Kb1kMUvvl3bIqRzq",
+ "name": "Ofensiva de Charme",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 118000,
+ "system": {
+  "description": "<p><em>Esse sorriso já livrou você de coisa pior.</em></p><p>Uma vez por sessão, quando você ou um aliado for pego onde não deveria estar, você pode <strong>gastar 2 Esperanças</strong> e começar a falar. Quem os pegou deixa vocês irem, e o Mestre diz o que eles vão querer de você mais tarde.</p>",
+  "domain": "kh-influence",
+  "recallCost": 1,
+  "level": 7,
+  "type": "ability",
+  "actions": {
+   "QKLsFhKyZIKMR7sb": {
+    "type": "effect",
+    "_id": "QKLsFhKyZIKMR7sb",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 2,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "session",
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 2 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 55,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "charm-offensive"
+  }
+ },
+ "_key": "!items!Kb1kMUvvl3bIqRzq"
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "WcfLfK8aD7Su50nY",
+ "name": "Medalha de um Velho Piloto",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "awy7gvyLmGR3ceLP",
+ "sort": 3200,
+ "system": {
+  "description": "<p>Se você estiver carregando isto quando cair inconsciente, ganhe um bônus de +1 no teste que determina se você ganha uma cicatriz.</p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 33,
+   "table": "loot"
+  }
+ },
+ "_key": "!items!WcfLfK8aD7Su50nY"
+}

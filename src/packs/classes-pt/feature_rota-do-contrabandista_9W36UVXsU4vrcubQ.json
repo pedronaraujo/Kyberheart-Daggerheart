@@ -1,0 +1,57 @@
+{
+ "_id": "9W36UVXsU4vrcubQ",
+ "name": "Rota do Contrabandista",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "tKmqUlv9kG6gFOvp",
+ "sort": 102,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 23,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Uma vez por sessão, quando você tentar fazer sua nave, carga ou tripulação passar por um bloqueio, posto de controle ou revista, você pode rolar um <strong>d20</strong> como seu Dado de Esperança.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "7p6MhzMGywleu6bb": {
+    "type": "effect",
+    "_id": "7p6MhzMGywleu6bb",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "session",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!9W36UVXsU4vrcubQ"
+}

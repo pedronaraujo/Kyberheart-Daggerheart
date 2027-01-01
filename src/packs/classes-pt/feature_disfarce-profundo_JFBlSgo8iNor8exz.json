@@ -1,0 +1,27 @@
+{
+ "_id": "JFBlSgo8iNor8exz",
+ "name": "Disfarce Profundo",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "JOOoREMjHHJJfL2U",
+ "sort": 100,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 19,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Depois de observar uma pessoa por vários minutos, você consegue imitar de forma convincente os trejeitos e o comportamento dela. Você tem vantagem em testes para se passar por alguém que observou.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!JFBlSgo8iNor8exz"
+}

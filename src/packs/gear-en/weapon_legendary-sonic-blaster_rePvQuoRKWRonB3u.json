@@ -7,7 +7,45 @@
  "sort": 13500,
  "system": {
   "description": "<p><em>Geonosian sonic blaster</em></p>",
-  "actions": {},
+  "actions": {
+   "EJbjnDBwmbQ7LvJx": {
+    "type": "effect",
+    "chatDisplay": true,
+    "name": "Concussive",
+    "description": "",
+    "img": "icons/skills/melee/shield-block-bash-yellow.webp",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "itemId": null,
+      "scalable": false,
+      "step": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "_id": "EJbjnDBwmbQ7LvJx",
+    "effects": [],
+    "systemPath": "actions",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "actionType": "action",
+    "triggers": [],
+    "areas": [],
+    "uses": {
+     "value": null,
+     "max": null,
+     "recovery": null,
+     "consumeOnSuccess": false
+    }
+   }
+  },
   "tier": 4,
   "equipped": false,
   "secondary": false,
@@ -109,7 +147,7 @@
     "value": "concussive",
     "effectIds": [],
     "actionIds": [
-     "wh1Op9x5dVDpwXyd"
+     "EJbjnDBwmbQ7LvJx"
     ],
     "config": {}
    }

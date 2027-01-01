@@ -1,0 +1,30 @@
+{
+ "_id": "rVx6shM41FGN0J2J",
+ "name": "Farol de Rastreio",
+ "type": "consumable",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "folder": "E4pVMb7lECYvquS9",
+ "sort": 1800,
+ "system": {
+  "description": "<p>Acople secretamente a uma nave, veículo ou criatura em alcance Adjacente. Até que alguém o encontre (um Teste de Instinto (15) para procurar) ou você o desligue, você sabe onde o alvo está, mesmo depois de ele saltar para o hiperespaço.</p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "consumeOnUse": true
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 19,
+   "rarity": "uncommon"
+  }
+ },
+ "_key": "!items!rVx6shM41FGN0J2J"
+}

@@ -1,0 +1,153 @@
+{
+ "_id": "yVocXfbyR7HbFaqL",
+ "name": "Armeiro",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "8xT4ReqrysmgqFQ1",
+ "sort": 177000,
+ "system": {
+  "description": "<p><em>Você mantém a armadura de todos em forma de combate.</em></p><p>Enquanto estiver vestindo uma armadura, receba um bônus de +1 no seu Valor de Armadura.</p><p>Durante um descanso, quando você escolher consertar sua armadura como movimento de descanso, seus aliados também recuperam um Espaço de Armadura.</p>",
+  "domain": "kh-shield",
+  "recallCost": 1,
+  "level": 5,
+  "type": "ability",
+  "actions": {
+   "HM4h85CBX5sJKKxr": {
+    "type": "healing",
+    "_id": "HM4h85CBX5sJKKxr",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "armor": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "armor",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "friendly",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "name": "Recuperar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 64,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Armeiro",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "type": "armor",
+      "phase": "initial",
+      "priority": 20,
+      "value": {
+       "max": "1",
+       "interaction": "active",
+       "current": 0,
+       "damageThresholds": null
+      }
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "_id": "vVQMeNOUx8hgtME5",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!yVocXfbyR7HbFaqL.vVQMeNOUx8hgtME5"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "armorer"
+  }
+ },
+ "_key": "!items!yVocXfbyR7HbFaqL"
+}

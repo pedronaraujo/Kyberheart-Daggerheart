@@ -1,0 +1,75 @@
+{
+ "_id": "ZQAK3UjkEoeQEtit",
+ "name": "Especialista em Armas",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 6000,
+ "system": {
+  "description": "<p><em>Vibromachado, lança da Força ou um cano torto: você sabe usar.</em></p><p>Você pode usar um atributo de personagem diferente para uma arma equipada, em vez do atributo que a arma pede.</p><p>Quando causar dano, você pode <strong>marcar um Estresse</strong> para usar o resultado máximo de um dos seus dados de dano em vez de rolá-lo.</p>",
+  "domain": "kh-blade",
+  "recallCost": 1,
+  "level": 3,
+  "type": "ability",
+  "actions": {
+   "h5yNLdkwZbk0dl1A": {
+    "type": "effect",
+    "_id": "h5yNLdkwZbk0dl1A",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 39,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "weapons-expert"
+  }
+ },
+ "_key": "!items!ZQAK3UjkEoeQEtit"
+}

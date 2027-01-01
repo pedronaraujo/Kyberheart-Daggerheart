@@ -1,0 +1,47 @@
+{
+ "_id": "6JDx8Z760On8vKXv",
+ "name": "Jaqueta Acolchoada Aprimorada",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "0DH3iKr4d1UoZICu",
+ "sort": 3300,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 4
+  },
+  "description": "",
+  "actions": {},
+  "tier": 2,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 8,
+   "severe": 18
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "khInsulated": {
+    "value": "khInsulated",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "padded-jacket"
+  }
+ },
+ "_key": "!items!6JDx8Z760On8vKXv"
+}

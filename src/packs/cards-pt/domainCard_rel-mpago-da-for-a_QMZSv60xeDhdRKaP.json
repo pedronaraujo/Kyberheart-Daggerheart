@@ -1,0 +1,122 @@
+{
+ "_id": "QMZSv60xeDhdRKaP",
+ "name": "Relâmpago da Força",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 51000,
+ "system": {
+  "description": "<p><em>Relâmpagos branco-azulados rastejam das pontas dos seus dedos e saltam de corpo em corpo.</em></p><p><strong>Marque um Estresse</strong> para fazer um <strong>Teste de Foco</strong>, libertando relâmpagos sobre todos os alvos em alcance Próximo. Os alvos contra os quais você tiver sucesso precisam fazer um Teste de Reação com Dificuldade igual ao resultado do seu Teste de Foco. Alvos que falharem sofrem <strong>2d8+4</strong> de dano da Força.</p><p>Adversários adicionais que ainda não tenham sido alvo do Relâmpago da Força e estejam em alcance Próximo de alvos anteriores que sofreram dano também devem fazer o Teste de Reação. Os alvos que falharem sofrem <strong>2d8+4</strong> de dano da Força. Essa corrente continua até não haver mais adversários dentro do alcance.</p><p>Usar esta Técnica em um ser vivo dá a você um marcador de Escuridão.</p>",
+  "domain": "kh-force",
+  "recallCost": 1,
+  "level": 5,
+  "type": "spell",
+  "actions": {
+   "8qpA3Pdhhw5n2lHN": {
+    "type": "attack",
+    "_id": "8qpA3Pdhhw5n2lHN",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": {
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "flat",
+       "flatMultiplier": 2,
+       "dice": "d8",
+       "bonus": 4
+      },
+      "applyTo": "hitPoints",
+      "base": false,
+      "resultBased": false,
+      "valueAlt": null,
+      "fullRestore": false,
+      "itemId": null,
+      "type": [
+       "magical"
+      ],
+      "includeBase": false,
+      "direct": false
+     },
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 46,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "force-lightning",
+   "darkness": true
+  }
+ },
+ "_key": "!items!QMZSv60xeDhdRKaP"
+}

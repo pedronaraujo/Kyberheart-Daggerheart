@@ -1,0 +1,27 @@
+{
+ "_id": "lxiEc9CicakW0vZJ",
+ "name": "Alvo Marcado",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "idZOg6Yi9esgyu3x",
+ "sort": 121,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 25,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Quando um aliado atingir um adversário que você deixou Vulnerável com Observador, ele adiciona um <strong>d6</strong> à rolagem de dano.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!lxiEc9CicakW0vZJ"
+}

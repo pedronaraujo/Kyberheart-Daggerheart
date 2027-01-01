@@ -1,0 +1,59 @@
+{
+ "_id": "G0PKsYZi9F6K9SBF",
+ "name": "Dados da Sorte",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "awy7gvyLmGR3ceLP",
+ "sort": 7100,
+ "system": {
+  "description": "<p>Uma vez por descanso, jogue uma moeda. Se der cara, ganhe +1 de bônus nos testes de ataque até o seu próximo ataque bem-sucedido. Se der coroa, ganhe +1 de bônus na Evasão até um ataque contra você falhar.</p>",
+  "quantity": 1,
+  "actions": {
+   "PywpvmHtmp4UHlBO": {
+    "type": "effect",
+    "_id": "PywpvmHtmp4UHlBO",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 2,
+   "table": "moreRare"
+  }
+ },
+ "_key": "!items!G0PKsYZi9F6K9SBF"
+}

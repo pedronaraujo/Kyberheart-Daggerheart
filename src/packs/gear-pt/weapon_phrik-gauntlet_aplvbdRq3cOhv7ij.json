@@ -11,7 +11,7 @@
    "zPD5uo6e2DQIroYz": {
     "type": "effect",
     "chatDisplay": true,
-    "name": "Deflecting",
+    "name": "Defletora",
     "description": "",
     "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
     "target": {
@@ -162,7 +162,7 @@
  },
  "effects": [
   {
-   "name": "Deflecting",
+   "name": "Defletora",
    "description": "",
    "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
    "system": {
