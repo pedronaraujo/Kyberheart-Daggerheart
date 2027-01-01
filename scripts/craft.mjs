@@ -326,6 +326,58 @@ async function toggleUpgrade(a, k) {
     await a.update(o);
 }
 
+/* ------------------------------------------------ montagem: tudo o que define a nave */
+const ROLES = { ship: ['pilot', 'gunner', 'tailgunner', 'navigator', 'engineer', 'comms'], vehicle: ['driver', 'gunner'], mount: ['rider'] };
+const FEATS = { ship: ['ion', 'powerful', 'quick', 'splash', 'rear', 'slow', 'screen', 'bomber'], vehicle: ['ion', 'powerful', 'quick', 'splash', 'slow', 'tow'] };
+const RANGES = ['melee', 'veryClose', 'close', 'far', 'veryFar'], DICE = ['d4', 'd6', 'd8', 'd10', 'd12'];
+const opts = (l, v, f) => l.map(x => `<option value="${x}" ${String(x) === String(v) ? 'selected' : ''}>${f(x)}</option>`).join('');
+const rangeName = r => game.i18n.localize(`DAGGERHEART.CONFIG.Range.${r}.name`);
+function buildTab(a, c) {
+    const s = a.system, r = s.resources, ship = c.kind === 'ship', mount = c.kind === 'mount', num = (n, l, v, x = '') => `<label>${l}<input type="number" name="${n}" value="${v}" ${x}></label>`;
+    return `<h3>${L('Build.basics')}</h3><div class="edit">
+            ${mount ? '' : num('system.tier', L('Craft.tier'), s.tier, 'min="1" max="4"')}${num('system.difficulty', L('Craft.evasion'), a._source.system.difficulty)}${mount ? '' : num('system.resources.hitPoints.max', L('Craft.hull'), r.hitPoints.max, 'min="1"')}${num('system.resources.stress.max', L('Craft.stress'), r.stress.max, 'min="1"')}
+            ${mount ? '' : `${num(`${P}.shields.max`, L(ship ? 'Craft.shields' : 'Craft.armor'), c.shields.max, 'min="0"')}${num('system.damageThresholds.major', L('Sev.2'), s.damageThresholds.major)}${num('system.damageThresholds.severe', L('Sev.3'), s.damageThresholds.severe)}`}
+            ${ship ? `<label>${L('Build.scale')}<select data-b="scale">${opts([1, 2, 3], c.scale, x => L(`Scale.${x}`))}</select></label>` : ''}
+            <label>${L('Build.speed')}<select data-b="speed">${opts(['slow', 'standard', 'fast', 'blazing'], c.speed, x => L(`Speed.${x}`))}</select></label>
+            ${ship ? `<label>${L('Craft.class')}<select data-b="hyper">${opts(['none', 'ring', ...HYPER], c.hyper, x => (x === 'none' ? L('Craft.noHyper') : x === 'ring' ? L('Craft.ring') : x))}</select></label>` : `<label>${L('Build.seats')}<input type="text" data-b="seats" value="${esc(c.seats)}"></label>`}
+            ${c.kind === 'vehicle' ? `<label>${L('Build.body')}<select data-b="open">${opts(['', '1'], c.open ? '1' : '', x => L(x ? 'Craft.open' : 'Craft.enclosed'))}</select></label>` : ''}</div>
+        ${mount ? '' : `<h3>${L('Build.stations')} <button type="button" data-add="station"><i class="fa-solid fa-plus"></i> ${L('Build.addStation')}</button></h3><div class="rows">${c.stations.map((x, i) => `<div class="brow" data-i="${i}"><select data-s="role">${opts(ROLES[c.kind], x.role, k => L(`St.${k}`))}</select><label class="ck"><input type="checkbox" data-s="fires" ${x.fires ? 'checked' : ''}> ${L('St.fires')}</label><button type="button" data-del="stations" data-tooltip="${L('Build.remove')}"><i class="fa-solid fa-trash"></i></button></div>`).join('')}</div>
+        <h3>${L('Craft.weapons')} <button type="button" data-add="weapon"><i class="fa-solid fa-plus"></i> ${L('Build.addWeapon')}</button></h3><div class="rows">${c.weapons.map((w, i) => `<div class="brow wp" data-i="${i}"><input type="text" data-w2="name" value="${esc(w.name)}"><select data-w2="trait">${opts(TRAITS, w.trait, traitName)}</select><select data-w2="range">${opts(RANGES, w.range, rangeName)}</select><select data-w2="dice">${opts(DICE, w.dice, x => x)}</select><label>+<input type="number" data-w2="bonus" value="${w.bonus || 0}"></label><label data-tooltip="${L('Build.ammoTip')}">${L('Build.ammo')}<input type="number" min="0" data-w2="max" value="${w.max || 0}"></label><button type="button" data-del="weapons" data-tooltip="${L('Build.remove')}"><i class="fa-solid fa-trash"></i></button>
+            <div class="fts">${FEATS[c.kind].map(k => `<label class="ck" data-tooltip="${esc(L(`WF.${k}`))}"><input type="checkbox" data-feat="${k}" ${w.feats.includes(k) ? 'checked' : ''}> ${L(`WFn.${k}`)}</label>`).join('')}</div></div>`).join('') || `<p class="none">${L('Craft.unarmed')}</p>`}</div>`}
+        <h3>${L('Craft.features')} <button type="button" data-add="feature"><i class="fa-solid fa-plus"></i> ${L('Build.addFeature')}</button></h3><div class="rows">${a.items.filter(i => i.type === 'feature').map(i => `<div class="brow" data-item="${i.id}"><b>${esc(i.name)}</b><button type="button" data-edit-item="${i.id}"><i class="fa-solid fa-pen"></i></button><button type="button" data-del="item" data-tooltip="${L('Build.remove')}"><i class="fa-solid fa-trash"></i></button></div>`).join('')}</div>`;
+}
+function bindBuild(el, a) {
+    const clone = k => foundry.utils.deepClone(craftOf(a)[k]), q = (s, ev, f) => el.querySelectorAll(s).forEach(n => n.addEventListener(ev, e => { if (ev === 'change') e.stopPropagation(); f(n); })), at = n => Number(n.closest('[data-i]').dataset.i);
+    q('[data-b]', 'change', n => {
+        const k = n.dataset.b, v = k === 'scale' ? Number(n.value) : k === 'open' ? !!n.value : n.value.trim(), o = { [`${P}.${k}`]: v };
+        if (k === 'scale') { const z = [1, 1, 2, 4][v]; Object.assign(o, { [`flags.${MOD}.scale`]: v, 'prototypeToken.width': z, 'prototypeToken.height': z }); }
+        a.update(o);
+    });
+    q('[data-s]', 'change', n => { const l = clone('stations'); l[at(n)][n.dataset.s] = n.type === 'checkbox' ? n.checked : n.value; a.update({ [`${P}.stations`]: l }); });
+    q('[data-w2]', 'change', n => {
+        const l = clone('weapons'), w = l[at(n)], k = n.dataset.w2, v = n.type === 'number' ? Math.max(0, Number(n.value) || 0) : n.value;
+        if (k === 'name') { w.name = v.trim() || L('Build.weapon'); w.key = w.name.slugify(); }
+        else if (k === 'max') { if (v) { w.max = v; w.used = Math.min(w.used ?? 0, v); } else { delete w.max; delete w.used; } }
+        else w[k] = v;
+        a.update({ [`${P}.weapons`]: l });
+    });
+    q('[data-feat]', 'change', n => { const l = clone('weapons'), w = l[at(n)]; w.feats = n.checked ? [...w.feats, n.dataset.feat] : w.feats.filter(x => x !== n.dataset.feat); a.update({ [`${P}.weapons`]: l }); });
+    q('[data-add]', 'click', async n => {
+        const c = craftOf(a), k = n.dataset.add;
+        if (k === 'station') return a.update({ [`${P}.stations`]: [...clone('stations'), { role: 'gunner', fires: false, crew: '' }] });
+        if (k === 'weapon') return a.update({ [`${P}.weapons`]: [...clone('weapons'), { name: L('Build.weapon'), key: 'weapon', trait: 'agility', range: 'far', dice: 'd8', bonus: 2, feats: [] }] });
+        const [i] = await a.createEmbeddedDocuments('Item', [{ name: L('Build.feature'), type: 'feature', img: a.img }]);
+        i.sheet.render({ force: true });
+    });
+    q('[data-del]', 'click', async n => {
+        const k = n.dataset.del;
+        if (k === 'item') return a.items.get(n.closest('[data-item]').dataset.item)?.delete();
+        const l = clone(k), [x] = l.splice(at(n), 1);
+        if (k === 'stations' && x?.crew) disarm(await fromUuid(x.crew));
+        a.update({ [`${P}.${k}`]: l });
+    });
+}
+
 /* ------------------------------------------------ ficha */
 export function createCraftSheet() {
     const { ActorSheetV2 } = foundry.applications.sheets;
@@ -355,14 +407,15 @@ export function createCraftSheet() {
                 <div class="tracks">${mount ? '' : `<label>${L('Craft.hull')}</label>${pips('hitPoints', r.hitPoints.value, r.hitPoints.max)}`}<label>${L('Craft.stress')}</label>${pips('stress', r.stress.value, r.stress.max)}${c.shields.max ? `<label>${L(ship ? 'Craft.shields' : 'Craft.armor')}</label>${pips('shields', c.shields.value, c.shields.max)}` : ''}</div>
                 ${mount ? '' : `<div class="thr"><span>${L('Sev.1')}</span><b>${s.damageThresholds.major}</b><span>${L('Sev.2')}</span><b>${s.damageThresholds.severe}</b><span>${L('Sev.3')}</span></div>`}
                 ${SYSTEMS[c.kind].length ? `<div class="systems">${SYSTEMS[c.kind].map(k => `<button type="button" data-sys="${k}" class="${c.down?.[k] ? 'down' : ''}" data-tooltip="${esc(`${L(`Sys.${k}`)}. ${c.down?.[k] ? L(`SysFx.${k}`) : L('Craft.working')}`)}"><i class="fa-solid ${ICON[k]}"></i></button>`).join('')}</div>` : ''}</div>
-            <nav class="kh-c-tabs">${['crew', 'hull', 'notes'].map(t => `<button type="button" data-tab2="${t}" class="${this.tab === t ? 'on' : ''}">${L(`Craft.tab.${t}`)}</button>`).join('')}</nav>
+            <nav class="kh-c-tabs">${['crew', 'hull', 'notes', ...(E ? ['build'] : [])].map(t => `<button type="button" data-tab2="${t}" class="${this.tab === t ? 'on' : ''}">${L(`Craft.tab.${t}`)}</button>`).join('')}</nav>
             <div class="kh-c-body">
             ${this.tab === 'crew' ? `<div class="stations">${c.stations.map(station).join('')}${miss.length ? `<section class="station imp"><header><div class="seat"><i class="fa-solid fa-people-carry-box"></i></div><div><h4>${L('St.improvised')}</h4><small>${L('St.improvisedTip')}</small></div></header><div class="acts">${miss.flatMap(m => STATION[m].filter(id => !['overload', 'coordinate'].includes(id)).map(id => btn(id, 0, true))).join('')}</div></section>` : ''}</div>
                 ${c.weapons.length ? `<h3>${L('Craft.weapons')}</h3><div class="weapons">${c.weapons.map(weapon).join('')}</div>` : mount ? '' : `<p class="none">${L('Craft.unarmed')}</p>`}` : ''}
             ${this.tab === 'hull' ? `<h3>${L('Craft.features')}</h3>${a.items.filter(i => i.type === 'feature').map(i => `<article class="feat" data-item="${i.id}"><b>${esc(i.name)}</b><div>${i.system.description}</div>${E ? `<button type="button" data-edit-item="${i.id}"><i class="fa-solid fa-pen"></i></button>` : ''}</article>`).join('')}
                 ${ship ? `<h3>${L('Craft.upgrades')} <small>${c.upgrades.length} / ${1 + s.tier} · ${L(`Craft.upPrice.${s.tier}`)}</small></h3><div class="upg">${UPG.map(k => `<label class="${c.upgrades.includes(k) ? 'on' : ''}" data-tooltip="${esc(L(`Up.${k}.text`))}"><input type="checkbox" data-upg="${k}" ${c.upgrades.includes(k) ? 'checked' : ''} ${E ? '' : 'disabled'}>${L(`Up.${k}.name`)}</label>`).join('')}</div>` : ''}
                 ${mount ? '' : `<h3>${L('Craft.repairs')}</h3><div class="fix">${['patch', 'overhaul', 'drydock', 'reload', 'refit'].map(k => `<button type="button" data-fix="${k}" ${E ? '' : 'disabled'} data-tooltip="${esc(L(`Fix.${k}.tip`))}">${L(k === 'drydock' && !ship ? 'Fix.garage' : `Fix.${k}.name`)}</button>`).join('')}</div>`}` : ''}
-            ${this.tab === 'notes' ? `<textarea name="flags.${MOD}.craft.notes" placeholder="${L('Craft.notesPh')}" ${E ? '' : 'disabled'}>${esc(c.notes ?? '')}</textarea>${E ? `<div class="edit">${[['system.tier', L('Craft.tier'), s.tier], ['system.difficulty', L('Craft.evasion'), a._source.system.difficulty], ...(mount ? [] : [['system.resources.hitPoints.max', L('Craft.hull'), r.hitPoints.max]]), ['system.resources.stress.max', L('Craft.stress'), r.stress.max], ...(mount ? [] : [[`flags.${MOD}.craft.shields.max`, L(ship ? 'Craft.shields' : 'Craft.armor'), c.shields.max], ['system.damageThresholds.major', L('Sev.2'), s.damageThresholds.major], ['system.damageThresholds.severe', L('Sev.3'), s.damageThresholds.severe]])].map(([n, l, v]) => `<label>${l}<input type="number" name="${n}" value="${v}"></label>`).join('')}</div>` : ''}` : ''}</div>`;
+            ${this.tab === 'notes' ? `<textarea name="flags.${MOD}.craft.notes" placeholder="${L('Craft.notesPh')}" ${E ? '' : 'disabled'}>${esc(c.notes ?? '')}</textarea>` : ''}
+            ${this.tab === 'build' ? buildTab(a, c) : ''}</div>`;
             const el = document.createElement('div');
             el.innerHTML = html;
             return el;
@@ -376,6 +429,7 @@ export function createCraftSheet() {
             const c = () => craftOf(a);
             // quem ocupa um posto age mesmo sem ser dono da nave; o sistema trava o formulario inteiro
             if (!this.isEditable) q0('[data-tab2],[data-act],[data-fire]').forEach(b => (b.disabled = false));
+            if (this.tab === 'build') bindBuild(el, a);
             q('[data-tab2]', 'click', n => { this.tab = n.dataset.tab2; this.render(); });
             q('[data-img]', 'click', () => this.isEditable && new (foundry.applications.apps.FilePicker.implementation)({ type: 'image', current: a.img, callback: p => a.update({ img: p, 'prototypeToken.texture.src': p }) }).render({ force: true }));
             q('.pips i', 'click', (n) => {
