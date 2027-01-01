@@ -58,5 +58,7 @@
 .application.sheet.daggerheart.actor.kh-npc .adversary-sidebar-sheet,.application.sheet.daggerheart.actor.kh-npc .adversary-sidebar-sheet :is(.status-value,.item-name,h3,h4,input,.label,.experience-name){color:#f3efe6}
 .application.sheet.daggerheart.actor.kh-npc .adversary-sidebar-sheet{background:#07090ee6}
 .application.sheet.daggerheart.actor.kh-npc.kh-light .tabs a{color:#7a5210}
-.application.sheet.daggerheart.actor.kh-npc.kh-light.kh-droid .window-content :is(h1,h2,h3,input,select,.item-name,.experience-name,label,small){color:var(--ni)}
+.application.sheet.daggerheart.actor.kh-npc.kh-light.kh-droid .window-content :is(h2,h3,select,.item-name,.experience-name,label,small){color:var(--ni)}
 .application.kh-npc.kh-light .kh-droid-panel .ups>div{background:#ebe5d8}.application.kh-npc.kh-light .kh-droid-panel .ups .on{background:#f0d9a6}
+.application.kh-npc.kh-light.kh-droid .window-content :is(.status-value,.status-bar,.status-number) :is(input,span,h4,p),.application.kh-npc.kh-light.kh-droid .window-content .status-section input{color:#f3efe6}
+.application.kh-npc.kh-light .kh-droid-panel .ups input{filter:brightness(.55)}.application.kh-npc.kh-light .kh-droid-panel h4{color:#7a5210}.application.kh-npc.kh-light .kh-droid-panel article :is(h4,p){color:#fff}
