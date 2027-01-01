@@ -973,6 +973,15 @@
       "ace": "Choose two Experiences for +2 each, or a single one for +3.",
       "aceDone": "+{n} to the chosen Experiences. The card goes to the vault."
     },
+    "Art": {
+      "title": "Creators’ Art",
+      "text": "Choose the two posters from the Kyberheart creators: The Eleven Classes and The Eighteen Ancestries. You can select both at once. The module cuts out each picture and saves it on your server only.",
+      "go": "Import",
+      "wait": "Cutting out and saving the pictures. Keep this window open.",
+      "done": "{n} pictures imported. Reloading…",
+      "fail": "The pictures couldn’t be saved on the server.",
+      "unknown": "{f} isn’t one of the two posters."
+    },
     "Domain": {
       "blade": {
         "label": "Blade",

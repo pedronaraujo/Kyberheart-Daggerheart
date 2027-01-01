@@ -8,6 +8,7 @@ import * as Play from './play.mjs';
 import * as Craft from './craft.mjs';
 import * as Ops from './ops.mjs';
 import * as Cards from './cards.mjs';
+import * as Art from './artpack.mjs';
 import * as Droid from './droid.mjs';
 import { openAurebesh, showHolo, toAurebesh } from './aurebesh.mjs';
 import FEATURES from './features.mjs';
@@ -26,6 +27,7 @@ function settings() {
         choices: { dark: 'KH.Settings.frame.dark', light: 'KH.Settings.frame.light' }, onChange: refreshSheets
     });
     Ops.registerOpsSetting();
+    Art.registerArtSetting();
     reg('cover', { name: 'KH.Settings.cover.name', hint: 'KH.Settings.cover.hint', scope: 'world', config: true, type: String, filePicker: 'image', default: '', onChange: refreshSheets });
 }
 const refreshSheets = () => { for (const a of foundry.applications.instances.values()) if (a.element?.classList.contains('kh')) a.render(); };
@@ -50,6 +52,7 @@ export function start(live = false) {
     settings();
     config();
     Mode.installFilter();
+    Art.install();
     Sheet.registerSheet();
     registerActorSheets();
     try { domainFilters(); } catch (e) { console.warn(`${MOD} | filtros de dominio`, e); }
@@ -123,10 +126,11 @@ function menuButton(el) {
     if (!game.user.isGM || !isKH() || el.querySelector('.kh-menu')) return;
     const f = document.createElement('fieldset');
     f.className = 'kh-menu';
-    f.innerHTML = `<legend>Kyberheart</legend><button type="button"><i class="fa-solid fa-language"></i> ${L('Aurebesh.title')}</button><button type="button"><i class="fa-solid fa-satellite"></i> ${L('Ops.title')}</button>`;
-    const [x, y] = f.querySelectorAll('button');
+    f.innerHTML = `<legend>Kyberheart</legend><button type="button"><i class="fa-solid fa-language"></i> ${L('Aurebesh.title')}</button><button type="button"><i class="fa-solid fa-satellite"></i> ${L('Ops.title')}</button><button type="button"><i class="fa-solid fa-image"></i> ${L('Art.title')}</button>`;
+    const [x, y, z] = f.querySelectorAll('button');
     x.addEventListener('click', openAurebesh);
     y.addEventListener('click', () => Ops.openOps());
+    z.addEventListener('click', Art.openArt);
     (el.querySelector('.menu-sections, .window-content, section') ?? el).append(f);
 }
 
@@ -143,6 +147,7 @@ function claimDefault() {
 Hooks.once('setup', claimDefault);
 Hooks.once('ready', () => {
     claimDefault();
+    Art.patchIndexes();
     game.socket.on(`module.${MOD}`, d => (d?.type === 'holo' ? showHolo(d) : d?.type === 'op' && Play.onSocketOp(d)));
     console.log(`${MOD} | pronto (${get('mode')})`);
 });
