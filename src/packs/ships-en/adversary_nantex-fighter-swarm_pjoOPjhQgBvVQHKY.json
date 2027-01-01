@@ -1,0 +1,314 @@
+{
+ "_id": "pjoOPjhQgBvVQHKY",
+ "name": "Nantex Fighter Swarm",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "iRHXX4MrUXNllFf4",
+ "sort": 500,
+ "system": {
+  "description": "<p>Needle-shaped Geonosian starfighters that spin as they fly, defending the hives and droid foundries of Geonosis.</p><p><em>Seen in: Attack of the Clones · The Clone Wars</em></p>",
+  "motivesAndTactics": "Defend the hive, spin through fire, swarm intruders",
+  "type": "minion",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 0,
+   "severe": 0
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 1
+   },
+   "stress": {
+    "value": 0,
+    "max": 1
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Laser Cannon",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "_id": "qKvrePQ0yiZsWLcj",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "close",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": true,
+       "formula": "2"
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": null
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 161,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Minion (3)",
+   "type": "feature",
+   "_id": "lvMTr1xMjKHMK0Jq",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>The Nantex is defeated when it takes any damage. For every 3 damage a PC deals to the Nantex, defeat an additional Minion within range the attack would succeed against.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!pjoOPjhQgBvVQHKY.lvMTr1xMjKHMK0Jq"
+  },
+  {
+   "name": "Group Attack",
+   "type": "feature",
+   "_id": "0vb0fxi1agSybyEs",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Nantex Fighter Swarms within Close range of them. Those Minions move within Very Close range of the target and make one shared attack roll. On a success, they deal 2 physical damage each. Combine this damage.</p>",
+    "resource": null,
+    "actions": {
+     "8Y8owIzxJCncBGho": {
+      "type": "attack",
+      "_id": "8Y8owIzxJCncBGho",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": true,
+          "formula": "2"
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d6",
+         "bonus": null
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false,
+        "groupAttack": "close"
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!pjoOPjhQgBvVQHKY.0vb0fxi1agSybyEs"
+  },
+  {
+   "name": "Spinning Flight",
+   "type": "feature",
+   "_id": "u713Q3G6gOV5rXUn",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Attacks against the Nantex from Far range or beyond have disadvantage.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!pjoOPjhQgBvVQHKY.u713Q3G6gOV5rXUn"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Nantex Fighter Swarm",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 1,
+   "seenIn": "Attack of the Clones · The Clone Wars"
+  }
+ },
+ "_key": "!actors!pjoOPjhQgBvVQHKY",
+ "effects": []
+}

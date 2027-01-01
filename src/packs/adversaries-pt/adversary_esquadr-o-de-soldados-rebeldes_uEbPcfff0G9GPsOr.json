@@ -1,0 +1,313 @@
+{
+ "_id": "uEbPcfff0G9GPsOr",
+ "name": "Esquadrão de Soldados Rebeldes",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-trooper-squad.webp",
+ "folder": "BdaQGX3cPmjjx1pS",
+ "sort": 1600,
+ "system": {
+  "description": "<p>Infantaria rasa da Aliança, de coletes de campanha e capacetes: defensores de Hoth, tropas terrestres de Endor e guarnições da frota.</p><p><em>Visto em: The Empire Strikes Back · Return of the Jedi · Legion</em></p>",
+  "motivesAndTactics": "Manter a linha, despejar fogo da cobertura, cobrir a retirada",
+  "type": "minion",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 10,
+  "notes": "",
+  "damageThresholds": {
+   "major": 0,
+   "severe": 0
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 1
+   },
+   "stress": {
+    "value": 0,
+    "max": 1
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Rifle Blaster A280",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-trooper-squad.webp",
+   "_id": "2l5naG8TPPLTTVMt",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": true,
+       "formula": "2"
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": null
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 141,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Lacaio (3)",
+   "type": "feature",
+   "_id": "059Hch44WvWzbv1A",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-trooper-squad.webp",
+   "system": {
+    "description": "<p>O Soldado Rebelde é derrotado quando sofre qualquer dano. Para cada 3 de dano que um PJ causar ao Soldado Rebelde, derrote um Lacaio adicional dentro do alcance contra o qual o ataque teria sucesso.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!uEbPcfff0G9GPsOr.059Hch44WvWzbv1A"
+  },
+  {
+   "name": "Ataque em Grupo",
+   "type": "feature",
+   "_id": "theuUd0j8CBLH2Kq",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-trooper-squad.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para escolher um alvo e dar o holofote a todos os membros do Esquadrão de Soldados Rebeldes em alcance Distante dele. Esses Lacaios fazem uma única rolagem de ataque em conjunto. Em um sucesso, eles causam 2 de dano físico cada. Some esse dano.</p>",
+    "resource": null,
+    "actions": {
+     "ZNyxH1M9VjhfAycg": {
+      "type": "attack",
+      "_id": "ZNyxH1M9VjhfAycg",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-trooper-squad.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": true,
+          "formula": "2"
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d6",
+         "bonus": null
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false,
+        "groupAttack": "far"
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!uEbPcfff0G9GPsOr.theuUd0j8CBLH2Kq"
+  },
+  {
+   "name": "Entrincheirados",
+   "type": "feature",
+   "_id": "QZie6N6AaJgpKZDq",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-trooper-squad.webp",
+   "system": {
+    "description": "<p>Enquanto um Soldado Rebelde estiver atrás de uma trincheira, barricada ou cobertura sólida semelhante, ataques contra ele a partir de alcance Distante ou além têm desvantagem.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!uEbPcfff0G9GPsOr.QZie6N6AaJgpKZDq"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Esquadrão de Soldados Rebeldes",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-trooper-squad.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-trooper-squad.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Empire Strikes Back · Return of the Jedi · Legion"
+  }
+ },
+ "_key": "!actors!uEbPcfff0G9GPsOr",
+ "effects": []
+}

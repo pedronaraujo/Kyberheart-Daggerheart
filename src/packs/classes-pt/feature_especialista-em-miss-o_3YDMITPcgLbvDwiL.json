@@ -2,7 +2,7 @@
  "_id": "3YDMITPcgLbvDwiL",
  "name": "Especialista em Missão",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/commando.webp",
  "folder": "EXGnHLbHlVKitJBY",
  "sort": 102,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/commando.webp",
     "range": "",
     "target": {
      "type": "any",

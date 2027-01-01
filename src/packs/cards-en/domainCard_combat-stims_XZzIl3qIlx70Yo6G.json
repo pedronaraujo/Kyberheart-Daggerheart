@@ -2,7 +2,7 @@
  "_id": "XZzIl3qIlx70Yo6G",
  "name": "Combat Stims",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/combat-stims.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 183000,
  "system": {
@@ -46,7 +46,7 @@
      "amount": null
     },
     "name": "Mark 3 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/combat-stims.webp",
     "range": "self",
     "baseAction": false,
     "originItem": {
@@ -73,7 +73,7 @@
  "effects": [
   {
    "name": "Combat Stims",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/combat-stims.webp",
    "transfer": false,
    "_id": "bP3Fdhm74aETdK4n",
    "type": "base",

@@ -2,7 +2,7 @@
  "_id": "QikbZn0JSBEbm1bg",
  "name": "Cover Me",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/cover-me.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 28000,
  "system": {
@@ -41,7 +41,7 @@
      "amount": 1
     },
     "name": "Spend 2 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/cover-me.webp",
     "range": "close",
     "baseAction": false,
     "originItem": {

@@ -1,0 +1,502 @@
+{
+ "_id": "dnfwxPUmLUua7m4k",
+ "name": "Batalha de Frotas",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "yCYOskAWLaP2LDRE",
+ "sort": 2200,
+ "system": {
+  "potentialAdversaries": {
+   "iyftpoEDbsJAvolj": {
+    "label": "Frota Imperial",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.oHAQTRcH9F2HFXhy",
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.lKhUxdBHvZHX2Mdv",
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.upx4qPjd4c08qZek",
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.4Tj6PzlQpeilGi87"
+    ]
+   },
+   "qO4pEpsyLHCJmZPM": {
+    "label": "Frota Separatista",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.YaPnHSq3MbuTjWY3",
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.Y6UudfKetVBz9g26",
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.ctw4upDf7xLk34BZ",
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.7Zfovf6MMIg4Jw44"
+    ]
+   }
+  },
+  "notes": "<p>Frota Imperial (Destróier Estelar classe Imperial, Esquadrilha de Caças TIE, Interceptor TIE, Ás do TIE Advanced x1), Frota Separatista (Destróier classe Providence, Fragata classe Munificent, Esquadrilha de Droides Abutre, Tri-Fighter Droide)</p>",
+  "difficulty": 17,
+  "tier": 3,
+  "description": "<p>Naves capitais trocam salvas em um campo de batalha de cascos em chamas enquanto caças enxameiam entre elas, como nos céus de Endor.</p>",
+  "type": "event",
+  "impulses": "Fogo cruzado, sobrepujar, engolir naves pequenas",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 176,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Fogo Cruzado",
+   "type": "feature",
+   "_id": "86teKxdf0yyxPIuh",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Uma nave que se mover entre duas naves capitais em alcance Distante uma da outra precisa fazer um Teste de Reação de Agilidade. Em uma falha, sofre <strong>3d8+3</strong> de dano físico; em um sucesso, sofre metade do dano.</p><section class=\"secret\" id=\"secret-Znk9iL0HpVJjP24Y\"><p><em>De quem são esses canhões? Alguém está atirando no próprio lado?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "0Vb5jf7hX8Lm2FRv": {
+      "type": "attack",
+      "_id": "0Vb5jf7hX8Lm2FRv",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Teste de Reação",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 17,
+       "damageMod": "half"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!dnfwxPUmLUua7m4k.86teKxdf0yyxPIuh"
+  },
+  {
+   "name": "Mirar na Nave Capitânia",
+   "type": "feature",
+   "_id": "BB0JY5GUGHvlZjAx",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Inicie uma contagem regressiva de progresso (8). Ataques e missões contra a ponte, os geradores de escudo ou os motores da nave capitânia inimiga a avançam. Em 0, a nave capitânia fica incapacitada; todos os Lacaios inimigos recuam e o resto da frota cai em desordem.</p><section class=\"secret\" id=\"secret-ELe109IS7x3eFXis\"><p><em>Qual é o ponto fraco da nave capitânia? Quem precisa chegar perto o bastante para atingi-lo?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "B7VXdIPlEWS8I3RN": {
+      "type": "countdown",
+      "_id": "B7VXdIPlEWS8I3RN",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Mirar na Nave Capitânia",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "8",
+         "current": 8,
+         "start": 8
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!dnfwxPUmLUua7m4k.BB0JY5GUGHvlZjAx"
+  },
+  {
+   "name": "Cortina de Caças",
+   "type": "feature",
+   "_id": "g6rlD0ceXDIKVgHQ",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para trazer uma Esquadrilha de Caças TIE ou uma Esquadrilha de Droides Abutre (um Lacaio por PJ) para a cena em alcance Próximo da nave de um PJ.</p><section class=\"secret\" id=\"secret-tAbkgtjHCkMb9pPg\"><p><em>De onde eles decolaram? Quem está voando na liderança?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "LEzVQ0QFR9rYMum3": {
+      "type": "summon",
+      "_id": "LEzVQ0QFR9rYMum3",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-pt.Actor.upx4qPjd4c08qZek",
+        "count": "@partySize"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!dnfwxPUmLUua7m4k.g6rlD0ceXDIKVgHQ"
+  },
+  {
+   "name": "Nave Capital se Despedaça",
+   "type": "feature",
+   "_id": "f088pHSYwpAlcMmH",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Uma nave capital atingida, inimiga ou aliada, se despedaça. Cada nave em alcance Próximo dela precisa fazer um Teste de Reação de Agilidade. Em uma falha, sofre <strong>3d10+1</strong> de dano físico; em um sucesso, sofre metade do dano.</p><section class=\"secret\" id=\"secret-G3BLyN4jUKjLhCu5\"><p><em>De quem era a nave? Quem ainda está a bordo?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "vu6DiOGaTaOHNcTE": {
+      "type": "attack",
+      "_id": "vu6DiOGaTaOHNcTE",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Teste de Reação",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d10",
+         "bonus": 1
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 17,
+       "damageMod": "half"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!dnfwxPUmLUua7m4k.f088pHSYwpAlcMmH"
+  },
+  {
+   "name": "Saindo do Hiperespaço",
+   "type": "feature",
+   "_id": "cgpaVMeabHLYtH93",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p><strong>Gaste 2 de Medo</strong> para trazer um Destróier Estelar classe Imperial ou um Destróier classe Providence para a cena em alcance Muito Distante.</p><section class=\"secret\" id=\"secret-V8ovWLiKf7N7n1oi\"><p><em>Quem deu o chamado? O que a chegada dela corta?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "E52byBrHpzvVD6qR": {
+      "type": "summon",
+      "_id": "E52byBrHpzvVD6qR",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços: Destróier Estelar classe Imperial",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-pt.Actor.oHAQTRcH9F2HFXhy",
+        "count": "1"
+       }
+      ]
+     },
+     "YYAfLA4LVtUz60KC": {
+      "type": "summon",
+      "_id": "YYAfLA4LVtUz60KC",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços: Destróier classe Providence",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-pt.Actor.YaPnHSq3MbuTjWY3",
+        "count": "1"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!dnfwxPUmLUua7m4k.cgpaVMeabHLYtH93"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Batalha de Frotas",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!dnfwxPUmLUua7m4k",
+ "effects": []
+}

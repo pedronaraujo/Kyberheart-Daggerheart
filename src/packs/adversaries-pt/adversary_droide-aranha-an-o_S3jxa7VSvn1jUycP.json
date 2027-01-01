@@ -1,0 +1,208 @@
+{
+ "_id": "S3jxa7VSvn1jUycP",
+ "name": "Droide Aranha Anão",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dwarf-spider-droid.webp",
+ "folder": "QN7HJprQxr838mdD",
+ "sort": 4000,
+ "system": {
+  "description": "<p>Um droide Separatista de quatro pernas com um único canhão blaster, usado para defender corredores e penhascos.</p><p><em>Visto em: Attack of the Clones</em></p>",
+  "motivesAndTactics": "Firmar-se, atirar, escalar paredes, cobrir os droides de batalha",
+  "type": "ranged",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 11,
+  "notes": "",
+  "damageThresholds": {
+   "major": 6,
+   "severe": 11
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 3
+   },
+   "stress": {
+    "value": 0,
+    "max": 2
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Canhão Blaster",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dwarf-spider-droid.webp",
+   "_id": "ePLWgPRl5C0M6l7u",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 147,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Escalador de Paredes",
+   "type": "feature",
+   "_id": "GdHMBioh6N0O8J8N",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dwarf-spider-droid.webp",
+   "system": {
+    "description": "<p>O Droide Aranha Anão pode andar por paredes e penhascos.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!S3jxa7VSvn1jUycP.GdHMBioh6N0O8J8N"
+  },
+  {
+   "name": "Fogo Firmado",
+   "type": "feature",
+   "_id": "LNTZfWBiMG6IVSYZ",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dwarf-spider-droid.webp",
+   "system": {
+    "description": "<p>Se o Droide Aranha Anão não tiver se movido desde o último holofote nele, seus ataques têm vantagem.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!S3jxa7VSvn1jUycP.LNTZfWBiMG6IVSYZ"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Droide Aranha Anão",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/dwarf-spider-droid.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/dwarf-spider-droid.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "droid": true,
+   "seenIn": "Attack of the Clones"
+  }
+ },
+ "_key": "!actors!S3jxa7VSvn1jUycP",
+ "effects": []
+}

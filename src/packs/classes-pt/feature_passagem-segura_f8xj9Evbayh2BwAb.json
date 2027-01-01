@@ -2,7 +2,7 @@
  "_id": "f8xj9Evbayh2BwAb",
  "name": "Passagem Segura",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/pathfinder.webp",
  "folder": "idZOg6Yi9esgyu3x",
  "sort": 101,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Recuperar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/pathfinder.webp",
     "range": "",
     "target": {
      "type": "any",

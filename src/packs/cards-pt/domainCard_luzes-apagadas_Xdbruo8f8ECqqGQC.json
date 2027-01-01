@@ -2,7 +2,7 @@
  "_id": "Xdbruo8f8ECqqGQC",
  "name": "Luzes Apagadas",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/lights-out.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 208000,
  "system": {
@@ -61,7 +61,7 @@
      "damageMod": "none"
     },
     "name": "Teste de Foco",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/lights-out.webp",
     "range": "far",
     "areas": [
      {
@@ -122,7 +122,7 @@
     },
     "effects": [],
     "name": "Recuperar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/lights-out.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -149,7 +149,7 @@
  "effects": [
   {
    "name": "Luzes Apagadas",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/lights-out.webp",
    "transfer": false,
    "_id": "7gmgAdWvyf8DmBe1",
    "type": "base",

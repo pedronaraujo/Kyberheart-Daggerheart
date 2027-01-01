@@ -2,7 +2,7 @@
  "_id": "iyrlHRtzeK5KbdhL",
  "name": "Liderar o Ataque",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/lead-the-charge.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 39000,
  "system": {
@@ -46,7 +46,7 @@
      "amount": 1
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/lead-the-charge.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -73,7 +73,7 @@
  "effects": [
   {
    "name": "Liderar o Ataque",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/lead-the-charge.webp",
    "transfer": false,
    "_id": "iKjh995wH64rg4MT",
    "type": "base",

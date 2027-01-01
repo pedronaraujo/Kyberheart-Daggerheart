@@ -1,0 +1,306 @@
+{
+ "_id": "kkq5ckzbqcdlyhEE",
+ "name": "Assassin",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/assassin.webp",
+ "folder": "aUOPkRhiPaX6CUGz",
+ "sort": 6400,
+ "system": {
+  "description": "<p>A killer with a silenced blaster and neurotoxin darts, hired by crime syndicates and the Hutts.</p>",
+  "motivesAndTactics": "Anticipate, get paid, kill, vanish",
+  "type": "skulk",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 14,
+  "notes": "",
+  "damageThresholds": {
+   "major": 8,
+   "severe": 16
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {
+   "zuX0aazI2nFeRRWE": {
+    "name": "Intrusion",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Neurotoxin Darts",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/assassin.webp",
+   "_id": "kIsir7e1LqmeIFl3",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "close",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d8",
+      "bonus": 1
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 154,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Neurotoxin",
+   "type": "feature",
+   "_id": "qEmMz06ZEqjPKxAK",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/assassin.webp",
+   "system": {
+    "description": "<p>Targets who mark Hit Points from the Assassin’s attacks are Vulnerable until they clear a Hit Point.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!kkq5ckzbqcdlyhEE.qEmMz06ZEqjPKxAK"
+  },
+  {
+   "name": "Out of Nowhere",
+   "type": "feature",
+   "_id": "LSqpeL1VGjCvi6fg",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/assassin.webp",
+   "system": {
+    "description": "<p>The Assassin has advantage on attacks while Hidden.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!kkq5ckzbqcdlyhEE.LSqpeL1VGjCvi6fg"
+  },
+  {
+   "name": "Smoke Canister",
+   "type": "feature",
+   "_id": "0ihoUdfr3hOxcQeU",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/assassin.webp",
+   "system": {
+    "description": "<p>Fill the area within Close range of the Assassin with smoke. Each target in it has disadvantage on their next action roll. The Assassin can then become Hidden.</p>",
+    "resource": null,
+    "actions": {
+     "vewkXQN0PfLykbTm": {
+      "type": "effect",
+      "_id": "vewkXQN0PfLykbTm",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Use",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/assassin.webp",
+      "range": "close",
+      "target": {
+       "type": "self",
+       "amount": null
+      },
+      "effects": [
+       {
+        "_id": "AliLJo5eCF37XYsC",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Smoke Canister",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/assassin.webp",
+     "_id": "AliLJo5eCF37XYsC",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "hidden"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!kkq5ckzbqcdlyhEE.0ihoUdfr3hOxcQeU.AliLJo5eCF37XYsC"
+    }
+   ],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!kkq5ckzbqcdlyhEE.0ihoUdfr3hOxcQeU"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Assassin",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/assassin.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/assassin.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {}
+ },
+ "_key": "!actors!kkq5ckzbqcdlyhEE",
+ "effects": []
+}

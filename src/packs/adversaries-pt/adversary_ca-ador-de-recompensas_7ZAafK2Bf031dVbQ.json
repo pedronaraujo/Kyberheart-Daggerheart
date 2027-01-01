@@ -1,0 +1,391 @@
+{
+ "_id": "7ZAafK2Bf031dVbQ",
+ "name": "Caçador de Recompensas",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/bounty-hunter.webp",
+ "folder": "aUOPkRhiPaX6CUGz",
+ "sort": 5900,
+ "system": {
+  "description": "<p>Um caçador licenciado pela guilda, com um disco de recompensa, um rastreador de recompensa e nenhum interesse em desculpas.</p><p><em>Visto em: The Mandalorian · The Empire Strikes Back</em></p>",
+  "motivesAndTactics": "Emboscar, cobrar, isolar o alvo, rastrear",
+  "type": "skulk",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 5,
+   "severe": 10
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "47Fc1gvseZb6Dpxe": {
+    "name": "Rastreador",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Rifle Blaster",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/bounty-hunter.webp",
+   "_id": "8w9amKjuAH6wixvv",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 153,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Marcado",
+   "type": "feature",
+   "_id": "fKbk0bFcf6mfTUYh",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/bounty-hunter.webp",
+   "system": {
+    "description": "<p>Uma criatura que o Caçador de Recompensas tenha ferido nesta cena não pode ficar Escondida dele.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!7ZAafK2Bf031dVbQ.fKbk0bFcf6mfTUYh"
+  },
+  {
+   "name": "Do Nada",
+   "type": "feature",
+   "_id": "2KmP8RXDs6Wc31WW",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/bounty-hunter.webp",
+   "system": {
+    "description": "<p>O Caçador de Recompensas tem vantagem em ataques enquanto estiver Escondido.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!7ZAafK2Bf031dVbQ.2KmP8RXDs6Wc31WW"
+  },
+  {
+   "name": "Mochila a Jato",
+   "type": "feature",
+   "_id": "K7dwztE4WpclbJsk",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/bounty-hunter.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para voar até qualquer ponto em alcance Distante.</p>",
+    "resource": null,
+    "actions": {
+     "MscY7fhjX06dJWf4": {
+      "type": "effect",
+      "_id": "MscY7fhjX06dJWf4",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/bounty-hunter.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!7ZAafK2Bf031dVbQ.K7dwztE4WpclbJsk"
+  },
+  {
+   "name": "Algemas",
+   "type": "feature",
+   "_id": "Dz96YjutUrnueeVf",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/bounty-hunter.webp",
+   "system": {
+    "description": "<p>Faça um ataque contra um alvo Vulnerável em alcance Adjacente. Em um sucesso, o alvo fica Imobilizado até se soltar com um Teste de Força ou de Finesse bem-sucedido.</p>",
+    "resource": null,
+    "actions": {
+     "lNEOSS6GaLCLzm6L": {
+      "type": "attack",
+      "_id": "lNEOSS6GaLCLzm6L",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Atacar",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/bounty-hunter.webp",
+      "range": "melee",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "lV36mnCmNdBMcZYf",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Algemas",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/bounty-hunter.webp",
+     "_id": "lV36mnCmNdBMcZYf",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "restrained"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!7ZAafK2Bf031dVbQ.Dz96YjutUrnueeVf.lV36mnCmNdBMcZYf"
+    }
+   ],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!7ZAafK2Bf031dVbQ.Dz96YjutUrnueeVf"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Caçador de Recompensas",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/bounty-hunter.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/bounty-hunter.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Mandalorian · The Empire Strikes Back"
+  }
+ },
+ "_key": "!actors!7ZAafK2Bf031dVbQ",
+ "effects": []
+}

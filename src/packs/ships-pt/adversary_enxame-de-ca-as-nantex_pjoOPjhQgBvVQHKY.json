@@ -1,0 +1,314 @@
+{
+ "_id": "pjoOPjhQgBvVQHKY",
+ "name": "Enxame de Caças Nantex",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "iRHXX4MrUXNllFf4",
+ "sort": 500,
+ "system": {
+  "description": "<p>Caças estelares geonosianos em formato de agulha que giram enquanto voam, defendendo as colmeias e as fundições de droides de Geonosis.</p><p><em>Visto em: Attack of the Clones · The Clone Wars</em></p>",
+  "motivesAndTactics": "Defender a colmeia, girar em meio ao fogo, enxamear os intrusos",
+  "type": "minion",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 0,
+   "severe": 0
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 1
+   },
+   "stress": {
+    "value": 0,
+    "max": 1
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Canhão Laser",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "_id": "qKvrePQ0yiZsWLcj",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "close",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": true,
+       "formula": "2"
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": null
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 161,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Lacaio (3)",
+   "type": "feature",
+   "_id": "lvMTr1xMjKHMK0Jq",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>O Nantex é derrotado quando recebe qualquer dano. A cada 3 de dano que um PJ causar ao Nantex, derrote um Lacaio adicional ao alcance contra o qual o ataque teria sucesso.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!pjoOPjhQgBvVQHKY.lvMTr1xMjKHMK0Jq"
+  },
+  {
+   "name": "Ataque em Grupo",
+   "type": "feature",
+   "_id": "0vb0fxi1agSybyEs",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para escolher um alvo e colocar o holofote em todos os Enxames de Caças Nantex em alcance Próximo dele. Esses Lacaios se movem para o alcance Muito Próximo do alvo e fazem um único teste de ataque compartilhado. Em um sucesso, cada um causa 2 de dano físico. Some esse dano.</p>",
+    "resource": null,
+    "actions": {
+     "8Y8owIzxJCncBGho": {
+      "type": "attack",
+      "_id": "8Y8owIzxJCncBGho",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": true,
+          "formula": "2"
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d6",
+         "bonus": null
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false,
+        "groupAttack": "close"
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!pjoOPjhQgBvVQHKY.0vb0fxi1agSybyEs"
+  },
+  {
+   "name": "Voo Giratório",
+   "type": "feature",
+   "_id": "u713Q3G6gOV5rXUn",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Ataques contra o Nantex a partir do alcance Distante ou além têm desvantagem.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!pjoOPjhQgBvVQHKY.u713Q3G6gOV5rXUn"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Enxame de Caças Nantex",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 1,
+   "seenIn": "Attack of the Clones · The Clone Wars"
+  }
+ },
+ "_key": "!actors!pjoOPjhQgBvVQHKY",
+ "effects": []
+}

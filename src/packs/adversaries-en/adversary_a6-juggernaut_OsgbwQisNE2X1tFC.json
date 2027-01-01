@@ -1,0 +1,634 @@
+{
+ "_id": "OsgbwQisNE2X1tFC",
+ "name": "A6 Juggernaut",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp",
+ "folder": "wuZY62djJgM6zOma",
+ "sort": 3500,
+ "system": {
+  "description": "<p>A ten-wheeled HAVw A6 Juggernaut: a rolling fortress bristling with laser cannons and missile launchers, with a platoon of clones in its belly.</p><p><em>Seen in: Revenge of the Sith</em></p>",
+  "motivesAndTactics": "Roll over anything, carry the platoon, flatten the line",
+  "type": "solo",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 17,
+  "notes": "",
+  "damageThresholds": {
+   "major": 25,
+   "severe": 45
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 12
+   },
+   "stress": {
+    "value": 0,
+    "max": 6
+   }
+  },
+  "experiences": {
+   "3TzNE9Ix8qFNmav9": {
+    "name": "Armored Assault",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Heavy Laser Cannons",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp",
+   "_id": "BgljXdSpEHeU5yeE",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryFar",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 3,
+      "dice": "d12",
+      "bonus": 5
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 146,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Relentless (2)",
+   "type": "feature",
+   "_id": "bZ1wtSSD6MrIYNSV",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp",
+   "system": {
+    "description": "<p>The Juggernaut can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight it.</p>",
+    "resource": null,
+    "actions": {
+     "vXb0cARMEtxejsR5": {
+      "type": "effect",
+      "_id": "vXb0cARMEtxejsR5",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spotlight Again",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!OsgbwQisNE2X1tFC.bZ1wtSSD6MrIYNSV"
+  },
+  {
+   "name": "Ground Vehicle",
+   "type": "feature",
+   "_id": "3pcLPkyYPFfy8t6R",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp",
+   "system": {
+    "description": "<p>Personal scale: characters’ weapons harm it normally, and it can’t be knocked back. See Ground Vehicles.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!OsgbwQisNE2X1tFC.3pcLPkyYPFfy8t6R"
+  },
+  {
+   "name": "Rolling Fortress",
+   "type": "feature",
+   "_id": "15vXsrYyFgOgAbpT",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp",
+   "system": {
+    "description": "<p>When the Juggernaut takes physical damage from a Personal-scale weapon, reduce it by 6. Explosives, ion weapons, and lightsabers ignore this.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Rolling Fortress",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp",
+     "_id": "0zbsYQXiNZcXetUz",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "key": "system.resistance.physical.reduction",
+        "type": "add",
+        "value": 6,
+        "priority": null,
+        "phase": "initial"
+       }
+      ],
+      "duration": {
+       "description": "",
+       "type": ""
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!OsgbwQisNE2X1tFC.15vXsrYyFgOgAbpT.0zbsYQXiNZcXetUz"
+    }
+   ],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!OsgbwQisNE2X1tFC.15vXsrYyFgOgAbpT"
+  },
+  {
+   "name": "Crushing Advance",
+   "type": "feature",
+   "_id": "BPeXnd4AbJebMloN",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp",
+   "system": {
+    "description": "<p><strong>Mark a Stress</strong> to move up to Far range in a straight line. Each target in its path must succeed on an Agility Reaction Roll (17) or take <strong>3d10+5</strong> physical damage and become temporarily Vulnerable.</p>",
+    "resource": null,
+    "actions": {
+     "wgPFbkaRSraa3x3r": {
+      "type": "attack",
+      "_id": "wgPFbkaRSraa3x3r",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [
+       {
+        "_id": "iD1WP6RZMNzedtma",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d10",
+         "bonus": 5
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 17,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Crushing Advance",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp",
+     "_id": "iD1WP6RZMNzedtma",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "vulnerable"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!OsgbwQisNE2X1tFC.BPeXnd4AbJebMloN.iD1WP6RZMNzedtma"
+    }
+   ],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!OsgbwQisNE2X1tFC.BPeXnd4AbJebMloN"
+  },
+  {
+   "name": "Missile Battery",
+   "type": "feature",
+   "_id": "3yzayPihKure8RLU",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. Make an attack against all targets within Close range of a point within Very Far range. Targets the Juggernaut succeeds against take <strong>3d8+4</strong> physical damage.</p>",
+    "resource": null,
+    "actions": {
+     "Rp9E0yi6teP8Cl79": {
+      "type": "attack",
+      "_id": "Rp9E0yi6teP8Cl79",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d8",
+         "bonus": 4
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!OsgbwQisNE2X1tFC.3yzayPihKure8RLU"
+  },
+  {
+   "name": "Deploy the Platoon",
+   "type": "feature",
+   "_id": "5mBcnhhMn9lTjGcj",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp",
+   "system": {
+    "description": "<p>Once per scene, <strong>spend 2 Fear</strong> to bring <strong>1d4+2</strong> Clone Troopers into the scene within Close range.</p>",
+    "resource": null,
+    "actions": {
+     "NXvcovVRENFeYjK7": {
+      "type": "summon",
+      "_id": "NXvcovVRENFeYjK7",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-en.Actor.hpJdsdh3OILQByeq",
+        "count": "1d4+2"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 500,
+   "_key": "!actors.items!OsgbwQisNE2X1tFC.5mBcnhhMn9lTjGcj"
+  }
+ ],
+ "prototypeToken": {
+  "name": "A6 Juggernaut",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/a6-juggernaut.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "vehicle": true,
+   "seenIn": "Revenge of the Sith"
+  }
+ },
+ "_key": "!actors!OsgbwQisNE2X1tFC",
+ "effects": []
+}

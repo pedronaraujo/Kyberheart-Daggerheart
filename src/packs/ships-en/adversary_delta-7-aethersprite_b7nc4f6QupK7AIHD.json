@@ -1,0 +1,335 @@
+{
+ "_id": "b7nc4f6QupK7AIHD",
+ "name": "Delta-7 Aethersprite",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "iRHXX4MrUXNllFf4",
+ "sort": 1500,
+ "system": {
+  "description": "<p>A Delta-7 Aethersprite-class light interceptor: a narrow wedge flown by a Jedi, with an astromech socketed into the wing and a docking ring for hyperspace.</p><p><em>Seen in: Attack of the Clones · The Clone Wars</em></p>",
+  "motivesAndTactics": "Lead the strike, out-turn pursuers, trust the Force",
+  "type": "skulk",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 15,
+  "notes": "",
+  "damageThresholds": {
+   "major": 9,
+   "severe": 18
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Twin Laser Cannons",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "_id": "a4zO1boSHBMciJUT",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 4,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d8",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 163,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Jedi Pilot",
+   "type": "feature",
+   "_id": "NnDe4xuVShICEnKb",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Once per scene, when an attack would hit the Aethersprite, <strong>mark a Stress</strong> to make it miss instead.</p>",
+    "resource": null,
+    "actions": {
+     "uefOna3K49ZA5IY4": {
+      "type": "effect",
+      "_id": "uefOna3K49ZA5IY4",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!b7nc4f6QupK7AIHD.NnDe4xuVShICEnKb"
+  },
+  {
+   "name": "Astromech",
+   "type": "feature",
+   "_id": "52Z1dqc8N1eIAr6c",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Once per scene, when the Aethersprite marks Hit Points, its astromech clears 1 Hit Point.</p>",
+    "resource": null,
+    "actions": {
+     "EDFnSb0IeXSw8a0z": {
+      "type": "healing",
+      "_id": "EDFnSb0IeXSw8a0z",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Use",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "hitPoints": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "hitPoints",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!b7nc4f6QupK7AIHD.52Z1dqc8N1eIAr6c"
+  },
+  {
+   "name": "Docking Ring",
+   "type": "feature",
+   "_id": "UcYf7B12RhtBcC16",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>The Aethersprite has no hyperdrive of its own; it can’t enter hyperspace without its docking ring.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!b7nc4f6QupK7AIHD.UcYf7B12RhtBcC16"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Delta-7 Aethersprite",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 1,
+   "seenIn": "Attack of the Clones · The Clone Wars"
+  }
+ },
+ "_key": "!actors!b7nc4f6QupK7AIHD",
+ "effects": []
+}

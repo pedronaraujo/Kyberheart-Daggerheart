@@ -1,0 +1,248 @@
+{
+ "_id": "fKTtGROk4nxbDLbl",
+ "name": "Ônibus Espacial classe Sheathipede",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "TyZy9BZcQUD0f9Vc",
+ "sort": 1900,
+ "system": {
+  "description": "<p>Um elegante ônibus de transporte neimoidiano, que leva autoridades da Federação do Comércio e enviados Separatistas sob escolta de droides.</p><p><em>Visto em: The Phantom Menace · The Clone Wars</em></p>",
+  "motivesAndTactics": "Transportar dignitários, fugir do perigo, convocar droides",
+  "type": "support",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 10,
+  "notes": "",
+  "damageThresholds": {
+   "major": 7,
+   "severe": 14
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Blasters Duplos",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "_id": "vLX5xNcayODFF45S",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "close",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": 2
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 164,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Passageiro Diplomático",
+   "type": "feature",
+   "_id": "MKJolAJ3Zb466g1C",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Alguém importante viaja a bordo. Capturar o ônibus espacial pode valer mais do que destruí-lo.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!fKTtGROk4nxbDLbl.MKJolAJ3Zb466g1C"
+  },
+  {
+   "name": "Chamar a Escolta",
+   "type": "feature",
+   "_id": "qzSN0X8Ivu8LJxQn",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para trazer uma Esquadrilha de Droides Abutre para a cena em alcance Distante.</p>",
+    "resource": null,
+    "actions": {
+     "V1W8CKmiEQtiPm0Q": {
+      "type": "summon",
+      "_id": "V1W8CKmiEQtiPm0Q",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-pt.Actor.ctw4upDf7xLk34BZ",
+        "count": "@partySize"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!fKTtGROk4nxbDLbl.qzSN0X8Ivu8LJxQn"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Ônibus Espacial classe Sheathipede",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 2,
+   "seenIn": "The Phantom Menace · The Clone Wars"
+  }
+ },
+ "_key": "!actors!fKTtGROk4nxbDLbl",
+ "effects": []
+}

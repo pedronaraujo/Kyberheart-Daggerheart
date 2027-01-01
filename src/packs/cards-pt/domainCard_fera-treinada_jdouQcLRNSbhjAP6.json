@@ -2,7 +2,7 @@
  "_id": "jdouQcLRNSbhjAP6",
  "name": "Fera Treinada",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/trained-beast.webp",
  "folder": "5ZsNnxr1bbEddDFG",
  "sort": 92000,
  "system": {
@@ -46,7 +46,7 @@
      "amount": null
     },
     "name": "Gastar X Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/trained-beast.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -99,7 +99,7 @@
      "damageMod": "none"
     },
     "name": "Teste de Foco",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/trained-beast.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -137,7 +137,7 @@
      "amount": null
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/trained-beast.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -164,7 +164,7 @@
  "effects": [
   {
    "name": "Fera Treinada",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/trained-beast.webp",
    "transfer": false,
    "_id": "07QVBfcJ9WzZfohq",
    "type": "base",

@@ -2,7 +2,7 @@
  "_id": "jvFWZs9kmmPEsQsf",
  "name": "Arc Cannon",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/arc-cannon.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 204000,
  "system": {
@@ -92,7 +92,7 @@
      "damageMod": "none"
     },
     "name": "Spend X Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/arc-cannon.webp",
     "range": "far",
     "areas": [
      {
@@ -156,7 +156,7 @@
     },
     "effects": [],
     "name": "Attack",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/arc-cannon.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -183,7 +183,7 @@
  "effects": [
   {
    "name": "Arc Cannon",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/arc-cannon.webp",
    "transfer": false,
    "_id": "BvdR5XppbyS2FxK2",
    "type": "base",

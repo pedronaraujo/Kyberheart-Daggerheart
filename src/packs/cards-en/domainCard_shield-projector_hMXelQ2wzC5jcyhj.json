@@ -2,7 +2,7 @@
  "_id": "hMXelQ2wzC5jcyhj",
  "name": "Shield Projector",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/shield-projector.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 179000,
  "system": {
@@ -56,7 +56,7 @@
      "damageMod": "none"
     },
     "name": "Focus Roll",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/shield-projector.webp",
     "range": "far",
     "areas": [
      {
@@ -103,7 +103,7 @@
   {
    "name": "Shield Projector",
    "disabled": false,
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/shield-projector.webp",
    "description": "",
    "transfer": false,
    "statuses": [],

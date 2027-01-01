@@ -2,7 +2,7 @@
  "_id": "KOGl1PmgoGylnFld",
  "name": "Sumir de Cena",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/fade-out.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 161000,
  "system": {
@@ -46,7 +46,7 @@
      "amount": null
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/fade-out.webp",
     "range": "close",
     "baseAction": false,
     "originItem": {
@@ -73,7 +73,7 @@
  "effects": [
   {
    "name": "Sumir de Cena",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/fade-out.webp",
    "transfer": false,
    "_id": "3I6lNPkplZ3LtpL6",
    "type": "base",

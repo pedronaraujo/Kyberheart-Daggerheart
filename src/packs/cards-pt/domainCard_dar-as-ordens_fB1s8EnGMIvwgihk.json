@@ -2,7 +2,7 @@
  "_id": "fB1s8EnGMIvwgihk",
  "name": "Dar as Ordens",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/call-the-shots.webp",
  "folder": "ypeZasTWvSeVcVJY",
  "sort": 135000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/call-the-shots.webp",
     "range": "close",
     "target": {
      "type": "any",

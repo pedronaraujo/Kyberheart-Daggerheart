@@ -1,0 +1,413 @@
+{
+ "_id": "Huo3SxuyrjX5yZjS",
+ "name": "Sarlacc Pit",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 1600,
+ "system": {
+  "potentialAdversaries": {
+   "t16JhJW7I9Et7dsc": {
+    "label": "The Pit",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.uWHriQnzf7rmfGEV"
+    ]
+   },
+   "6hHatf9O1UQ55qyn": {
+    "label": "The Barge",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.l4nGWD8uByVKjVqT",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.1rvF8PhWcJcfg5l1"
+    ]
+   },
+   "Z0rJF9LAOXrzjT8S": {
+    "label": "The Skiffs",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.z1s6q4bvjFsHSj0G",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.bXfaQPfk60ZcFtEA",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.ZKA3XZ7Edzswj0mw"
+    ]
+   }
+  },
+  "notes": "<p>The Pit (Sarlacc), The Barge (Hutt Crime Lord, Elite Bounty Hunter), The Skiffs (Cargo Skiff, Gamorrean Guard, Pirate Raiders)</p>",
+  "difficulty": 17,
+  "tier": 3,
+  "description": "<p>A crime lord’s prisoners are taken out over a pit of loose sand, where a sarlacc waits at the bottom to be fed. For a pit with no execution, use only Over the Edge and Something Stirs.</p>",
+  "type": "event",
+  "impulses": "Make a show of death, drag down the careless, never let go",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 174,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "The Sentence",
+   "type": "feature",
+   "_id": "4bwPxWgmvOc9ujh1",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>When the execution begins, start a consequence countdown (4) that loops. It advances whenever a PC fails a roll or rolls with Fear. At 0, the guards force the next prisoner off the plank (see Over the Edge). The countdown ends when no guards are left to hold the prisoners.</p><section class=\"secret\" id=\"secret-dvgNHvxPrFelEMmL\"><p><em>Who goes first? What does the crime lord want to hear before the end?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "OE65jJBr83a27hGq": {
+      "type": "countdown",
+      "_id": "OE65jJBr83a27hGq",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "The Sentence",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!Huo3SxuyrjX5yZjS.4bwPxWgmvOc9ujh1"
+  },
+  {
+   "name": "Over the Edge",
+   "type": "feature",
+   "_id": "DptKSdyEgnQox03U",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>A creature that’s knocked, thrown, or forced over the pit must succeed on an Agility Reaction Roll to catch hold of something. On a failure, they land unhurt in the sand within Close range of the sarlacc’s maw. Climbing out takes an Agility or Strength Roll, with advantage if someone at the top reaches down or drops a line.</p><section class=\"secret\" id=\"secret-cnXvdHrWt45kqUXb\"><p><em>What do they catch hold of? Who’s close enough to reach them?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "fNTPDBGxjWb7Vcfr": {
+      "type": "attack",
+      "_id": "fNTPDBGxjWb7Vcfr",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reaction Roll",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 17,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!Huo3SxuyrjX5yZjS.DptKSdyEgnQox03U"
+  },
+  {
+   "name": "Help on the Inside",
+   "type": "feature",
+   "_id": "BeVG5x5l7sY3MS62",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Once per scene, a PC can <strong>spend a Hope</strong> to reveal help they arranged before they were caught: a friend among the guards, a loose binder, or a droid carrying their weapons.</p><section class=\"secret\" id=\"secret-mQGRj1L1PCQjNcDx\"><p><em>How long has the help been in place? What did it risk to get here?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!Huo3SxuyrjX5yZjS.BeVG5x5l7sY3MS62"
+  },
+  {
+   "name": "Deck Gun",
+   "type": "feature",
+   "_id": "J2ONHKitmDbS4L4K",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong> to fire the barge’s gun at a point within Far range of it. Each creature within Very Close range of that point must make an Agility Reaction Roll. On a failure, they take <strong>3d8+3</strong> physical damage and are knocked over the edge if they’re above the pit (see Over the Edge); on a success, they take half damage.</p><section class=\"secret\" id=\"secret-52uSUpHv8Wtfi2sG\"><p><em>Does the gunner care who else is standing there? What happens if a PC turns the gun on the barge?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "cxe5r6sPRwBPGSFW": {
+      "type": "attack",
+      "_id": "cxe5r6sPRwBPGSFW",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 17,
+       "damageMod": "half"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!Huo3SxuyrjX5yZjS.J2ONHKitmDbS4L4K"
+  },
+  {
+   "name": "Something Stirs",
+   "type": "feature",
+   "_id": "dxuse4fqKoBOvTSS",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong> when a creature is in the sand. Tentacles break the surface: bring a Sarlacc into the scene at the bottom of the pit and spotlight it.</p><section class=\"secret\" id=\"secret-KgDUa4LjoYuS5Odx\"><p><em>How long since it was last fed? What if it never wanted to be fed this way?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "RggjMmbYvY454oEK": {
+      "type": "summon",
+      "_id": "RggjMmbYvY454oEK",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-en.Actor.uWHriQnzf7rmfGEV",
+        "count": "1"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!Huo3SxuyrjX5yZjS.dxuse4fqKoBOvTSS"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Sarlacc Pit",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!Huo3SxuyrjX5yZjS",
+ "effects": []
+}

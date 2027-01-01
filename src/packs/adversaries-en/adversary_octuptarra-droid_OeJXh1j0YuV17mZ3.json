@@ -1,0 +1,440 @@
+{
+ "_id": "OeJXh1j0YuV17mZ3",
+ "name": "Octuptarra Droid",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/octuptarra-droid.webp",
+ "folder": "QN7HJprQxr838mdD",
+ "sort": 4700,
+ "system": {
+  "description": "<p>A tall, three-eyed tri-turret droid that sees in every direction and fires on several targets at once.</p><p><em>Seen in: Revenge of the Sith · The Clone Wars</em></p>",
+  "motivesAndTactics": "Hold position, track everyone, fire in all directions",
+  "type": "ranged",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 13,
+  "notes": "",
+  "damageThresholds": {
+   "major": 9,
+   "severe": 18
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Laser Turrets",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/octuptarra-droid.webp",
+   "_id": "HcDCOPJLDh7EvYTx",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d10",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 149,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "All-Seeing",
+   "type": "feature",
+   "_id": "hBRHiQRH4fgMftmC",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/octuptarra-droid.webp",
+   "system": {
+    "description": "<p>Creatures within Close range of the Octuptarra Droid can’t become Hidden from it.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!OeJXh1j0YuV17mZ3.hBRHiQRH4fgMftmC"
+  },
+  {
+   "name": "Tri-Shot",
+   "type": "feature",
+   "_id": "PJxJGUsTB9a2IrU8",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/octuptarra-droid.webp",
+   "system": {
+    "description": "<p><strong>Mark a Stress</strong> to attack up to three targets within Far range. Targets it succeeds against take <strong>2d8+3</strong> physical damage. <strong>Variant: Virus Droid.</strong> Swap Tri-Shot for <strong>Gas Release</strong>.</p>",
+    "resource": null,
+    "actions": {
+     "CCEm1aBZgUseRjfN": {
+      "type": "attack",
+      "_id": "CCEm1aBZgUseRjfN",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/octuptarra-droid.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!OeJXh1j0YuV17mZ3.PJxJGUsTB9a2IrU8"
+  },
+  {
+   "name": "Gas Release",
+   "type": "feature",
+   "_id": "OuXcFnOX7lT4E6bS",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/octuptarra-droid.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. Each creature within Close range must succeed on a Strength Reaction Roll (15) or mark 2 Stress and become Vulnerable until their next rest.</p>",
+    "resource": null,
+    "actions": {
+     "FJBff0mWe50GBCj1": {
+      "type": "attack",
+      "_id": "FJBff0mWe50GBCj1",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/octuptarra-droid.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [
+       {
+        "_id": "O8L0nsFCJF6M5aLQ",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "2"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "strength",
+       "difficulty": 15,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Gas Release",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/octuptarra-droid.webp",
+     "_id": "O8L0nsFCJF6M5aLQ",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "vulnerable"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!OeJXh1j0YuV17mZ3.OuXcFnOX7lT4E6bS.O8L0nsFCJF6M5aLQ"
+    }
+   ],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!OeJXh1j0YuV17mZ3.OuXcFnOX7lT4E6bS"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Octuptarra Droid",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/octuptarra-droid.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/octuptarra-droid.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "droid": true,
+   "seenIn": "Revenge of the Sith · The Clone Wars"
+  }
+ },
+ "_key": "!actors!OeJXh1j0YuV17mZ3",
+ "effects": []
+}

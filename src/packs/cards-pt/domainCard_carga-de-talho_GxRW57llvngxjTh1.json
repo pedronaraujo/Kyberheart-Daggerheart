@@ -2,7 +2,7 @@
  "_id": "GxRW57llvngxjTh1",
  "name": "Carga de Talho",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/carving-charge.webp",
  "folder": "VI57ET7E500c8AA7",
  "sort": 9000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/carving-charge.webp",
     "range": "close",
     "target": {
      "type": "any",

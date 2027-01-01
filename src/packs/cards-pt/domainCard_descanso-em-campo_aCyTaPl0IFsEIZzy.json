@@ -2,7 +2,7 @@
  "_id": "aCyTaPl0IFsEIZzy",
  "name": "Descanso em Campo",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/field-rest.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 32000,
  "system": {
@@ -37,7 +37,7 @@
      "amount": null
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/field-rest.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -64,7 +64,7 @@
  "effects": [
   {
    "name": "Descanso em Campo",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/field-rest.webp",
    "transfer": false,
    "_id": "AYeNfmnR2p5RaA4f",
    "type": "base",
@@ -142,7 +142,7 @@
     "conditionals": []
    },
    "_id": "Bjkli7WIXGb677Bq",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/field-rest.webp",
    "disabled": false,
    "duration": {
     "value": null,

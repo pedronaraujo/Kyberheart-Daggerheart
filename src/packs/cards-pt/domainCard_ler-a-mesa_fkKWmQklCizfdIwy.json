@@ -2,7 +2,7 @@
  "_id": "fkKWmQklCizfdIwy",
  "name": "Ler a Mesa",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/read-the-table.webp",
  "folder": "Wb30ImlrhBYo46Uv",
  "sort": 112000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/read-the-table.webp",
     "range": "far",
     "target": {
      "type": "any",

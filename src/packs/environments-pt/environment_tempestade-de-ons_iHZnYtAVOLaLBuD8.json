@@ -1,0 +1,234 @@
+{
+ "_id": "iHZnYtAVOLaLBuD8",
+ "name": "Tempestade de Íons",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "yCYOskAWLaP2LDRE",
+ "sort": 2000,
+ "system": {
+  "potentialAdversaries": {
+   "fPw96Qx359rgTIXi": {
+    "label": "Patrulha Imperial",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.upx4qPjd4c08qZek",
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.4Tj6PzlQpeilGi87"
+    ]
+   },
+   "K1oU4YzqfXJyAiaC": {
+    "label": "Patrulha Separatista",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.ctw4upDf7xLk34BZ"
+    ]
+   },
+   "rzLEhd09R7gMckes": {
+    "label": "Contrabandistas",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.p0mtGrfroJt09WHa",
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.TLT9lfB1S22ayM6C"
+    ]
+   }
+  },
+  "notes": "<p>Patrulha Imperial (Esquadrilha de Caças TIE, Interceptor TIE), Patrulha Separatista (Esquadrilha de Droides Abutre), Contrabandistas (Cargueiro Leve YT-1300, Caçadora Firespray)</p>",
+  "difficulty": 11,
+  "tier": 1,
+  "description": "<p>Uma nebulosa crepitante, cheia de estática e partículas carregadas.</p>",
+  "type": "exploration",
+  "impulses": "Cegar, embaralhar, esconder",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 176,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Interferência Estática",
+   "type": "feature",
+   "_id": "ThoSh9WbANVyHp9u",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Ataques feitos de alcance Distante ou além têm desvantagem.</p><section class=\"secret\" id=\"secret-VJlkHEDkyu7x6SFt\"><p><em>O que os sensores mostram? O que deixam passar?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!iHZnYtAVOLaLBuD8.ThoSh9WbANVyHp9u"
+  },
+  {
+   "name": "Nave Abandonada à Deriva",
+   "type": "feature",
+   "_id": "AOtWpU7pA8YYhc2i",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Uma nave morta flutua à deriva na tempestade. Uma tripulação que atraque e a vasculhe com um sucesso num Teste de Instinto ou Conhecimento encontra material aproveitável: role na tabela de Espólios na raridade Comum ou recupere o diário de bordo com uma pista.</p><section class=\"secret\" id=\"secret-e5VCOHVtMnvLMrQd\"><p><em>O que matou esta nave? Ainda há alguém, ou alguma coisa, a bordo?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!iHZnYtAVOLaLBuD8.AOtWpU7pA8YYhc2i"
+  },
+  {
+   "name": "Surto de Íons",
+   "type": "feature",
+   "_id": "zViYu2uowpbnZ5E1",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Cada nave precisa ter sucesso em um Teste de Reação de Conhecimento ou marcar um Estresse.</p><section class=\"secret\" id=\"secret-VztX5XBbZ0F6jtIV\"><p><em>Quais sistemas começam a falhar primeiro? Quem fica voando às cegas?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "dFt76hh83f4hgpKk": {
+      "type": "attack",
+      "_id": "dFt76hh83f4hgpKk",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "knowledge",
+       "difficulty": 11,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!iHZnYtAVOLaLBuD8.zViYu2uowpbnZ5E1"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Tempestade de Íons",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!iHZnYtAVOLaLBuD8",
+ "effects": []
+}

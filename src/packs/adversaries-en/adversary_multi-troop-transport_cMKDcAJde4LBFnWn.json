@@ -1,0 +1,373 @@
+{
+ "_id": "cMKDcAJde4LBFnWn",
+ "name": "Multi-Troop Transport",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/multi-troop-transport.webp",
+ "folder": "QN7HJprQxr838mdD",
+ "sort": 5100,
+ "system": {
+  "description": "<p>A Trade Federation MTT: a lumbering armored repulsor carrier whose hinged nose opens to extend a rack of folded battle droids.</p><p><em>Seen in: The Phantom Menace</em></p>",
+  "motivesAndTactics": "Deliver the droids, push forward, shield the advance",
+  "type": "standard",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 13,
+  "notes": "",
+  "damageThresholds": {
+   "major": 14,
+   "severe": 28
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 8
+   },
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Twin Blaster Cannons",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/multi-troop-transport.webp",
+   "_id": "ZmHooV9KdFSKAlJX",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 150,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Ground Vehicle",
+   "type": "feature",
+   "_id": "I4UEpt2uiMgPxPgC",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/multi-troop-transport.webp",
+   "system": {
+    "description": "<p>Personal scale: characters’ weapons harm it normally, and it can’t be knocked back. See Ground Vehicles.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!cMKDcAJde4LBFnWn.I4UEpt2uiMgPxPgC"
+  },
+  {
+   "name": "Armored Carrier",
+   "type": "feature",
+   "_id": "KxIvVmCuYKDVK9pY",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/multi-troop-transport.webp",
+   "system": {
+    "description": "<p>When the MTT takes physical damage, reduce it by 3.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Armored Carrier",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/multi-troop-transport.webp",
+     "_id": "yvcZudyBKa11zJ3Q",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "key": "system.resistance.physical.reduction",
+        "type": "add",
+        "value": 3,
+        "priority": null,
+        "phase": "initial"
+       }
+      ],
+      "duration": {
+       "description": "",
+       "type": ""
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!cMKDcAJde4LBFnWn.KxIvVmCuYKDVK9pY.yvcZudyBKa11zJ3Q"
+    }
+   ],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!cMKDcAJde4LBFnWn.KxIvVmCuYKDVK9pY"
+  },
+  {
+   "name": "Deploy the Rack",
+   "type": "feature",
+   "_id": "U3gemaWbHMi9dwJv",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/multi-troop-transport.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong> to bring <strong>2d4</strong> B1 Battle Droids into the scene within Very Close range.</p>",
+    "resource": null,
+    "actions": {
+     "iigIkYAt8vcead5i": {
+      "type": "summon",
+      "_id": "iigIkYAt8vcead5i",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/multi-troop-transport.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-en.Actor.Lsw0cZbCfenfwZzE",
+        "count": "2d4"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!cMKDcAJde4LBFnWn.U3gemaWbHMi9dwJv"
+  },
+  {
+   "name": "Rolling Wall",
+   "type": "feature",
+   "_id": "MiU29yAvi5LOFIGc",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/multi-troop-transport.webp",
+   "system": {
+    "description": "<p><strong>Mark a Stress</strong>. Until the MTT’s next spotlight, adversaries within Very Close range behind it can’t be targeted by attacks from beyond Close range.</p>",
+    "resource": null,
+    "actions": {
+     "nu4gOSSmYHkc8sbB": {
+      "type": "effect",
+      "_id": "nu4gOSSmYHkc8sbB",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/multi-troop-transport.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!cMKDcAJde4LBFnWn.MiU29yAvi5LOFIGc"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Multi-Troop Transport",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/multi-troop-transport.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/multi-troop-transport.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "vehicle": true,
+   "seenIn": "The Phantom Menace"
+  }
+ },
+ "_key": "!actors!cMKDcAJde4LBFnWn",
+ "effects": []
+}

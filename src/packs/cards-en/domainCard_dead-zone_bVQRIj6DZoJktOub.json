@@ -2,7 +2,7 @@
  "_id": "bVQRIj6DZoJktOub",
  "name": "Dead Zone",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/dead-zone.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 198000,
  "system": {
@@ -70,7 +70,7 @@
      "damageMod": "none"
     },
     "name": "Spend 1 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/dead-zone.webp",
     "range": "close",
     "baseAction": false,
     "originItem": {
@@ -97,7 +97,7 @@
  "effects": [
   {
    "name": "Dead Zone",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/dead-zone.webp",
    "transfer": false,
    "_id": "o72h6p4z1YFs773Z",
    "type": "base",

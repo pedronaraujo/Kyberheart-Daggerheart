@@ -2,7 +2,7 @@
  "_id": "xi6eBOO90arzIGzU",
  "name": "Velocidade da Força",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/force-speed.webp",
  "folder": "1eShWd6wVmDctBXw",
  "sort": 48000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/force-speed.webp",
     "range": "far",
     "target": {
      "type": "any",

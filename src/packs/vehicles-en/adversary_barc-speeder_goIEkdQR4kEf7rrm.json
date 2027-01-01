@@ -1,0 +1,234 @@
+{
+ "_id": "goIEkdQR4kEf7rrm",
+ "name": "BARC Speeder",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "hLaEydUBYc4Z74Z9",
+ "sort": 600,
+ "system": {
+  "description": "",
+  "motivesAndTactics": "",
+  "type": "standard",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 9,
+   "severe": 18
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Attack",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "_id": "vPZhocu2ksrwJe3Y",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Sidecar Gunner",
+   "type": "feature",
+   "_id": "tTKgGE0F3dZV2Whu",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "sort": 0,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>A second rider can fire while the driver drives.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "sidecar-gunner"
+    }
+   },
+   "_key": "!actors.items!goIEkdQR4kEf7rrm.tTKgGE0F3dZV2Whu"
+  }
+ ],
+ "prototypeToken": {
+  "name": "BARC Speeder",
+  "displayName": 30,
+  "actorLink": true,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "craft": {
+    "kind": "vehicle",
+    "scale": 0,
+    "speed": "fast",
+    "hyper": "",
+    "seats": "1 + 1",
+    "open": true,
+    "shields": {
+     "value": 0,
+     "max": 1
+    },
+    "stations": [
+     {
+      "role": "driver",
+      "fires": true,
+      "crew": ""
+     },
+     {
+      "role": "gunner",
+      "fires": false,
+      "crew": ""
+     }
+    ],
+    "weapons": [
+     {
+      "name": "Repeating Blaster Cannon",
+      "key": "repeating-blaster-cannon",
+      "trait": "agility",
+      "range": "far",
+      "dice": "d8",
+      "bonus": 6,
+      "feats": [
+       "quick"
+      ]
+     }
+    ],
+    "down": {},
+    "upgrades": []
+   },
+   "scale": 0
+  },
+  "core": {
+   "sheetClass": "kyberheart-daggerheart.KyberheartCraftSheet"
+  }
+ },
+ "_key": "!actors!goIEkdQR4kEf7rrm",
+ "effects": []
+}

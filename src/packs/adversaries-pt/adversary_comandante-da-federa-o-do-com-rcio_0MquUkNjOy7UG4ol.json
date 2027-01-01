@@ -1,0 +1,544 @@
+{
+ "_id": "0MquUkNjOy7UG4ol",
+ "name": "Comandante da Federação do Comércio",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+ "folder": "QN7HJprQxr838mdD",
+ "sort": 4800,
+ "system": {
+  "description": "<p>Um oficial neimoidiano em vestes luxuosas que comanda um exército droide por holograma, de uma nave de comando ou de um bunker, e trata cada droide perdido como uma linha num livro-caixa.</p><p><em>Visto em: The Phantom Menace · Attack of the Clones · Revenge of the Sith</em></p>",
+  "motivesAndTactics": "Comandar de uma distância segura, gastar droides, proteger os lucros, fugir quando encurralado",
+  "type": "leader",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 14,
+  "notes": "",
+  "damageThresholds": {
+   "major": 12,
+   "severe": 24
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 5
+   }
+  },
+  "experiences": {
+   "Y65FDCSDXMHzvF5y": {
+    "name": "Comando do Exército Droide",
+    "value": 3,
+    "description": ""
+   },
+   "jgAUp0YzDcmFp4hp": {
+    "name": "Autopreservação",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Pistola Blaster",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+   "_id": "a48rKe7hXeYgcggM",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d6",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 149,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Comando Holográfico",
+   "type": "feature",
+   "_id": "NRX8i8XA2vtW3IJZ",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+   "system": {
+    "description": "<p>O Comandante pode dirigir uma batalha por holograma. Enquanto não estiver na cena, não pode ser atacado, mas ainda pode usar suas ações em droides aliados que estejam na cena. Os PJs podem rastrear o sinal até o posto de comando dele: uma contagem regressiva de progresso (4) que avança em testes feitos para encontrá-lo ou alcançá-lo. Quando ela disparar, o Comandante está na cena.</p>",
+    "resource": null,
+    "actions": {
+     "bni8PgSoaiknzdnI": {
+      "type": "countdown",
+      "_id": "bni8PgSoaiknzdnI",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Comando Holográfico",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!0MquUkNjOy7UG4ol.NRX8i8XA2vtW3IJZ"
+  },
+  {
+   "name": "Mandem Mais Droides",
+   "type": "feature",
+   "_id": "FKuJv6hGu0F5aeHh",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+   "system": {
+    "description": "<p><strong>Gaste 2 de Medo</strong> para colocar o holofote em até <strong>1d4+2</strong> droides aliados na cena.</p>",
+    "resource": null,
+    "actions": {
+     "NfI1crO5MyBPPLV9": {
+      "type": "effect",
+      "_id": "NfI1crO5MyBPPLV9",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 2 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!0MquUkNjOy7UG4ol.FKuJv6hGu0F5aeHh"
+  },
+  {
+   "name": "Acionar os Destroyers",
+   "type": "feature",
+   "_id": "u5ZNcJp7LE2WfUfM",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para trazer <strong>1d4</strong> Droides de Batalha B1 para a cena em alcance Distante. Uma vez por cena, em vez disso, traga uma Droideka.</p>",
+    "resource": null,
+    "actions": {
+     "iyOgwWGnhAh1agwc": {
+      "type": "summon",
+      "_id": "iyOgwWGnhAh1agwc",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços: Droide de Batalha B1",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.Lsw0cZbCfenfwZzE",
+        "count": "1d4"
+       }
+      ]
+     },
+     "xdMr0GJeyfajdKoy": {
+      "type": "summon",
+      "_id": "xdMr0GJeyfajdKoy",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços: Droideka",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.bwOsjaNDNrvZxxen",
+        "count": "1"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!0MquUkNjOy7UG4ol.u5ZNcJp7LE2WfUfM"
+  },
+  {
+   "name": "Protejam-me!",
+   "type": "feature",
+   "_id": "WwQd8sCkOZifOdW4",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+   "system": {
+    "description": "<p>Quando o Comandante for alvo de um ataque enquanto um droide aliado estiver em alcance Próximo dele, <strong>marque um Estresse</strong> para tornar esse droide o alvo no lugar dele.</p>",
+    "resource": null,
+    "actions": {
+     "NZFjGHKflzPEZLxy": {
+      "type": "effect",
+      "_id": "NZFjGHKflzPEZLxy",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!0MquUkNjOy7UG4ol.WwQd8sCkOZifOdW4"
+  },
+  {
+   "name": "Ímpeto",
+   "type": "feature",
+   "_id": "VzpeHAWiZXXUqdjv",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+   "system": {
+    "description": "<p>Quando o Comandante tiver sucesso em um ataque contra um PJ, você ganha um Medo.</p>",
+    "resource": null,
+    "actions": {
+     "1BGtQRkeAb4jkpyb": {
+      "type": "healing",
+      "_id": "1BGtQRkeAb4jkpyb",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Ganhar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "fear": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "fear",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!0MquUkNjOy7UG4ol.VzpeHAWiZXXUqdjv"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Comandante da Federação do Comércio",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Phantom Menace · Attack of the Clones · Revenge of the Sith"
+  }
+ },
+ "_key": "!actors!0MquUkNjOy7UG4ol",
+ "effects": []
+}

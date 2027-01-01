@@ -1,0 +1,411 @@
+{
+ "_id": "DbVceq47E3X91bT3",
+ "name": "Clone Commander",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-commander.webp",
+ "folder": "wuZY62djJgM6zOma",
+ "sort": 3200,
+ "system": {
+  "description": "<p>A veteran clone officer leading a battalion, steady under fire and loyal to orders above all.</p><p><em>Seen in: The Clone Wars · Revenge of the Sith</em></p>",
+  "motivesAndTactics": "Command, coordinate fire, call in support, carry out the order",
+  "type": "leader",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 14,
+  "notes": "",
+  "damageThresholds": {
+   "major": 13,
+   "severe": 26
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 6
+   },
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {
+   "kWoSVaB2RY0LRnxK": {
+    "name": "Battlefield Command",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Dual Blaster Pistols",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-commander.webp",
+   "_id": "rY3j6gqaSpuUT93I",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d8",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 145,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Coordinated Fire",
+   "type": "feature",
+   "_id": "35cUlpeKtMzaLyCV",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-commander.webp",
+   "system": {
+    "description": "<p><strong>Spend 2 Fear</strong> to spotlight the Commander and up to <strong>1d4+1</strong> clone allies within Far range.</p>",
+    "resource": null,
+    "actions": {
+     "cnSGa7J7CwxiowPb": {
+      "type": "effect",
+      "_id": "cnSGa7J7CwxiowPb",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 2 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-commander.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!DbVceq47E3X91bT3.35cUlpeKtMzaLyCV"
+  },
+  {
+   "name": "Call in the Gunship",
+   "type": "feature",
+   "_id": "3fn0A411rjPWxHVi",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-commander.webp",
+   "system": {
+    "description": "<p>Once per scene, <strong>mark a Stress</strong>. Each creature within Very Close range of a point within Very Far range must succeed on an Agility Reaction Roll (15) or take <strong>2d12+4</strong> physical damage.</p>",
+    "resource": null,
+    "actions": {
+     "lCp5azDa0peE4iIr": {
+      "type": "attack",
+      "_id": "lCp5azDa0peE4iIr",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-commander.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d12",
+         "bonus": 4
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 15,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!DbVceq47E3X91bT3.3fn0A411rjPWxHVi"
+  },
+  {
+   "name": "Commander Down",
+   "type": "feature",
+   "_id": "cczXIZiHFiKDV667",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-commander.webp",
+   "system": {
+    "description": "<p>When the Commander is defeated, each clone ally within Far range marks a Stress or makes one attack, GM’s choice.</p>",
+    "resource": null,
+    "actions": {
+     "40dQY54eYAYk21yU": {
+      "type": "attack",
+      "_id": "40dQY54eYAYk21yU",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Attack",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-commander.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!DbVceq47E3X91bT3.cczXIZiHFiKDV667"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Clone Commander",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-commander.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-commander.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Clone Wars · Revenge of the Sith"
+  }
+ },
+ "_key": "!actors!DbVceq47E3X91bT3",
+ "effects": []
+}

@@ -2,7 +2,7 @@
  "_id": "fibhmYvkJwtVCcIq",
  "name": "Pastorear o Inimigo",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/herd-them.webp",
  "folder": "5ZsNnxr1bbEddDFG",
  "sort": 100000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/herd-them.webp",
     "range": "veryClose",
     "target": {
      "type": "any",
@@ -73,7 +73,7 @@
  "effects": [
   {
    "name": "Pastorear o Inimigo",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/herd-them.webp",
    "_id": "PIEsWHTSaqI8leiQ",
    "type": "base",
    "system": {

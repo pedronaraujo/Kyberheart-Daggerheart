@@ -1,0 +1,489 @@
+{
+ "_id": "FqqfGsSdCdQSHnhx",
+ "name": "Almirante Imperial",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-admiral.webp",
+ "folder": "uFs5EwQFHECPku7F",
+ "sort": 1200,
+ "system": {
+  "description": "<p>Um comandante de frota frio e brilhante que trata cada batalha como um problema a ser resolvido com a vida dos outros.</p><p><em>Visto em: The Empire Strikes Back · Rebels</em></p>",
+  "motivesAndTactics": "Calcular, comandar, sacrificar peões, sobreviver",
+  "type": "leader",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 17,
+  "notes": "",
+  "damageThresholds": {
+   "major": 18,
+   "severe": 34
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 6
+   },
+   "stress": {
+    "value": 0,
+    "max": 6
+   }
+  },
+  "experiences": {
+   "6cdMCiFBNRcLaWge": {
+    "name": "Estratégia",
+    "value": 4,
+    "description": ""
+   },
+   "YlFYkeo2WbEn71Ne": {
+    "name": "Comandante",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Pistola Blaster",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-admiral.webp",
+   "_id": "rJB4dfo6ZsaxzehI",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 3,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 139,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Estrategista",
+   "type": "feature",
+   "_id": "6CZQhhCyUZ4C7ZZ7",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-admiral.webp",
+   "system": {
+    "description": "<p>Quando você der o holofote ao Almirante, <strong>marque um Estresse</strong> para dar o holofote também a dois aliados em alcance Distante.</p>",
+    "resource": null,
+    "actions": {
+     "aNRjVTz9tcRn8f4o": {
+      "type": "effect",
+      "_id": "aNRjVTz9tcRn8f4o",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-admiral.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!FqqfGsSdCdQSHnhx.6CZQhhCyUZ4C7ZZ7"
+  },
+  {
+   "name": "Apoio da Frota",
+   "type": "feature",
+   "_id": "0abBH1FzFpirlrol",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-admiral.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para pedir fogo orbital ou uma passada metralhando de caças TIE. Cada criatura em alcance Muito Próximo de um ponto em alcance Distante precisa ter sucesso em um Teste de Reação de Agilidade (17) ou sofre <strong>3d10+3</strong> de dano físico.</p>",
+    "resource": null,
+    "actions": {
+     "1zqYDWokkOgEmArS": {
+      "type": "attack",
+      "_id": "1zqYDWokkOgEmArS",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-admiral.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d10",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 17,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!FqqfGsSdCdQSHnhx.0abBH1FzFpirlrol"
+  },
+  {
+   "name": "Retirada Calculada",
+   "type": "feature",
+   "_id": "iYSpsZJkeLJ24Nlm",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-admiral.webp",
+   "system": {
+    "description": "<p>Quando o Almirante fosse marcar seu último Ponto de Vida, <strong>gaste um Medo</strong> para que, em vez disso, ele escape da cena, em um ônibus espacial, uma cápsula de fuga ou um transporte à espera.</p>",
+    "resource": null,
+    "actions": {
+     "e4I3Z7755K1YJ69d": {
+      "type": "effect",
+      "_id": "e4I3Z7755K1YJ69d",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-admiral.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!FqqfGsSdCdQSHnhx.iYSpsZJkeLJ24Nlm"
+  },
+  {
+   "name": "Ímpeto",
+   "type": "feature",
+   "_id": "jpxRzdVBcnH0LfKO",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-admiral.webp",
+   "system": {
+    "description": "<p>Quando o Almirante tiver sucesso em um ataque contra um PJ, você ganha um Medo.</p>",
+    "resource": null,
+    "actions": {
+     "xenc1YS7L5hjuaOD": {
+      "type": "healing",
+      "_id": "xenc1YS7L5hjuaOD",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Ganhar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-admiral.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "fear": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "fear",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!FqqfGsSdCdQSHnhx.jpxRzdVBcnH0LfKO"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Almirante Imperial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-admiral.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-admiral.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Empire Strikes Back · Rebels"
+  }
+ },
+ "_key": "!actors!FqqfGsSdCdQSHnhx",
+ "effects": []
+}

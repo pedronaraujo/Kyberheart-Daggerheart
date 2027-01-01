@@ -1,0 +1,535 @@
+{
+ "_id": "4LdlBs8F0Faztj0a",
+ "name": "Oficial Rebelde",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-officer.webp",
+ "folder": "BdaQGX3cPmjjx1pS",
+ "sort": 2100,
+ "system": {
+  "description": "<p>Um oficial de campo da Aliança que lidera na linha de frente, apontando alvos e mantendo soldados assustados na luta.</p><p><em>Visto em: A New Hope · The Empire Strikes Back · Legion</em></p>",
+  "motivesAndTactics": "Animar o esquadrão, apontar alvos, manter a posição, tirar todo mundo de lá",
+  "type": "leader",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 6,
+   "severe": 12
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "HVtu41LD7mqH84XZ": {
+    "name": "Táticas",
+    "value": 2,
+    "description": ""
+   },
+   "dubCF89P3e1wYRDB": {
+    "name": "Inspirador",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Pistola Blaster DH-17",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-officer.webp",
+   "_id": "eD4hesF0KIESPwBq",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 142,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Comando de Batalha",
+   "type": "feature",
+   "_id": "EGzDCuedblR0WEwd",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-officer.webp",
+   "system": {
+    "description": "<p><strong>Gaste 2 Medos</strong> para dar o holofote a até quatro aliados em alcance Distante. Cada um deles pode se mover em alcance Próximo e fazer um ataque padrão.</p>",
+    "resource": null,
+    "actions": {
+     "6aJi0GKUndYx779S": {
+      "type": "attack",
+      "_id": "6aJi0GKUndYx779S",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 2 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-officer.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!4LdlBs8F0Faztj0a.EGzDCuedblR0WEwd"
+  },
+  {
+   "name": "Para as Trincheiras",
+   "type": "feature",
+   "_id": "IscSJbsQ45w3CCY2",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-officer.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para ordenar que o esquadrão busque cobertura. Até o Oficial receber o holofote novamente, ataques feitos de além do alcance Próximo contra o Oficial e os aliados em alcance Muito Próximo dele têm desvantagem.</p>",
+    "resource": null,
+    "actions": {
+     "T436afcR5wvYf0fo": {
+      "type": "effect",
+      "_id": "T436afcR5wvYf0fo",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-officer.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!4LdlBs8F0Faztj0a.IscSJbsQ45w3CCY2"
+  },
+  {
+   "name": "Guarnecer a Torreta",
+   "type": "feature",
+   "_id": "WIJCcO5GAUjq7hiD",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-officer.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para colocar uma guarnição em uma torreta laser fixa em alcance Próximo, como as baterias antiinfantaria nas trincheiras de Hoth. Ela age no holofote do Oficial e faz um ataque contra um alvo em alcance Distante, causando <strong>1d8+1</strong> de dano físico em um sucesso. Ela tem Dificuldade 11 e é destruída por qualquer dano.</p>",
+    "resource": null,
+    "actions": {
+     "th3TnerkIQ4N0wRY": {
+      "type": "attack",
+      "_id": "th3TnerkIQ4N0wRY",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-officer.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d8",
+         "bonus": 1
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!4LdlBs8F0Faztj0a.WIJCcO5GAUjq7hiD"
+  },
+  {
+   "name": "Ímpeto",
+   "type": "feature",
+   "_id": "qDPLYRv5NZ5hYVS1",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-officer.webp",
+   "system": {
+    "description": "<p>Quando o Oficial tiver sucesso em um ataque contra um PJ, você ganha um Medo.</p>",
+    "resource": null,
+    "actions": {
+     "YsZvuYR57OQzlEGb": {
+      "type": "healing",
+      "_id": "YsZvuYR57OQzlEGb",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Ganhar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-officer.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "fear": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "fear",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!4LdlBs8F0Faztj0a.qDPLYRv5NZ5hYVS1"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Oficial Rebelde",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-officer.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-officer.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "A New Hope · The Empire Strikes Back · Legion"
+  }
+ },
+ "_key": "!actors!4LdlBs8F0Faztj0a",
+ "effects": []
+}

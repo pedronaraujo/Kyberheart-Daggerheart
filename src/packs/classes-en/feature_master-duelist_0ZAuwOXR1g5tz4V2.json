@@ -2,7 +2,7 @@
  "_id": "0ZAuwOXR1g5tz4V2",
  "name": "Master Duelist",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/duelist.webp",
  "folder": "bz0oSGd0dKs4gfa7",
  "sort": 124,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Use",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/duelist.webp",
     "range": "",
     "target": {
      "type": "any",

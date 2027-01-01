@@ -2,7 +2,7 @@
  "_id": "ODkCmSvzAEGCTIxo",
  "name": "Auto-Injector",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/auto-injector.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 196000,
  "system": {
@@ -46,7 +46,7 @@
      "amount": null
     },
     "name": "Spend 3 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/auto-injector.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -73,7 +73,7 @@
  "effects": [
   {
    "name": "Auto-Injector",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/auto-injector.webp",
    "transfer": false,
    "_id": "Qa9ytEOcMkTmBW0g",
    "type": "base",

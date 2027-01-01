@@ -1,0 +1,539 @@
+{
+ "_id": "V8nZcUuQjOVa81px",
+ "name": "AT-ST",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+ "folder": "uFs5EwQFHECPku7F",
+ "sort": 1100,
+ "system": {
+  "description": "<p>Um caminhante batedor de duas pernas, armado com canhões blaster e um lançador de granadas, rondando o campo de batalha.</p><p><em>Visto em: The Empire Strikes Back · Return of the Jedi · Rebels</em></p>",
+  "motivesAndTactics": "Avançar, esmagar, desalojar a infantaria escondida",
+  "type": "solo",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 15,
+  "notes": "",
+  "damageThresholds": {
+   "major": 14,
+   "severe": 28
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 9
+   },
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {
+   "L25eAPiYubdMlidt": {
+    "name": "Patrulha Blindada",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Canhões Blaster Duplos",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "_id": "KcqH3hTUGnzNRw4a",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d12",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 139,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Implacável (2)",
+   "type": "feature",
+   "_id": "Y211FdHabprN7VYD",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "system": {
+    "description": "<p>O AT-ST pode receber o holofote até duas vezes por turno do Mestre. Gaste Medo normalmente para dar o holofote a ele.</p>",
+    "resource": null,
+    "actions": {
+     "i0YYW9k3SsLbVQeP": {
+      "type": "effect",
+      "_id": "i0YYW9k3SsLbVQeP",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mais um Foco",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!V8nZcUuQjOVa81px.Y211FdHabprN7VYD"
+  },
+  {
+   "name": "Veículo Terrestre",
+   "type": "feature",
+   "_id": "t30jcNm10vG0kLSt",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "system": {
+    "description": "<p>Escala pessoal: as armas dos personagens o ferem normalmente, e ele não pode ser empurrado para trás. Veja Veículos Terrestres.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!V8nZcUuQjOVa81px.t30jcNm10vG0kLSt"
+  },
+  {
+   "name": "Enroscar as Pernas",
+   "type": "feature",
+   "_id": "JaS6He2ftdWg5tgU",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "system": {
+    "description": "<p>Um PJ que enrolar as pernas do AT-ST com um cabo, um tronco ou algo parecido e tiver sucesso em um Teste de Força ou Finesse o deixa temporariamente Imobilizado e Vulnerável.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!V8nZcUuQjOVa81px.JaS6He2ftdWg5tgU"
+  },
+  {
+   "name": "Sequestrar o Veículo",
+   "type": "feature",
+   "_id": "44eXDj7pxcch6iKt",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "system": {
+    "description": "<p>Sequestrar o AT-ST exige dois sucessos em Testes de Força ou Finesse contra ele: um para subir, outro para forçar a escotilha. Depois do segundo, a tripulação está fora da luta e o caminhante é capturado (veja Convertendo um Veículo Capturado).</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!V8nZcUuQjOVa81px.44eXDj7pxcch6iKt"
+  },
+  {
+   "name": "Pisotear",
+   "type": "feature",
+   "_id": "JfUrHzyOGc26dyqg",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "system": {
+    "description": "<p>Faça um ataque contra um alvo em alcance Adjacente. Em um sucesso, cause <strong>2d10+2</strong> de dano físico e deixe o alvo temporariamente Vulnerável.</p>",
+    "resource": null,
+    "actions": {
+     "cD5XHmzyAzqzEcg4": {
+      "type": "attack",
+      "_id": "cD5XHmzyAzqzEcg4",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Atacar",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+      "range": "melee",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "3u1b8bhQu44imp0C",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d10",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Pisotear",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+     "_id": "3u1b8bhQu44imp0C",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "vulnerable"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!V8nZcUuQjOVa81px.JfUrHzyOGc26dyqg.3u1b8bhQu44imp0C"
+    }
+   ],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!V8nZcUuQjOVa81px.JfUrHzyOGc26dyqg"
+  },
+  {
+   "name": "Saraivada de Granadas",
+   "type": "feature",
+   "_id": "i4teetsrgSgDnuLY",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Faça um ataque contra todos os alvos em alcance Muito Próximo de um ponto em alcance Distante. Os alvos contra os quais o AT-ST tiver sucesso sofrem <strong>2d8+3</strong> de dano físico.</p>",
+    "resource": null,
+    "actions": {
+     "kTFSggExKJzuwuPe": {
+      "type": "attack",
+      "_id": "kTFSggExKJzuwuPe",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 500,
+   "_key": "!actors.items!V8nZcUuQjOVa81px.i4teetsrgSgDnuLY"
+  }
+ ],
+ "prototypeToken": {
+  "name": "AT-ST",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "vehicle": true,
+   "seenIn": "The Empire Strikes Back · Return of the Jedi · Rebels"
+  }
+ },
+ "_key": "!actors!V8nZcUuQjOVa81px",
+ "effects": []
+}

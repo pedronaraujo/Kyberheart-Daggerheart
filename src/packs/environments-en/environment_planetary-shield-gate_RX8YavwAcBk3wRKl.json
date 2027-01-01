@@ -1,0 +1,306 @@
+{
+ "_id": "RX8YavwAcBk3wRKl",
+ "name": "Planetary Shield Gate",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "yCYOskAWLaP2LDRE",
+ "sort": 2300,
+ "system": {
+  "potentialAdversaries": {
+   "izFdTJhuLKAkm14z": {
+    "label": "Gate Defense",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.oHAQTRcH9F2HFXhy",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.upx4qPjd4c08qZek",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.4Tj6PzlQpeilGi87"
+    ]
+   }
+  },
+  "notes": "<p>Gate Defense (Imperial-class Star Destroyer, TIE Fighter Flight, TIE Interceptor)</p>",
+  "difficulty": 17,
+  "tier": 3,
+  "description": "<p>A planet sealed beneath an energy shield, with a single orbital gate controlling everything that enters or leaves.</p>",
+  "type": "event",
+  "impulses": "Seal, trap, crush attackers between the shield and the fleet",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 177,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Planetary Shield",
+   "type": "feature",
+   "_id": "OiyCwaXCtcjtLip1",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Ships and transmissions can’t pass through the shield except through the gate while it’s open.</p><section class=\"secret\" id=\"secret-lbKPZdXUOso9DmEX\"><p><em>What’s on the planet that’s worth sealing it off?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!RX8YavwAcBk3wRKl.OiyCwaXCtcjtLip1"
+  },
+  {
+   "name": "Clearance Codes",
+   "type": "feature",
+   "_id": "zkyShCg7EFmW1YJt",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>A ship can request passage with stolen codes and a Presence Roll (17). On a success with Fear, the gate lets them through but logs the codes as suspicious.</p><section class=\"secret\" id=\"secret-ZZLBTyMSeztvacXx\"><p><em>Where did the codes come from? How old are they?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!RX8YavwAcBk3wRKl.zkyShCg7EFmW1YJt"
+  },
+  {
+   "name": "Gate Closing",
+   "type": "feature",
+   "_id": "sAsbtDDLtrhPPi3K",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>When the alarm sounds, start a consequence countdown (4). At 0, the gate seals. Anyone still below is trapped, and anything inside the gate when it closes is destroyed.</p><section class=\"secret\" id=\"secret-hAB5B8koS7oaCyqy\"><p><em>Who’s still on the surface? Can they get a message out before the gate closes?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "5dZJlH1LhKZwdaNz": {
+      "type": "countdown",
+      "_id": "5dZJlH1LhKZwdaNz",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Gate Closing",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!RX8YavwAcBk3wRKl.sAsbtDDLtrhPPi3K"
+  },
+  {
+   "name": "Bring It Down",
+   "type": "feature",
+   "_id": "kTcdKbossddGPhfO",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>The gate station has Difficulty 17, thresholds 22/40, and 6 Hull. Destroying it, or ramming a disabled capital ship into it, brings the whole shield down.</p><section class=\"secret\" id=\"secret-OquTUYkCSBpING0T\"><p><em>What will it cost to bring it down? Who’s willing to pay it?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!RX8YavwAcBk3wRKl.kTcdKbossddGPhfO"
+  },
+  {
+   "name": "Gate Defenses",
+   "type": "feature",
+   "_id": "kC6WZvbxA04eKcy6",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. Each ship within Close range of the gate must make an Agility Reaction Roll. On a failure, it takes <strong>3d8+3</strong> physical damage; on a success, it takes half damage.</p><section class=\"secret\" id=\"secret-dFxNyw5e8IVgeZbX\"><p><em>Which battery is firing? Can it be silenced?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "HQr7hAZgpZ4lycd4": {
+      "type": "attack",
+      "_id": "HQr7hAZgpZ4lycd4",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 17,
+       "damageMod": "half"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!RX8YavwAcBk3wRKl.kC6WZvbxA04eKcy6"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Planetary Shield Gate",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!RX8YavwAcBk3wRKl",
+ "effects": []
+}

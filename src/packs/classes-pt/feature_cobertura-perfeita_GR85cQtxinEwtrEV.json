@@ -2,7 +2,7 @@
  "_id": "GR85cQtxinEwtrEV",
  "name": "Cobertura Perfeita",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/spy.webp",
  "folder": "JOOoREMjHHJJfL2U",
  "sort": 101,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/spy.webp",
     "range": "",
     "target": {
      "type": "any",

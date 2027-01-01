@@ -2,7 +2,7 @@
  "_id": "NoC2WtoxQWvxtm4r",
  "name": "Ira Libertada",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/unleashed-fury.webp",
  "folder": "VI57ET7E500c8AA7",
  "sort": 10000,
  "system": {
@@ -79,7 +79,7 @@
      "useDefault": false
     },
     "name": "Gastar 1 Esperança: 1 PV",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/unleashed-fury.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -155,7 +155,7 @@
      "useDefault": false
     },
     "name": "Gastar 1 Esperança: 1 Espaço de Armadura",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/unleashed-fury.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -216,7 +216,7 @@
     },
     "effects": [],
     "name": "Gastar 1 Esperança: alvo marca 1 PV",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/unleashed-fury.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

@@ -1,0 +1,232 @@
+{
+ "_id": "hpJdsdh3OILQByeq",
+ "name": "Clone Trooper",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-trooper.webp",
+ "folder": "wuZY62djJgM6zOma",
+ "sort": 2600,
+ "system": {
+  "description": "<p>A soldier of the Grand Army of the Republic: bred for war, trained on Kamino, and fiercely loyal to his brothers.</p><p><em>Seen in: Attack of the Clones · Revenge of the Sith · The Clone Wars</em></p>",
+  "motivesAndTactics": "Cover your brothers, follow orders, hold the line, push forward",
+  "type": "standard",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 6,
+   "severe": 12
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "zzPpW3YUvdvUU4wV": {
+    "name": "Kamino Training",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "DC-15A Blaster Rifle",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-trooper.webp",
+   "_id": "kVu7K6v83f0IZLTv",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 2
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 144,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Covering Fire",
+   "type": "feature",
+   "_id": "p9F54PUDpbC6JxVN",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-trooper.webp",
+   "system": {
+    "description": "<p>When an ally within Close range is targeted by an attack, <strong>mark a Stress</strong> to give the attack disadvantage.</p>",
+    "resource": null,
+    "actions": {
+     "6CrRQgsbmIstQl1D": {
+      "type": "effect",
+      "_id": "6CrRQgsbmIstQl1D",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-trooper.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!hpJdsdh3OILQByeq.p9F54PUDpbC6JxVN"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Clone Trooper",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-trooper.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-trooper.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "Attack of the Clones · Revenge of the Sith · The Clone Wars"
+  }
+ },
+ "_key": "!actors!hpJdsdh3OILQByeq",
+ "effects": []
+}

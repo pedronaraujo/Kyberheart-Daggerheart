@@ -2,7 +2,7 @@
  "_id": "5DZa8ovRUx48tE3g",
  "name": "Controle Total de Sistemas",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/slicer.webp",
  "folder": "Letb13knekjciqao",
  "sort": 122,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Teste de Foco",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/slicer.webp",
     "range": "close",
     "target": {
      "type": "any",

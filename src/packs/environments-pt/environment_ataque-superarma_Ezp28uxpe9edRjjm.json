@@ -1,0 +1,384 @@
+{
+ "_id": "Ezp28uxpe9edRjjm",
+ "name": "Ataque à Superarma",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "yCYOskAWLaP2LDRE",
+ "sort": 2400,
+ "system": {
+  "potentialAdversaries": {
+   "rLWb5Yx8ovk56rMR": {
+    "label": "Defesa Imperial",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.N64ROEe06ouXOQoA",
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.oHAQTRcH9F2HFXhy",
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.lKhUxdBHvZHX2Mdv",
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.upx4qPjd4c08qZek",
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.4Tj6PzlQpeilGi87"
+    ]
+   }
+  },
+  "notes": "<p>Defesa Imperial (Esquadrilha de Caças TIE, Interceptor TIE, Ás do TIE Advanced x1, Destróier Estelar classe Imperial, Superdestróier Estelar classe Executor)</p>",
+  "difficulty": 20,
+  "tier": 4,
+  "description": "<p>Um ataque desesperado contra uma estação de batalha capaz de destruir planetas, como nas batalhas de Yavin e Endor.</p>",
+  "type": "event",
+  "impulses": "Aniquilar, recarregar, fechar a armadilha",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 177,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Superlaser Recarregando",
+   "type": "feature",
+   "_id": "w8d9i2Wb34MgsEfC",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Inicie uma contagem regressiva de consequência (4) que avança uma vez a cada turno do Mestre. Em 0, o superlaser dispara, destruindo uma nave capital aliada ou o mundo que é seu alvo, e a contagem reinicia.</p><section class=\"secret\" id=\"secret-GOytSZqRymKDgeSi\"><p><em>Qual é o próximo alvo? Quantos estão a bordo?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "1BMudZYWYm7OrwKT": {
+      "type": "countdown",
+      "_id": "1BMudZYWYm7OrwKT",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Superlaser Recarregando",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!Ezp28uxpe9edRjjm.w8d9i2Wb34MgsEfC"
+  },
+  {
+   "name": "Escudo da Estação",
+   "type": "feature",
+   "_id": "DMIhwaGnSa54R0eR",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Enquanto o escudo da estação estiver ativo, as naves não conseguem alcançar a superfície. Uma equipe de solo precisa primeiro derrubar o gerador de escudo.</p><section class=\"secret\" id=\"secret-gouYWlS1jwNfEk3X\"><p><em>Quem está na equipe de solo, e de quanto tempo ela precisa?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!Ezp28uxpe9edRjjm.DMIhwaGnSa54R0eR"
+  },
+  {
+   "name": "Torretas de Superfície",
+   "type": "feature",
+   "_id": "l5TalDlwC27L9NtR",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Quando uma nave se mover para o alcance Próximo da superfície da estação, ela precisa fazer um Teste de Reação de Agilidade. Em uma falha, sofre <strong>4d8+3</strong> de dano físico; em um sucesso, sofre metade do dano.</p><section class=\"secret\" id=\"secret-EhmFWJeENNIjnQ3a\"><p><em>Quão intenso é o fogo? Quem ainda está voando?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "whReMXNnKrJREx1h": {
+      "type": "attack",
+      "_id": "whReMXNnKrJREx1h",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Teste de Reação",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 4,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 20,
+       "damageMod": "half"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!Ezp28uxpe9edRjjm.l5TalDlwC27L9NtR"
+  },
+  {
+   "name": "Para Dentro da Superestrutura",
+   "type": "feature",
+   "_id": "Qolc5pNxrRFPxoZx",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Alcançar o reator ou o duto de exaustão usa uma contagem regressiva de progresso (6), avançada por manobras e ataques bem-sucedidos. Em 0, um PJ pode dar o tiro final: um teste de ataque (20). Em um sucesso, a estação começa a explodir.</p><section class=\"secret\" id=\"secret-rZboheuDohJ3AsW1\"><p><em>Quem dá o tiro? Em que essa pessoa confia: no computador de mira ou em si mesma?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "XmHcXJBhGJENb6Jb": {
+      "type": "countdown",
+      "_id": "XmHcXJBhGJENb6Jb",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Para Dentro da Superestrutura",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "6",
+         "current": 6,
+         "start": 6
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!Ezp28uxpe9edRjjm.Qolc5pNxrRFPxoZx"
+  },
+  {
+   "name": "A Armadilha se Fecha",
+   "type": "feature",
+   "_id": "KHlB7whIa4hy5me1",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p><strong>Gaste 2 de Medo</strong>. Uma frota imperial chega em alcance Distante: um Superdestróier Estelar classe Executor e um Destróier Estelar classe Imperial.</p><section class=\"secret\" id=\"secret-ztqXkluiPmyAULEy\"><p><em>Por quanto tempo a frota consegue resistir? Quem vai ficar para trás para que outros façam a investida?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "3KEQUytuN5dWTRNK": {
+      "type": "summon",
+      "_id": "3KEQUytuN5dWTRNK",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-pt.Actor.N64ROEe06ouXOQoA",
+        "count": "1"
+       },
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-pt.Actor.oHAQTRcH9F2HFXhy",
+        "count": "1"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!Ezp28uxpe9edRjjm.KHlB7whIa4hy5me1"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Ataque à Superarma",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!Ezp28uxpe9edRjjm",
+ "effects": []
+}

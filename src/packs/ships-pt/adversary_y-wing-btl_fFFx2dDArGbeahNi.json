@@ -1,0 +1,282 @@
+{
+ "_id": "fFFx2dDArGbeahNi",
+ "name": "Y-wing BTL",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "dhjPycZRtfXFFoi6",
+ "sort": 100,
+ "system": {
+  "description": "",
+  "motivesAndTactics": "",
+  "type": "standard",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 10,
+  "notes": "",
+  "damageThresholds": {
+   "major": 7,
+   "severe": 14
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "_id": "iHQe3K6VngibrEJY",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Encaixe de Astromecânico",
+   "type": "feature",
+   "_id": "oNjGRSE5zKQEt9cl",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "sort": 0,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>Um companheiro droide pode ir junto e Ajudar.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "astromech-socket"
+    }
+   },
+   "_key": "!actors.items!fFFx2dDArGbeahNi.oNjGRSE5zKQEt9cl"
+  },
+  {
+   "name": "Bombardeiro",
+   "type": "feature",
+   "_id": "EPiOeqOrvh1yQ9cp",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "sort": 100,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>Seus Torpedos de Prótons ignoram a penalidade de escala contra Naves Capitais.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "bomber"
+    }
+   },
+   "_key": "!actors.items!fFFx2dDArGbeahNi.EPiOeqOrvh1yQ9cp"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Y-wing BTL",
+  "displayName": 30,
+  "actorLink": true,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "craft": {
+    "kind": "ship",
+    "scale": 1,
+    "speed": "standard",
+    "hyper": "1",
+    "seats": "",
+    "open": false,
+    "shields": {
+     "value": 0,
+     "max": 1
+    },
+    "stations": [
+     {
+      "role": "pilot",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "gunner",
+      "fires": false,
+      "crew": ""
+     }
+    ],
+    "weapons": [
+     {
+      "name": "Canhões Laser",
+      "key": "laser-cannons",
+      "trait": "agility",
+      "range": "far",
+      "dice": "d8",
+      "bonus": 2,
+      "feats": []
+     },
+     {
+      "name": "Canhões de Íons",
+      "key": "ion-cannons",
+      "trait": "agility",
+      "range": "close",
+      "dice": "d8",
+      "bonus": 0,
+      "feats": [
+       "ion"
+      ]
+     },
+     {
+      "name": "Torpedos de Prótons",
+      "key": "proton-torpedoes",
+      "trait": "finesse",
+      "range": "far",
+      "dice": "d10",
+      "bonus": 4,
+      "feats": [
+       "powerful",
+       "bomber"
+      ],
+      "max": 2,
+      "used": 0
+     }
+    ],
+    "down": {},
+    "upgrades": []
+   },
+   "scale": 1
+  },
+  "core": {
+   "sheetClass": "kyberheart-daggerheart.KyberheartCraftSheet"
+  }
+ },
+ "_key": "!actors!fFFx2dDArGbeahNi",
+ "effects": []
+}

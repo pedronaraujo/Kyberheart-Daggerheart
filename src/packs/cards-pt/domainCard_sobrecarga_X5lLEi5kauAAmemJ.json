@@ -2,7 +2,7 @@
  "_id": "X5lLEi5kauAAmemJ",
  "name": "Sobrecarga",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/overclock.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 209000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 2 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/overclock.webp",
     "range": "",
     "target": {
      "type": "any",

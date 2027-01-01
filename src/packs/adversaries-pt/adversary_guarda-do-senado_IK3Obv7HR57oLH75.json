@@ -1,0 +1,291 @@
+{
+ "_id": "IK3Obv7HR57oLH75",
+ "name": "Guarda do Senado",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/senate-guard.webp",
+ "folder": "wuZY62djJgM6zOma",
+ "sort": 3300,
+ "system": {
+  "description": "<p>Um guarda de elite do Senado, de mantos azuis, que jurou proteger o Chanceler e os corredores do poder.</p><p><em>Visto em: The Phantom Menace · Attack of the Clones · The Clone Wars</em></p>",
+  "motivesAndTactics": "Proteger o dignitário, bloquear passagens, apreender, nunca ceder",
+  "type": "standard",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 14,
+  "notes": "",
+  "damageThresholds": {
+   "major": 10,
+   "severe": 20
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "XIKWWE63zNyoFsZE": {
+    "name": "Protocolo",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Rifle Cerimonial",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/senate-guard.webp",
+   "_id": "vFJsaut7YeKEwVG3",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 145,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Guarda-Costas",
+   "type": "feature",
+   "_id": "7Xyv6f8XdYI6mNX1",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/senate-guard.webp",
+   "system": {
+    "description": "<p>Quando um dignitário em alcance Próximo for atacado, <strong>marque um Estresse</strong> para se colocar no caminho. O Guarda do Senado se torna o alvo no lugar dele.</p>",
+    "resource": null,
+    "actions": {
+     "MfdOegI2Q3KxwzFR": {
+      "type": "effect",
+      "_id": "MfdOegI2Q3KxwzFR",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/senate-guard.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!IK3Obv7HR57oLH75.7Xyv6f8XdYI6mNX1"
+  },
+  {
+   "name": "Confinamento",
+   "type": "feature",
+   "_id": "poYauHkajNiqChvC",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/senate-guard.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para selar todas as saídas em alcance Distante até que um PJ tenha sucesso em um Teste de Finesse (15) para anular o bloqueio.</p>",
+    "resource": null,
+    "actions": {
+     "B6567OOqhU6JN6UB": {
+      "type": "effect",
+      "_id": "B6567OOqhU6JN6UB",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/senate-guard.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!IK3Obv7HR57oLH75.poYauHkajNiqChvC"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Guarda do Senado",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/senate-guard.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/senate-guard.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Phantom Menace · Attack of the Clones · The Clone Wars"
+  }
+ },
+ "_key": "!actors!IK3Obv7HR57oLH75",
+ "effects": []
+}

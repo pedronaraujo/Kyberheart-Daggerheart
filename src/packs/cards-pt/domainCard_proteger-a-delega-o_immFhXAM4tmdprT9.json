@@ -2,7 +2,7 @@
  "_id": "immFhXAM4tmdprT9",
  "name": "Proteger a Delegação",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/shield-the-delegation.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 172000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/shield-the-delegation.webp",
     "range": "veryClose",
     "target": {
      "type": "any",

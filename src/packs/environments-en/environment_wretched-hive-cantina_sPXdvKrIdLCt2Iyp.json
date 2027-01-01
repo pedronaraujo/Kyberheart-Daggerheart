@@ -1,0 +1,271 @@
+{
+ "_id": "sPXdvKrIdLCt2Iyp",
+ "name": "Wretched Hive Cantina",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 0,
+ "system": {
+  "potentialAdversaries": {
+   "Y6zMVZ3NleHa4dNP": {
+    "label": "Regulars",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.z1s6q4bvjFsHSj0G",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.5LuLe8UQSJFNqNQw"
+    ]
+   },
+   "qD427jihiFkHGeGR": {
+    "label": "Hired Guns",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.7ZAafK2Bf031dVbQ",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.kkq5ckzbqcdlyhEE"
+    ]
+   }
+  },
+  "notes": "<p>Regulars (Smuggler, Informant, Gamorrean Guard as the bouncer), Hired Guns (Bounty Hunter, Assassin)</p>",
+  "difficulty": 10,
+  "tier": 1,
+  "description": "<p>A dim, crowded cantina where spacers, smugglers, and worse come to drink and deal.</p>",
+  "type": "social",
+  "impulses": "Offer work and trouble in equal measure, keep secrets, settle old scores",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 169,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "What’s the Word?",
+   "type": "feature",
+   "_id": "kFpBlVxnMVVtPB4m",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>A PC can ask the bartender or patrons about local news, rumors, and work with a Presence Roll. On a success, they choose two of the details below, or three on a critical success. On a failure, they choose one and mark a Stress.</p><ul><li>A rumor connected to a PC’s background</li><li>A job involving a nearby threat or opportunity</li><li>A ship or pilot for hire</li><li>A warning about who else is in town <em>Who knows what? What do the regulars start saying about the PCs?</em></li></ul>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!sPXdvKrIdLCt2Iyp.kFpBlVxnMVVtPB4m"
+  },
+  {
+   "name": "High-Stakes Gambling",
+   "type": "feature",
+   "_id": "HgVuJ5yxscalmdPb",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>A PC can join a game of cards or dice with a Presence or Instinct Roll. On a success, they win <strong>1d4</strong> handfuls of credits (<strong>2d4</strong> on a critical success). On a failure, they lose a handful of credits or mark a Stress.</p><section class=\"secret\" id=\"secret-cjRL3gGPbjSjD2Pq\"><p><em>Who’s at the table? Who’s cheating, and who notices?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!sPXdvKrIdLCt2Iyp.HgVuJ5yxscalmdPb"
+  },
+  {
+   "name": "No Droids",
+   "type": "feature",
+   "_id": "F6VUUhEyW5OdxqKj",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>The bartender refuses to serve droids. Droid PCs and companions have disadvantage on Presence Rolls with the staff.</p><section class=\"secret\" id=\"secret-t510Z93Tb7RSXeO5\"><p><em>Why does the bartender hate droids? Who agrees with him?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!sPXdvKrIdLCt2Iyp.F6VUUhEyW5OdxqKj"
+  },
+  {
+   "name": "Hooded Stranger",
+   "type": "feature",
+   "_id": "3jxuBNDimhYkLCdj",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Reveal a stranger watching the PCs from a shadowed corner booth.</p><section class=\"secret\" id=\"secret-JsmeKrwM3hb2IRYz\"><p><em>What do they want? How long have they been following the party?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!sPXdvKrIdLCt2Iyp.3jxuBNDimhYkLCdj"
+  },
+  {
+   "name": "Blasters Drawn",
+   "type": "feature",
+   "_id": "hDmcZ6ENabAi60Nd",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong> to start a brawl or shootout. While it lasts, a PC who moves through the room must succeed on an Agility or Presence Roll or take <strong>1d6+2</strong> physical damage. A PC can trigger this feature by provoking the wrong patron.</p><section class=\"secret\" id=\"secret-JWhqG3CuDEJtVDIq\"><p><em>Who fired first? What will it take to stop it before the authorities arrive?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "krNG709lbi7IHdRA": {
+      "type": "attack",
+      "_id": "krNG709lbi7IHdRA",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d6",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!sPXdvKrIdLCt2Iyp.hDmcZ6ENabAi60Nd"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Wretched Hive Cantina",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!sPXdvKrIdLCt2Iyp",
+ "effects": []
+}

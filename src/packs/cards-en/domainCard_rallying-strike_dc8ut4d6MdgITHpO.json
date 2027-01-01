@@ -2,7 +2,7 @@
  "_id": "dc8ut4d6MdgITHpO",
  "name": "Rallying Strike",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/rallying-strike.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 31000,
  "system": {
@@ -32,7 +32,7 @@
      "amount": null
     },
     "name": "Use",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/rallying-strike.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

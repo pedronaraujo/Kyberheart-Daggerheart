@@ -2,7 +2,7 @@
  "_id": "unae0iHvSxLvvY0b",
  "name": "Tiro de Sorte",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/gunslinger.webp",
  "folder": "tKmqUlv9kG6gFOvp",
  "sort": 121,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/gunslinger.webp",
     "range": "",
     "target": {
      "type": "self",
@@ -68,7 +68,7 @@
  "effects": [
   {
    "name": "Tiro de Sorte",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/subclasses/gunslinger.webp",
    "_id": "VxX6j3rhLjBksYKp",
    "type": "base",
    "system": {

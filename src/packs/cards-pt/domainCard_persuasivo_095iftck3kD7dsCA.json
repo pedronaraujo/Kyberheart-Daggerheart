@@ -2,7 +2,7 @@
  "_id": "095iftck3kD7dsCA",
  "name": "Persuasivo",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/persuasive.webp",
  "folder": "Wb30ImlrhBYo46Uv",
  "sort": 119000,
  "system": {
@@ -41,7 +41,7 @@
      "amount": null
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/persuasive.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

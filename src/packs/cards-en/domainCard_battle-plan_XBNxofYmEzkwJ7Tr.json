@@ -2,7 +2,7 @@
  "_id": "XBNxofYmEzkwJ7Tr",
  "name": "Battle Plan",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/battle-plan.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 24000,
  "system": {
@@ -41,7 +41,7 @@
      "amount": null
     },
     "name": "Use",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/battle-plan.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -121,7 +121,7 @@
     ]
    },
    "_id": "xjkg4jSqMllLa0at",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/battle-plan.webp",
    "disabled": false,
    "start": null,
    "duration": {

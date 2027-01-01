@@ -2,7 +2,7 @@
  "_id": "dLLmJBprf36WQkqT",
  "name": "Parade-Ground Voice",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/parade-ground-voice.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 25000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend 1 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/parade-ground-voice.webp",
     "range": "close",
     "target": {
      "type": "any",
@@ -73,7 +73,7 @@
  "effects": [
   {
    "name": "Parade-Ground Voice",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/parade-ground-voice.webp",
    "_id": "bwS0VowleuLP0Fog",
    "type": "base",
    "system": {

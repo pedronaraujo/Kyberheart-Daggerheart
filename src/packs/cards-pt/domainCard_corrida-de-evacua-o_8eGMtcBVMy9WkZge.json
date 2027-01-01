@@ -2,7 +2,7 @@
  "_id": "8eGMtcBVMy9WkZge",
  "name": "Corrida de Evacuação",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/evac-run.webp",
  "folder": "ypeZasTWvSeVcVJY",
  "sort": 139000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/evac-run.webp",
     "range": "close",
     "target": {
      "type": "any",

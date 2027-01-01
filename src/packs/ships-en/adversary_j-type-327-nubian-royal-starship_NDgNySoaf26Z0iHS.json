@@ -1,0 +1,257 @@
+{
+ "_id": "NDgNySoaf26Z0iHS",
+ "name": "J-type 327 Nubian Royal Starship",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "47AEMRAdOt7OSCnT",
+ "sort": 1600,
+ "system": {
+  "description": "",
+  "motivesAndTactics": "",
+  "type": "standard",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 11,
+  "notes": "",
+  "damageThresholds": {
+   "major": 16,
+   "severe": 32
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 7
+   },
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Attack",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "_id": "SJntlHKiHwS9sBVe",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Diplomatic Vessel",
+   "type": "feature",
+   "_id": "qAU2rjVuKitiCy6q",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "sort": 0,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>Unarmed. Hail rolls have advantage, and Imperial or Republic officials hesitate to fire on it without orders.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "diplomatic-vessel"
+    }
+   },
+   "_key": "!actors.items!NDgNySoaf26Z0iHS.qAU2rjVuKitiCy6q"
+  },
+  {
+   "name": "Royal Shielding",
+   "type": "feature",
+   "_id": "8Z1KsZROqjlupSMt",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "sort": 100,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>Once per scene, clear a Shield Slot.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "royal-shielding"
+    }
+   },
+   "_key": "!actors.items!NDgNySoaf26Z0iHS.8Z1KsZROqjlupSMt"
+  }
+ ],
+ "prototypeToken": {
+  "name": "J-type 327 Nubian Royal Starship",
+  "displayName": 30,
+  "actorLink": true,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "craft": {
+    "kind": "ship",
+    "scale": 2,
+    "speed": "fast",
+    "hyper": "2",
+    "seats": "",
+    "open": false,
+    "shields": {
+     "value": 0,
+     "max": 3
+    },
+    "stations": [
+     {
+      "role": "pilot",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "navigator",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "engineer",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "comms",
+      "fires": false,
+      "crew": ""
+     }
+    ],
+    "weapons": [],
+    "down": {},
+    "upgrades": []
+   },
+   "scale": 2
+  },
+  "core": {
+   "sheetClass": "kyberheart-daggerheart.KyberheartCraftSheet"
+  }
+ },
+ "_key": "!actors!NDgNySoaf26Z0iHS",
+ "effects": []
+}

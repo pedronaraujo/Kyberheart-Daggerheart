@@ -2,7 +2,7 @@
  "_id": "400ax1WJgQku4r8t",
  "name": "Andem, Andem, Andem",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/move-move-move.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 36000,
  "system": {
@@ -56,7 +56,7 @@
      "damageMod": "none"
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/move-move-move.webp",
     "range": "close",
     "areas": [
      {

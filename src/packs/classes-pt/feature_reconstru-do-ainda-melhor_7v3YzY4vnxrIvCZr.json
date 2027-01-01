@@ -2,7 +2,7 @@
  "_id": "7v3YzY4vnxrIvCZr",
  "name": "Reconstruído Ainda Melhor",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/mechanic.webp",
  "folder": "Letb13knekjciqao",
  "sort": 104,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/mechanic.webp",
     "range": "",
     "target": {
      "type": "any",

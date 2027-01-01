@@ -2,7 +2,7 @@
  "_id": "ro0hmaopOurPb2oZ",
  "name": "Inside Knowledge",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/inside-knowledge.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 165000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Use",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/inside-knowledge.webp",
     "range": "far",
     "target": {
      "type": "any",

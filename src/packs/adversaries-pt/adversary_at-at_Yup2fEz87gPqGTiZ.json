@@ -1,0 +1,584 @@
+{
+ "_id": "Yup2fEz87gPqGTiZ",
+ "name": "AT-AT",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+ "folder": "uFs5EwQFHECPku7F",
+ "sort": 1400,
+ "system": {
+  "description": "<p>Um caminhante de assalto blindado de quatro pernas, alto como um prédio, carregando um esquadrão de soldados e poder de fogo suficiente para arrasar uma base.</p><p><em>Visto em: The Empire Strikes Back · Rogue One</em></p>",
+  "motivesAndTactics": "Avançar, desembarcar tropas, destruir o objetivo, pisotear",
+  "type": "solo",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 18,
+  "notes": "",
+  "damageThresholds": {
+   "major": 25,
+   "severe": 45
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 12
+   },
+   "stress": {
+    "value": 0,
+    "max": 6
+   }
+  },
+  "experiences": {
+   "Z2uBsysr4kgxn72d": {
+    "name": "Assalto Blindado",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Canhões Laser Pesados",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+   "_id": "Ss7u3Vjet1atb1qu",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryFar",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 3,
+      "dice": "d12",
+      "bonus": 5
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 140,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Implacável (2)",
+   "type": "feature",
+   "_id": "VC7adF71EKTaoVh1",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+   "system": {
+    "description": "<p>O AT-AT pode receber o holofote até duas vezes por turno do Mestre. Gaste Medo normalmente para dar o holofote a ele.</p>",
+    "resource": null,
+    "actions": {
+     "EVOHWg3ARsziP4Yd": {
+      "type": "effect",
+      "_id": "EVOHWg3ARsziP4Yd",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mais um Foco",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!Yup2fEz87gPqGTiZ.VC7adF71EKTaoVh1"
+  },
+  {
+   "name": "Veículo Terrestre",
+   "type": "feature",
+   "_id": "WheDJzHKTY3eksGr",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+   "system": {
+    "description": "<p>Escala pessoal: as armas dos personagens o ferem normalmente, e ele não pode ser empurrado para trás. Veja Veículos Terrestres.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!Yup2fEz87gPqGTiZ.WheDJzHKTY3eksGr"
+  },
+  {
+   "name": "Gigante Vagaroso",
+   "type": "feature",
+   "_id": "AG8EMObnUba9iRkv",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+   "system": {
+    "description": "<p>O AT-AT não se move além do alcance Próximo quando recebe o holofote, e ataques contra ele têm vantagem. Quando ele sofrer dano físico de uma arma de escala Pessoal, reduza o dano em 8.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Gigante Vagaroso",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+     "_id": "7IGQFIdx2XrSzcCy",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "key": "system.resistance.physical.reduction",
+        "type": "add",
+        "value": 8,
+        "priority": null,
+        "phase": "initial"
+       }
+      ],
+      "duration": {
+       "description": "",
+       "type": ""
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!Yup2fEz87gPqGTiZ.AG8EMObnUba9iRkv.7IGQFIdx2XrSzcCy"
+    }
+   ],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!Yup2fEz87gPqGTiZ.AG8EMObnUba9iRkv"
+  },
+  {
+   "name": "Tamanho Colossal",
+   "type": "feature",
+   "_id": "otddL8hgz9JG2C1v",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+   "system": {
+    "description": "<p>Quando o AT-AT entra no campo de batalha, cada PJ precisa perder uma Esperança ou marcar um Estresse.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!Yup2fEz87gPqGTiZ.otddL8hgz9JG2C1v"
+  },
+  {
+   "name": "Cabo de Reboque",
+   "type": "feature",
+   "_id": "hLCYCNdg4srapkfr",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+   "system": {
+    "description": "<p>Um PJ que contornar as pernas do AT-AT com um cabo, de um speeder ou a pé, e tiver sucesso em um Teste de Agilidade (18) o derruba. Ele marca 4 Pontos de Vida e fica Vulnerável até o fim da cena.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!Yup2fEz87gPqGTiZ.hLCYCNdg4srapkfr"
+  },
+  {
+   "name": "Ponto Fraco no Ventre",
+   "type": "feature",
+   "_id": "Te7pYUtx5xU5pAmd",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+   "system": {
+    "description": "<p>Um PJ que escalar até o ventre do AT-AT pode abrir uma escotilha a corte. Um explosivo detonado lá dentro causa dano Severo.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 500,
+   "_key": "!actors.items!Yup2fEz87gPqGTiZ.Te7pYUtx5xU5pAmd"
+  },
+  {
+   "name": "Desembarcar Tropas",
+   "type": "feature",
+   "_id": "FwQ7NfNDcD6SeA3H",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+   "system": {
+    "description": "<p>Uma vez por cena, <strong>gaste um Medo</strong> para trazer à cena um Sargento Stormtrooper e um Esquadrão de Stormtroopers, um Lacaio por PJ, em alcance Próximo.</p>",
+    "resource": null,
+    "actions": {
+     "1289tlreovvZ6TVJ": {
+      "type": "summon",
+      "_id": "1289tlreovvZ6TVJ",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.mcyeXdDdHTXGPev2",
+        "count": "1"
+       },
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uvucCPhw7GLdsg8Q",
+        "count": "@partySize"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 600,
+   "_key": "!actors.items!Yup2fEz87gPqGTiZ.FwQ7NfNDcD6SeA3H"
+  },
+  {
+   "name": "Pisotear",
+   "type": "feature",
+   "_id": "NXyrTN7F591A3doS",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+   "system": {
+    "description": "<p>Faça um ataque contra todos os alvos em alcance Muito Próximo. Os alvos contra os quais o AT-AT tiver sucesso sofrem <strong>3d10+4</strong> de dano físico e ficam temporariamente Vulneráveis.</p>",
+    "resource": null,
+    "actions": {
+     "cNyzSWpJuEwtHXjw": {
+      "type": "attack",
+      "_id": "cNyzSWpJuEwtHXjw",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Atacar",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [
+       {
+        "_id": "850vkMau4ZcsXwXj",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d10",
+         "bonus": 4
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Pisotear",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+     "_id": "850vkMau4ZcsXwXj",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "vulnerable"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!Yup2fEz87gPqGTiZ.NXyrTN7F591A3doS.850vkMau4ZcsXwXj"
+    }
+   ],
+   "folder": null,
+   "sort": 700,
+   "_key": "!actors.items!Yup2fEz87gPqGTiZ.NXyrTN7F591A3doS"
+  }
+ ],
+ "prototypeToken": {
+  "name": "AT-AT",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/at-at.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "vehicle": true,
+   "seenIn": "The Empire Strikes Back · Rogue One"
+  }
+ },
+ "_key": "!actors!Yup2fEz87gPqGTiZ",
+ "effects": []
+}

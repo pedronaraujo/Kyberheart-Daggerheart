@@ -2,7 +2,7 @@
  "_id": "MhGkPLeT2cHcIAX3",
  "name": "Bacta Mist",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/bacta-mist.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 206000,
  "system": {
@@ -79,7 +79,7 @@
      "useDefault": false
     },
     "name": "Mark X Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/bacta-mist.webp",
     "range": "far",
     "areas": [
      {

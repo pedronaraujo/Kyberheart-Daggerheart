@@ -1,0 +1,385 @@
+{
+ "_id": "H78HCaiGzjgWay2Q",
+ "name": "Clone Sergeant",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "wuZY62djJgM6zOma",
+ "sort": 2800,
+ "system": {
+  "description": "<p>A clone squad leader marked by olive-green stripes on helmet and armor, first through the door and last to fall back.</p><p><em>Seen in: Attack of the Clones · Revenge of the Sith</em></p>",
+  "motivesAndTactics": "Lead from the front, keep the squad moving, call in more brothers",
+  "type": "leader",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 13,
+  "notes": "",
+  "damageThresholds": {
+   "major": 7,
+   "severe": 13
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 6
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "3qvCJNf9uzKuUN0P": {
+    "name": "Squad Leader",
+    "value": 2,
+    "description": ""
+   },
+   "evGLRIRBjVTBdMQN": {
+    "name": "Kamino Training",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "DC-15A Blaster Rifle",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "_id": "Uab89QZDNBWfCmca",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 144,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Move Up!",
+   "type": "feature",
+   "_id": "bhalrA3W6bx6GugN",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p><strong>Spend 2 Fear</strong> to spotlight the Sergeant and up to <strong>2d4</strong> clone allies within Far range. Each of them can move within Close range before they act.</p>",
+    "resource": null,
+    "actions": {
+     "sjUccrqV4MeEOYzJ": {
+      "type": "effect",
+      "_id": "sjUccrqV4MeEOYzJ",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 2 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!H78HCaiGzjgWay2Q.bhalrA3W6bx6GugN"
+  },
+  {
+   "name": "Call for Backup",
+   "type": "feature",
+   "_id": "XD5nSAIX5KWTBg0c",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p><strong>Mark a Stress</strong> to bring a Clone Trooper Squad, one Minion per PC, into the scene at Far range.</p>",
+    "resource": null,
+    "actions": {
+     "ZUSR9yPE5reGZxIk": {
+      "type": "summon",
+      "_id": "ZUSR9yPE5reGZxIk",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-en.Actor.rULBAtbtLoKghp2T",
+        "count": "@partySize"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!H78HCaiGzjgWay2Q.XD5nSAIX5KWTBg0c"
+  },
+  {
+   "name": "Momentum",
+   "type": "feature",
+   "_id": "3KRM9PLymlGK6aGW",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p>When the Sergeant makes a successful attack against a PC, you gain a Fear.</p>",
+    "resource": null,
+    "actions": {
+     "qhBUXPJe0OBous1H": {
+      "type": "healing",
+      "_id": "qhBUXPJe0OBous1H",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gain 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "fear": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "fear",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!H78HCaiGzjgWay2Q.3KRM9PLymlGK6aGW"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Clone Sergeant",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "Attack of the Clones · Revenge of the Sith"
+  }
+ },
+ "_key": "!actors!H78HCaiGzjgWay2Q",
+ "effects": []
+}

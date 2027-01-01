@@ -2,7 +2,7 @@
  "_id": "Mjo6dWRrKubj05go",
  "name": "Carga Moldada",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/shaped-charge.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 205000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 2 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/shaped-charge.webp",
     "range": "melee",
     "target": {
      "type": "any",

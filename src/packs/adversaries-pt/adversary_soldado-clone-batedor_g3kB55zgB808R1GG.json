@@ -1,0 +1,277 @@
+{
+ "_id": "g3kB55zgB808R1GG",
+ "name": "Soldado Clone Batedor",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-scout-trooper.webp",
+ "folder": "wuZY62djJgM6zOma",
+ "sort": 2900,
+ "system": {
+  "description": "<p>Um clone de reconhecimento em armadura camuflada com macrobinóculos embutidos no capacete, enviado à frente do exército para selvas, florestas e pântanos.</p><p><em>Visto em: Revenge of the Sith</em></p>",
+  "motivesAndTactics": "Explorar à frente, não ser visto, abater oficiais, chamar o exército",
+  "type": "skulk",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 13,
+  "notes": "",
+  "damageThresholds": {
+   "major": 5,
+   "severe": 10
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "L4IIwBNeEtJ5j4H6": {
+    "name": "Reconhecimento",
+    "value": 3,
+    "description": ""
+   },
+   "9tPutRWSfDOchhTN": {
+    "name": "Sobrevivência nos Ermos",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Rifle Blaster DC-15A",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-scout-trooper.webp",
+   "_id": "GB1whVdc3U4EBSPO",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 144,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Armadura Camuflada",
+   "type": "feature",
+   "_id": "ulbDLcTNWdtHATYM",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-scout-trooper.webp",
+   "system": {
+    "description": "<p>Enquanto o Batedor estiver em floresta, selva, pântano ou outra cobertura natural e não tiver atacado nesta cena, ele está Escondido.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!g3kB55zgB808R1GG.ulbDLcTNWdtHATYM"
+  },
+  {
+   "name": "Macrobinóculos do Capacete",
+   "type": "feature",
+   "_id": "UZ5ruo6DfXwzMHSw",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-scout-trooper.webp",
+   "system": {
+    "description": "<p>O Batedor pode fazer seu ataque padrão contra alvos em alcance Muito Distante.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!g3kB55zgB808R1GG.UZ5ruo6DfXwzMHSw"
+  },
+  {
+   "name": "Marcar o Alvo",
+   "type": "feature",
+   "_id": "rVrf5cYVUXSNIUmE",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-scout-trooper.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para reportar um alvo em alcance Muito Distante. Até o Batedor receber o holofote novamente, os ataques de aliados clones contra esse alvo têm vantagem.</p>",
+    "resource": null,
+    "actions": {
+     "J6BGgm2h9XVgjpCj": {
+      "type": "effect",
+      "_id": "J6BGgm2h9XVgjpCj",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-scout-trooper.webp",
+      "range": "veryFar",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!g3kB55zgB808R1GG.rVrf5cYVUXSNIUmE"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Soldado Clone Batedor",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-scout-trooper.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-scout-trooper.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "Revenge of the Sith"
+  }
+ },
+ "_key": "!actors!g3kB55zgB808R1GG",
+ "effects": []
+}

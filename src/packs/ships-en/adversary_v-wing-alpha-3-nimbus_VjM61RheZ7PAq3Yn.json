@@ -1,0 +1,252 @@
+{
+ "_id": "VjM61RheZ7PAq3Yn",
+ "name": "V-wing (Alpha-3 Nimbus)",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "dhjPycZRtfXFFoi6",
+ "sort": 400,
+ "system": {
+  "description": "",
+  "motivesAndTactics": "",
+  "type": "standard",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 13,
+  "notes": "",
+  "damageThresholds": {
+   "major": 5,
+   "severe": 10
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 3
+   },
+   "stress": {
+    "value": 0,
+    "max": 2
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Attack",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "_id": "vRrDarm6HpB6sh4b",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Folding Wings",
+   "type": "feature",
+   "_id": "4Ib8DuRFigR7zXS7",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "sort": 0,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>When the pilot uses Evasive Action, the ship gains a +1 bonus to Evasion until its next attack.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "folding-wings"
+    }
+   },
+   "_key": "!actors.items!VjM61RheZ7PAq3Yn.4Ib8DuRFigR7zXS7"
+  },
+  {
+   "name": "Carrier-Based",
+   "type": "feature",
+   "_id": "sZPEszIAuir2aLQo",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "sort": 100,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>No hyperdrive; it launches from a cruiser, a station, or a base.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "carrier-based"
+    }
+   },
+   "_key": "!actors.items!VjM61RheZ7PAq3Yn.sZPEszIAuir2aLQo"
+  }
+ ],
+ "prototypeToken": {
+  "name": "V-wing (Alpha-3 Nimbus)",
+  "displayName": 30,
+  "actorLink": true,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "craft": {
+    "kind": "ship",
+    "scale": 1,
+    "speed": "blazing",
+    "hyper": "none",
+    "seats": "",
+    "open": false,
+    "shields": {
+     "value": 0,
+     "max": 0
+    },
+    "stations": [
+     {
+      "role": "pilot",
+      "fires": true,
+      "crew": ""
+     }
+    ],
+    "weapons": [
+     {
+      "name": "Laser Cannons",
+      "key": "laser-cannons",
+      "trait": "agility",
+      "range": "far",
+      "dice": "d8",
+      "bonus": 2,
+      "feats": []
+     }
+    ],
+    "down": {},
+    "upgrades": []
+   },
+   "scale": 1
+  },
+  "core": {
+   "sheetClass": "kyberheart-daggerheart.KyberheartCraftSheet"
+  }
+ },
+ "_key": "!actors!VjM61RheZ7PAq3Yn",
+ "effects": []
+}

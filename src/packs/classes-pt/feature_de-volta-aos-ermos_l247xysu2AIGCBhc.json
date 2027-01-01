@@ -2,7 +2,7 @@
  "_id": "l247xysu2AIGCBhc",
  "name": "De Volta aos Ermos",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/pathfinder.webp",
  "folder": "idZOg6Yi9esgyu3x",
  "sort": 103,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/pathfinder.webp",
     "range": "close",
     "target": {
      "type": "self",
@@ -68,7 +68,7 @@
  "effects": [
   {
    "name": "De Volta aos Ermos",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/subclasses/pathfinder.webp",
    "_id": "wgNMf7W5gwYF1NW7",
    "type": "base",
    "system": {

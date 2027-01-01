@@ -2,7 +2,7 @@
  "_id": "8fPbqiAjhVXqBugh",
  "name": "Guerreiro Implacável",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/champion.webp",
  "folder": "3vIhH3U5uMFOr30n",
  "sort": 100,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/champion.webp",
     "range": "",
     "target": {
      "type": "any",

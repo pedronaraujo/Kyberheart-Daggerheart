@@ -1,0 +1,419 @@
+{
+ "_id": "HyCv0rG1tSoQXRBT",
+ "name": "Stormtrooper",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper.webp",
+ "folder": "uFs5EwQFHECPku7F",
+ "sort": 0,
+ "system": {
+  "description": "<p>Um soldado imperial em armadura branca de plastoide, um entre os incontáveis milhares a serviço do Império.</p><p><em>Visto em: A New Hope · Rebels · The Mandalorian</em></p>",
+  "motivesAndTactics": "Avançar em formação, cumprir ordens, imobilizar o inimigo, pedir reforços",
+  "type": "standard",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 6,
+   "severe": 11
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 2
+   }
+  },
+  "experiences": {
+   "r89OHSkNqb0ZPAXO": {
+    "name": "Treinamento Imperial",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Rifle Blaster E-11",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper.webp",
+   "_id": "6JFfkuJFegpf2TCb",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 2
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 137,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Fogo de Contenção",
+   "type": "feature",
+   "_id": "zQEpNF6Jh5bK42hF",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper.webp",
+   "system": {
+    "description": "<p>Faça um ataque contra um alvo em alcance Distante. Em um sucesso, cause <strong>1d6</strong> de dano físico, e o alvo fica temporariamente Imobilizado, preso atrás de uma cobertura.</p>",
+    "resource": null,
+    "actions": {
+     "cegP3KFdNF2kwvo9": {
+      "type": "attack",
+      "_id": "cegP3KFdNF2kwvo9",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Atacar",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "Y0jqfIjzPnViQheR",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d6",
+         "bonus": null
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Fogo de Contenção",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper.webp",
+     "_id": "Y0jqfIjzPnViQheR",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "restrained"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!HyCv0rG1tSoQXRBT.zQEpNF6Jh5bK42hF.Y0jqfIjzPnViQheR"
+    }
+   ],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!HyCv0rG1tSoQXRBT.zQEpNF6Jh5bK42hF"
+  },
+  {
+   "name": "Fogo de Esquadrão",
+   "type": "feature",
+   "_id": "WXXggHgs2T945aze",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper.webp",
+   "system": {
+    "description": "<p>Quando outro Stormtrooper em alcance Próximo tiver sucesso em um ataque contra uma criatura, você pode <strong>marcar um Estresse</strong> para fazer um ataque padrão contra essa mesma criatura. Em um sucesso, some o dano. Um ataque feito com Fogo de Esquadrão não o ativa.</p>",
+    "resource": null,
+    "actions": {
+     "8auUrBKzw6ulR3B5": {
+      "type": "attack",
+      "_id": "8auUrBKzw6ulR3B5",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d8",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!HyCv0rG1tSoQXRBT.WXXggHgs2T945aze"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Stormtrooper",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "A New Hope · Rebels · The Mandalorian"
+  }
+ },
+ "_key": "!actors!HyCv0rG1tSoQXRBT",
+ "effects": []
+}

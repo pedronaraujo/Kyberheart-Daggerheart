@@ -2,7 +2,7 @@
  "_id": "FElC6PRFaYD6Z24m",
  "name": "Seasoned Statesman",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/seasoned-statesman.webp",
  "folder": "Wb30ImlrhBYo46Uv",
  "sort": 116000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Use",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/seasoned-statesman.webp",
     "range": "",
     "target": {
      "type": "any",

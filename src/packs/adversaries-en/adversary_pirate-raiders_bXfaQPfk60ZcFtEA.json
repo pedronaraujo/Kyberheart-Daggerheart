@@ -1,0 +1,335 @@
+{
+ "_id": "bXfaQPfk60ZcFtEA",
+ "name": "Pirate Raiders",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/pirate-raiders.webp",
+ "folder": "aUOPkRhiPaX6CUGz",
+ "sort": 6200,
+ "system": {
+  "description": "<p>A pack of space pirates, often Weequay, Nikto, or Klatooinian, pouring through a boarding breach.</p><p><em>Seen in: The Clone Wars · The Mandalorian</em></p>",
+  "motivesAndTactics": "Board, gang up, loot, raid",
+  "type": "horde",
+  "typeData": {
+   "type": "horde",
+   "hordeHP": 1,
+   "hordeDamage": "1d4+1"
+  },
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 5,
+   "severe": 11
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "dqDuM9kMulwzWUJI": {
+    "name": "Spacer",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Blasters and Vibroblades",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/pirate-raiders.webp",
+   "_id": "waKm2mVgdBI6CteD",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "close",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 2
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 153,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Horde (1d4+1)",
+   "type": "feature",
+   "_id": "udGHX6jDwol0XFvC",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/pirate-raiders.webp",
+   "system": {
+    "description": "<p>When the Raiders have marked half or more of their HP, their standard attack deals <strong>1d4+1</strong> physical damage instead.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Horde (1d4+1)",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/pirate-raiders.webp",
+     "_id": "bCPUeh7n3kCy2riP",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "type": "standardAttack",
+        "value": {
+         "name": "",
+         "damageTypes": [],
+         "attackRange": null,
+         "trait": null,
+         "damageFormula": "@system.typeData.hordeDamage",
+         "img": null
+        },
+        "priority": 0,
+        "phase": "initial"
+       }
+      ],
+      "duration": {
+       "description": "",
+       "type": ""
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": [
+       {
+        "type": "dataCompare",
+        "key": "system.resources.hitPoints.value",
+        "comparator": "greaterEquals",
+        "value": "@system.resources.hitPoints.max / 2"
+       }
+      ]
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!bXfaQPfk60ZcFtEA.udGHX6jDwol0XFvC.bCPUeh7n3kCy2riP"
+    }
+   ],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!bXfaQPfk60ZcFtEA.udGHX6jDwol0XFvC"
+  },
+  {
+   "name": "Grab the Loot",
+   "type": "feature",
+   "_id": "djEKQbx0t482eHec",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/pirate-raiders.webp",
+   "system": {
+    "description": "<p>When the Raiders make a successful attack against a PC, <strong>mark a Stress</strong> to steal one item that PC is carrying but not holding.</p>",
+    "resource": null,
+    "actions": {
+     "QgJnybESUNoMDJ5D": {
+      "type": "effect",
+      "_id": "QgJnybESUNoMDJ5D",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/pirate-raiders.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!bXfaQPfk60ZcFtEA.djEKQbx0t482eHec"
+  },
+  {
+   "name": "Break and Run",
+   "type": "feature",
+   "_id": "HW8ncGKh0owP3C7G",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/pirate-raiders.webp",
+   "system": {
+    "description": "<p>When an allied Leader within Far range is defeated, roll a <strong>d6</strong>. On a result of 3 or lower, the Raiders flee the scene with whatever they’ve looted.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!bXfaQPfk60ZcFtEA.HW8ncGKh0owP3C7G"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Pirate Raiders",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/pirate-raiders.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/pirate-raiders.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Clone Wars · The Mandalorian"
+  }
+ },
+ "_key": "!actors!bXfaQPfk60ZcFtEA",
+ "effects": []
+}

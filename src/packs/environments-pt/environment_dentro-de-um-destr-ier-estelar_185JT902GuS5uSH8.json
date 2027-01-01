@@ -1,0 +1,362 @@
+{
+ "_id": "185JT902GuS5uSH8",
+ "name": "Dentro de um Destróier Estelar",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 1400,
+ "system": {
+  "potentialAdversaries": {
+   "yAHc9xSjaesnKe9W": {
+    "label": "Tripulação Imperial",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.mcyeXdDdHTXGPev2",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.W2688yepxDUHrHfz",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.l53mBusYlVxvcksb",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.HyCv0rG1tSoQXRBT",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.ItkFXMtSwgc5OanO"
+    ]
+   },
+   "IO7soTiddUkvIcZp": {
+    "label": "Lado Sombrio",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.hgUDqgTaHamyVgkZ"
+    ]
+   },
+   "Cki77Fk0t34BLJy3": {
+    "label": "Tripulação Droide",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.CeSOPIwdBxcctblx",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.Lsw0cZbCfenfwZzE",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.mSxI3cY38b3lBLyI"
+    ]
+   }
+  },
+  "notes": "<p>Tripulação Imperial (Soldado da Marinha Imperial, Stormtrooper, Sargento Stormtrooper, Oficial Imperial, Guarda Real Imperial, Droide Sonda), Lado Sombrio (Acólito Sith); a bordo de um cruzador separatista, Tripulação Droide (Droide de Batalha B1, Superdroide de Batalha B2, MagnaGuard)</p>",
+  "difficulty": 17,
+  "tier": 3,
+  "description": "<p>Uma nave de guerra do tamanho de uma cidade, com quilômetros de corredores, milhares de tripulantes e hangares cheios de caças.</p>",
+  "type": "exploration",
+  "impulses": "Engolir intrusos, mobilizar milhares, esmagar a resistência",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 174,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Quilômetros de Corredores",
+   "type": "feature",
+   "_id": "s2vd40b42T4ltdWC",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Encontrar um destino sem um mapa exige um Teste de Conhecimento. Em uma falha, os PJs vão parar no convés errado, de frente para uma patrulha.</p><section class=\"secret\" id=\"secret-iasCblSIWYo6mO48\"><p><em>O que o mapa roubado mostra de errado?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!185JT902GuS5uSH8.s2vd40b42T4ltdWC"
+  },
+  {
+   "name": "Uniformes Emprestados",
+   "type": "feature",
+   "_id": "kd25QYQUoqeKOqqm",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>PJs com uniformes roubados têm vantagem em Testes de Presença para evitar suspeitas, até fazerem algo que nenhum tripulante faria.</p><section class=\"secret\" id=\"secret-VuOQWzOW9ccZbofy\"><p><em>De quem é este uniforme?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!185JT902GuS5uSH8.kd25QYQUoqeKOqqm"
+  },
+  {
+   "name": "Controles do Raio Trator",
+   "type": "feature",
+   "_id": "r5FvEFU3PbGhxwMZ",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Um PJ que alcance o terminal remoto pode desativar o raio trator com um Teste de Finesse ou Conhecimento, libertando todas as naves no hangar.</p><section class=\"secret\" id=\"secret-yrDQeLhqHKGiCTwV\"><p><em>Quão exposto está o terminal? Quanto tempo até alguém notar?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!185JT902GuS5uSH8.r5FvEFU3PbGhxwMZ"
+  },
+  {
+   "name": "Compactador de Lixo",
+   "type": "feature",
+   "_id": "auhhdMZTqU4V1Meo",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Prenda os PJs em um compactador enquanto as paredes começam a se fechar. Inicie uma contagem regressiva de consequência (3); em 0, cada PJ que ainda estiver lá dentro sofre <strong>3d10+1</strong> de dano físico.</p><section class=\"secret\" id=\"secret-GVH9uOFyMKdiKlQU\"><p><em>Como eles fazem as paredes pararem? O que mais há na água?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "VE5j3b3uVANpr5cC": {
+      "type": "attack",
+      "_id": "VE5j3b3uVANpr5cC",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Usar",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d10",
+         "bonus": 1
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     },
+     "Qi3AcbnhWOuHG6wv": {
+      "type": "countdown",
+      "_id": "Qi3AcbnhWOuHG6wv",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Compactador de Lixo",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "3",
+         "current": 3,
+         "start": 3
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!185JT902GuS5uSH8.auhhdMZTqU4V1Meo"
+  },
+  {
+   "name": "Alerta Total",
+   "type": "feature",
+   "_id": "r291YfingCeEJH22",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Inicie uma contagem regressiva de consequência (4); em 0, as portas blindadas do hangar se fecham e o terminal do raio trator é bloqueado, de modo que Controles do Raio Trator não pode mais ser usada. Os PJs precisam de outro jeito de sair da nave: um hangar diferente, uma cápsula de fuga ou a própria ponte de comando.</p><section class=\"secret\" id=\"secret-l6KHsTxKt7icx5VL\"><p><em>Que saída ainda está aberta? Quem precisa ficar para trás para segurá-la?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "be1VFCXw7X0Wb9kP": {
+      "type": "countdown",
+      "_id": "be1VFCXw7X0Wb9kP",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Alerta Total",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!185JT902GuS5uSH8.r291YfingCeEJH22"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Dentro de um Destróier Estelar",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!185JT902GuS5uSH8",
+ "effects": []
+}

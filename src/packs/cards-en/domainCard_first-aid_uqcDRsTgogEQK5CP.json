@@ -2,7 +2,7 @@
  "_id": "uqcDRsTgogEQK5CP",
  "name": "First Aid",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/first-aid.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 38000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Mark 2 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/first-aid.webp",
     "range": "melee",
     "target": {
      "type": "any",

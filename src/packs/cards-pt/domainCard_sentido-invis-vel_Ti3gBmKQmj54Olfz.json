@@ -2,7 +2,7 @@
  "_id": "Ti3gBmKQmj54Olfz",
  "name": "Sentido Invisível",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/unseen-sense.webp",
  "folder": "1eShWd6wVmDctBXw",
  "sort": 50000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/unseen-sense.webp",
     "range": "",
     "target": {
      "type": "any",

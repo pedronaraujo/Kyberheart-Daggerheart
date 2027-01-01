@@ -2,7 +2,7 @@
  "_id": "PUFoh1j58YrWHzUI",
  "name": "Arremesso da Força",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/force-flip.webp",
  "folder": "1eShWd6wVmDctBXw",
  "sort": 47000,
  "system": {
@@ -32,7 +32,7 @@
      "amount": null
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/force-flip.webp",
     "range": "melee",
     "baseAction": false,
     "originItem": {

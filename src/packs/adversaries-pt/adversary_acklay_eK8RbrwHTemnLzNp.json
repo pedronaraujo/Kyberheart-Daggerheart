@@ -1,0 +1,538 @@
+{
+ "_id": "eK8RbrwHTemnLzNp",
+ "name": "Acklay",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "phvZn34harWuKggN",
+ "sort": 7500,
+ "system": {
+  "description": "<p>Um crustáceo anfíbio gigantesco com pernas em forma de foice, levado a Geonosis para execuções públicas.</p><p><em>Visto em: Attack of the Clones</em></p>",
+  "motivesAndTactics": "Empalar, abocanhar, prender, encurralar",
+  "type": "bruiser",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 14,
+  "notes": "",
+  "damageThresholds": {
+   "major": 14,
+   "severe": 28
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 7
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Garras de Foice",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "_id": "aBZTQnrhBELYRD6a",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryClose",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d12",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 157,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Exoesqueleto",
+   "type": "feature",
+   "_id": "yoW8K6rDC6aU8zca",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p>Quando o Acklay receber dano físico, reduza-o em 2.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Exoesqueleto",
+     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+     "_id": "ywbKa75xWUaZn7iT",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "key": "system.resistance.physical.reduction",
+        "type": "add",
+        "value": 2,
+        "priority": null,
+        "phase": "initial"
+       }
+      ],
+      "duration": {
+       "description": "",
+       "type": ""
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!eK8RbrwHTemnLzNp.yoW8K6rDC6aU8zca.ywbKa75xWUaZn7iT"
+    }
+   ],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!eK8RbrwHTemnLzNp.yoW8K6rDC6aU8zca"
+  },
+  {
+   "name": "Golpe Duplo",
+   "type": "feature",
+   "_id": "Fn0fkRSQeCDwyqqV",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para atacar dois alvos em alcance Muito Próximo. Os alvos em que o Acklay tiver sucesso recebem <strong>2d10+3</strong> de dano físico.</p>",
+    "resource": null,
+    "actions": {
+     "niSkvnjRv4gxZ33l": {
+      "type": "attack",
+      "_id": "niSkvnjRv4gxZ33l",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d10",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!eK8RbrwHTemnLzNp.Fn0fkRSQeCDwyqqV"
+  },
+  {
+   "name": "Empalar",
+   "type": "feature",
+   "_id": "hZmcgmm8EIsaBk20",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para fazer um ataque contra um alvo que o Acklay esteja prendendo ao chão. Em um sucesso, cause <strong>2d12+3</strong> de dano físico direto.</p>",
+    "resource": null,
+    "actions": {
+     "gXBt3cHG1uBqpnby": {
+      "type": "attack",
+      "_id": "gXBt3cHG1uBqpnby",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d12",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": true
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!eK8RbrwHTemnLzNp.hZmcgmm8EIsaBk20"
+  },
+  {
+   "name": "Prender ao Chão",
+   "type": "feature",
+   "_id": "gvemrnuf89tV8ElZ",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p>Quando o Acklay fizer um ataque bem-sucedido contra um PJ, pode prendê-lo sob uma garra. O PJ fica Imobilizado até se soltar com um Teste de Força (15) bem-sucedido.</p>",
+    "resource": null,
+    "actions": {
+     "KpyeFFfmOAGsKsen": {
+      "type": "effect",
+      "_id": "KpyeFFfmOAGsKsen",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Usar",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [
+       {
+        "_id": "sVGgUxa3ty3GG00z",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Prender ao Chão",
+     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+     "_id": "sVGgUxa3ty3GG00z",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "restrained"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!eK8RbrwHTemnLzNp.gvemrnuf89tV8ElZ.sVGgUxa3ty3GG00z"
+    }
+   ],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!eK8RbrwHTemnLzNp.gvemrnuf89tV8ElZ"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Acklay",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "Attack of the Clones"
+  }
+ },
+ "_key": "!actors!eK8RbrwHTemnLzNp",
+ "effects": []
+}

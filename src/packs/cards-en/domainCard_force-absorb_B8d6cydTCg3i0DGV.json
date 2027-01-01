@@ -2,7 +2,7 @@
  "_id": "B8d6cydTCg3i0DGV",
  "name": "Force Absorb",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/force-absorb.webp",
  "folder": "1eShWd6wVmDctBXw",
  "sort": 58000,
  "system": {
@@ -65,7 +65,7 @@
      "damageMod": "none"
     },
     "name": "Spend X Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/force-absorb.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

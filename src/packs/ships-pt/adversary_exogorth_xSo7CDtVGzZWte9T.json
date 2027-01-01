@@ -1,0 +1,411 @@
+{
+ "_id": "xSo7CDtVGzZWte9T",
+ "name": "Exogorth",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "HLc2ZJpEq8RAkTBS",
+ "sort": 3900,
+ "system": {
+  "description": "<p>Uma lesma espacial de centenas de metros que vive dentro de asteroides e engole naves que confundem sua boca com uma caverna.</p><p><em>Visto em: The Empire Strikes Back</em></p>",
+  "motivesAndTactics": "Esperar dentro de um asteroide, engolir, digerir, fechar as mandíbulas",
+  "type": "solo",
+  "typeData": null,
+  "tier": 4,
+  "difficulty": 20,
+  "notes": "",
+  "damageThresholds": {
+   "major": 36,
+   "severe": 68
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 11
+   },
+   "stress": {
+    "value": 0,
+    "max": 8
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Mandíbulas",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "_id": "UfaJISHYYE3sFzpE",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "close",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 7,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 4,
+      "dice": "d12",
+      "bonus": 12
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 168,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Implacável (3)",
+   "type": "feature",
+   "_id": "HoE54XkzGLTFbSn0",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>O Exogorth pode receber o holofote até três vezes por turno do Mestre. Gaste Medo normalmente para colocar o holofote nele.</p>",
+    "resource": null,
+    "actions": {
+     "fFATEVvJwrzU0deI": {
+      "type": "effect",
+      "_id": "fFATEVvJwrzU0deI",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "2",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mais um Foco",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!xSo7CDtVGzZWte9T.HoE54XkzGLTFbSn0"
+  },
+  {
+   "name": "A Caverna",
+   "type": "feature",
+   "_id": "Ia1NGVDvZsPOC2cj",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Uma nave que pousa dentro da boca do Exogorth acha que está numa caverna de asteroide. Quem tiver sucesso em um Teste de Instinto (16) percebe que o chão é macio e quente demais.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!xSo7CDtVGzZWte9T.Ia1NGVDvZsPOC2cj"
+  },
+  {
+   "name": "Fechar as Mandíbulas",
+   "type": "feature",
+   "_id": "DJasG6QcCAEcB7xr",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. O piloto de cada nave dentro da boca dele deve ter sucesso em um Teste de Reação de Agilidade (20) para sair voando antes que os dentes se fechem. Em uma falha, a nave é engolida e recebe <strong>4d10+10</strong> de dano físico na primeira vez que o Exogorth receber o holofote em cada turno do Mestre posterior. Uma nave engolida escapa quando o piloto tiver sucesso em um Teste de Agilidade (20) em uma ação posterior.</p>",
+    "resource": null,
+    "actions": {
+     "mZvkjJY75CjPjW9M": {
+      "type": "attack",
+      "_id": "mZvkjJY75CjPjW9M",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 4,
+         "dice": "d10",
+         "bonus": 10
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 20,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!xSo7CDtVGzZWte9T.DJasG6QcCAEcB7xr"
+  },
+  {
+   "name": "Parasitas",
+   "type": "feature",
+   "_id": "nSTtSAdrpWJH4w17",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para liberar um Enxame de Mynocks dentro da boca ou sobre o corpo dele.</p>",
+    "resource": null,
+    "actions": {
+     "R7XiV3OghW7VxM0u": {
+      "type": "effect",
+      "_id": "R7XiV3OghW7VxM0u",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!xSo7CDtVGzZWte9T.nSTtSAdrpWJH4w17"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Exogorth",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 4,
+  "height": 4,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 3,
+   "seenIn": "The Empire Strikes Back"
+  }
+ },
+ "_key": "!actors!xSo7CDtVGzZWte9T",
+ "effects": []
+}

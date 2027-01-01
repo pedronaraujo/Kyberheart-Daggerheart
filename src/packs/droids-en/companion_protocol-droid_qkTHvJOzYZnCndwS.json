@@ -1,0 +1,146 @@
+{
+ "_id": "qkTHvJOzYZnCndwS",
+ "name": "Protocol Droid",
+ "type": "companion",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "AytS8gXMjeBf8N3t",
+ "sort": 100,
+ "system": {
+  "partner": null,
+  "evasion": 10,
+  "resources": {
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "nPqlcUtjQ9IMsMBS": {
+    "name": "Etiquette and Protocol",
+    "value": 2,
+    "description": "",
+    "core": true
+   },
+   "jwxL07cwaZdC6G7U": {
+    "name": "Fluent in Many Languages",
+    "value": 2,
+    "description": "",
+    "core": true
+   }
+  },
+  "attack": {
+   "name": "Distraction Zapper",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "_id": "1X6E149AB1BkgBOi",
+   "systemPath": "attack",
+   "chatDisplay": false,
+   "type": "attack",
+   "range": "close",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d4",
+      "bonus": null
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   }
+  }
+ },
+ "items": [],
+ "prototypeToken": {
+  "name": "Protocol",
+  "displayName": 30,
+  "actorLink": true,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "droidc": {
+    "frame": "protocol",
+    "frameName": "Protocol",
+    "feature": "Translator",
+    "text": "It understands and speaks almost any language. Its Help die is a d8 on negotiating, etiquette, and translating rolls.",
+    "upgrades": [],
+    "quirk": ""
+   }
+  },
+  "core": {
+   "sheetClass": "kyberheart-daggerheart.KyberheartDroidSheet"
+  }
+ },
+ "_key": "!actors!qkTHvJOzYZnCndwS",
+ "effects": []
+}

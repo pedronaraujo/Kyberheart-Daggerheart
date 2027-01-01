@@ -1,0 +1,396 @@
+{
+ "_id": "l53mBusYlVxvcksb",
+ "name": "Oficial Imperial",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-officer.webp",
+ "folder": "uFs5EwQFHECPku7F",
+ "sort": 700,
+ "system": {
+  "description": "<p>Um oficial de uniforme impecável que comanda atrás das linhas e espera que os outros morram pelo Império.</p><p><em>Visto em: A New Hope · Andor · Rebels</em></p>",
+  "motivesAndTactics": "Dar ordens, ficar atrás de cobertura, soar o alarme, reportar aos superiores",
+  "type": "support",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 4,
+   "severe": 8
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 3
+   },
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {
+   "CiEahXsacmSqRk19": {
+    "name": "Comandante",
+    "value": 3,
+    "description": ""
+   },
+   "7yC7FYRshieo5CV5": {
+    "name": "Intimidação",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Pistola Blaster",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-officer.webp",
+   "_id": "gIVuLGMnaniJuUyS",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": -1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": 1
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 138,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Dar Ordens",
+   "type": "feature",
+   "_id": "yp2obz6Cw4Oyywn6",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-officer.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para dar o holofote a um aliado em alcance Distante. A próxima rolagem de ataque desse aliado tem vantagem.</p>",
+    "resource": null,
+    "actions": {
+     "TCmTcFtLvQVV0DAg": {
+      "type": "effect",
+      "_id": "TCmTcFtLvQVV0DAg",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-officer.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!l53mBusYlVxvcksb.yp2obz6Cw4Oyywn6"
+  },
+  {
+   "name": "Tropas Descartáveis",
+   "type": "feature",
+   "_id": "prZSHvCXmkMjm8Wi",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-officer.webp",
+   "system": {
+    "description": "<p>Quando o Oficial for alvo de um ataque enquanto outro adversário estiver em alcance Muito Próximo dele, <strong>marque um Estresse</strong> para fazer desse adversário o alvo.</p>",
+    "resource": null,
+    "actions": {
+     "zmU994lo9g1s5uyU": {
+      "type": "effect",
+      "_id": "zmU994lo9g1s5uyU",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-officer.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!l53mBusYlVxvcksb.prZSHvCXmkMjm8Wi"
+  },
+  {
+   "name": "Soar o Alarme",
+   "type": "feature",
+   "_id": "hg0P7BqJyXgRSe7g",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-officer.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para iniciar uma Contagem Regressiva (3). Quando ela for ativada, um Esquadrão de Stormtroopers, um Lacaio por PJ, chega em alcance Distante.</p>",
+    "resource": null,
+    "actions": {
+     "UIK7daZFlQ52nkwp": {
+      "type": "countdown",
+      "_id": "UIK7daZFlQ52nkwp",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-officer.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Soar o Alarme",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-officer.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "3",
+         "current": 3,
+         "start": 3
+        },
+        "ownership": {}
+       }
+      ]
+     },
+     "BAYBxiAq1vZdLyhK": {
+      "type": "summon",
+      "_id": "BAYBxiAq1vZdLyhK",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-officer.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uvucCPhw7GLdsg8Q",
+        "count": "@partySize"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!l53mBusYlVxvcksb.hg0P7BqJyXgRSe7g"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Oficial Imperial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-officer.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-officer.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "A New Hope · Andor · Rebels"
+  }
+ },
+ "_key": "!actors!l53mBusYlVxvcksb",
+ "effects": []
+}

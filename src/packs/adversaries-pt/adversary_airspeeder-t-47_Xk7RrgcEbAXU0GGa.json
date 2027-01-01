@@ -1,0 +1,506 @@
+{
+ "_id": "Xk7RrgcEbAXU0GGa",
+ "name": "Airspeeder T-47",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/t-47-airspeeder.webp",
+ "folder": "BdaQGX3cPmjjx1pS",
+ "sort": 2400,
+ "system": {
+  "description": "<p>Um snowspeeder de dois lugares voando baixo sobre o campo de batalha, com um piloto à frente e um artilheiro traseiro no cabo do arpão.</p><p><em>Visto em: The Empire Strikes Back · Legion</em></p>",
+  "motivesAndTactics": "Metralhar a linha, assediar caminhantes, dar a volta para mais uma passada",
+  "type": "skulk",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 15,
+  "notes": "",
+  "damageThresholds": {
+   "major": 9,
+   "severe": 18
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "XeIvN1nASbvr3mpb": {
+    "name": "Voo Rasante",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Canhões Laser Duplos",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/t-47-airspeeder.webp",
+   "_id": "KSEavT0VY1sfwXbz",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d10",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 143,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Veículo Terrestre",
+   "type": "feature",
+   "_id": "MoqGatqbZBXv5g1a",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/t-47-airspeeder.webp",
+   "system": {
+    "description": "<p>Escala pessoal: as armas dos personagens o ferem normalmente, e ele não pode ser empurrado para trás. Veja Veículos Terrestres.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!Xk7RrgcEbAXU0GGa.MoqGatqbZBXv5g1a"
+  },
+  {
+   "name": "Airspeeder",
+   "type": "feature",
+   "_id": "niB0rmFDV8YnNWFJ",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/t-47-airspeeder.webp",
+   "system": {
+    "description": "<p>O T-47 voa a poucos metros do chão. Ele não pode ser Imobilizado, e ataques de alcance Adjacente contra ele têm desvantagem.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!Xk7RrgcEbAXU0GGa.niB0rmFDV8YnNWFJ"
+  },
+  {
+   "name": "Passada Metralhando",
+   "type": "feature",
+   "_id": "eI5vfAwNiRJmfJJI",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/t-47-airspeeder.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong>. O T-47 se move em linha para qualquer lugar em alcance Distante e faz um ataque contra todos os alvos em alcance Muito Próximo de seu trajeto. Os alvos contra os quais o T-47 tiver sucesso sofrem <strong>2d8+2</strong> de dano físico.</p>",
+    "resource": null,
+    "actions": {
+     "2TZdp6JrpYhLHY6d": {
+      "type": "attack",
+      "_id": "2TZdp6JrpYhLHY6d",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/t-47-airspeeder.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d8",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!Xk7RrgcEbAXU0GGa.eI5vfAwNiRJmfJJI"
+  },
+  {
+   "name": "Arpão e Cabo de Reboque",
+   "type": "feature",
+   "_id": "FtUCN5CbBluHhiJq",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/t-47-airspeeder.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Faça um ataque contra um caminhante ou outro alvo grande em alcance Próximo. Em um sucesso, o cabo envolve as pernas dele. Na próxima vez em que se mover, ele tropeça: marca 3 Pontos de Vida e fica Vulnerável até o fim da cena.</p>",
+    "resource": null,
+    "actions": {
+     "ZGTC0yc5JOlo39JM": {
+      "type": "attack",
+      "_id": "ZGTC0yc5JOlo39JM",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/t-47-airspeeder.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [
+       {
+        "_id": "oZkTlBQTlU0RUiVg",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Arpão e Cabo de Reboque",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/t-47-airspeeder.webp",
+     "_id": "oZkTlBQTlU0RUiVg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "vulnerable"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!Xk7RrgcEbAXU0GGa.FtUCN5CbBluHhiJq.oZkTlBQTlU0RUiVg"
+    }
+   ],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!Xk7RrgcEbAXU0GGa.FtUCN5CbBluHhiJq"
+  },
+  {
+   "name": "Romper Contato",
+   "type": "feature",
+   "_id": "diHd0o3t4tNKTZsr",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/t-47-airspeeder.webp",
+   "system": {
+    "description": "<p>Quando o T-47 sofrer dano, <strong>marque um Estresse</strong> para sair do alcance de todos os PJs. Ele volta no próximo holofote dele.</p>",
+    "resource": null,
+    "actions": {
+     "bsNJpQg74NQsuxP7": {
+      "type": "effect",
+      "_id": "bsNJpQg74NQsuxP7",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/t-47-airspeeder.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!Xk7RrgcEbAXU0GGa.diHd0o3t4tNKTZsr"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Airspeeder T-47",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/t-47-airspeeder.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/t-47-airspeeder.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "vehicle": true,
+   "seenIn": "The Empire Strikes Back · Legion"
+  }
+ },
+ "_key": "!actors!Xk7RrgcEbAXU0GGa",
+ "effects": []
+}

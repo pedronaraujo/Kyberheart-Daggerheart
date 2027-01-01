@@ -1,0 +1,403 @@
+{
+ "_id": "4P6OBmJFdEdwVF1t",
+ "name": "Veterano Rebelde",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-veteran.webp",
+ "folder": "BdaQGX3cPmjjx1pS",
+ "sort": 2200,
+ "system": {
+  "description": "<p>Um sobrevivente de Yavin, Hoth e Endor, mais firme e mais difícil de matar que a maioria dos soldados ao redor.</p><p><em>Visto em: The Empire Strikes Back · Legion</em></p>",
+  "motivesAndTactics": "Manter-se firme, assumir o tiro difícil, proteger os recrutas novatos",
+  "type": "standard",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 14,
+  "notes": "",
+  "damageThresholds": {
+   "major": 10,
+   "severe": 19
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 6
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "sKVNFoDgYlhgIK2S": {
+    "name": "Guerra Civil Galáctica",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Rifle Blaster A280",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-veteran.webp",
+   "_id": "pyrUNVfhimNTaQZy",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 142,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Endurecido em Batalha",
+   "type": "feature",
+   "_id": "LHYFbdwd8d7KY0WH",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-veteran.webp",
+   "system": {
+    "description": "<p>O Veterano não pode ser empurrado para trás nem Imobilizado, e os ataques dele ignoram a desvantagem causada pela cobertura do alvo.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!4P6OBmJFdEdwVF1t.LHYFbdwd8d7KY0WH"
+  },
+  {
+   "name": "Fogo de Cobertura",
+   "type": "feature",
+   "_id": "77wE8Sj8iwHDz5T6",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-veteran.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong>. Faça um ataque padrão. Até o Veterano receber o holofote novamente, ataques de alcance Distante ou além contra aliados em alcance Próximo dele têm desvantagem.</p>",
+    "resource": null,
+    "actions": {
+     "QiHF8k1b8a30WjRB": {
+      "type": "attack",
+      "_id": "QiHF8k1b8a30WjRB",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-veteran.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!4P6OBmJFdEdwVF1t.77wE8Sj8iwHDz5T6"
+  },
+  {
+   "name": "Mira Firme",
+   "type": "feature",
+   "_id": "mc3EnJhISiOSQj2c",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-veteran.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. O Veterano faz com vantagem um ataque padrão contra um alvo em alcance Muito Distante. Em um sucesso, cause <strong>3d8+3</strong> de dano físico em vez do dano normal.</p>",
+    "resource": null,
+    "actions": {
+     "X1PFgzY4jHFd4wFw": {
+      "type": "attack",
+      "_id": "X1PFgzY4jHFd4wFw",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-veteran.webp",
+      "range": "veryFar",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!4P6OBmJFdEdwVF1t.mc3EnJhISiOSQj2c"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Veterano Rebelde",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-veteran.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-veteran.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Empire Strikes Back · Legion"
+  }
+ },
+ "_key": "!actors!4P6OBmJFdEdwVF1t",
+ "effects": []
+}

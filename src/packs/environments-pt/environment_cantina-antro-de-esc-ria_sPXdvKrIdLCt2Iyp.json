@@ -1,0 +1,271 @@
+{
+ "_id": "sPXdvKrIdLCt2Iyp",
+ "name": "Cantina Antro de Escória",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 0,
+ "system": {
+  "potentialAdversaries": {
+   "Y6zMVZ3NleHa4dNP": {
+    "label": "Frequentadores",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.z1s6q4bvjFsHSj0G",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.5LuLe8UQSJFNqNQw"
+    ]
+   },
+   "qD427jihiFkHGeGR": {
+    "label": "Armas de Aluguel",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.7ZAafK2Bf031dVbQ",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.kkq5ckzbqcdlyhEE"
+    ]
+   }
+  },
+  "notes": "<p>Frequentadores (Contrabandista, Informante, Guarda Gamorreano como leão de chácara), Armas de Aluguel (Caçador de Recompensas, Assassino)</p>",
+  "difficulty": 10,
+  "tier": 1,
+  "description": "<p>Uma cantina escura e lotada onde espaciais, contrabandistas e gente pior vêm beber e fazer negócios.</p>",
+  "type": "social",
+  "impulses": "Oferecer trabalho e encrenca em igual medida, guardar segredos, acertar velhas contas",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 169,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Quais São as Novidades?",
+   "type": "feature",
+   "_id": "kFpBlVxnMVVtPB4m",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Um PJ pode perguntar ao barman ou aos clientes sobre notícias locais, boatos e trabalho com um Teste de Presença. Em um sucesso, ele escolhe dois dos detalhes abaixo, ou três em um sucesso crítico. Em uma falha, escolhe um e marca um Estresse.</p><ul><li>Um boato ligado ao antecedente de um PJ</li><li>Um serviço envolvendo uma ameaça ou oportunidade próxima</li><li>Uma nave ou um piloto para contratar</li><li>Um aviso sobre quem mais está na cidade <em>Quem sabe o quê? O que os frequentadores começam a dizer sobre os PJs?</em></li></ul>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!sPXdvKrIdLCt2Iyp.kFpBlVxnMVVtPB4m"
+  },
+  {
+   "name": "Apostas Altas",
+   "type": "feature",
+   "_id": "HgVuJ5yxscalmdPb",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Um PJ pode entrar num jogo de cartas ou dados com um Teste de Presença ou Instinto. Em um sucesso, ele ganha <strong>1d4</strong> punhados de créditos (<strong>2d4</strong> em um sucesso crítico). Em uma falha, perde um punhado de créditos ou marca um Estresse.</p><section class=\"secret\" id=\"secret-cjRL3gGPbjSjD2Pq\"><p><em>Quem está na mesa? Quem está trapaceando, e quem percebe?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!sPXdvKrIdLCt2Iyp.HgVuJ5yxscalmdPb"
+  },
+  {
+   "name": "Nada de Droides",
+   "type": "feature",
+   "_id": "F6VUUhEyW5OdxqKj",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>O barman se recusa a servir droides. PJs e companheiros droides têm desvantagem em Testes de Presença com os funcionários.</p><section class=\"secret\" id=\"secret-t510Z93Tb7RSXeO5\"><p><em>Por que o barman odeia droides? Quem concorda com ele?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!sPXdvKrIdLCt2Iyp.F6VUUhEyW5OdxqKj"
+  },
+  {
+   "name": "Estranho Encapuzado",
+   "type": "feature",
+   "_id": "3jxuBNDimhYkLCdj",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Revele um estranho observando os PJs de uma mesa reservada num canto escuro.</p><section class=\"secret\" id=\"secret-JsmeKrwM3hb2IRYz\"><p><em>O que querem? Há quanto tempo estão seguindo o grupo?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!sPXdvKrIdLCt2Iyp.3jxuBNDimhYkLCdj"
+  },
+  {
+   "name": "Blasters em Punho",
+   "type": "feature",
+   "_id": "hDmcZ6ENabAi60Nd",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para iniciar uma briga ou um tiroteio. Enquanto durar, um PJ que se mover pelo salão deve ter sucesso em um Teste de Agilidade ou Presença ou receber <strong>1d6+2</strong> de dano físico. Um PJ pode ativar esta característica ao provocar o cliente errado.</p><section class=\"secret\" id=\"secret-JWhqG3CuDEJtVDIq\"><p><em>Quem atirou primeiro? O que será preciso para parar isso antes que as autoridades cheguem?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "krNG709lbi7IHdRA": {
+      "type": "attack",
+      "_id": "krNG709lbi7IHdRA",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d6",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!sPXdvKrIdLCt2Iyp.hDmcZ6ENabAi60Nd"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Cantina Antro de Escória",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!sPXdvKrIdLCt2Iyp",
+ "effects": []
+}

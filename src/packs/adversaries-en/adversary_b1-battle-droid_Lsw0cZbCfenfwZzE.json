@@ -1,0 +1,314 @@
+{
+ "_id": "Lsw0cZbCfenfwZzE",
+ "name": "B1 Battle Droid",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/b1-battle-droid.webp",
+ "folder": "QN7HJprQxr838mdD",
+ "sort": 3600,
+ "system": {
+  "description": "<p>A thin, tan battle droid of the Separatist army: cheap, chatty, and deployed by the thousands.</p><p><em>Seen in: The Phantom Menace · The Clone Wars</em></p>",
+  "motivesAndTactics": "Follow programming, march in lines, overwhelm with numbers",
+  "type": "minion",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 9,
+  "notes": "",
+  "damageThresholds": {
+   "major": 0,
+   "severe": 0
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 1
+   },
+   "stress": {
+    "value": 0,
+    "max": 1
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "E-5 Blaster Rifle",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/b1-battle-droid.webp",
+   "_id": "WzW9aYrhlWBexClo",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": -2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": true,
+       "formula": "2"
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": null
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 147,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Minion (3)",
+   "type": "feature",
+   "_id": "Y8FJnFRhggMLhmEr",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/b1-battle-droid.webp",
+   "system": {
+    "description": "<p>The B1 is defeated when it takes any damage. For every 3 damage a PC deals to the B1, defeat an additional Minion within range the attack would succeed against.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!Lsw0cZbCfenfwZzE.Y8FJnFRhggMLhmEr"
+  },
+  {
+   "name": "Group Attack",
+   "type": "feature",
+   "_id": "IjIeahohNldzbNC5",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/b1-battle-droid.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all B1 Battle Droids within Far range of them. Those Minions make one shared attack roll. On a success, they deal 2 physical damage each. Combine this damage.</p>",
+    "resource": null,
+    "actions": {
+     "fBXKhWfDHa5KM0N7": {
+      "type": "attack",
+      "_id": "fBXKhWfDHa5KM0N7",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/b1-battle-droid.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": true,
+          "formula": "2"
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d6",
+         "bonus": null
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false,
+        "groupAttack": "far"
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!Lsw0cZbCfenfwZzE.IjIeahohNldzbNC5"
+  },
+  {
+   "name": "Fragile Programming",
+   "type": "feature",
+   "_id": "Ho8ZzBHUj6KwHkyH",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/b1-battle-droid.webp",
+   "system": {
+    "description": "<p>When an ion attack defeats a B1, it defeats one additional Minion.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!Lsw0cZbCfenfwZzE.Ho8ZzBHUj6KwHkyH"
+  }
+ ],
+ "prototypeToken": {
+  "name": "B1 Battle Droid",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/b1-battle-droid.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/b1-battle-droid.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "droid": true,
+   "seenIn": "The Phantom Menace · The Clone Wars"
+  }
+ },
+ "_key": "!actors!Lsw0cZbCfenfwZzE",
+ "effects": []
+}

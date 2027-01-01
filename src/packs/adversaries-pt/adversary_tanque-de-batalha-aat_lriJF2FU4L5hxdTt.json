@@ -1,0 +1,379 @@
+{
+ "_id": "lriJF2FU4L5hxdTt",
+ "name": "Tanque de Batalha AAT",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/aat-battle-tank.webp",
+ "folder": "QN7HJprQxr838mdD",
+ "sort": 4900,
+ "system": {
+  "description": "<p>Um tanque Separatista com repulsor de levitação, um canhão laser pesado e blindagem frontal espessa.</p><p><em>Visto em: The Phantom Menace · The Clone Wars</em></p>",
+  "motivesAndTactics": "Avançar, bombardear, esmagar a resistência",
+  "type": "bruiser",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 13,
+  "notes": "",
+  "damageThresholds": {
+   "major": 14,
+   "severe": 28
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 8
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Canhão Laser Pesado",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/aat-battle-tank.webp",
+   "_id": "MUe4roRN18RPaUHJ",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d12",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 149,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Frente Blindada",
+   "type": "feature",
+   "_id": "GqD1ceM7giBKvCfc",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/aat-battle-tank.webp",
+   "system": {
+    "description": "<p>Quando o AAT receber dano físico de uma arma de escala Pessoal, reduza-o em 4. Um atacante em alcance Adjacente atrás do tanque ignora essa redução.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Frente Blindada",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/aat-battle-tank.webp",
+     "_id": "dlVX0GDbcgdG0qYt",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "key": "system.resistance.physical.reduction",
+        "type": "add",
+        "value": 4,
+        "priority": null,
+        "phase": "initial"
+       }
+      ],
+      "duration": {
+       "description": "",
+       "type": ""
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!lriJF2FU4L5hxdTt.GqD1ceM7giBKvCfc.dlVX0GDbcgdG0qYt"
+    }
+   ],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!lriJF2FU4L5hxdTt.GqD1ceM7giBKvCfc"
+  },
+  {
+   "name": "Repulsor de Levitação",
+   "type": "feature",
+   "_id": "W3JWEaj0P9IHGjES",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/aat-battle-tank.webp",
+   "system": {
+    "description": "<p>O AAT ignora terreno difícil no solo.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!lriJF2FU4L5hxdTt.W3JWEaj0P9IHGjES"
+  },
+  {
+   "name": "Bombardear",
+   "type": "feature",
+   "_id": "xnbfReXaOiQvaKA1",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/aat-battle-tank.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Cada criatura em alcance Muito Próximo de um ponto em alcance Distante deve ter sucesso em um Teste de Reação de Agilidade (14) ou receber <strong>2d10+4</strong> de dano físico.</p>",
+    "resource": null,
+    "actions": {
+     "1Yv1988bbuCykqLY": {
+      "type": "attack",
+      "_id": "1Yv1988bbuCykqLY",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/aat-battle-tank.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d10",
+         "bonus": 4
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 14,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!lriJF2FU4L5hxdTt.xnbfReXaOiQvaKA1"
+  },
+  {
+   "name": "Veículo Terrestre",
+   "type": "feature",
+   "_id": "gfT4Lc4Ivqoqv69W",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/aat-battle-tank.webp",
+   "system": {
+    "description": "<p>Escala pessoal: as armas dos personagens o ferem normalmente, e ele não pode ser empurrado para trás. Veja Veículos Terrestres.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!lriJF2FU4L5hxdTt.gfT4Lc4Ivqoqv69W"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Tanque de Batalha AAT",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/aat-battle-tank.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/aat-battle-tank.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "vehicle": true,
+   "seenIn": "The Phantom Menace · The Clone Wars"
+  }
+ },
+ "_key": "!actors!lriJF2FU4L5hxdTt",
+ "effects": []
+}

@@ -1,0 +1,326 @@
+{
+ "_id": "C6AFwLUbbY0Fllt6",
+ "name": "Corrida na Trincheira",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "yCYOskAWLaP2LDRE",
+ "sort": 2100,
+ "system": {
+  "potentialAdversaries": {
+   "Gseqg5EdkaXeJxbB": {
+    "label": "Defesa da Estação",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.lKhUxdBHvZHX2Mdv",
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.upx4qPjd4c08qZek"
+    ]
+   }
+  },
+  "notes": "<p>Defesa da Estação (Esquadrilha de Caças TIE, Ás do TIE Advanced x1 como perseguidor)</p>",
+  "difficulty": 14,
+  "tier": 2,
+  "description": "<p>Um cânion estreito ao longo da superfície de uma gigantesca estação de batalha.</p>",
+  "type": "traversal",
+  "impulses": "Afunilar, punir, correr contra o tempo",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 176,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Canal Estreito",
+   "type": "feature",
+   "_id": "aNyzPwV14t9qKbhQ",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Naves na trincheira só podem estar em alcance Adjacente ou Muito Próximo umas das outras.</p><section class=\"secret\" id=\"secret-wvFC7gSeEAgLULZf\"><p><em>Quão apertada é a trincheira? Quem está voando como ala?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!C6AFwLUbbY0Fllt6.aNyzPwV14t9qKbhQ"
+  },
+  {
+   "name": "Atravessar o Corredor da Morte",
+   "type": "feature",
+   "_id": "dvdXkA92d3KjbahK",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Inicie uma contagem regressiva de progresso (6). Manobras e ataques bem-sucedidos a avançam. Em 0, a investida está completa e o alvo está na mira.</p><section class=\"secret\" id=\"secret-hEYpzd5I2Ycdplwt\"><p><em>Qual é o alvo? Quão pequeno ele é?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "G84kXU3grKaFtdGW": {
+      "type": "countdown",
+      "_id": "G84kXU3grKaFtdGW",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Atravessar o Corredor da Morte",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "6",
+         "current": 6,
+         "start": 6
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!C6AFwLUbbY0Fllt6.dvdXkA92d3KjbahK"
+  },
+  {
+   "name": "Caçada",
+   "type": "feature",
+   "_id": "FP3djhtE6SzX2FOz",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p>Quando a investida começar, inicie uma contagem regressiva de consequência (4). Ela avança cada vez que você ganha um Medo. Em 0, um Ás do TIE Advanced x1 surge atrás dos PJs.</p><section class=\"secret\" id=\"secret-goLf4XUuMtdiJvS9\"><p><em>Quem está pilotando? Quem ainda poderia vir ao resgate?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "ZI5uZpeYZ9byfq3z": {
+      "type": "countdown",
+      "_id": "ZI5uZpeYZ9byfq3z",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Caçada",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!C6AFwLUbbY0Fllt6.FP3djhtE6SzX2FOz"
+  },
+  {
+   "name": "Baterias de Torretas",
+   "type": "feature",
+   "_id": "lTqlEaHUHmKpGWDz",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Cada nave na trincheira precisa ter sucesso em um Teste de Reação de Agilidade ou sofrer <strong>2d6+3</strong> de dano físico.</p><section class=\"secret\" id=\"secret-jeEMYwRMNsL0inyU\"><p><em>Qual torreta está com os PJs na mira? O que acontece quando os disparos param?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "V3WWfnYARYcyQadu": {
+      "type": "attack",
+      "_id": "V3WWfnYARYcyQadu",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d6",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 14,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!C6AFwLUbbY0Fllt6.lTqlEaHUHmKpGWDz"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Corrida na Trincheira",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!C6AFwLUbbY0Fllt6",
+ "effects": []
+}

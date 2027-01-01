@@ -2,7 +2,7 @@
  "_id": "ZphREch9jzPnbt2N",
  "name": "Payback",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/payback.webp",
  "folder": "GQgm0cYLWac2s6fN",
  "sort": 74000,
  "system": {
@@ -54,7 +54,7 @@
      "amount": null
     },
     "name": "Mark 1 Stress: 1 token",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/payback.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -105,7 +105,7 @@
      "amount": null
     },
     "name": "Mark 1 Stress: 2 tokens",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/payback.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -156,7 +156,7 @@
      "amount": null
     },
     "name": "Mark 1 Stress: 3 tokens",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/payback.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -207,7 +207,7 @@
      "amount": null
     },
     "name": "Mark 1 Stress: 4 tokens",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/payback.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -243,7 +243,7 @@
  "effects": [
   {
    "name": "Payback",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/payback.webp",
    "transfer": false,
    "_id": "OqYkvdnorc96Ka9g",
    "type": "base",
@@ -287,7 +287,7 @@
   },
   {
    "name": "Payback",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/payback.webp",
    "transfer": false,
    "_id": "WP39am0TtpB9w2a1",
    "type": "base",
@@ -331,7 +331,7 @@
   },
   {
    "name": "Payback",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/payback.webp",
    "transfer": false,
    "_id": "hz9IijM3DGS3Nthi",
    "type": "base",
@@ -375,7 +375,7 @@
   },
   {
    "name": "Payback",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/payback.webp",
    "transfer": false,
    "_id": "I3XKvXNwbQ5Ntsf2",
    "type": "base",

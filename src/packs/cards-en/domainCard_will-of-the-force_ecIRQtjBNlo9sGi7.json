@@ -2,7 +2,7 @@
  "_id": "ecIRQtjBNlo9sGi7",
  "name": "Will of the Force",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/will-of-the-force.webp",
  "folder": "1eShWd6wVmDctBXw",
  "sort": 62000,
  "system": {
@@ -41,7 +41,7 @@
      "amount": null
     },
     "name": "Spend 5 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/will-of-the-force.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

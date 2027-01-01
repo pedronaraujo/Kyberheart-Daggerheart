@@ -1,0 +1,230 @@
+{
+ "_id": "MD5t0MBPRfFEvo1t",
+ "name": "Senate Chamber",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 1500,
+ "system": {
+  "potentialAdversaries": {
+   "NQHb19b3bpNNjbQp": {
+    "label": "The Chamber",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.l53mBusYlVxvcksb"
+    ]
+   },
+   "E36mehZ8KZpYJF8W": {
+    "label": "Security",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.hpJdsdh3OILQByeq",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.IK3Obv7HR57oLH75"
+    ]
+   },
+   "UVN8HTtK6Tpfvg5o": {
+    "label": "Hidden Threats",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.kkq5ckzbqcdlyhEE"
+    ]
+   }
+  },
+  "notes": "<p>The Chamber (Galactic Senator, Imperial Officer as an aide), Security (Senate Guard, Clone Trooper), Hidden Threats (Assassin)</p>",
+  "difficulty": 17,
+  "tier": 3,
+  "description": "<p>The great chamber of galactic government, where a single vote can save or doom a world.</p>",
+  "type": "social",
+  "impulses": "Delay, maneuver, play to the holocams",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 174,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Floor Debate",
+   "type": "feature",
+   "_id": "3HFSe0yLtlvNaOWc",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Swaying the chamber uses linked countdowns: Win the Vote (progress, 6) and The Vote Fails (consequence, 4). Presence and Knowledge Rolls during the debate advance both.</p><section class=\"secret\" id=\"secret-Z5NtCJOPAOr2caHV\"><p><em>What’s being voted on? Who controls the swing votes?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!MD5t0MBPRfFEvo1t.3HFSe0yLtlvNaOWc"
+  },
+  {
+   "name": "Backroom Deals",
+   "type": "feature",
+   "_id": "Q4G18sZTmeeqRlqT",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Outside the chamber, a PC can make a Presence Roll to strike a deal. On a success, they gain advantage on one roll during the debate, and a favor is now owed.</p><section class=\"secret\" id=\"secret-RvW4QhO8C0Y12gD1\"><p><em>What’s the price of that support?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!MD5t0MBPRfFEvo1t.Q4G18sZTmeeqRlqT"
+  },
+  {
+   "name": "Holocams Everywhere",
+   "type": "feature",
+   "_id": "NGHQPq0smcap6ozK",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Anything dramatic here is broadcast across the galaxy, and a PC’s public reputation shifts with what they do. If your table tracks Heat, anything done here against the Pursuer is done in the open: mark 2 Heat instead of 1.</p><section class=\"secret\" id=\"secret-z8tJCDDdbdeGG29B\"><p><em>Who’s watching the broadcast?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!MD5t0MBPRfFEvo1t.NGHQPq0smcap6ozK"
+  },
+  {
+   "name": "Procedural Delay",
+   "type": "feature",
+   "_id": "MoMGBYUtNEONW3QG",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>A rival senator calls for a committee review, stalling the vote while the opposition regroups.</p><section class=\"secret\" id=\"secret-WC0KlSZlU0N2S3w6\"><p><em>Who benefits from the delay?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!MD5t0MBPRfFEvo1t.MoMGBYUtNEONW3QG"
+  },
+  {
+   "name": "Assassin in the Gallery",
+   "type": "feature",
+   "_id": "N2gyh4ZQwyE5bapS",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong> to reveal an Assassin taking aim from the gallery.</p><section class=\"secret\" id=\"secret-NJIcVmZoJ0PLZYHr\"><p><em>Who’s the target? Who hired them?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "W8r5gocldp6ojq6A": {
+      "type": "effect",
+      "_id": "W8r5gocldp6ojq6A",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!MD5t0MBPRfFEvo1t.N2gyh4ZQwyE5bapS"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Senate Chamber",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!MD5t0MBPRfFEvo1t",
+ "effects": []
+}

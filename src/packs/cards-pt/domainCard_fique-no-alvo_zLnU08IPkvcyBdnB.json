@@ -2,7 +2,7 @@
  "_id": "zLnU08IPkvcyBdnB",
  "name": "Fique no Alvo",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/stay-on-target.webp",
  "folder": "GQgm0cYLWac2s6fN",
  "sort": 66000,
  "system": {
@@ -32,7 +32,7 @@
      "amount": null
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/stay-on-target.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

@@ -2,7 +2,7 @@
  "_id": "VZRjY4LLcDv60JOQ",
  "name": "No Fim das Forças",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/running-on-fumes.webp",
  "folder": "ypeZasTWvSeVcVJY",
  "sort": 144000,
  "system": {
@@ -57,7 +57,7 @@
     ]
    },
    "_id": "GZFNJktLtmdI4qPI",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/running-on-fumes.webp",
    "disabled": false,
    "duration": {
     "value": null,

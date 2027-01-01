@@ -2,7 +2,7 @@
  "_id": "B33BSi9XfaxGmmtg",
  "name": "Descontrole",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/berserk.webp",
  "folder": "VI57ET7E500c8AA7",
  "sort": 15000,
  "system": {
@@ -37,7 +37,7 @@
      "amount": null
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/berserk.webp",
     "range": "self",
     "baseAction": false,
     "originItem": {
@@ -64,7 +64,7 @@
  "effects": [
   {
    "name": "Descontrole",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/berserk.webp",
    "transfer": false,
    "_id": "NeTbnsRosP6SfkLz",
    "type": "base",

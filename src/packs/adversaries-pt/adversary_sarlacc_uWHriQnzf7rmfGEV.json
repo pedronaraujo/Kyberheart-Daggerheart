@@ -1,0 +1,520 @@
+{
+ "_id": "uWHriQnzf7rmfGEV",
+ "name": "Sarlacc",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "phvZn34harWuKggN",
+ "sort": 8200,
+ "system": {
+  "description": "<p>Um enorme onívoro enterrado, cuja bocarra com bico e tentáculos esperam no fundo de um fosso de areia para digerir as vítimas ao longo de mil anos.</p><p><em>Visto em: Return of the Jedi</em></p>",
+  "motivesAndTactics": "Esperar, agarrar, puxar para baixo, engolir",
+  "type": "solo",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 17,
+  "notes": "",
+  "damageThresholds": {
+   "major": 22,
+   "severe": 40
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 10
+   },
+   "stress": {
+    "value": 0,
+    "max": 5
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Tentáculos",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "_id": "2edyP6b1Q5gaCqFo",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "close",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 3,
+      "dice": "d10",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 158,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Implacável (2)",
+   "type": "feature",
+   "_id": "ZHs1lrkxW2o6UUXc",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p>O Sarlacc pode receber o holofote até duas vezes por turno do Mestre. Gaste Medo normalmente para colocar o holofote nele.</p>",
+    "resource": null,
+    "actions": {
+     "XTjmNpdHvnvHVgTt": {
+      "type": "effect",
+      "_id": "XTjmNpdHvnvHVgTt",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mais um Foco",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!uWHriQnzf7rmfGEV.ZHs1lrkxW2o6UUXc"
+  },
+  {
+   "name": "Enraizado",
+   "type": "feature",
+   "_id": "BaF9ZNBQenjEht3r",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p>O Sarlacc não pode se mover. Apenas a bocarra, no centro do fosso, recebe dano total. Ataques contra os tentáculos causam metade do dano.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!uWHriQnzf7rmfGEV.BaF9ZNBQenjEht3r"
+  },
+  {
+   "name": "Areias Movediças",
+   "type": "feature",
+   "_id": "coIxZl34eUIfTqK5",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p>Na primeira vez que o Sarlacc receber o holofote em cada turno do Mestre, cada criatura em alcance Próximo da bocarra desliza para o alcance Muito Próximo, a menos que tenha sucesso em um Teste de Reação de Agilidade (15).</p>",
+    "resource": null,
+    "actions": {
+     "EVVLzdgS632hoPKj": {
+      "type": "attack",
+      "_id": "EVVLzdgS632hoPKj",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Teste de Reação",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 15,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!uWHriQnzf7rmfGEV.coIxZl34eUIfTqK5"
+  },
+  {
+   "name": "Puxar para Baixo",
+   "type": "feature",
+   "_id": "8XppWFde3uqE54Bp",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p>Faça um ataque contra um alvo em alcance Próximo. Em um sucesso, cause <strong>3d10+4</strong> de dano físico e puxe o alvo para o alcance Muito Próximo da bocarra. O alvo fica Imobilizado até se soltar com um Teste de Força (17) bem-sucedido.</p>",
+    "resource": null,
+    "actions": {
+     "sTg1D0Z6dcQp9w15": {
+      "type": "attack",
+      "_id": "sTg1D0Z6dcQp9w15",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Atacar",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "25Qg5ig1NcXrutsM",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d10",
+         "bonus": 4
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Puxar para Baixo",
+     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+     "_id": "25Qg5ig1NcXrutsM",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "restrained"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!uWHriQnzf7rmfGEV.8XppWFde3uqE54Bp.25Qg5ig1NcXrutsM"
+    }
+   ],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!uWHriQnzf7rmfGEV.8XppWFde3uqE54Bp"
+  },
+  {
+   "name": "Engolir",
+   "type": "feature",
+   "_id": "vf6ElTMrd0C9pP1k",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Uma criatura Imobilizada em alcance Muito Próximo é engolida. Na primeira vez que o Sarlacc receber o holofote em cada turno do Mestre posterior, ela marca um Ponto de Vida. O Sarlacc a cospe quando receber dano Maior ou superior, ou quando um explosivo for detonado em sua bocarra.</p>",
+    "resource": null,
+    "actions": {
+     "H7XNC83R4FGciROX": {
+      "type": "effect",
+      "_id": "H7XNC83R4FGciROX",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!uWHriQnzf7rmfGEV.vf6ElTMrd0C9pP1k"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Sarlacc",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "Return of the Jedi"
+  }
+ },
+ "_key": "!actors!uWHriQnzf7rmfGEV",
+ "effects": []
+}

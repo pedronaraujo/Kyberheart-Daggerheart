@@ -2,7 +2,7 @@
  "_id": "i0V8gQcoJAbPcICG",
  "name": "Predator’s Instinct",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/predators-instinct.webp",
  "folder": "5ZsNnxr1bbEddDFG",
  "sort": 87000,
  "system": {
@@ -41,7 +41,7 @@
      "amount": null
     },
     "name": "Spend 2 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/predators-instinct.webp",
     "range": "",
     "triggers": [],
     "baseAction": false,

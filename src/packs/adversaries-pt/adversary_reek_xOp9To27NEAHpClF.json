@@ -1,0 +1,378 @@
+{
+ "_id": "xOp9To27NEAHpClF",
+ "name": "Reek",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "phvZn34harWuKggN",
+ "sort": 7800,
+ "system": {
+  "description": "<p>Um herbívoro de três chifres e couro grosso que a fome transformou em matador na arena de Geonosis.</p><p><em>Visto em: Attack of the Clones</em></p>",
+  "motivesAndTactics": "Investir, chifrar, pisotear, cismar com um só inimigo",
+  "type": "standard",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 13,
+  "notes": "",
+  "damageThresholds": {
+   "major": 10,
+   "severe": 20
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 6
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Chifres",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "_id": "l0AqcbICNgISXwwT",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 157,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Couro Grosso",
+   "type": "feature",
+   "_id": "hIzTnK33CVo75Jkv",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p>Quando o Reek receber dano físico, reduza-o em 2.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Couro Grosso",
+     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+     "_id": "ZF1xPkJNOl5t8O8M",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "key": "system.resistance.physical.reduction",
+        "type": "add",
+        "value": 2,
+        "priority": null,
+        "phase": "initial"
+       }
+      ],
+      "duration": {
+       "description": "",
+       "type": ""
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!xOp9To27NEAHpClF.hIzTnK33CVo75Jkv.ZF1xPkJNOl5t8O8M"
+    }
+   ],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!xOp9To27NEAHpClF.hIzTnK33CVo75Jkv"
+  },
+  {
+   "name": "Pode Ser Montado",
+   "type": "feature",
+   "_id": "CrtrWWIXtRONyyq2",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p>Um PJ que subir no Reek e tiver sucesso em um Teste de Instinto (15) o acalma e o monta até ele marcar o próximo Ponto de Vida. Enquanto estiver montado, pode usar uma ação para fazê-lo usar Carga com Chifres contra os alvos que escolher. Você rola os ataques dele.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!xOp9To27NEAHpClF.CrtrWWIXtRONyyq2"
+  },
+  {
+   "name": "Carga com Chifres",
+   "type": "feature",
+   "_id": "PeBR0qgwjcAKrg50",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para investir em linha reta até um ponto em alcance Próximo, fazendo um ataque contra todos os alvos no caminho. Os alvos em que o Reek tiver sucesso recebem <strong>2d10+3</strong> de dano físico e são arremessados para o alcance Próximo.</p>",
+    "resource": null,
+    "actions": {
+     "QfwqLx6DsIR6fYFe": {
+      "type": "attack",
+      "_id": "QfwqLx6DsIR6fYFe",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d10",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!xOp9To27NEAHpClF.PeBR0qgwjcAKrg50"
+  },
+  {
+   "name": "Obcecado",
+   "type": "feature",
+   "_id": "hCzDxCCgz7yjb8QQ",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "system": {
+    "description": "<p>Quando um PJ causar dano ao Reek, ele pode escolher esse PJ como sua obsessão. Os ataques dele contra esse PJ têm vantagem até a obsessão mudar.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!xOp9To27NEAHpClF.hCzDxCCgz7yjb8QQ"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Reek",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "Attack of the Clones"
+  }
+ },
+ "_key": "!actors!xOp9To27NEAHpClF",
+ "effects": []
+}

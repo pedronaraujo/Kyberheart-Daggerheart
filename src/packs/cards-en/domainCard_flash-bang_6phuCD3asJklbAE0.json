@@ -2,7 +2,7 @@
  "_id": "6phuCD3asJklbAE0",
  "name": "Flash Bang",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/flash-bang.webp",
  "folder": "GQgm0cYLWac2s6fN",
  "sort": 69000,
  "system": {
@@ -80,7 +80,7 @@
      "damageMod": "none"
     },
     "name": "Focus Roll",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/flash-bang.webp",
     "range": "close",
     "areas": [
      {
@@ -116,7 +116,7 @@
  "effects": [
   {
    "name": "Flash Bang",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/flash-bang.webp",
    "transfer": false,
    "_id": "AkbLC1A46gbxHcbv",
    "type": "base",

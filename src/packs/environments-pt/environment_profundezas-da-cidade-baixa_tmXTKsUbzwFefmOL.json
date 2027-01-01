@@ -1,0 +1,292 @@
+{
+ "_id": "tmXTKsUbzwFefmOL",
+ "name": "Profundezas da Cidade Baixa",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 900,
+ "system": {
+  "potentialAdversaries": {
+   "JYEhBEfbbyHgZm8a": {
+    "label": "Gangues",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.bXfaQPfk60ZcFtEA",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.5LuLe8UQSJFNqNQw"
+    ]
+   },
+   "8CZQTSrZ7FjbhH8s": {
+    "label": "Caçadores",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.7ZAafK2Bf031dVbQ",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.kkq5ckzbqcdlyhEE"
+    ]
+   },
+   "GSm5uGwjjGVNL8i2": {
+    "label": "Pragas",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.e1r0SArmtrjPGHy0",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.mdf50osvrtJvw4xT"
+    ]
+   },
+   "TwBlPMzwagT8VA24": {
+    "label": "Moradores",
+    "adversaries": []
+   }
+  },
+  "notes": "<p>Gangues (Saqueadores Piratas como gangue de rua, Contrabandista), Caçadores (Assassino, Caçador de Recompensas), Pragas (Enxame de Mynocks, Dianoga), Moradores (Turba Enfurecida)</p>",
+  "difficulty": 14,
+  "tier": 2,
+  "description": "<p>Os níveis inferiores de um planeta-cidade, onde a luz do sol nunca chega e tudo pode ser comprado.</p>",
+  "type": "exploration",
+  "impulses": "Esconder os desesperados, atacar os perdidos, manter os níveis superiores na ignorância",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 172,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Níveis sem Fim",
+   "type": "feature",
+   "_id": "0FdHSvaiLfwtuOXV",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Encontrar um lugar específico exige um Teste de Instinto ou Conhecimento. Em uma falha, os PJs se perdem, e o Mestre faz um movimento.</p><section class=\"secret\" id=\"secret-psDGqjBYMEgJWufA\"><p><em>Que ponto de referência os moradores usam para se orientar?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!tmXTKsUbzwFefmOL.0FdHSvaiLfwtuOXV"
+  },
+  {
+   "name": "Mercado Negro",
+   "type": "feature",
+   "_id": "tSxG61Z33hMvC6rl",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Quase tudo está à venda aqui embaixo, inclusive mercadorias ilegais, pelo dobro do preço normal.</p><section class=\"secret\" id=\"secret-RVKp7FlAYum6aOVz\"><p><em>Quem manda no mercado? Quanto custa comprar o silêncio dessa gente?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!tmXTKsUbzwFefmOL.tSxG61Z33hMvC6rl"
+  },
+  {
+   "name": "Queda de Destroços",
+   "type": "feature",
+   "_id": "IBHQMJxufPSmUXdK",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Cada PJ embaixo dos destroços que caem precisa ter sucesso em um Teste de Reação de Agilidade ou sofrer <strong>2d8+2</strong> de dano físico.</p><section class=\"secret\" id=\"secret-sQGYe14mTzE5m4px\"><p><em>O que caiu, e foi mesmo um acidente?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "aHsmIdKFvmGRzOh7": {
+      "type": "attack",
+      "_id": "aHsmIdKFvmGRzOh7",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Teste de Reação",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d8",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 14,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!tmXTKsUbzwFefmOL.IBHQMJxufPSmUXdK"
+  },
+  {
+   "name": "Território de Gangue",
+   "type": "feature",
+   "_id": "jv4RnWTGYqpzEB4O",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Quando os PJs entrarem em território marcado, você pode <strong>gastar um Medo</strong> para que a gangue local exija um pedágio ou ataque com um grupo de Saqueadores Piratas por PJ (como membros da gangue).</p><section class=\"secret\" id=\"secret-ocaSQbnacrYX2HH4\"><p><em>Que símbolo marca o território deles? O que faria os PJs ganharem o respeito deles?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "CypUF1gQN5vSb08c": {
+      "type": "effect",
+      "_id": "CypUF1gQN5vSb08c",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!tmXTKsUbzwFefmOL.jv4RnWTGYqpzEB4O"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Profundezas da Cidade Baixa",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!tmXTKsUbzwFefmOL",
+ "effects": []
+}

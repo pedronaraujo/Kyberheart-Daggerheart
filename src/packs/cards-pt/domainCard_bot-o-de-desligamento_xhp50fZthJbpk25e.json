@@ -2,7 +2,7 @@
  "_id": "xhp50fZthJbpk25e",
  "name": "Botão de Desligamento",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/kill-switch.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 207000,
  "system": {
@@ -56,7 +56,7 @@
      "damageMod": "none"
     },
     "name": "Teste de Foco",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/kill-switch.webp",
     "range": "far",
     "baseAction": false,
     "originItem": {

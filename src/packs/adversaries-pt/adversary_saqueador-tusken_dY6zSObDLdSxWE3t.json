@@ -1,0 +1,348 @@
+{
+ "_id": "dY6zSObDLdSxWE3t",
+ "name": "Saqueador Tusken",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/tusken-raider.webp",
+ "folder": "phvZn34harWuKggN",
+ "sort": 7100,
+ "system": {
+  "description": "<p>Um nômade do deserto enfaixado e mascarado, ferozmente protetor das areias e da água escassa.</p><p><em>Visto em: A New Hope · The Mandalorian · The Book of Boba Fett</em></p>",
+  "motivesAndTactics": "Emboscar, defender o território, saquear, levar o que ficou desprotegido",
+  "type": "standard",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 6,
+   "severe": 12
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "o4ePPQkvxVff4IFk": {
+    "name": "Sobrevivência no Deserto",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Bastão Gaderffii",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/tusken-raider.webp",
+   "_id": "aKUrlV83dYkQMOcm",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 2
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 156,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Emboscada no Deserto",
+   "type": "feature",
+   "_id": "9Olfbbguk3Wsuwpt",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/tusken-raider.webp",
+   "system": {
+    "description": "<p>Em terreno desértico, o Tusken tem vantagem em ataques enquanto estiver Escondido.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!dY6zSObDLdSxWE3t.9Olfbbguk3Wsuwpt"
+  },
+  {
+   "name": "Rifle de Ciclo",
+   "type": "feature",
+   "_id": "S89FymQeqPKHxHcV",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/tusken-raider.webp",
+   "system": {
+    "description": "<p>Faça um ataque contra um alvo em alcance Muito Distante. Em um sucesso, cause <strong>1d8+3</strong> de dano físico.</p>",
+    "resource": null,
+    "actions": {
+     "ejoBceIGtf3cWcLC": {
+      "type": "attack",
+      "_id": "ejoBceIGtf3cWcLC",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Atacar",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/tusken-raider.webp",
+      "range": "veryFar",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!dY6zSObDLdSxWE3t.S89FymQeqPKHxHcV"
+  },
+  {
+   "name": "Assustado",
+   "type": "feature",
+   "_id": "1aNGJhoefSyrBj1I",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/tusken-raider.webp",
+   "system": {
+    "description": "<p>Quando um PJ tiver sucesso em um teste para assustar o Tusken, como imitando o chamado de um dragão krayt, o Tusken deve <strong>marcar um Estresse</strong> ou fugir da cena. <strong>Variante: Cavaleiro de Bantha.</strong> O cavaleiro pode se mover para qualquer ponto em alcance Distante quando receber o holofote, e seu Bastão Gaderffii causa <strong>1d12+3</strong> de dano físico.</p>",
+    "resource": null,
+    "actions": {
+     "NdcfBop8fJzaFCvZ": {
+      "type": "effect",
+      "_id": "NdcfBop8fJzaFCvZ",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/tusken-raider.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!dY6zSObDLdSxWE3t.1aNGJhoefSyrBj1I"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Saqueador Tusken",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/tusken-raider.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/tusken-raider.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "A New Hope · The Mandalorian · The Book of Boba Fett"
+  }
+ },
+ "_key": "!actors!dY6zSObDLdSxWE3t",
+ "effects": []
+}

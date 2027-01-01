@@ -2,7 +2,7 @@
  "_id": "0VLXIkK2nB5rcfXT",
  "name": "Ainda Não Acabou",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/not-done-yet.webp",
  "folder": "VI57ET7E500c8AA7",
  "sort": 14000,
  "system": {
@@ -70,7 +70,7 @@
      "useDefault": false
     },
     "name": "Recuperar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/not-done-yet.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

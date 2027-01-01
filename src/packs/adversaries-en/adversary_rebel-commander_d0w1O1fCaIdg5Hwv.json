@@ -1,0 +1,551 @@
+{
+ "_id": "d0w1O1fCaIdg5Hwv",
+ "name": "Rebel Commander",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-commander.webp",
+ "folder": "BdaQGX3cPmjjx1pS",
+ "sort": 2500,
+ "system": {
+  "description": "<p>A general of the Alliance who commands a whole base or ground assault from the front, steady while everything is falling apart.</p><p><em>Seen in: The Empire Strikes Back · Return of the Jedi · Legion</em></p>",
+  "motivesAndTactics": "Hold the base, order the evacuation, trade ground for time, never leave anyone behind",
+  "type": "leader",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 17,
+  "notes": "",
+  "damageThresholds": {
+   "major": 20,
+   "severe": 36
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 7
+   },
+   "stress": {
+    "value": 0,
+    "max": 5
+   }
+  },
+  "experiences": {
+   "XFGDMZZIV7zaA57u": {
+    "name": "Command",
+    "value": 3,
+    "description": ""
+   },
+   "KPsD0TWDPuW7xfQe": {
+    "name": "Rebel Strategy",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Blaster Pistol",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-commander.webp",
+   "_id": "q5XnEFhHdVTH9XKe",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 3,
+      "dice": "d8",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 143,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Move as a Unit",
+   "type": "feature",
+   "_id": "bBoKbOePWF58OzQc",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-commander.webp",
+   "system": {
+    "description": "<p><strong>Spend 2 Fear</strong> to spotlight up to five allies within Far range.</p>",
+    "resource": null,
+    "actions": {
+     "NFZ8lJKRdV9gmSqs": {
+      "type": "effect",
+      "_id": "NFZ8lJKRdV9gmSqs",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 2 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-commander.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!d0w1O1fCaIdg5Hwv.bBoKbOePWF58OzQc"
+  },
+  {
+   "name": "Coordinated Strike",
+   "type": "feature",
+   "_id": "BWMiaINMvw4zaBOO",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-commander.webp",
+   "system": {
+    "description": "<p><strong>Mark a Stress</strong> to choose a target within Very Far range. Until the Commander is next spotlighted, allies who attack that target have advantage, and the target can’t become Hidden.</p>",
+    "resource": null,
+    "actions": {
+     "PW4Yjrtbn4S8kwhA": {
+      "type": "effect",
+      "_id": "PW4Yjrtbn4S8kwhA",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-commander.webp",
+      "range": "veryFar",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!d0w1O1fCaIdg5Hwv.BWMiaINMvw4zaBOO"
+  },
+  {
+   "name": "Evacuation Order",
+   "type": "feature",
+   "_id": "BFTaabEZWNs48zXw",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-commander.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. Start a Countdown (4) for the evacuation. While it runs, allies within Far range of the Commander gain +2 to their Difficulty. When it triggers, the Commander and every ally still standing escape the scene.</p>",
+    "resource": null,
+    "actions": {
+     "4xN6zL8S7hXGIFfg": {
+      "type": "countdown",
+      "_id": "4xN6zL8S7hXGIFfg",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-commander.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Evacuation Order",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-commander.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!d0w1O1fCaIdg5Hwv.BFTaabEZWNs48zXw"
+  },
+  {
+   "name": "For the Rebellion",
+   "type": "feature",
+   "_id": "3kcbYynDfFqwmbt9",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-commander.webp",
+   "system": {
+    "description": "<p>When an ally within Far range is defeated, <strong>mark a Stress</strong> to have every other ally within Far range clear a Hit Point.</p>",
+    "resource": null,
+    "actions": {
+     "Yr4GczBsdVK0iHrr": {
+      "type": "healing",
+      "_id": "Yr4GczBsdVK0iHrr",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-commander.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "hitPoints": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "hitPoints",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!d0w1O1fCaIdg5Hwv.3kcbYynDfFqwmbt9"
+  },
+  {
+   "name": "Momentum",
+   "type": "feature",
+   "_id": "Zgk7wrW4sRgrNdNn",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-commander.webp",
+   "system": {
+    "description": "<p>When the Commander makes a successful attack against a PC, you gain a Fear.</p>",
+    "resource": null,
+    "actions": {
+     "cgDHMoJNm8hxnweJ": {
+      "type": "healing",
+      "_id": "cgDHMoJNm8hxnweJ",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gain 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-commander.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "fear": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "fear",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!d0w1O1fCaIdg5Hwv.Zgk7wrW4sRgrNdNn"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Rebel Commander",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-commander.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-commander.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Empire Strikes Back · Return of the Jedi · Legion"
+  }
+ },
+ "_key": "!actors!d0w1O1fCaIdg5Hwv",
+ "effects": []
+}

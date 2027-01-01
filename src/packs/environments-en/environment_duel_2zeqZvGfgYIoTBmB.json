@@ -1,0 +1,226 @@
+{
+ "_id": "2zeqZvGfgYIoTBmB",
+ "name": "Duel",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 1300,
+ "system": {
+  "potentialAdversaries": {
+   "5RVYDNPf1J69ngdE": {
+    "label": "Any duelist",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.l4nGWD8uByVKjVqT",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.7ZAafK2Bf031dVbQ",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.hgUDqgTaHamyVgkZ",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.JbokIm77dnMvxKtr",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.mSxI3cY38b3lBLyI",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.IZhjELOTdLPHItEh"
+    ]
+   }
+  },
+  "notes": "<p>Any duelist (Sith Acolyte, Sith Lord, Jedi Knight, MagnaGuard, Bounty Hunter, Elite Bounty Hunter)</p>",
+  "difficulty": 14,
+  "tier": 2,
+  "description": "<p>One adversary challenges a PC to single combat while the rest of the crew helps from the edges: blade to blade, or blaster to blaster at high noon.</p>",
+  "type": "event",
+  "impulses": "Single out a hero, goad them into overreaching, keep the others out of it",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 173,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Relative Strength",
+   "type": "feature",
+   "_id": "hn1IlaDvq27cn4h0",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>The Difficulty of this environment equals the challenger’s Difficulty.</p><section class=\"secret\" id=\"secret-QA8iFSUMaOKN7KoN\"><p><em>Who issues the challenge, and what are they fighting for?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!2zeqZvGfgYIoTBmB.hn1IlaDvq27cn4h0"
+  },
+  {
+   "name": "Challenge Accepted",
+   "type": "feature",
+   "_id": "UomNc20XTggu4ftZ",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>When an adversary challenges a PC to single combat, the PC chooses whether to accept. If they refuse, they mark a Stress and you gain a Fear. If they accept, start linked countdowns: Victory (progress, 6) and Defeat (consequence, 4), advanced by the challenged PC’s rolls. If Victory reaches 0 first, the PC wins and claims a favor or concession from the challenger. If Defeat reaches 0 first, the challenger wins and claims one from the PC.</p><section class=\"secret\" id=\"secret-GQYtsFp4K9zdqiA2\"><p><em>What does each side stand to win? Is this to the death, or to first blood?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!2zeqZvGfgYIoTBmB.UomNc20XTggu4ftZ"
+  },
+  {
+   "name": "Rules of Engagement",
+   "type": "feature",
+   "_id": "v5RZ17ycOOYsPeNy",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>During the duel, only the challenged PC makes action rolls. The rest of the crew helps from the sidelines: they can Help an Ally, make Reaction Rolls in the challenged PC’s Group Action Roll, and use features that don’t directly affect the challenger.</p><section class=\"secret\" id=\"secret-nRnTYg4jQZedlfpc\"><p><em>Where does the duel take place? How can the crew help without breaking the rules?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!2zeqZvGfgYIoTBmB.v5RZ17ycOOYsPeNy"
+  },
+  {
+   "name": "Dirty Tricks",
+   "type": "feature",
+   "_id": "i9h7FDbDJXdukIxA",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong> to have the challenger or one of their allies cheat: a hidden blaster, a Force shove toward a ledge, a sniper in the rafters. A PC who succeeds on an Instinct Reaction Roll spots it and can answer in kind.</p><section class=\"secret\" id=\"secret-6NIy0bb01jId0H20\"><p><em>What’s off-limits in this duel? Who’s willing to break the rules to win?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "XQFd6Uvf9Uu4RQlJ": {
+      "type": "attack",
+      "_id": "XQFd6Uvf9Uu4RQlJ",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "instinct",
+       "difficulty": 14,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!2zeqZvGfgYIoTBmB.i9h7FDbDJXdukIxA"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Duel",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!2zeqZvGfgYIoTBmB",
+ "effects": []
+}

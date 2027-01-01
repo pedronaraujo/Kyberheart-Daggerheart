@@ -2,7 +2,7 @@
  "_id": "HcLjMUMMFfiertTe",
  "name": "Esvaziar a Cantina",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/gunslinger.webp",
  "folder": "tKmqUlv9kG6gFOvp",
  "sort": 123,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/gunslinger.webp",
     "range": "close",
     "target": {
      "type": "any",

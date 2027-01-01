@@ -1,0 +1,519 @@
+{
+ "_id": "JbokIm77dnMvxKtr",
+ "name": "Cavaleiro Jedi",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-knight.webp",
+ "folder": "zKjEMQvNegbDSaws",
+ "sort": 5600,
+ "system": {
+  "description": "<p>Um Cavaleiro Jedi que se opõe ao grupo: um caçador de adeptos do lado sombrio, um rival da Ordem ou um Jedi que se perdeu no caminho.</p>",
+  "motivesAndTactics": "Defletir, desarmar, proteger os inocentes, encerrar a luta sem matar",
+  "type": "solo",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 17,
+  "notes": "",
+  "damageThresholds": {
+   "major": 20,
+   "severe": 34
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 9
+   },
+   "stress": {
+    "value": 0,
+    "max": 6
+   }
+  },
+  "experiences": {
+   "KDfSt84G1mcEVZRV": {
+    "name": "Formas de Sabre de Luz",
+    "value": 3,
+    "description": ""
+   },
+   "eJkjSLTYg1R2ZL7L": {
+    "name": "Sentido da Força",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Sabre de Luz",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-knight.webp",
+   "_id": "TMcmMSJt66OBjenO",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 5,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 3,
+      "dice": "d10",
+      "bonus": 5
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "magical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 151,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Implacável (3)",
+   "type": "feature",
+   "_id": "zBJVtk8eHHj3myRy",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-knight.webp",
+   "system": {
+    "description": "<p>O Jedi pode receber o holofote até três vezes por turno do Mestre. Gaste Medo normalmente para colocar o holofote nele.</p>",
+    "resource": null,
+    "actions": {
+     "ZJEen3AV6pCdWSVo": {
+      "type": "effect",
+      "_id": "ZJEen3AV6pCdWSVo",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "2",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mais um Foco",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-knight.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!JbokIm77dnMvxKtr.zBJVtk8eHHj3myRy"
+  },
+  {
+   "name": "Defletir",
+   "type": "feature",
+   "_id": "AOHtcWnaO7PogSKI",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-knight.webp",
+   "system": {
+    "description": "<p>Quando um ataque físico à distância mirar o Jedi, <strong>marque um Estresse</strong> e role um <strong>d6</strong>. Com um resultado de 4 ou mais, o ataque falha e, se o atacante estiver em alcance Próximo, ele recebe <strong>2d8+3</strong> de dano físico do próprio disparo defletido.</p>",
+    "resource": null,
+    "actions": {
+     "jdZj64c5sNh6Q4oO": {
+      "type": "attack",
+      "_id": "jdZj64c5sNh6Q4oO",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-knight.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!JbokIm77dnMvxKtr.AOHtcWnaO7PogSKI"
+  },
+  {
+   "name": "Empurrão da Força",
+   "type": "feature",
+   "_id": "knnjMUs92ISrsfd9",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-knight.webp",
+   "system": {
+    "description": "<p>Faça um ataque contra todos os alvos em alcance Próximo. Os alvos em que o Jedi tiver sucesso são arremessados para o alcance Distante e recebem <strong>3d6+3</strong> de dano da Força.</p>",
+    "resource": null,
+    "actions": {
+     "1Qa7WL6H8f2SsKPY": {
+      "type": "attack",
+      "_id": "1Qa7WL6H8f2SsKPY",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Atacar",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-knight.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d6",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "magical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!JbokIm77dnMvxKtr.knnjMUs92ISrsfd9"
+  },
+  {
+   "name": "Truque Mental",
+   "type": "feature",
+   "_id": "qM75SgBoCN2Duvd8",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-knight.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Um alvo em alcance Próximo deve ter sucesso em um Teste de Reação de Instinto (17) ou não poderá atacar o Jedi até o fim do próximo holofote dele ou até o Jedi atacá-lo. Droides são imunes.</p>",
+    "resource": null,
+    "actions": {
+     "BCazWVln6AC3Ngj5": {
+      "type": "attack",
+      "_id": "BCazWVln6AC3Ngj5",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-knight.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "instinct",
+       "difficulty": 17,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!JbokIm77dnMvxKtr.qM75SgBoCN2Duvd8"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Cavaleiro Jedi",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-knight.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-knight.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {}
+ },
+ "_key": "!actors!JbokIm77dnMvxKtr",
+ "effects": []
+}

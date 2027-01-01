@@ -1,0 +1,292 @@
+{
+ "_id": "tmXTKsUbzwFefmOL",
+ "name": "Undercity Depths",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 900,
+ "system": {
+  "potentialAdversaries": {
+   "JYEhBEfbbyHgZm8a": {
+    "label": "Gangs",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.bXfaQPfk60ZcFtEA",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.5LuLe8UQSJFNqNQw"
+    ]
+   },
+   "8CZQTSrZ7FjbhH8s": {
+    "label": "Hunters",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.7ZAafK2Bf031dVbQ",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.kkq5ckzbqcdlyhEE"
+    ]
+   },
+   "GSm5uGwjjGVNL8i2": {
+    "label": "Vermin",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.e1r0SArmtrjPGHy0",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.mdf50osvrtJvw4xT"
+    ]
+   },
+   "TwBlPMzwagT8VA24": {
+    "label": "Residents",
+    "adversaries": []
+   }
+  },
+  "notes": "<p>Gangs (Pirate Raiders as a street gang, Smuggler), Hunters (Assassin, Bounty Hunter), Vermin (Mynock Swarm, Dianoga), Residents (Angry Mob)</p>",
+  "difficulty": 14,
+  "tier": 2,
+  "description": "<p>The lower levels of a city-planet, where sunlight never reaches and anything can be bought.</p>",
+  "type": "exploration",
+  "impulses": "Hide the desperate, prey on the lost, keep the upper levels ignorant",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 172,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Endless Levels",
+   "type": "feature",
+   "_id": "0FdHSvaiLfwtuOXV",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Finding a specific place requires an Instinct or Knowledge Roll. On a failure, the PCs get lost, and the GM makes a move.</p><section class=\"secret\" id=\"secret-psDGqjBYMEgJWufA\"><p><em>What landmark do locals use to find their way?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!tmXTKsUbzwFefmOL.0FdHSvaiLfwtuOXV"
+  },
+  {
+   "name": "Black Market",
+   "type": "feature",
+   "_id": "tSxG61Z33hMvC6rl",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Almost anything is for sale down here, including illegal goods, at double the usual price.</p><section class=\"secret\" id=\"secret-RVKp7FlAYum6aOVz\"><p><em>Who runs the market? What does it cost to buy their silence?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!tmXTKsUbzwFefmOL.tSxG61Z33hMvC6rl"
+  },
+  {
+   "name": "Falling Debris",
+   "type": "feature",
+   "_id": "IBHQMJxufPSmUXdK",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Each PC beneath falling debris must succeed on an Agility Reaction Roll or take <strong>2d8+2</strong> physical damage.</p><section class=\"secret\" id=\"secret-sQGYe14mTzE5m4px\"><p><em>What fell, and was it an accident?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "aHsmIdKFvmGRzOh7": {
+      "type": "attack",
+      "_id": "aHsmIdKFvmGRzOh7",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reaction Roll",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d8",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 14,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!tmXTKsUbzwFefmOL.IBHQMJxufPSmUXdK"
+  },
+  {
+   "name": "Gang Territory",
+   "type": "feature",
+   "_id": "jv4RnWTGYqpzEB4O",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>When the PCs cross into marked territory, you can <strong>spend a Fear</strong> to have the local gang demand a toll or attack with one Pirate Raiders group per PC (as gang members).</p><section class=\"secret\" id=\"secret-ocaSQbnacrYX2HH4\"><p><em>What symbol marks their turf? What would earn their respect?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "CypUF1gQN5vSb08c": {
+      "type": "effect",
+      "_id": "CypUF1gQN5vSb08c",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!tmXTKsUbzwFefmOL.jv4RnWTGYqpzEB4O"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Undercity Depths",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!tmXTKsUbzwFefmOL",
+ "effects": []
+}

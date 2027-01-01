@@ -1,0 +1,536 @@
+{
+ "_id": "hgUDqgTaHamyVgkZ",
+ "name": "Acólito Sith",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-acolyte.webp",
+ "folder": "zKjEMQvNegbDSaws",
+ "sort": 5500,
+ "system": {
+  "description": "<p>Um adepto do lado sombrio com um sabre de luz carmesim, que ataca das sombras para provar seu valor a um mestre.</p>",
+  "motivesAndTactics": "Emboscar, alimentar-se do medo, provar seu valor, tentar",
+  "type": "skulk",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 14,
+  "notes": "",
+  "damageThresholds": {
+   "major": 9,
+   "severe": 18
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {
+   "BEScbHu1MHWyn3dz": {
+    "name": "Furtividade",
+    "value": 2,
+    "description": ""
+   },
+   "E12pYJt8M2kTu4jc": {
+    "name": "Saber Sith",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Sabre de Luz",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-acolyte.webp",
+   "_id": "A3GJ6vtS2j2lYRFf",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d8",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "magical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 151,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Do Nada",
+   "type": "feature",
+   "_id": "SgLQfjNxkuNHSKF2",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-acolyte.webp",
+   "system": {
+    "description": "<p>O Acólito tem vantagem em ataques enquanto estiver Escondido.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!hgUDqgTaHamyVgkZ.SgLQfjNxkuNHSKF2"
+  },
+  {
+   "name": "Salto da Força",
+   "type": "feature",
+   "_id": "SmHGoP1F2s4ToLzS",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-acolyte.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para saltar até qualquer ponto em alcance Distante e então faça um ataque padrão.</p>",
+    "resource": null,
+    "actions": {
+     "v7KOtQF2D6UOnnoy": {
+      "type": "attack",
+      "_id": "v7KOtQF2D6UOnnoy",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-acolyte.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d8",
+         "bonus": 4
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "magical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!hgUDqgTaHamyVgkZ.SmHGoP1F2s4ToLzS"
+  },
+  {
+   "name": "Alimentar-se do Medo",
+   "type": "feature",
+   "_id": "jnooNdX6X5bNzK0X",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-acolyte.webp",
+   "system": {
+    "description": "<p>Quando um PJ em alcance Próximo marcar Estresse, o Acólito recupera um Estresse. <strong>Variante: Irmã da Noite.</strong> Troque Salto da Força por <strong>Magia Sombria</strong>.</p>",
+    "resource": null,
+    "actions": {
+     "GcfBAA5EEAwy3lek": {
+      "type": "healing",
+      "_id": "GcfBAA5EEAwy3lek",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Usar",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-acolyte.webp",
+      "range": "close",
+      "target": {
+       "type": "self",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!hgUDqgTaHamyVgkZ.jnooNdX6X5bNzK0X"
+  },
+  {
+   "name": "Magia Sombria",
+   "type": "feature",
+   "_id": "HI4IwgHtmHi0cmhy",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-acolyte.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Um alvo em alcance Distante deve ter sucesso em um Teste de Reação de Instinto (14) ou ficar temporariamente Vulnerável e marcar um Estresse.</p>",
+    "resource": null,
+    "actions": {
+     "U8k9zAf3Ydd1brWp": {
+      "type": "attack",
+      "_id": "U8k9zAf3Ydd1brWp",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-acolyte.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "PqCNkiQvT0yFotCy",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "instinct",
+       "difficulty": 14,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Magia Sombria",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-acolyte.webp",
+     "_id": "PqCNkiQvT0yFotCy",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "vulnerable"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!hgUDqgTaHamyVgkZ.HI4IwgHtmHi0cmhy.PqCNkiQvT0yFotCy"
+    }
+   ],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!hgUDqgTaHamyVgkZ.HI4IwgHtmHi0cmhy"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Acólito Sith",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-acolyte.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-acolyte.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {}
+ },
+ "_key": "!actors!hgUDqgTaHamyVgkZ",
+ "effects": []
+}

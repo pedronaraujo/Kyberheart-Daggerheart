@@ -2,7 +2,7 @@
  "_id": "qLKV7gptgC0F1zgS",
  "name": "Segurar a Barra",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/take-the-heat.webp",
  "folder": "Wb30ImlrhBYo46Uv",
  "sort": 117000,
  "system": {
@@ -32,7 +32,7 @@
      "amount": null
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/take-the-heat.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

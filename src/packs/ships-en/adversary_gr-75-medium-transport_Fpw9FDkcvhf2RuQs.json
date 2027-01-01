@@ -1,0 +1,242 @@
+{
+ "_id": "Fpw9FDkcvhf2RuQs",
+ "name": "GR-75 Medium Transport",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "47AEMRAdOt7OSCnT",
+ "sort": 1900,
+ "system": {
+  "description": "",
+  "motivesAndTactics": "",
+  "type": "standard",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 8,
+  "notes": "",
+  "damageThresholds": {
+   "major": 18,
+   "severe": 36
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 10
+   },
+   "stress": {
+    "value": 0,
+    "max": 5
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Attack",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "_id": "lajAQBi1n4Ddnn2I",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Evacuation Transport",
+   "type": "feature",
+   "_id": "vmKpbH3DQZ6RJ26W",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "sort": 0,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>Carries up to ninety passengers or a base’s worth of cargo.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "evacuation-transport"
+    }
+   },
+   "_key": "!actors.items!Fpw9FDkcvhf2RuQs.vmKpbH3DQZ6RJ26W"
+  }
+ ],
+ "prototypeToken": {
+  "name": "GR-75 Medium Transport",
+  "displayName": 30,
+  "actorLink": true,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "craft": {
+    "kind": "ship",
+    "scale": 2,
+    "speed": "slow",
+    "hyper": "4",
+    "seats": "",
+    "open": false,
+    "shields": {
+     "value": 0,
+     "max": 3
+    },
+    "stations": [
+     {
+      "role": "pilot",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "gunner",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "engineer",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "comms",
+      "fires": false,
+      "crew": ""
+     }
+    ],
+    "weapons": [
+     {
+      "name": "Laser Cannons",
+      "key": "laser-cannons",
+      "trait": "agility",
+      "range": "far",
+      "dice": "d8",
+      "bonus": 8,
+      "feats": []
+     }
+    ],
+    "down": {},
+    "upgrades": []
+   },
+   "scale": 2
+  },
+  "core": {
+   "sheetClass": "kyberheart-daggerheart.KyberheartCraftSheet"
+  }
+ },
+ "_key": "!actors!Fpw9FDkcvhf2RuQs",
+ "effects": []
+}

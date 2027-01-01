@@ -1,0 +1,456 @@
+{
+ "_id": "z1s6q4bvjFsHSj0G",
+ "name": "Guarda Gamorreano",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gamorrean-guard.webp",
+ "folder": "aUOPkRhiPaX6CUGz",
+ "sort": 6000,
+ "system": {
+  "description": "<p>Um guarda de palácio corpulento e grunhidor com um vibromachado, leal a quem quer que pague e alimente.</p><p><em>Visto em: Return of the Jedi</em></p>",
+  "motivesAndTactics": "Guardar a porta, esmagar, agarrar, comer",
+  "type": "bruiser",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 11,
+  "notes": "",
+  "damageThresholds": {
+   "major": 8,
+   "severe": 15
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 6
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Vibromachado",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gamorrean-guard.webp",
+   "_id": "4lQBR5f2tgCNzjuk",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d12",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 153,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Cabeça-Dura",
+   "type": "feature",
+   "_id": "91uNdtm8ODg3tGTc",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gamorrean-guard.webp",
+   "system": {
+    "description": "<p>O Gamorreano tem vantagem em Testes de Reação contra medo, enganação e efeitos de Presença.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!z1s6q4bvjFsHSj0G.91uNdtm8ODg3tGTc"
+  },
+  {
+   "name": "Golpe de Cima para Baixo",
+   "type": "feature",
+   "_id": "w2AQ5ZnxMO41Vo9l",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gamorrean-guard.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para atacar um alvo em alcance Adjacente. Em um sucesso, cause <strong>1d12+6</strong> de dano físico e o alvo fica temporariamente Vulnerável. <strong>Variante: Brigão Gamorreano.</strong> Um lutador de arena. Troque o vibromachado por uma clava (Adjacente, 1d10+4 fís) e adicione <strong>Agarrar</strong>.</p>",
+    "resource": null,
+    "actions": {
+     "JbnBDhrhFrY1jiB1": {
+      "type": "attack",
+      "_id": "JbnBDhrhFrY1jiB1",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gamorrean-guard.webp",
+      "range": "melee",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "Kh0BsAZUkeJHTDla",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d12",
+         "bonus": 6
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Golpe de Cima para Baixo",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gamorrean-guard.webp",
+     "_id": "Kh0BsAZUkeJHTDla",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "vulnerable"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!z1s6q4bvjFsHSj0G.w2AQ5ZnxMO41Vo9l.Kh0BsAZUkeJHTDla"
+    }
+   ],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!z1s6q4bvjFsHSj0G.w2AQ5ZnxMO41Vo9l"
+  },
+  {
+   "name": "Agarrar",
+   "type": "feature",
+   "_id": "T7ucsZrf7FMgZEHB",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gamorrean-guard.webp",
+   "system": {
+    "description": "<p>Faça um ataque contra um alvo em alcance Adjacente. Em um sucesso, o alvo fica Imobilizado até se soltar com um Teste de Força (12) bem-sucedido.</p>",
+    "resource": null,
+    "actions": {
+     "k8uhoflFweFMjlbv": {
+      "type": "attack",
+      "_id": "k8uhoflFweFMjlbv",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Atacar",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gamorrean-guard.webp",
+      "range": "melee",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "bgigcCVEi1UpiVIp",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Agarrar",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gamorrean-guard.webp",
+     "_id": "bgigcCVEi1UpiVIp",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "restrained"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!z1s6q4bvjFsHSj0G.T7ucsZrf7FMgZEHB.bgigcCVEi1UpiVIp"
+    }
+   ],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!z1s6q4bvjFsHSj0G.T7ucsZrf7FMgZEHB"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Guarda Gamorreano",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/gamorrean-guard.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/gamorrean-guard.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "Return of the Jedi"
+  }
+ },
+ "_key": "!actors!z1s6q4bvjFsHSj0G",
+ "effects": []
+}

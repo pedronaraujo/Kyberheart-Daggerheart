@@ -2,7 +2,7 @@
  "_id": "N3wOH5t68GpmJtzl",
  "name": "Duelist’s Focus",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/duelists-focus.webp",
  "folder": "VI57ET7E500c8AA7",
  "sort": 7000,
  "system": {
@@ -37,7 +37,7 @@
      "amount": 1
     },
     "name": "Use",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/duelists-focus.webp",
     "range": "self",
     "baseAction": false,
     "originItem": {
@@ -64,7 +64,7 @@
  "effects": [
   {
    "name": "Duelist’s Focus",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/duelists-focus.webp",
    "transfer": false,
    "_id": "s3N421BCfPHWFzo8",
    "type": "base",

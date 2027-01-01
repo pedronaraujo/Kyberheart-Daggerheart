@@ -2,7 +2,7 @@
  "_id": "HxKahzzeqWc1WcZ3",
  "name": "Sobrevivente",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/survivor.webp",
  "folder": "5ZsNnxr1bbEddDFG",
  "sort": 104000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/survivor.webp",
     "range": "close",
     "target": {
      "type": "any",

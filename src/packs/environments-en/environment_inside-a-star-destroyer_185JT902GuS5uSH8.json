@@ -1,0 +1,362 @@
+{
+ "_id": "185JT902GuS5uSH8",
+ "name": "Inside a Star Destroyer",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 1400,
+ "system": {
+  "potentialAdversaries": {
+   "yAHc9xSjaesnKe9W": {
+    "label": "Imperial Crew",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.mcyeXdDdHTXGPev2",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.W2688yepxDUHrHfz",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.l53mBusYlVxvcksb",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.HyCv0rG1tSoQXRBT",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.ItkFXMtSwgc5OanO"
+    ]
+   },
+   "IO7soTiddUkvIcZp": {
+    "label": "Dark Side",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.hgUDqgTaHamyVgkZ"
+    ]
+   },
+   "Cki77Fk0t34BLJy3": {
+    "label": "Droid Crew",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.CeSOPIwdBxcctblx",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.Lsw0cZbCfenfwZzE",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.mSxI3cY38b3lBLyI"
+    ]
+   }
+  },
+  "notes": "<p>Imperial Crew (Imperial Navy Trooper, Stormtrooper, Stormtrooper Sergeant, Imperial Officer, Imperial Royal Guard, Probe Droid), Dark Side (Sith Acolyte); aboard a Separatist cruiser, Droid Crew (B1 Battle Droid, B2 Super Battle Droid, MagnaGuard)</p>",
+  "difficulty": 17,
+  "tier": 3,
+  "description": "<p>A warship the size of a city, with miles of corridors, thousands of crew, and hangars full of fighters.</p>",
+  "type": "exploration",
+  "impulses": "Swallow intruders, mobilize thousands, crush resistance",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 174,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Miles of Corridors",
+   "type": "feature",
+   "_id": "s2vd40b42T4ltdWC",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Finding a destination without a map requires a Knowledge Roll. On a failure, the PCs end up on the wrong deck, facing a patrol.</p><section class=\"secret\" id=\"secret-iasCblSIWYo6mO48\"><p><em>What does the stolen map get wrong?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!185JT902GuS5uSH8.s2vd40b42T4ltdWC"
+  },
+  {
+   "name": "Borrowed Uniforms",
+   "type": "feature",
+   "_id": "kd25QYQUoqeKOqqm",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>PCs in stolen uniforms have advantage on Presence Rolls to avoid scrutiny, until they do something no crew member would.</p><section class=\"secret\" id=\"secret-VuOQWzOW9ccZbofy\"><p><em>Whose uniform is it?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!185JT902GuS5uSH8.kd25QYQUoqeKOqqm"
+  },
+  {
+   "name": "Tractor Beam Controls",
+   "type": "feature",
+   "_id": "r5FvEFU3PbGhxwMZ",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>A PC who reaches the remote terminal can disable the tractor beam with a Finesse or Knowledge Roll, freeing every ship in the hangar.</p><section class=\"secret\" id=\"secret-yrDQeLhqHKGiCTwV\"><p><em>How exposed is the terminal? How long until someone notices?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!185JT902GuS5uSH8.r5FvEFU3PbGhxwMZ"
+  },
+  {
+   "name": "Trash Compactor",
+   "type": "feature",
+   "_id": "auhhdMZTqU4V1Meo",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Trap the PCs in a compactor as its walls begin to close. Start a consequence countdown (3); at 0, each PC still inside takes <strong>3d10+1</strong> physical damage.</p><section class=\"secret\" id=\"secret-GVH9uOFyMKdiKlQU\"><p><em>How do they get the walls to stop? What else is in the water?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "VE5j3b3uVANpr5cC": {
+      "type": "attack",
+      "_id": "VE5j3b3uVANpr5cC",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Use",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d10",
+         "bonus": 1
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     },
+     "Qi3AcbnhWOuHG6wv": {
+      "type": "countdown",
+      "_id": "Qi3AcbnhWOuHG6wv",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Trash Compactor",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "3",
+         "current": 3,
+         "start": 3
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!185JT902GuS5uSH8.auhhdMZTqU4V1Meo"
+  },
+  {
+   "name": "Full Alert",
+   "type": "feature",
+   "_id": "r291YfingCeEJH22",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. Start a consequence countdown (4); at 0, the hangar’s blast doors close and the tractor beam terminal locks out, so Tractor Beam Controls can no longer be used. The PCs need another way off the ship: a different hangar, an escape pod, or the bridge itself.</p><section class=\"secret\" id=\"secret-l6KHsTxKt7icx5VL\"><p><em>Which way out is still open? Who has to stay behind to hold it?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "be1VFCXw7X0Wb9kP": {
+      "type": "countdown",
+      "_id": "be1VFCXw7X0Wb9kP",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Full Alert",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!185JT902GuS5uSH8.r291YfingCeEJH22"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Inside a Star Destroyer",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!185JT902GuS5uSH8",
+ "effects": []
+}

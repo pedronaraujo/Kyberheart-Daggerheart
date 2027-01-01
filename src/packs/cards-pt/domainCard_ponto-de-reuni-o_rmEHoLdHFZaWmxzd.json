@@ -2,7 +2,7 @@
  "_id": "rmEHoLdHFZaWmxzd",
  "name": "Ponto de Reunião",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/rally-point.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 29000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Recuperar (Estresse)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/rally-point.webp",
     "range": "close",
     "target": {
      "type": "any",
@@ -94,7 +94,7 @@
      "consumeOnSuccess": false
     },
     "name": "Recuperar (PV)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/rally-point.webp",
     "range": "close",
     "target": {
      "type": "any",

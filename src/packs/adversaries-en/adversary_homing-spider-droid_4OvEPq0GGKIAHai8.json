@@ -1,0 +1,359 @@
+{
+ "_id": "4OvEPq0GGKIAHai8",
+ "name": "Homing Spider Droid",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/homing-spider-droid.webp",
+ "folder": "QN7HJprQxr838mdD",
+ "sort": 5300,
+ "system": {
+  "description": "<p>A towering four-legged Separatist droid with a heavy laser able to fell gunships and walkers.</p><p><em>Seen in: Attack of the Clones · The Clone Wars</em></p>",
+  "motivesAndTactics": "Hold the high ground, shoot down gunships, crush infantry",
+  "type": "bruiser",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 17,
+  "notes": "",
+  "damageThresholds": {
+   "major": 22,
+   "severe": 38
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 8
+   },
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Heavy Laser",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/homing-spider-droid.webp",
+   "_id": "3nVHpJPiuYrpTR7Q",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryFar",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 3,
+      "dice": "d10",
+      "bonus": 5
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 150,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Armored Shell",
+   "type": "feature",
+   "_id": "1a6wgiYYGiEefPdG",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/homing-spider-droid.webp",
+   "system": {
+    "description": "<p>When the Homing Spider Droid takes physical damage, reduce it by 4. Damage to its exposed underside ignores this.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Armored Shell",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/homing-spider-droid.webp",
+     "_id": "fKn1mADUaBsHPYeG",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "key": "system.resistance.physical.reduction",
+        "type": "add",
+        "value": 4,
+        "priority": null,
+        "phase": "initial"
+       }
+      ],
+      "duration": {
+       "description": "",
+       "type": ""
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!4OvEPq0GGKIAHai8.1a6wgiYYGiEefPdG.fKn1mADUaBsHPYeG"
+    }
+   ],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!4OvEPq0GGKIAHai8.1a6wgiYYGiEefPdG"
+  },
+  {
+   "name": "Anti-Air Lock",
+   "type": "feature",
+   "_id": "LqS0qhjuMzLd8naI",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/homing-spider-droid.webp",
+   "system": {
+    "description": "<p>The Homing Spider Droid’s attacks against flying vehicles and gunships have advantage.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!4OvEPq0GGKIAHai8.LqS0qhjuMzLd8naI"
+  },
+  {
+   "name": "Sweeping Beam",
+   "type": "feature",
+   "_id": "E6241aeeKTRWTBWb",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/homing-spider-droid.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. Each creature in a line out to Far range must succeed on an Agility Reaction Roll (17) or take <strong>3d10+4</strong> physical damage.</p>",
+    "resource": null,
+    "actions": {
+     "OxmQdSDoOAfEXHrj": {
+      "type": "attack",
+      "_id": "OxmQdSDoOAfEXHrj",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/homing-spider-droid.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d10",
+         "bonus": 4
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 17,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!4OvEPq0GGKIAHai8.E6241aeeKTRWTBWb"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Homing Spider Droid",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/homing-spider-droid.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/homing-spider-droid.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "droid": true,
+   "seenIn": "Attack of the Clones · The Clone Wars"
+  }
+ },
+ "_key": "!actors!4OvEPq0GGKIAHai8",
+ "effects": []
+}

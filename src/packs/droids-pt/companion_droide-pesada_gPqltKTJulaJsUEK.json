@@ -1,0 +1,146 @@
+{
+ "_id": "gPqltKTJulaJsUEK",
+ "name": "Droide Pesada",
+ "type": "companion",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "AytS8gXMjeBf8N3t",
+ "sort": 300,
+ "system": {
+  "partner": null,
+  "evasion": 9,
+  "resources": {
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {
+   "RLGWSHZrQiKWjMAx": {
+    "name": "Bloqueando o Caminho",
+    "value": 2,
+    "description": "",
+    "core": true
+   },
+   "uRQwqkcS5iIqgJPr": {
+    "name": "Combate Corpo a Corpo",
+    "value": 2,
+    "description": "",
+    "core": true
+   }
+  },
+  "attack": {
+   "name": "Punhos Pesados",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "_id": "DaJvHuRVTkZgMXGm",
+   "systemPath": "attack",
+   "chatDisplay": false,
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": null
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   }
+  }
+ },
+ "items": [],
+ "prototypeToken": {
+  "name": "Pesada",
+  "displayName": 30,
+  "actorLink": true,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "droidc": {
+    "frame": "heavy",
+    "frameName": "Pesada",
+    "feature": "Porte Intimidador",
+    "text": "O dado de Ajuda dele é um d8 para intimidar e proteger.",
+    "upgrades": [],
+    "quirk": ""
+   }
+  },
+  "core": {
+   "sheetClass": "kyberheart-daggerheart.KyberheartDroidSheet"
+  }
+ },
+ "_key": "!actors!gPqltKTJulaJsUEK",
+ "effects": []
+}

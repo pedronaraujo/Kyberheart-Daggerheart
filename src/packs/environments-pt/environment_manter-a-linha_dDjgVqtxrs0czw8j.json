@@ -1,0 +1,165 @@
+{
+ "_id": "dDjgVqtxrs0czw8j",
+ "name": "Manter a Linha",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 600,
+ "system": {
+  "potentialAdversaries": {
+   "F9HmPxb6pirx2aEV": {
+    "label": "Quaisquer Lacaios e seus líderes",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.mcyeXdDdHTXGPev2",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.rULBAtbtLoKghp2T",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uEbPcfff0G9GPsOr",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uvucCPhw7GLdsg8Q",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.ZRs7dfOIf4ktRfRQ",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.Lsw0cZbCfenfwZzE",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.H78HCaiGzjgWay2Q",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.4LdlBs8F0Faztj0a"
+    ]
+   }
+  },
+  "notes": "<p>Quaisquer Lacaios e seus líderes (Esquadrão de Stormtroopers e Sargento Stormtrooper, Droides de Batalha B1 e Droide de Comando OOM, Esquadrão de Soldados Clones e Sargento Clone, Esquadrão de Soldados Rebeldes e Oficial Rebelde)</p>",
+  "difficulty": 11,
+  "tier": 1,
+  "description": "<p>A tripulação resiste a onda após onda de inimigos enquanto um aliado termina algo vital: invadir uma conexão, abrir uma porta blindada, erguer um escudo ou esperar o transporte de evacuação. Pode ser usado em qualquer lugar, em qualquer era.</p>",
+  "type": "event",
+  "impulses": "Lançar ondas contra a linha, nunca deixá-los respirar, ir para cima do Protegido",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 171,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Proteger o Protegido",
+   "type": "feature",
+   "_id": "a17PStjhmgA3Vxk0",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>A tripulação precisa proteger um PNJ, o Protegido, por tempo suficiente para que ele termine uma tarefa. Quando a cena começar, inicie uma contagem regressiva de progresso igual ao número de PJs. Ela avança em 1 cada vez que a tripulação derrota uma onda. Em 0, o Protegido termina a tarefa.</p><section class=\"secret\" id=\"secret-YLiJXF0V2MpXBs4W\"><p><em>Quem é o Protegido, e o que está tentando fazer? O que acontece se não conseguir terminar?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!dDjgVqtxrs0czw8j.a17PStjhmgA3Vxk0"
+  },
+  {
+   "name": "Não Vou Falhar",
+   "type": "feature",
+   "_id": "I9fWbpVVh2CLKJDh",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Quando a primeira onda aparecer, inicie uma contagem regressiva de consequência de Determinação igual ao número de PJs. Ataques contra o Protegido têm sucesso automaticamente e a avançam em 1. Em 0, o Protegido foge, cai ou é tirado da luta.</p><section class=\"secret\" id=\"secret-y6vFNhSGKGjGusbr\"><p><em>Por que essa tarefa importa tanto para o Protegido? O que poderia abalar seus nervos?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!dDjgVqtxrs0czw8j.I9fWbpVVh2CLKJDh"
+  },
+  {
+   "name": "Multidões em Enxame",
+   "type": "feature",
+   "_id": "LGyFIInfcvq4W8xw",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Todo adversário nesta cena ganha Implacável (2).</p><section class=\"secret\" id=\"secret-nTvXWsN3ErEUHcTd\"><p><em>De onde estão vindo todos eles? A tripulação consegue cortar o fluxo?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!dDjgVqtxrs0czw8j.LGyFIInfcvq4W8xw"
+  },
+  {
+   "name": "Ondas sobre Ondas",
+   "type": "feature",
+   "_id": "qZODbwxMRzjo9JvB",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Quando não houver adversários na cena, uma nova onda chega em alcance Distante do Protegido: dois Lacaios do patamar do grupo para cada PJ.</p><section class=\"secret\" id=\"secret-e8yDwgk8WXZi11lb\"><p><em>O que cada nova onda traz que a anterior não trazia?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!dDjgVqtxrs0czw8j.qZODbwxMRzjo9JvB"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Manter a Linha",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!dDjgVqtxrs0czw8j",
+ "effects": []
+}

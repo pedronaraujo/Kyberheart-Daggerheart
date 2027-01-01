@@ -1,0 +1,291 @@
+{
+ "_id": "UKRFeGZODS7SxmL3",
+ "name": "Buzz Droid Swarm",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/buzz-droid-swarm.webp",
+ "folder": "QN7HJprQxr838mdD",
+ "sort": 3900,
+ "system": {
+  "description": "<p>Spinning, saw-armed sabotage droids that latch onto starfighters and droids and cut them apart.</p><p><em>Seen in: Revenge of the Sith</em></p>",
+  "motivesAndTactics": "Latch on, cut wires, blind sensors, swarm machines",
+  "type": "horde",
+  "typeData": {
+   "type": "horde",
+   "hordeHP": 1,
+   "hordeDamage": "1d4+1"
+  },
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 5,
+   "severe": 10
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 2
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Cutting Arms",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/buzz-droid-swarm.webp",
+   "_id": "zQeFzdyVIvLTFYY1",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 147,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Horde (1d4+1)",
+   "type": "feature",
+   "_id": "hGIVW5PFljvAhPNY",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/buzz-droid-swarm.webp",
+   "system": {
+    "description": "<p>When the Swarm has marked half or more of its HP, its standard attack deals <strong>1d4+1</strong> physical damage instead.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Horde (1d4+1)",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/buzz-droid-swarm.webp",
+     "_id": "EuVFLs5Hhi4QUFYb",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "type": "standardAttack",
+        "value": {
+         "name": "",
+         "damageTypes": [],
+         "attackRange": null,
+         "trait": null,
+         "damageFormula": "@system.typeData.hordeDamage",
+         "img": null
+        },
+        "priority": 0,
+        "phase": "initial"
+       }
+      ],
+      "duration": {
+       "description": "",
+       "type": ""
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": [
+       {
+        "type": "dataCompare",
+        "key": "system.resources.hitPoints.value",
+        "comparator": "greaterEquals",
+        "value": "@system.resources.hitPoints.max / 2"
+       }
+      ]
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!UKRFeGZODS7SxmL3.hGIVW5PFljvAhPNY.EuVFLs5Hhi4QUFYb"
+    }
+   ],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!UKRFeGZODS7SxmL3.hGIVW5PFljvAhPNY"
+  },
+  {
+   "name": "Saboteurs",
+   "type": "feature",
+   "_id": "qbbEPWyjCJP7kqhz",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/buzz-droid-swarm.webp",
+   "system": {
+    "description": "<p>The Swarm’s attacks against droids, vehicles, and ships deal an extra <strong>1d6</strong> damage.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!UKRFeGZODS7SxmL3.qbbEPWyjCJP7kqhz"
+  },
+  {
+   "name": "Latch On",
+   "type": "feature",
+   "_id": "DLsgjM7m5UoL8Wua",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/buzz-droid-swarm.webp",
+   "system": {
+    "description": "<p>When the Swarm makes a successful attack against a droid, vehicle, or ship, it clings to it. The target marks a Stress each time the Swarm is spotlighted until someone knocks it loose with a successful attack.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!UKRFeGZODS7SxmL3.DLsgjM7m5UoL8Wua"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Buzz Droid Swarm",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/buzz-droid-swarm.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/buzz-droid-swarm.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "droid": true,
+   "seenIn": "Revenge of the Sith"
+  }
+ },
+ "_key": "!actors!UKRFeGZODS7SxmL3",
+ "effects": []
+}

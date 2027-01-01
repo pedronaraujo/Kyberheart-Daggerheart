@@ -2,7 +2,7 @@
  "_id": "lEy6m9yWlH07b8fM",
  "name": "Ceasefire",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/ambassador.webp",
  "folder": "S2ewTxxoUZ52vUf5",
  "sort": 102,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend 3 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/ambassador.webp",
     "range": "",
     "target": {
      "type": "any",

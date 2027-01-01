@@ -1,0 +1,344 @@
+{
+ "_id": "ezz1MfTm014Ghb6q",
+ "name": "Duelo Vulcânico",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 1800,
+ "system": {
+  "potentialAdversaries": {
+   "couGFF84wtOyvLkm": {
+    "label": "Duelistas",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.gSazOZ0j6IBwS7W1",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.IZhjELOTdLPHItEh"
+    ]
+   },
+   "QzbcKr1C8Y7QxHtX": {
+    "label": "Remanescentes Separatistas",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.CeSOPIwdBxcctblx",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.mSxI3cY38b3lBLyI"
+    ]
+   }
+  },
+  "notes": "<p>Duelistas (Lorde Sith, Mestre Jedi), Remanescentes Separatistas (MagnaGuard, Superdroide de Batalha B2)</p>",
+  "difficulty": 20,
+  "tier": 4,
+  "description": "<p>Um duelo em um mundo de fogo e plataformas em colapso, entre velhos amigos ou rivais amargos. Para um duelo em qualquer outro lugar, use Duelo.</p>",
+  "type": "event",
+  "impulses": "Queimar, dividir, testar a determinação",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 175,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Rios de Fogo",
+   "type": "feature",
+   "_id": "3FPex3YNc1LwITRu",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Uma criatura que terminar seu movimento à beira da lava marca um Estresse. Uma criatura que cair nela precisa ter sucesso em um Teste de Reação de Agilidade ou sofrer <strong>4d10+10</strong> de dano físico.</p><section class=\"secret\" id=\"secret-IK08ZhK395GSmm2n\"><p><em>Quão perto está a beirada?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "sxmQGQwvRlze4ImJ": {
+      "type": "attack",
+      "_id": "sxmQGQwvRlze4ImJ",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Teste de Reação",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 4,
+         "dice": "d10",
+         "bonus": 10
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 20,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!ezz1MfTm014Ghb6q.3FPex3YNc1LwITRu"
+  },
+  {
+   "name": "Ondas de Calor",
+   "type": "feature",
+   "_id": "XUfRIhlulR1f3RqC",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Ataques à distância além do alcance Próximo têm desvantagem.</p><section class=\"secret\" id=\"secret-bwJ0zbNrbZmyErCO\"><p><em>O que se esconde na névoa de calor?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!ezz1MfTm014Ghb6q.XUfRIhlulR1f3RqC"
+  },
+  {
+   "name": "Terreno Elevado",
+   "type": "feature",
+   "_id": "BubrPZVaGVp2iHnx",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Uma criatura em terreno mais alto tem vantagem em testes de ataque contra uma criatura abaixo dela.</p><section class=\"secret\" id=\"secret-tb3AUp3BajufCZNi\"><p><em>Quem chega primeiro ao terreno elevado?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!ezz1MfTm014Ghb6q.BubrPZVaGVp2iHnx"
+  },
+  {
+   "name": "Plataformas em Colapso",
+   "type": "feature",
+   "_id": "Dby9bsNhzxzO57Au",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Cada criatura em uma plataforma que se quebra precisa ter sucesso em um Teste de Reação de Agilidade ou será levada para um ponto em alcance Distante e marcará um Estresse.</p><section class=\"secret\" id=\"secret-LtZbD6YCQJNazbfU\"><p><em>Para onde a plataforma está indo à deriva? Quem ficou em cima dela?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "78p6afoCs9ZRUUUM": {
+      "type": "attack",
+      "_id": "78p6afoCs9ZRUUUM",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 20,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!ezz1MfTm014Ghb6q.Dby9bsNhzxzO57Au"
+  },
+  {
+   "name": "Últimas Palavras",
+   "type": "feature",
+   "_id": "RQkAlXvAIfeydRif",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Quando um duelo aqui chegar ao fim, com um PJ ou um adversário importante marcando seu último Ponto de Vida, os dois lados podem falar uma última vez antes que o desfecho seja decidido.</p><section class=\"secret\" id=\"secret-GNtkda2Keumzv4vG\"><p><em>O que ficou por dizer entre eles? Ainda é possível voltar atrás?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!ezz1MfTm014Ghb6q.RQkAlXvAIfeydRif"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Duelo Vulcânico",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!ezz1MfTm014Ghb6q",
+ "effects": []
+}

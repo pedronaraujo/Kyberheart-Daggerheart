@@ -2,7 +2,7 @@
  "_id": "ruCgUJn9W5d5PGC3",
  "name": "Size Matters Not",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/size-matters-not.webp",
  "folder": "1eShWd6wVmDctBXw",
  "sort": 55000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Mark 2 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/size-matters-not.webp",
     "range": "far",
     "target": {
      "type": "any",

@@ -398,14 +398,15 @@ def gear():
     for i,x in enumerate(G['loot']): simple('loot','loot:'+x['name'],x,L,i,'loot')
     for i,x in enumerate(G['consumables']): simple('consumable','cons:'+x['name'],x,CO,i,'consumable')
     for i,x in enumerate(G['utility']+[{'name':'Syntherope (50 feet)','effect':''},{'name':'Basic Supplies','effect':''}]): simple('loot','util:'+x['name'],x,UT,i,'loot')
+exec(open('tools/build_actors.py').read())
 shutil.rmtree('src/packs',ignore_errors=True)
 for LANG in ('en','pt'):
     PK={};WID={};AID={};IID={};REPORT.clear();NOAUTO.clear()
-    gear();cards();heritage();classes()
+    NFE.clear(); gear();cards();heritage();classes();adversaries();environments();crafts();droids()
     for p,docs in PK.items():
         ids=[d['_id'] for d in docs]; assert len(ids)==len(set(ids)),(p,[x for x,c in collections.Counter(ids).items() if c>1])
         o=f'src/packs/{p}-{LANG}'; os.makedirs(o)
         for d in docs: json.dump(d,open(f"{o}/{d.get('type','x')}_{slug(strip(d['name']))[:40]}_{d['_id']}.json",'w'),ensure_ascii=False,indent=1)
-    if LANG=='en': print({p:len(d) for p,d in PK.items()},dict(REPORT)); print('sem acao:',[k.split(':',1)[1] for k in NOAUTO if k.startswith('card')])
+    if LANG=='en': print('caracteristicas de adversario',dict(NFE)); print({p:len(d) for p,d in PK.items()},dict(REPORT)); print('sem acao:',[k.split(':',1)[1] for k in NOAUTO if k.startswith('card')])
 json.dump({'weapon':{k:{'name':n,'text':G['features']['weapon'][n]} for k,n in CUSTOM['weapon'].items()},'armor':{k:{'name':n,'text':G['features']['armor'][n]} for k,n in CUSTOM['armor'].items()}},open('data/itemFeatures.json','w'),ensure_ascii=False,indent=1)
 json.dump(sorted(MISS),open('data/_faltando_pt.json','w'),ensure_ascii=False,indent=0); print('textos sem traducao:',len(MISS),sum(map(len,MISS)))

@@ -1,0 +1,272 @@
+{
+ "_id": "W2688yepxDUHrHfz",
+ "name": "Guarda Real Imperial",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-royal-guard.webp",
+ "folder": "uFs5EwQFHECPku7F",
+ "sort": 1300,
+ "system": {
+  "description": "<p>Um sentinela silencioso de manto e capacete carmesins, que jurou proteger o Imperador com a própria vida.</p><p><em>Visto em: Return of the Jedi · Revenge of the Sith</em></p>",
+  "motivesAndTactics": "Guardar o protegido, interceptar, nunca falar, nunca ceder",
+  "type": "standard",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 17,
+  "notes": "",
+  "damageThresholds": {
+   "major": 20,
+   "severe": 36
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 6
+   },
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {
+   "4ookysM7nYDoIfzf": {
+    "name": "Guarda-Costas",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Lança da Força",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-royal-guard.webp",
+   "_id": "dxkO9DnOXqFdg8dP",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryClose",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 3,
+      "dice": "d8",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 140,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Sentinela Silencioso",
+   "type": "feature",
+   "_id": "cT8byI3rPpksfX8R",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-royal-guard.webp",
+   "system": {
+    "description": "<p>O Guarda não pode ser intimidado, persuadido nem enganado. Testes de Presença contra ele falham automaticamente, a menos que envolvam o protegido dele.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!W2688yepxDUHrHfz.cT8byI3rPpksfX8R"
+  },
+  {
+   "name": "Lança Atordoante",
+   "type": "feature",
+   "_id": "LEJA1esYf3g1VJDi",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-royal-guard.webp",
+   "system": {
+    "description": "<p>Um alvo que marcar Pontos de Vida pelos ataques do Guarda fica temporariamente Vulnerável.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!W2688yepxDUHrHfz.LEJA1esYf3g1VJDi"
+  },
+  {
+   "name": "Escudo Juramentado",
+   "type": "feature",
+   "_id": "6Zxf4XySdWTgXPz3",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-royal-guard.webp",
+   "system": {
+    "description": "<p>Quando um aliado em alcance Muito Próximo for alvo de um ataque, <strong>marque um Estresse</strong> para se tornar o alvo no lugar dele.</p>",
+    "resource": null,
+    "actions": {
+     "dZgqGUAJmZ97qw3X": {
+      "type": "effect",
+      "_id": "dZgqGUAJmZ97qw3X",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-royal-guard.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!W2688yepxDUHrHfz.6Zxf4XySdWTgXPz3"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Guarda Real Imperial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-royal-guard.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/imperial-royal-guard.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "Return of the Jedi · Revenge of the Sith"
+  }
+ },
+ "_key": "!actors!W2688yepxDUHrHfz",
+ "effects": []
+}

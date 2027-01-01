@@ -1,0 +1,296 @@
+{
+ "_id": "0Tjz9PB4F1asto7b",
+ "name": "Perseguição de Speeders",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 800,
+ "system": {
+  "potentialAdversaries": {
+   "HzNrfC834cW28yPg": {
+    "label": "Perseguidores",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.olEfzCzzot9YkYav",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.1iL0TiVhu5DozZrv",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.7ZAafK2Bf031dVbQ"
+    ]
+   }
+  },
+  "notes": "<p>Perseguidores (Batedor Stormtrooper, Droide de Batalha em STAP, Caçador de Recompensas)</p>",
+  "difficulty": 14,
+  "tier": 2,
+  "description": "<p>Uma perseguição vertiginosa em motos speeder ou landspeeders por florestas, cânions ou pelo tráfego da cidade.</p>",
+  "type": "traversal",
+  "impulses": "Diminuir a distância, cortar o caminho, punir a hesitação",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 171,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "A Perseguição Começou",
+   "type": "feature",
+   "_id": "rDVSIfTVZhvuNlIU",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Inicie contagens regressivas vinculadas: Escapar (progresso, 6) e Pego (consequência, 4). Testes para dirigir, desviar ou revidar avançam as duas.</p><section class=\"secret\" id=\"secret-SPlSkssggFLi4xDz\"><p><em>Aonde os PJs estão tentando chegar? O que acontece se forem pegos?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!0Tjz9PB4F1asto7b.rDVSIfTVZhvuNlIU"
+  },
+  {
+   "name": "Passagem Estreita",
+   "type": "feature",
+   "_id": "chezRN55i1Ap4LOp",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Um PJ que atravesse uma abertura estreita com um Teste de Agilidade feito com desvantagem avança a contagem regressiva de Escapar em mais 2 em um sucesso.</p><section class=\"secret\" id=\"secret-tNhqsYyFUTZxU0WS\"><p><em>O que há do outro lado? Quem é louco o bastante para ir atrás?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!0Tjz9PB4F1asto7b.chezRN55i1Ap4LOp"
+  },
+  {
+   "name": "Jogar para Fora da Pista",
+   "type": "feature",
+   "_id": "a9DoqAfhZH3ykh2n",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Um PJ em alcance Muito Próximo de um perseguidor pode fazer um Teste de Força ou Agilidade para abalroá-lo. Em um sucesso, o perseguidor se espatifa e sai da perseguição.</p><section class=\"secret\" id=\"secret-kmvtDgjSk9qFit2t\"><p><em>Em que eles batem? Conseguem se levantar?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!0Tjz9PB4F1asto7b.a9DoqAfhZH3ykh2n"
+  },
+  {
+   "name": "Campo de Obstáculos",
+   "type": "feature",
+   "_id": "f5XgXAMAaVILQVa3",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p>Cada piloto precisa ter sucesso em um Teste de Reação de Agilidade ou sofrer <strong>2d6+3</strong> de dano físico.</p><section class=\"secret\" id=\"secret-AKvTTESokuWLCmDb\"><p><em>No que eles bateram? O veículo ainda está funcionando?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "3kQzJ8oucxAriDCk": {
+      "type": "attack",
+      "_id": "3kQzJ8oucxAriDCk",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Teste de Reação",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d6",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 14,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!0Tjz9PB4F1asto7b.f5XgXAMAaVILQVa3"
+  },
+  {
+   "name": "Mais Perseguidores",
+   "type": "feature",
+   "_id": "wJtmSVNiyMIxDSK5",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para trazer mais dois Batedores Stormtroopers ou Droides de Batalha em STAP para a perseguição em alcance Distante.</p><section class=\"secret\" id=\"secret-EOnlgQfOxs7ohcdU\"><p><em>Quem os chamou? Eles são mais rápidos que os PJs?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "Be7qgHfJok9LErhq": {
+      "type": "summon",
+      "_id": "Be7qgHfJok9LErhq",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.1iL0TiVhu5DozZrv",
+        "count": "2"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!0Tjz9PB4F1asto7b.wJtmSVNiyMIxDSK5"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Perseguição de Speeders",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!0Tjz9PB4F1asto7b",
+ "effects": []
+}

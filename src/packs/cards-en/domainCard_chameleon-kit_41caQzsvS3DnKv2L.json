@@ -2,7 +2,7 @@
  "_id": "41caQzsvS3DnKv2L",
  "name": "Chameleon Kit",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/chameleon-kit.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 164000,
  "system": {
@@ -61,7 +61,7 @@
      "damageMod": "none"
     },
     "name": "Object Mimicry",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/chameleon-kit.webp",
     "range": "self",
     "baseAction": false,
     "originItem": {
@@ -119,7 +119,7 @@
      "damageMod": "none"
     },
     "name": "Total Compromise",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/chameleon-kit.webp",
     "range": "close",
     "baseAction": false,
     "originItem": {
@@ -146,7 +146,7 @@
  "effects": [
   {
    "name": "Object Mimicry",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/chameleon-kit.webp",
    "transfer": false,
    "_id": "orVBEqgxc3eTt3L8",
    "type": "base",
@@ -182,7 +182,7 @@
   },
   {
    "name": "Total Compromise",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/chameleon-kit.webp",
    "transfer": false,
    "_id": "VBzkG2UgFJYX4Z0c",
    "type": "base",

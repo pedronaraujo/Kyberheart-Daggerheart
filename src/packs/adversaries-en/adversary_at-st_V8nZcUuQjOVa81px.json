@@ -1,0 +1,539 @@
+{
+ "_id": "V8nZcUuQjOVa81px",
+ "name": "AT-ST",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+ "folder": "uFs5EwQFHECPku7F",
+ "sort": 1100,
+ "system": {
+  "description": "<p>A two-legged scout walker, armed with blaster cannons and a grenade launcher, stalking through the battlefield.</p><p><em>Seen in: The Empire Strikes Back · Return of the Jedi · Rebels</em></p>",
+  "motivesAndTactics": "Advance, crush, flush out hiding infantry",
+  "type": "solo",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 15,
+  "notes": "",
+  "damageThresholds": {
+   "major": 14,
+   "severe": 28
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 9
+   },
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {
+   "L25eAPiYubdMlidt": {
+    "name": "Armored Patrol",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Twin Blaster Cannons",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "_id": "KcqH3hTUGnzNRw4a",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d12",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 139,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Relentless (2)",
+   "type": "feature",
+   "_id": "Y211FdHabprN7VYD",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "system": {
+    "description": "<p>The AT-ST can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight it.</p>",
+    "resource": null,
+    "actions": {
+     "i0YYW9k3SsLbVQeP": {
+      "type": "effect",
+      "_id": "i0YYW9k3SsLbVQeP",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spotlight Again",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!V8nZcUuQjOVa81px.Y211FdHabprN7VYD"
+  },
+  {
+   "name": "Ground Vehicle",
+   "type": "feature",
+   "_id": "t30jcNm10vG0kLSt",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "system": {
+    "description": "<p>Personal scale: characters’ weapons harm it normally, and it can’t be knocked back. See Ground Vehicles.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!V8nZcUuQjOVa81px.t30jcNm10vG0kLSt"
+  },
+  {
+   "name": "Tangle the Legs",
+   "type": "feature",
+   "_id": "JaS6He2ftdWg5tgU",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "system": {
+    "description": "<p>A PC who wraps the AT-ST’s legs with a cable, log, or similar and succeeds on a Strength or Finesse Roll makes it temporarily Restrained and Vulnerable.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!V8nZcUuQjOVa81px.JaS6He2ftdWg5tgU"
+  },
+  {
+   "name": "Hijack",
+   "type": "feature",
+   "_id": "44eXDj7pxcch6iKt",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "system": {
+    "description": "<p>Hijacking the AT-ST takes two successful Strength or Finesse Rolls against it: one to climb on, one to force the hatch. After the second, the crew is out of the fight and the walker is captured (see Converting a Captured Vehicle).</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!V8nZcUuQjOVa81px.44eXDj7pxcch6iKt"
+  },
+  {
+   "name": "Stomp",
+   "type": "feature",
+   "_id": "JfUrHzyOGc26dyqg",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "system": {
+    "description": "<p>Make an attack against a target within Melee range. On a success, deal <strong>2d10+2</strong> physical damage and make the target temporarily Vulnerable.</p>",
+    "resource": null,
+    "actions": {
+     "cD5XHmzyAzqzEcg4": {
+      "type": "attack",
+      "_id": "cD5XHmzyAzqzEcg4",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Attack",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+      "range": "melee",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "3u1b8bhQu44imp0C",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d10",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Stomp",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+     "_id": "3u1b8bhQu44imp0C",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "vulnerable"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!V8nZcUuQjOVa81px.JfUrHzyOGc26dyqg.3u1b8bhQu44imp0C"
+    }
+   ],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!V8nZcUuQjOVa81px.JfUrHzyOGc26dyqg"
+  },
+  {
+   "name": "Grenade Barrage",
+   "type": "feature",
+   "_id": "i4teetsrgSgDnuLY",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. Make an attack against all targets within Very Close range of a point within Far range. Targets the AT-ST succeeds against take <strong>2d8+3</strong> physical damage.</p>",
+    "resource": null,
+    "actions": {
+     "kTFSggExKJzuwuPe": {
+      "type": "attack",
+      "_id": "kTFSggExKJzuwuPe",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 500,
+   "_key": "!actors.items!V8nZcUuQjOVa81px.i4teetsrgSgDnuLY"
+  }
+ ],
+ "prototypeToken": {
+  "name": "AT-ST",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/at-st.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "vehicle": true,
+   "seenIn": "The Empire Strikes Back · Return of the Jedi · Rebels"
+  }
+ },
+ "_key": "!actors!V8nZcUuQjOVa81px",
+ "effects": []
+}

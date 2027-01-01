@@ -2,7 +2,7 @@
  "_id": "B639VFhUnUdSHDEM",
  "name": "Morador das Sombras",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/shadow-dweller.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 163000,
  "system": {
@@ -41,7 +41,7 @@
     "conditionals": []
    },
    "_id": "WDO7QjPPtUeO1yT8",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/shadow-dweller.webp",
    "disabled": true,
    "duration": {
     "value": null,
@@ -85,7 +85,7 @@
     "conditionals": []
    },
    "_id": "l5vSmk0lvf1eMoag",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/shadow-dweller.webp",
    "disabled": false,
    "duration": {
     "value": null,

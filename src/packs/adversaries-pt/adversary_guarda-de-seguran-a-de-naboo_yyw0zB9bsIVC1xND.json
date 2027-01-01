@@ -1,0 +1,291 @@
+{
+ "_id": "yyw0zB9bsIVC1xND",
+ "name": "Guarda de Segurança de Naboo",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/naboo-security-guard.webp",
+ "folder": "wuZY62djJgM6zOma",
+ "sort": 3000,
+ "system": {
+  "description": "<p>Um voluntário das Forças de Segurança Reais de Naboo, de jaqueta de couro acolchoada e quepe, que jurou proteger Theed e sua rainha.</p><p><em>Visto em: The Phantom Menace · Attack of the Clones</em></p>",
+  "motivesAndTactics": "Proteger o monarca, defender o palácio, subir a terreno elevado, recuar e reagrupar",
+  "type": "standard",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 11,
+  "notes": "",
+  "damageThresholds": {
+   "major": 6,
+   "severe": 11
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "4vJBYz00xQBLgcEw": {
+    "name": "Segurança do Palácio",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Blaster de Segurança S-5",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/naboo-security-guard.webp",
+   "_id": "rWwQKcduqAcj5QU9",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": 2
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 144,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Cabo de Ascensão",
+   "type": "feature",
+   "_id": "hezdTgPFVd2YT3mV",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/naboo-security-guard.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para disparar o cabo de gancho da S-5 e se mover para qualquer lugar em alcance Distante, subindo uma parede, atravessando um vão ou alcançando um parapeito.</p>",
+    "resource": null,
+    "actions": {
+     "QXl4HrSKUwGcSLyv": {
+      "type": "effect",
+      "_id": "QXl4HrSKUwGcSLyv",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/naboo-security-guard.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!yyw0zB9bsIVC1xND.hezdTgPFVd2YT3mV"
+  },
+  {
+   "name": "Proteger a Rainha",
+   "type": "feature",
+   "_id": "9myKSCMHi7nS4paE",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/naboo-security-guard.webp",
+   "system": {
+    "description": "<p>Quando um aliado em alcance Muito Próximo for alvo de um ataque, <strong>marque um Estresse</strong> para se colocar na frente dele. O Guarda se torna o alvo no lugar dele.</p>",
+    "resource": null,
+    "actions": {
+     "dx9AW9AGmOBbqBdb": {
+      "type": "effect",
+      "_id": "dx9AW9AGmOBbqBdb",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/naboo-security-guard.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!yyw0zB9bsIVC1xND.9myKSCMHi7nS4paE"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Guarda de Segurança de Naboo",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/adversaries/naboo-security-guard.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "cover",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/adversaries/naboo-security-guard.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Phantom Menace · Attack of the Clones"
+  }
+ },
+ "_key": "!actors!yyw0zB9bsIVC1xND",
+ "effects": []
+}

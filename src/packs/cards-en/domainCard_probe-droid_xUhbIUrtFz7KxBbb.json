@@ -2,7 +2,7 @@
  "_id": "xUhbIUrtFz7KxBbb",
  "name": "Probe Droid",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/probe-droid.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 153000,
  "system": {
@@ -41,7 +41,7 @@
      "amount": null
     },
     "name": "Deploy",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/probe-droid.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -125,7 +125,7 @@
      "damageMod": "none"
     },
     "name": "Self-Destruct",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/probe-droid.webp",
     "range": "veryFar",
     "baseAction": false,
     "originItem": {

@@ -2,7 +2,7 @@
  "_id": "sDe8q2xx4ZSvdaBW",
  "name": "Kill Shot",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/assassin.webp",
  "folder": "JOOoREMjHHJJfL2U",
  "sort": 120,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Extra Damage",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/assassin.webp",
     "range": "",
     "target": {
      "type": "any",

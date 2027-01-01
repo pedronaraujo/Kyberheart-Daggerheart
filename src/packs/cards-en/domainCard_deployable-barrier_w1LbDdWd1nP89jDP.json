@@ -2,7 +2,7 @@
  "_id": "w1LbDdWd1nP89jDP",
  "name": "Deployable Barrier",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/deployable-barrier.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 178000,
  "system": {
@@ -65,7 +65,7 @@
      "damageMod": "none"
     },
     "name": "Spend 1 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/deployable-barrier.webp",
     "range": "",
     "areas": [
      {

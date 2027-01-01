@@ -24,6 +24,11 @@ T={
 'Kyber.blue':('Blue','Azul'),'Kyber.green':('Green','Verde'),'Kyber.yellow':('Yellow','Amarelo'),'Kyber.purple':('Purple','Roxo'),'Kyber.red':('Red (bled)','Vermelho (sangrado)'),'Kyber.white':('White (healed)','Branco (curado)'),'Kyber.ok':('Attune','Sintonizar'),'Kyber.reveal':('The crystal glows: {color}','O cristal brilha: {color}'),'Kyber.done':('{item}: {trait}, {color} crystal.','{item}: {trait}, cristal {color}.'),
 }
 D={'blade':('Blade','Lâmina','Melee combat: lightsabers, vibroblades, and heavy weapons.','Combate corpo a corpo: sabres de luz, vibrolâminas e armas pesadas.'),'command':('Command','Comando','Leadership and tactics that hold a group together under fire.','Liderança e táticas que mantêm o grupo unido sob fogo.'),'force':('Force','Força','For those who feel and use the Force, such as the Jedi and the Sith.','Para quem sente e usa a Força, como os Jedi e os Sith.'),'gunplay':('Gunplay','Tiroteio','Blasters and explosives, from careful shots to covering fire.','Blasters e explosivos, do tiro preciso ao fogo de cobertura.'),'hunt':('Hunt','Caça','Tracking, traps, and survival.','Rastreio, armadilhas e sobrevivência.'),'influence':('Influence','Influência','Words and reputation: persuasion, bargains, and lies.','Palavras e reputação: persuasão, barganha e mentiras.'),'navigation':('Navigation','Navegação','Ships and vehicles, at the controls and under pressure.','Naves e veículos, nos controles e sob pressão.'),'shadow':('Shadow','Sombra','Stealth, disguise, and sabotage.','Furtividade, disfarce e sabotagem.'),'shield':('Shield','Escudo','Protection and endurance for you and your allies.','Proteção e resistência para você e seus aliados.'),'tech':('Tech','Tecnologia','Machines, slicing, and medicine.','Máquinas, invasão de sistemas e medicina.')}
+import sys; sys.path.insert(0,'tools')
+from lang_play import T2
+T.update(T2)
+K_=json.load(open('data/craft.json'))
+for k,n,t,m,_ in K_['droidUpgrades']: T[f'Droid.up.{k}.name']=(n,PT.get(n,n)); T[f'Droid.up.{k}.text']=(t,PT.get(t,t))
 def nest(i):
     o={}
     def put(k,v):
