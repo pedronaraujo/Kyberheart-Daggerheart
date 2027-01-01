@@ -356,7 +356,7 @@ function bindBuild(el, a) {
     q('[data-s]', 'change', n => { const l = clone('stations'); l[at(n)][n.dataset.s] = n.type === 'checkbox' ? n.checked : n.value; a.update({ [`${P}.stations`]: l }); });
     q('[data-w2]', 'change', n => {
         const l = clone('weapons'), w = l[at(n)], k = n.dataset.w2, v = n.type === 'number' ? Math.max(0, Number(n.value) || 0) : n.value;
-        if (k === 'name') { w.name = v.trim() || L('Build.weapon'); w.key = w.name.slugify(); }
+        if (k === 'name') { w.name = v.trim() || L('Build.weapon'); w.key = w.name.slugify({ strict: true }); }
         else if (k === 'max') { if (v) { w.max = v; w.used = Math.min(w.used ?? 0, v); } else { delete w.max; delete w.used; } }
         else w[k] = v;
         a.update({ [`${P}.weapons`]: l });

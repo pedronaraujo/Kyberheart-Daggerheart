@@ -8,6 +8,7 @@ Módulo para o sistema **Daggerheart (Foundryborne)** que transforma a mesa em *
 - Ficha própria, com moldura escura ou clara
 - 83 adversários, 40 naves inimigas e 25 ambientes com ações automáticas
 - Naves, veículos e montarias com ficha própria: postos da tripulação, manobras, armas, escudos, escala, sistemas críticos, reparos e melhorias
+- Criar Ator: Nave, Veículo, Montaria e Droide, em branco ou a partir de um modelo; a aba Montagem edita armas, postos, escala e velocidade
 - 8 droides companheiros com melhorias e peculiaridades
 - Painel de Operações: perseguição, salto, invasão de sistemas, caçada, abordagem, Calor, esquadrão, contrabando, dívidas, projetos kyber e tabelas
 - Lado sombrio e cristais kyber automatizados
