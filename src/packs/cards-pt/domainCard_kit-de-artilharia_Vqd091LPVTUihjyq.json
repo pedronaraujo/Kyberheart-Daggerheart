@@ -156,7 +156,7 @@
     "triggers": [],
     "areas": [
      {
-      "name": "Fireball",
+      "name": "Kit de Artilharia",
       "type": "placed",
       "shape": "emanation",
       "size": "veryClose",

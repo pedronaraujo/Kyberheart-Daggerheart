@@ -60,7 +60,7 @@
     "range": "far",
     "areas": [
      {
-      "name": "Zone of Protection",
+      "name": "Projetor de Escudo",
       "type": "placed",
       "shape": "emanation",
       "size": "veryClose",

@@ -21,7 +21,7 @@
 .kh-app label{display:block;margin:6px 0;font-weight:600}.kh-app textarea{width:100%;font-size:16px;margin-top:4px}
 .kh-aurebesh-app .out{min-height:110px}.kh-aurebesh-app .opts{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}.kh-aurebesh-app .opts select{width:auto}
 .kh-aurebesh-app footer{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
-#kh-holo{--h:#7cc6ff;position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#000a;cursor:pointer;animation:kh-in .35s}
+#kh-holo{--h:#7cc6ff;position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#02040ae8;cursor:pointer;animation:kh-in .35s}
 #kh-holo.gold{--h:#e3c27a}#kh-holo.red{--h:#ff6a5e}#kh-holo.green{--h:#7dffa0}#kh-holo.white{--h:#f4f7ff}
 #kh-holo .beam{position:absolute;left:50%;bottom:0;width:min(1100px,92vw);height:78vh;transform:translateX(-50%);background:linear-gradient(#0000,color-mix(in srgb,var(--h) 32%,#0000));clip-path:polygon(0 0,100% 0,54% 100%,46% 100%)}
 #kh-holo .msg{position:relative;max-width:min(1000px,90vw);padding:36px;text-align:center;animation:kh-flick 4s infinite;background:repeating-linear-gradient(#0000 0 3px,color-mix(in srgb,var(--h) 12%,#0000) 3px 4px)}

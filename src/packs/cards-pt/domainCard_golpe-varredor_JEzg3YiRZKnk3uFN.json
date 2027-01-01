@@ -45,7 +45,7 @@
     "range": "",
     "areas": [
      {
-      "name": "Whirlwind",
+      "name": "Golpe Varredor",
       "type": "placed",
       "shape": "emanation",
       "size": "veryClose",

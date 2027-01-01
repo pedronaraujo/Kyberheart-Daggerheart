@@ -65,7 +65,7 @@
     "range": "far",
     "areas": [
      {
-      "name": "Eclipse",
+      "name": "Lights Out",
       "type": "placed",
       "shape": "emanation",
       "size": "far",

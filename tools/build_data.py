@@ -240,6 +240,9 @@ def distinct(key,doc):
     if len({a['name'] for a in A})!=len(A): print('NOMES REPETIDOS',LANG,doc['name'],[a['name'] for a in A])
 def put(pack,doc,key=None):
     distinct(key or doc['name'],doc)
+    for a in ((doc.get('system') or {}).get('actions') or {}).values():  # areas e contagens herdadas levam o nome do item
+        for x in list(a.get('areas') or [])+list(a.get('countdown') or []):
+            if isinstance(x,dict) and 'name' in x: x['name']=doc['name']
     doc.setdefault('effects',[]); doc.setdefault('flags',{}); doc['_key']=f"!items!{doc['_id']}"
     for e in doc['effects']: e['_key']=f"!items.effects!{doc['_id']}.{e['_id']}"
     PK.setdefault(pack,[]).append(doc); return doc

@@ -65,7 +65,7 @@
     },
     "countdown": [
      {
-      "name": "Mass Disguise",
+      "name": "Disfarce de Equipe",
       "type": "encounter",
       "img": "icons/magic/time/hourglass-brown-orange.webp",
       "progress": {

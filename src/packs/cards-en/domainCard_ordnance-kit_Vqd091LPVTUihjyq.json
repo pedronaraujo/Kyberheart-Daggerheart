@@ -156,7 +156,7 @@
     "triggers": [],
     "areas": [
      {
-      "name": "Fireball",
+      "name": "Ordnance Kit",
       "type": "placed",
       "shape": "emanation",
       "size": "veryClose",

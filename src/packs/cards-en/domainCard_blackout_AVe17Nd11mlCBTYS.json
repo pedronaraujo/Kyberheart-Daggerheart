@@ -65,7 +65,7 @@
     "range": "self",
     "areas": [
      {
-      "name": "Veil of Night",
+      "name": "Blackout",
       "type": "placed",
       "shape": "line",
       "size": "far",

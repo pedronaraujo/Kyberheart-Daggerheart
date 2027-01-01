@@ -61,6 +61,8 @@ export function installHooks(on) {
         config.roll.advantage = 1;
         config.roll.advState = 'advantage';
         config.khDark = true;
+        // no atalho com Shift, o sistema 2.15 ignora a vantagem: a janela de rolagem sempre abre
+        if (config.dialog) config.dialog.configure = true;
     });
     on('daggerheart.postUseAction', async (action, config) => {
         const actor = action.actor;

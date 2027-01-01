@@ -65,7 +65,7 @@
     "range": "far",
     "areas": [
      {
-      "name": "Eclipse",
+      "name": "Luzes Apagadas",
       "type": "placed",
       "shape": "emanation",
       "size": "far",

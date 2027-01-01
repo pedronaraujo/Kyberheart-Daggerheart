@@ -60,7 +60,7 @@
     "range": "far",
     "areas": [
      {
-      "name": "Zone of Protection",
+      "name": "Shield Projector",
       "type": "placed",
       "shape": "emanation",
       "size": "veryClose",

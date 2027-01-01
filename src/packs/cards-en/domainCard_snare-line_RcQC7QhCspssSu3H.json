@@ -222,7 +222,7 @@
     "range": "",
     "areas": [
      {
-      "name": "Line To Target",
+      "name": "Snare Line",
       "type": "placed",
       "shape": "line",
       "size": "close",

@@ -222,7 +222,7 @@
     "range": "",
     "areas": [
      {
-      "name": "Line To Target",
+      "name": "Linha de Laço",
       "type": "placed",
       "shape": "line",
       "size": "close",

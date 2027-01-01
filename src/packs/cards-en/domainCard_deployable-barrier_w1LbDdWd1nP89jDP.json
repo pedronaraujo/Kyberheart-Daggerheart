@@ -69,7 +69,7 @@
     "range": "",
     "areas": [
      {
-      "name": "Manifest Wall",
+      "name": "Deployable Barrier",
       "type": "placed",
       "shape": "line",
       "size": "far",

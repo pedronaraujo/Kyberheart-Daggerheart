@@ -91,7 +91,7 @@
     "range": "veryClose",
     "areas": [
      {
-      "name": "Ground Pound",
+      "name": "Impacto de Onda de Choque",
       "type": "placed",
       "shape": "emanation",
       "size": "veryClose",

@@ -16,7 +16,7 @@
     "img": "icons/magic/fire/explosion-fireball-large-orange.webp",
     "areas": [
      {
-      "name": "DAGGERHEART.CONFIG.WeaponFeature.incendiary.name",
+      "name": "Lança-Foguetes",
       "type": "placed",
       "shape": "emanation",
       "size": "veryClose",
