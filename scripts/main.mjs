@@ -11,6 +11,7 @@ import * as Cards from './cards.mjs';
 import * as Art from './artpack.mjs';
 import { registerCoverSetting } from './covers.mjs';
 import { installGuide } from './guide.mjs';
+import { installCreate } from './create.mjs';
 import * as Droid from './droid.mjs';
 import { openAurebesh, showHolo, toAurebesh } from './aurebesh.mjs';
 import FEATURES from './features.mjs';
@@ -59,6 +60,7 @@ export function start(live = false) {
     Sheet.registerSheet();
     registerActorSheets();
     installGuide();
+    installCreate(on);
     try { domainFilters(); } catch (e) { console.warn(`${MOD} | filtros de dominio`, e); }
     Dark.installHooks(on);
     Kyber.installHooks(on);

@@ -361,7 +361,8 @@
       "tab": {
         "crew": "Tripulação e Armas",
         "hull": "Estrutura e Reparos",
-        "notes": "Diário de Bordo"
+        "notes": "Diário de Bordo",
+        "build": "Montagem"
       },
       "weapons": "Armas",
       "unarmed": "Sem armas.",
@@ -999,6 +1000,39 @@
       "crystal": "Caverna de cristais",
       "lava": "Mundo vulcânico",
       "fleet": "Frota em órbita"
+    },
+    "Create": {
+      "kh-ship": "Nave",
+      "kh-vehicle": "Veículo",
+      "kh-mount": "Montaria",
+      "kh-droid": "Droide Companheiro",
+      "new": {
+        "kh-ship": "Nova Nave",
+        "kh-vehicle": "Novo Veículo",
+        "kh-mount": "Nova Montaria",
+        "kh-droid": "Novo Droide"
+      },
+      "model": "Modelo",
+      "blank": "Em branco",
+      "hint": "Comece de um modelo do compêndio, ou em branco para montar o seu.",
+      "exp": "Experiência",
+      "attack": "Ataque"
+    },
+    "Build": {
+      "basics": "Básico",
+      "scale": "Escala",
+      "speed": "Velocidade",
+      "seats": "Lugares",
+      "body": "Carroceria",
+      "stations": "Postos da tripulação",
+      "addStation": "Adicionar posto",
+      "addWeapon": "Adicionar arma",
+      "addFeature": "Adicionar característica",
+      "remove": "Remover",
+      "ammo": "Tiros",
+      "ammoTip": "Tiros até precisar de um descanso para recarregar. 0 quer dizer ilimitado.",
+      "weapon": "Nova arma",
+      "feature": "Nova característica"
     },
     "Domain": {
       "blade": {

@@ -361,7 +361,8 @@
       "tab": {
         "crew": "Crew and Weapons",
         "hull": "Ship and Repairs",
-        "notes": "Log"
+        "notes": "Log",
+        "build": "Build"
       },
       "weapons": "Weapons",
       "unarmed": "Unarmed.",
@@ -999,6 +1000,39 @@
       "crystal": "Crystal cave",
       "lava": "Volcanic world",
       "fleet": "Fleet in orbit"
+    },
+    "Create": {
+      "kh-ship": "Starship",
+      "kh-vehicle": "Vehicle",
+      "kh-mount": "Mount",
+      "kh-droid": "Droid Companion",
+      "new": {
+        "kh-ship": "New Starship",
+        "kh-vehicle": "New Vehicle",
+        "kh-mount": "New Mount",
+        "kh-droid": "New Droid"
+      },
+      "model": "Model",
+      "blank": "Blank",
+      "hint": "Start from a compendium model, or blank to build your own.",
+      "exp": "Experience",
+      "attack": "Attack"
+    },
+    "Build": {
+      "basics": "Basics",
+      "scale": "Scale",
+      "speed": "Speed",
+      "seats": "Riders",
+      "body": "Body",
+      "stations": "Crew stations",
+      "addStation": "Add station",
+      "addWeapon": "Add weapon",
+      "addFeature": "Add feature",
+      "remove": "Remove",
+      "ammo": "Shots",
+      "ammoTip": "Shots before it needs a rest to reload. 0 means unlimited.",
+      "weapon": "New weapon",
+      "feature": "New feature"
     },
     "Domain": {
       "blade": {
