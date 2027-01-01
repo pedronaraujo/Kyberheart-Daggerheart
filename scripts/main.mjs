@@ -9,6 +9,7 @@ import * as Craft from './craft.mjs';
 import * as Ops from './ops.mjs';
 import * as Cards from './cards.mjs';
 import * as Art from './artpack.mjs';
+import { installGuide } from './guide.mjs';
 import * as Droid from './droid.mjs';
 import { openAurebesh, showHolo, toAurebesh } from './aurebesh.mjs';
 import FEATURES from './features.mjs';
@@ -55,6 +56,7 @@ export function start(live = false) {
     Art.install();
     Sheet.registerSheet();
     registerActorSheets();
+    installGuide();
     try { domainFilters(); } catch (e) { console.warn(`${MOD} | filtros de dominio`, e); }
     Dark.installHooks(on);
     Kyber.installHooks(on);

@@ -284,6 +284,7 @@ def heritage():
             put('heritage',{'_id':rid(typ+':'+a['name']),'name':tr(a['name']),'type':typ,'img':img,'folder':fa,'sort':i*1000,'system':s,'flags':{MOD:{typ:slug(a['name'])}}})
 WID={};AID={};IID={}
 def classes():
+    TN=dict(zip(('agility','strength','finesse','instinct','presence','knowledge'),('Agility','Strength','Finesse','Instinct','Presence','Knowledge') if LANG=='en' else ('Agilidade','Força','Finesse','Instinto','Presença','Conhecimento')))
     for i,c in enumerate(S['classes']):
         n=c['name']; fo=folder('classes',n,tr(n),color=DC[c['domains'][0]],sort=i); img=art('classes',n,c['domains'][0]); F=[]
         for t,f in [('hope',c['hope'])]+[('class',f) for f in c['features']]:
@@ -299,9 +300,17 @@ def classes():
         ci=re.split(r', or (?=an? |the )',c['guide']['Class Items']); CI=[]
         for x in ci:
             x=x.strip(); d=put('gear',{'_id':rid(f'ci:{n}:{x}'),'name':tr(x[0].upper()+x[1:]),'type':'loot','img':art('items',x[0].upper()+x[1:],'loot'),'folder':folder('gear','classitems',{'en':'Class Items','pt':'Itens de Classe'}[LANG],sort=90),'system':{'description':'','quantity':1,'actions':{},'attribution':attr(c['page']),'gmNotes':''}}); CI.append(U('gear',d['_id']))
-        cid=rid('class:'+n)
+        cid=rid('class:'+n); VT={}; VN=''
+        m=re.search(r'\((\w+) subclass: (.*?)\)',c['guide'].get('Suggested Traits',''))
+        if m:
+            t={a.lower():int(b.replace('−','-')) for a,b in re.findall(r'(\w+) ([+−-]\d)',m[2])}; g={'traits':{**c['traits'],**t}}
+            assert sorted(g['traits'].values())==[-1,0,0,1,1,2],(n,g)
+            z=re.search(r'\('+m[1]+r' subclass: (.*?)\)',c['guide']['Suggested Gear'])
+            for x in (z[1].split('; ') if z else []): g['weapon' if x in WID else 'armor']=U('gear',WID[x][0] if x in WID else AID[x])
+            VT[m[1]]=g; sub='Pesado' if LANG=='pt' and m[1]=='Heavy' else tr(m[1])
+            VN='<p><strong>'+({'en':'Suggested traits for the {} subclass:','pt':'Traits sugeridas para a subclasse {}:'}[LANG].format(sub))+'</strong> '+', '.join(f"{TN[k]} {v:+d}".replace('-','−') for k,v in g['traits'].items())+'.</p>'
         ex=''.join(f"<p><strong>{tr(k)}:</strong> {tr(c['guide'][k])}</p>" for k in('Clothes','Personality','Experiences'))
-        put('classes',{'_id':cid,'name':tr(n),'type':'class','img':img,'folder':fo,'sort':0,'system':{'attribution':attr(c['page']),'description':f"<p><em>{tr(c['tagline'])}</em></p>"+trh(c['desc'])+ex,'gmNotes':'','domains':['kh-'+d for d in c['domains']],'classItems':CI,'hitPoints':c['hp'],'evasion':c['evasion'],'features':F,
+        put('classes',{'_id':cid,'name':tr(n),'type':'class','img':img,'folder':fo,'sort':0,'system':{'attribution':attr(c['page']),'description':f"<p><em>{tr(c['tagline'])}</em></p>"+trh(c['desc'])+ex+VN,'gmNotes':'','domains':['kh-'+d for d in c['domains']],'classItems':CI,'hitPoints':c['hp'],'evasion':c['evasion'],'features':F,
           'inventory':{'take':[U('gear',IID[x]) for x in('Glow Rod','Syntherope (50 feet)','Basic Supplies')],'choiceA':[U('gear',IID['Bacta Patch']),U('gear',IID['Stamina Stim'])],'choiceB':CI},
           'characterGuide':{'suggestedTraits':c['traits'],'suggestedPrimaryWeapon':p,'suggestedSecondaryWeapon':s,'suggestedArmor':ar},'backgroundQuestions':[tr(x) for x in c['background']],'connections':[tr(x) for x in c['connections']],'isMulticlass':False},'flags':{MOD:{'class':slug(n)}}})
         for q,sb in enumerate(c['subs']):
@@ -309,7 +318,7 @@ def classes():
             for st in('foundation','specialization','mastery'):
                 for f in sb['features'][st]:
                     d=feature('classes',f"feat:{sb['name']}:{f['name']}",f['name'],f['html'],simg,fo,c['page']+1,100+q*20+len(SF)); SF.append({'type':st,'item':U('classes',d['_id'])})
-            put('classes',{'_id':rid('sub:'+sb['name']),'name':'Pesado' if LANG=='pt' and sb['name']=='Heavy' else tr(sb['name']),'type':'subclass','img':simg,'folder':fo,'sort':1+q,'system':{'description':trh(sb['desc']),'spellcastingTrait':sb['trait'],'features':SF,'featureState':1,'isMulticlass':False,'attribution':attr(c['page']+1),'linkedClass':U('classes',cid),'gmNotes':''}})
+            put('classes',{'_id':rid('sub:'+sb['name']),'name':'Pesado' if LANG=='pt' and sb['name']=='Heavy' else tr(sb['name']),'type':'subclass','img':simg,'folder':fo,'sort':1+q,'system':{'description':trh(sb['desc']),'spellcastingTrait':sb['trait'],'features':SF,'featureState':1,'isMulticlass':False,'attribution':attr(c['page']+1),'linkedClass':U('classes',cid),'gmNotes':''},**({'flags':{MOD:{'guide':VT[sb['name']]}}} if sb['name'] in VT else {})})
 # recursos de armas: reaproveita efeitos/acoes nativos
 def fem(n):
     w=n.split(' ')[0].split('-')[0]

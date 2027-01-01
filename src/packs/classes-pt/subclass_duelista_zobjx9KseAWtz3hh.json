@@ -42,7 +42,20 @@
   "linkedClass": "Compendium.kyberheart-daggerheart.classes-pt.Item.GJTLdSvebdgOKpRd",
   "gmNotes": ""
  },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "guide": {
+    "traits": {
+     "agility": 1,
+     "strength": 2,
+     "finesse": 0,
+     "instinct": 1,
+     "presence": 0,
+     "knowledge": -1
+    }
+   }
+  }
+ },
  "effects": [],
- "flags": {},
  "_key": "!items!zobjx9KseAWtz3hh"
 }
