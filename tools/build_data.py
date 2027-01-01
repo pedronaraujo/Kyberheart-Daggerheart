@@ -298,7 +298,7 @@ def classes():
             else: print('! equipamento sugerido',n,x)
         ci=re.split(r', or (?=an? |the )',c['guide']['Class Items']); CI=[]
         for x in ci:
-            x=x.strip(); d=put('gear',{'_id':rid(f'ci:{n}:{x}'),'name':tr(x[0].upper()+x[1:]),'type':'loot','img':f'modules/{MOD}/assets/art/placeholder/loot.webp','folder':folder('gear','classitems',{'en':'Class Items','pt':'Itens de Classe'}[LANG],sort=90),'system':{'description':'','quantity':1,'actions':{},'attribution':attr(c['page']),'gmNotes':''}}); CI.append(U('gear',d['_id']))
+            x=x.strip(); d=put('gear',{'_id':rid(f'ci:{n}:{x}'),'name':tr(x[0].upper()+x[1:]),'type':'loot','img':art('items',x[0].upper()+x[1:],'loot'),'folder':folder('gear','classitems',{'en':'Class Items','pt':'Itens de Classe'}[LANG],sort=90),'system':{'description':'','quantity':1,'actions':{},'attribution':attr(c['page']),'gmNotes':''}}); CI.append(U('gear',d['_id']))
         cid=rid('class:'+n)
         ex=''.join(f"<p><strong>{tr(k)}:</strong> {tr(c['guide'][k])}</p>" for k in('Clothes','Personality','Experiences'))
         put('classes',{'_id':cid,'name':tr(n),'type':'class','img':img,'folder':fo,'sort':0,'system':{'attribution':attr(c['page']),'description':f"<p><em>{tr(c['tagline'])}</em></p>"+trh(c['desc'])+ex,'gmNotes':'','domains':['kh-'+d for d in c['domains']],'classItems':CI,'hitPoints':c['hp'],'evasion':c['evasion'],'features':F,
