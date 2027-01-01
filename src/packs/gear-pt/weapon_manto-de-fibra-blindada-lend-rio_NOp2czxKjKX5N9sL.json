@@ -2,7 +2,7 @@
  "_id": "NOp2czxKjKX5N9sL",
  "name": "Manto de Fibra Blindada Lendário",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/armorweave-cloak.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 25600,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/armorweave-cloak.webp",
    "_id": "S1Dyoii7q2AEFxwg",
    "baseAction": true,
    "systemPath": "attack",

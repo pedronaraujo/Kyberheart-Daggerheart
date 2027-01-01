@@ -2,7 +2,7 @@
  "_id": "qoeY7WmjHBcqawfa",
  "name": "Repeating Blaster Pistol",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/repeating-blaster-pistol.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 7200,
  "system": {
@@ -52,7 +52,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/repeating-blaster-pistol.webp",
    "_id": "LJxIYQBXJVUeWh9Q",
    "baseAction": true,
    "systemPath": "attack",

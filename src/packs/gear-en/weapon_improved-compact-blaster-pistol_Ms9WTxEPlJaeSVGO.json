@@ -2,7 +2,7 @@
  "_id": "Ms9WTxEPlJaeSVGO",
  "name": "Improved Compact Blaster Pistol",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/compact-blaster-pistol.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 21000,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/compact-blaster-pistol.webp",
    "_id": "CnhPjnZhmC9SQd1F",
    "baseAction": true,
    "systemPath": "attack",

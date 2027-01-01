@@ -2,7 +2,7 @@
  "_id": "lrRTlqPvgUfEql7Z",
  "name": "Lança Avançada",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/spear.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 9400,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/spear.webp",
    "_id": "Bk8Pq0LCE3EAzgq5",
    "baseAction": true,
    "systemPath": "attack",

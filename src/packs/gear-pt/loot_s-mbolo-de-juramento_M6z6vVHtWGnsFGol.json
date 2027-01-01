@@ -2,7 +2,7 @@
  "_id": "M6z6vVHtWGnsFGol",
  "name": "Símbolo de Juramento",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/oath-token.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 3600,
  "system": {
@@ -33,7 +33,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/oath-token.webp",
     "range": "",
     "target": {
      "type": "any",

@@ -2,7 +2,7 @@
  "_id": "k1oqJuDt7dELn9UE",
  "name": "Blaster de Mira Aprimorado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/targeting-blaster.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 14100,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/targeting-blaster.webp",
    "_id": "EUkEgRZQMtjbUJXe",
    "baseAction": true,
    "systemPath": "attack",

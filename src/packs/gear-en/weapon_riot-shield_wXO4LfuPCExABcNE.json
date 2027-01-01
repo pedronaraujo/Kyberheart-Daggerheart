@@ -2,7 +2,7 @@
  "_id": "wXO4LfuPCExABcNE",
  "name": "Riot Shield",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/riot-shield.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 22500,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/riot-shield.webp",
    "_id": "hBuYVIoU5cNXBqrn",
    "baseAction": true,
    "systemPath": "attack",

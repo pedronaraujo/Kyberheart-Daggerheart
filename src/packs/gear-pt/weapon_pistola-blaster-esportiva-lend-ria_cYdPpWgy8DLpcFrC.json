@@ -2,7 +2,7 @@
  "_id": "cYdPpWgy8DLpcFrC",
  "name": "Pistola Blaster Esportiva Lendária",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/sporting-blaster-pistol.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 11900,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/sporting-blaster-pistol.webp",
    "_id": "FFpxGS1QZg5SHBRD",
    "baseAction": true,
    "systemPath": "attack",

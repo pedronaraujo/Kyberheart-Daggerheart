@@ -2,7 +2,7 @@
  "_id": "emipgzeYn3qAMcW7",
  "name": "Stun Baton",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/stun-baton.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 21300,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/stun-baton.webp",
    "_id": "rP7paOmlbkPR3khr",
    "baseAction": true,
    "systemPath": "attack",

@@ -2,7 +2,7 @@
  "_id": "XMpzBVNd3Bi6MItW",
  "name": "Vibroadaga Lendária",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibrodagger.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 9100,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibrodagger.webp",
    "_id": "fiQHZ8effjZECF2f",
    "baseAction": true,
    "systemPath": "attack",

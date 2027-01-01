@@ -2,7 +2,7 @@
  "_id": "s7pEdU92vld5f79K",
  "name": "Advanced Ion Blaster Pistol",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/ion-blaster-pistol.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 8200,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Ion",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/ion-blaster-pistol.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -53,7 +53,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/ion-blaster-pistol.webp",
    "_id": "eYIuYNUKF8XZRcbH",
    "baseAction": true,
    "systemPath": "attack",

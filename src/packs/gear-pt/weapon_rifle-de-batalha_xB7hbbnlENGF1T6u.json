@@ -2,7 +2,7 @@
  "_id": "xB7hbbnlENGF1T6u",
  "name": "Rifle de Batalha",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/battle-rifle.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 4000,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Superaquece",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/battle-rifle.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -53,7 +53,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/battle-rifle.webp",
    "_id": "Ye0EKqBuboCOFdOo",
    "baseAction": true,
    "systemPath": "attack",

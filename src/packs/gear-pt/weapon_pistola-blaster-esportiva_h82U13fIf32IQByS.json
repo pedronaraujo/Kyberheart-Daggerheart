@@ -2,7 +2,7 @@
  "_id": "h82U13fIf32IQByS",
  "name": "Pistola Blaster Esportiva",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/sporting-blaster-pistol.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 11600,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/sporting-blaster-pistol.webp",
    "_id": "R7Kk5aTVVZBKktQU",
    "baseAction": true,
    "systemPath": "attack",

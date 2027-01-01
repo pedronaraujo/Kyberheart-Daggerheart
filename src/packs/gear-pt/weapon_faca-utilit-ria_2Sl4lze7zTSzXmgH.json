@@ -2,7 +2,7 @@
  "_id": "2Sl4lze7zTSzXmgH",
  "name": "Faca Utilitária",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/utility-knife.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 18800,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/utility-knife.webp",
    "_id": "CgqPPB3E6aspSYLf",
    "baseAction": true,
    "systemPath": "attack",

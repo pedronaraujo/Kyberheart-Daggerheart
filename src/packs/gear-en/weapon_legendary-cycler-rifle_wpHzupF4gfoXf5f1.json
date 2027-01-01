@@ -2,7 +2,7 @@
  "_id": "wpHzupF4gfoXf5f1",
  "name": "Legendary Cycler Rifle",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/cycler-rifle.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 8700,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/cycler-rifle.webp",
    "_id": "pMyYvigm44pag4JH",
    "baseAction": true,
    "systemPath": "attack",

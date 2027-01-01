@@ -2,7 +2,7 @@
  "_id": "QUFag0lIYvExWLBA",
  "name": "Blaster de Mira Avançado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/targeting-blaster.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 14200,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/targeting-blaster.webp",
    "_id": "hona2CVlWgFPZiCJ",
    "baseAction": true,
    "systemPath": "attack",

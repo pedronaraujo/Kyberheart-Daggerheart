@@ -2,7 +2,7 @@
  "_id": "EBgSPSpiGKQnZ2tV",
  "name": "Designador de Alvos",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/target-designator.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 26100,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/target-designator.webp",
    "_id": "HgBga6fA5pJQIgiy",
    "baseAction": true,
    "systemPath": "attack",

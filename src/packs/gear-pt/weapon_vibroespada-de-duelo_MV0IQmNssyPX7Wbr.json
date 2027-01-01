@@ -2,7 +2,7 @@
  "_id": "MV0IQmNssyPX7Wbr",
  "name": "Vibroespada de Duelo",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/dueling-vibrosword.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 18100,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/dueling-vibrosword.webp",
    "_id": "Wd7IR3YbOvAXPbMW",
    "baseAction": true,
    "systemPath": "attack",

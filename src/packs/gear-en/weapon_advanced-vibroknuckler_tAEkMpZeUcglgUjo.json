@@ -2,7 +2,7 @@
  "_id": "tAEkMpZeUcglgUjo",
  "name": "Advanced Vibroknuckler",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibroknuckler.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 23500,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibroknuckler.webp",
    "_id": "BqZkj9Jgl6gvwntd",
    "baseAction": true,
    "systemPath": "attack",

@@ -2,7 +2,7 @@
  "_id": "DdpXvF8J60bOt49F",
  "name": "Balestra Wookiee Lendária",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/bowcaster.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 5100,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/bowcaster.webp",
    "_id": "ee3doJ3rxfBKc6PG",
    "baseAction": true,
    "systemPath": "attack",

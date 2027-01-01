@@ -2,7 +2,7 @@
  "_id": "uWHriQnzf7rmfGEV",
  "name": "Sarlacc",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
  "folder": "phvZn34harWuKggN",
  "sort": 8200,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Tentáculos",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
    "_id": "2edyP6b1Q5gaCqFo",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Implacável (2)",
    "type": "feature",
    "_id": "ZHs1lrkxW2o6UUXc",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
    "system": {
     "description": "<p>O Sarlacc pode receber o holofote até duas vezes por turno do Mestre. Gaste Medo normalmente para colocar o holofote nele.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Mais um Holofote",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -177,7 +177,7 @@
    "name": "Enraizado",
    "type": "feature",
    "_id": "BaF9ZNBQenjEht3r",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
    "system": {
     "description": "<p>O Sarlacc não pode se mover. Apenas a bocarra, no centro do fosso, recebe dano total. Ataques contra os tentáculos causam metade do dano.</p>",
     "resource": null,
@@ -197,7 +197,7 @@
    "name": "Areias Movediças",
    "type": "feature",
    "_id": "coIxZl34eUIfTqK5",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
    "system": {
     "description": "<p>Na primeira vez que o Sarlacc receber o holofote em cada turno do Mestre, cada criatura em alcance Próximo da bocarra desliza para o alcance Muito Próximo, a menos que tenha sucesso em um Teste de Reação de Agilidade (15).</p>",
     "resource": null,
@@ -217,7 +217,7 @@
        "consumeOnSuccess": false
       },
       "name": "Teste de Reação",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -271,7 +271,7 @@
    "name": "Puxar para Baixo",
    "type": "feature",
    "_id": "8XppWFde3uqE54Bp",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
    "system": {
     "description": "<p>Faça um ataque contra um alvo em alcance Próximo. Em um sucesso, cause <strong>3d10+4</strong> de dano físico e puxe o alvo para o alcance Muito Próximo da bocarra. O alvo fica Imobilizado até se soltar com um Teste de Força (17) bem-sucedido.</p>",
     "resource": null,
@@ -291,7 +291,7 @@
        "consumeOnSuccess": false
       },
       "name": "Atacar",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -366,7 +366,7 @@
    "effects": [
     {
      "name": "Puxar para Baixo",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
      "_id": "25Qg5ig1NcXrutsM",
      "type": "base",
      "system": {
@@ -412,7 +412,7 @@
    "name": "Engolir",
    "type": "feature",
    "_id": "vf6ElTMrd0C9pP1k",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
    "system": {
     "description": "<p><strong>Gaste um Medo</strong>. Uma criatura Imobilizada em alcance Muito Próximo é engolida. Na primeira vez que o Sarlacc receber o holofote em cada turno do Mestre posterior, ela marca um Ponto de Vida. O Sarlacc a cospe quando receber dano Maior ou superior, ou quando um explosivo for detonado em sua bocarra.</p>",
     "resource": null,
@@ -441,7 +441,7 @@
        "consumeOnSuccess": false
       },
       "name": "Gastar 1 Medo",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
       "range": "veryClose",
       "target": {
        "type": "any",
@@ -475,7 +475,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/sarlacc.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -493,7 +493,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -501,7 +501,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/sarlacc.webp"
    }
   },
   "appendNumber": false,

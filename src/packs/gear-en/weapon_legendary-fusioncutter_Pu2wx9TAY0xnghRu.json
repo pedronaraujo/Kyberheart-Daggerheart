@@ -2,7 +2,7 @@
  "_id": "Pu2wx9TAY0xnghRu",
  "name": "Legendary Fusioncutter",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/fusioncutter.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 14700,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/fusioncutter.webp",
    "_id": "m1EMjZPPWekdnh8A",
    "baseAction": true,
    "systemPath": "attack",

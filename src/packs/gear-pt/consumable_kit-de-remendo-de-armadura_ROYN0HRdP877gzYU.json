@@ -2,7 +2,7 @@
  "_id": "ROYN0HRdP877gzYU",
  "name": "Kit de Remendo de Armadura",
  "type": "consumable",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/armor-patch-kit.webp",
  "folder": "E4pVMb7lECYvquS9",
  "sort": 2300,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar X Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/armor-patch-kit.webp",
     "range": "",
     "target": {
      "type": "any",

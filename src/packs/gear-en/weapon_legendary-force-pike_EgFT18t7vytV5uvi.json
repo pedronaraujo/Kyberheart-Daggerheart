@@ -2,7 +2,7 @@
  "_id": "EgFT18t7vytV5uvi",
  "name": "Legendary Force Pike",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/force-pike.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 6700,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/force-pike.webp",
    "_id": "Q71FgRUb28EwF2pd",
    "baseAction": true,
    "systemPath": "attack",

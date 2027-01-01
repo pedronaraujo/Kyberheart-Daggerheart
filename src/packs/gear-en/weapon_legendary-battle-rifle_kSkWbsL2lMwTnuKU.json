@@ -2,7 +2,7 @@
  "_id": "kSkWbsL2lMwTnuKU",
  "name": "Legendary Battle Rifle",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/battle-rifle.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 4300,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Overheats",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/battle-rifle.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -53,7 +53,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/battle-rifle.webp",
    "_id": "3tItHptGdfMFsozI",
    "baseAction": true,
    "systemPath": "attack",

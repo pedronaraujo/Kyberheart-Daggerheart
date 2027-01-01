@@ -2,7 +2,7 @@
  "_id": "WobleCfvlbzPOTLe",
  "name": "Ascension Gun",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/ascension-gun.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 22100,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/ascension-gun.webp",
    "_id": "vVdvgoQp6yJ1PWjh",
    "baseAction": true,
    "systemPath": "attack",

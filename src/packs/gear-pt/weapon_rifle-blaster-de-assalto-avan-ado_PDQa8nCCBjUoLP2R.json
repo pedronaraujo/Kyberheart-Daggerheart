@@ -2,7 +2,7 @@
  "_id": "PDQa8nCCBjUoLP2R",
  "name": "Rifle Blaster de Assalto Avançado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/assault-blaster-rifle.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 1400,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/assault-blaster-rifle.webp",
    "_id": "1Jz27gvI3SIeuunS",
    "baseAction": true,
    "systemPath": "attack",

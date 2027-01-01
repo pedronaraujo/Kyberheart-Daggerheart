@@ -2,7 +2,7 @@
  "_id": "X4hXY2c6zxlYZvpI",
  "name": "Blaster Improvisado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/improvised-blaster.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 19200,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/improvised-blaster.webp",
    "_id": "lHkZKf0H8Zay2G3j",
    "baseAction": true,
    "systemPath": "attack",

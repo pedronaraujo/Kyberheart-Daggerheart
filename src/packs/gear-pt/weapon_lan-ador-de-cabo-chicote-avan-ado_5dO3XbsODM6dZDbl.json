@@ -2,7 +2,7 @@
  "_id": "5dO3XbsODM6dZDbl",
  "name": "Lançador de Cabo Chicote Avançado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/whipcord-launcher.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 24300,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Enlaçante",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/whipcord-launcher.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -58,7 +58,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/whipcord-launcher.webp",
    "_id": "RVWwI9rjy8xtAsII",
    "baseAction": true,
    "systemPath": "attack",
@@ -164,7 +164,7 @@
  "effects": [
   {
    "name": "Enlaçante",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/whipcord-launcher.webp",
    "_id": "T5lrOsdLccS0lFQ3",
    "type": "base",
    "system": {

@@ -2,7 +2,7 @@
  "_id": "sNYYAvdsQ00BPuTi",
  "name": "Proximity Mine",
  "type": "consumable",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/proximity-mine.webp",
  "folder": "E4pVMb7lECYvquS9",
  "sort": 2400,
  "system": {
@@ -33,7 +33,7 @@
      "consumeOnSuccess": false
     },
     "name": "Attack",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/proximity-mine.webp",
     "range": "melee",
     "target": {
      "type": "any",

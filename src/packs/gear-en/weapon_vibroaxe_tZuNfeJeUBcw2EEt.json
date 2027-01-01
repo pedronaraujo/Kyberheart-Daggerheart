@@ -2,7 +2,7 @@
  "_id": "tZuNfeJeUBcw2EEt",
  "name": "Vibroaxe",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibroaxe.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 5600,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibroaxe.webp",
    "_id": "zMSgCcz0eBQJPqub",
    "baseAction": true,
    "systemPath": "attack",

@@ -2,7 +2,7 @@
  "_id": "9wtW6fFBEiHwy1Ou",
  "name": "Shoto Lightsaber",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/shoto-lightsaber.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 15600,
  "system": {
@@ -23,7 +23,7 @@
      "consumeOnSuccess": false
     },
     "name": "Attune Crystal",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/shoto-lightsaber.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -44,7 +44,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/shoto-lightsaber.webp",
    "_id": "kjjOWiETDxdWsERF",
    "baseAction": true,
    "systemPath": "attack",
@@ -148,7 +148,7 @@
  "effects": [
   {
    "name": "Flexible",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/shoto-lightsaber.webp",
    "_id": "D3xRVKUdndDqD5MJ",
    "type": "base",
    "system": {

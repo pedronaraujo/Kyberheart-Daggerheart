@@ -2,7 +2,7 @@
  "_id": "fgfFushRMteTDpM4",
  "name": "Legendary Compact Blaster Pistol",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/compact-blaster-pistol.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 21200,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/compact-blaster-pistol.webp",
    "_id": "xLa97uOYXfU1a8KX",
    "baseAction": true,
    "systemPath": "attack",

@@ -2,7 +2,7 @@
  "_id": "OpD4e57oZ3GcgEDh",
  "name": "Lança-Chamas",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/flamethrower.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 17300,
  "system": {
@@ -43,7 +43,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/flamethrower.webp",
    "_id": "FpVgCc8Alb0IHP2a",
    "baseAction": true,
    "systemPath": "attack",

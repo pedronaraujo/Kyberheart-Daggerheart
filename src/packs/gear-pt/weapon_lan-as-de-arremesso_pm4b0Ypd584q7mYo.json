@@ -2,7 +2,7 @@
  "_id": "pm4b0Ypd584q7mYo",
  "name": "Lanças de Arremesso",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/throwing-spears.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 17700,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/throwing-spears.webp",
    "_id": "6R7LYPZckup3CgLG",
    "baseAction": true,
    "systemPath": "attack",

@@ -2,7 +2,7 @@
  "_id": "GdmvVWJXgLcHid9t",
  "name": "Sabre de Luz com Punho de Phrik",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/phrik-hilted-lightsaber.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 18700,
  "system": {
@@ -74,7 +74,7 @@
      "consumeOnSuccess": false
     },
     "name": "Sintonizar Cristal",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/phrik-hilted-lightsaber.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -95,7 +95,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/phrik-hilted-lightsaber.webp",
    "_id": "CIaKDXxmhnRmaTlC",
    "baseAction": true,
    "systemPath": "attack",

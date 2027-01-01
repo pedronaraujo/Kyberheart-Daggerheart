@@ -2,7 +2,7 @@
  "_id": "RbSanJ70A6gzlT9A",
  "name": "Lança-Chamas de Pulso Aprimorado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/wrist-flamethrower.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 24600,
  "system": {
@@ -43,7 +43,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/wrist-flamethrower.webp",
    "_id": "E9I8PAj0Gxt6ewIP",
    "baseAction": true,
    "systemPath": "attack",

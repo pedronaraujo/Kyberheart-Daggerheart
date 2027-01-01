@@ -2,7 +2,7 @@
  "_id": "xxjM8bFMh0rl5dXO",
  "name": "Legendary Electropole",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/electropole.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 13100,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/electropole.webp",
    "_id": "hRFKAcyM9hesnoKU",
    "baseAction": true,
    "systemPath": "attack",

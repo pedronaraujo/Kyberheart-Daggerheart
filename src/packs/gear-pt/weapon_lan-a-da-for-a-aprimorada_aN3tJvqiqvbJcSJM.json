@@ -2,7 +2,7 @@
  "_id": "aN3tJvqiqvbJcSJM",
  "name": "Lança da Força Aprimorada",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/force-pike.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 6500,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/force-pike.webp",
    "_id": "MbtK4PH95KK1th6k",
    "baseAction": true,
    "systemPath": "attack",

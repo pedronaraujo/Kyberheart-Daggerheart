@@ -2,7 +2,7 @@
  "_id": "KL0ICvWgYqyc91fr",
  "name": "Rifle com Baioneta",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/bayonet-rifle.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 17900,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/bayonet-rifle.webp",
    "_id": "cInNQgGbulwWkkyS",
    "baseAction": true,
    "systemPath": "attack",

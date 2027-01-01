@@ -2,7 +2,7 @@
  "_id": "fhudkmTcU79I1xeZ",
  "name": "Implante Estabilizador",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/stabilizer-implant.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 4200,
  "system": {
@@ -21,7 +21,7 @@
  "effects": [
   {
    "name": "Implante Estabilizador",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/stabilizer-implant.webp",
    "_id": "MQ4m3kEMePYSJhq4",
    "type": "base",
    "system": {

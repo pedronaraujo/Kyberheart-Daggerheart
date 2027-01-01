@@ -2,7 +2,7 @@
  "_id": "LLf9K3a8wtKfSmFY",
  "name": "Spice Dose",
  "type": "consumable",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/spice-dose.webp",
  "folder": "E4pVMb7lECYvquS9",
  "sort": 700,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/spice-dose.webp",
     "range": "",
     "target": {
      "type": "self",

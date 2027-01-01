@@ -2,7 +2,7 @@
  "_id": "SbS2Hie4wUm5KhTc",
  "name": "Rifle de Ciclo",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/cycler-rifle.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 8400,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/cycler-rifle.webp",
    "_id": "C5TAO7TvSP0CBZaK",
    "baseAction": true,
    "systemPath": "attack",

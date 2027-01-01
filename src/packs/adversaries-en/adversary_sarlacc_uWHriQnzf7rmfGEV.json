@@ -2,7 +2,7 @@
  "_id": "uWHriQnzf7rmfGEV",
  "name": "Sarlacc",
  "type": "adversary",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
  "folder": "phvZn34harWuKggN",
  "sort": 8200,
  "system": {
@@ -30,7 +30,7 @@
   "experiences": {},
   "attack": {
    "name": "Tentacles",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
    "_id": "2edyP6b1Q5gaCqFo",
    "baseAction": false,
    "systemPath": "attack",
@@ -118,7 +118,7 @@
    "name": "Relentless (2)",
    "type": "feature",
    "_id": "ZHs1lrkxW2o6UUXc",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
    "system": {
     "description": "<p>The Sarlacc can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight it.</p>",
     "resource": null,
@@ -147,7 +147,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spotlight Again",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
       "range": "",
       "target": {
        "type": "any",
@@ -177,7 +177,7 @@
    "name": "Rooted",
    "type": "feature",
    "_id": "BaF9ZNBQenjEht3r",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
    "system": {
     "description": "<p>The Sarlacc can’t move. Only its maw, at the center of the pit, takes full damage. Attacks against its tentacles deal half damage.</p>",
     "resource": null,
@@ -197,7 +197,7 @@
    "name": "Sliding Sands",
    "type": "feature",
    "_id": "coIxZl34eUIfTqK5",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
    "system": {
     "description": "<p>The first time the Sarlacc is spotlighted each GM turn, each creature within Close range of the maw slides to Very Close range unless they succeed on an Agility Reaction Roll (15).</p>",
     "resource": null,
@@ -217,7 +217,7 @@
        "consumeOnSuccess": false
       },
       "name": "Reaction Roll",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -271,7 +271,7 @@
    "name": "Pull Down",
    "type": "feature",
    "_id": "8XppWFde3uqE54Bp",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
    "system": {
     "description": "<p>Make an attack against a target within Close range. On a success, deal <strong>3d10+4</strong> physical damage and pull them to Very Close range of the maw. They’re Restrained until they break free with a successful Strength Roll (17).</p>",
     "resource": null,
@@ -291,7 +291,7 @@
        "consumeOnSuccess": false
       },
       "name": "Attack",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
       "range": "close",
       "target": {
        "type": "any",
@@ -366,7 +366,7 @@
    "effects": [
     {
      "name": "Pull Down",
-     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
      "_id": "25Qg5ig1NcXrutsM",
      "type": "base",
      "system": {
@@ -412,7 +412,7 @@
    "name": "Swallow",
    "type": "feature",
    "_id": "vf6ElTMrd0C9pP1k",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
    "system": {
     "description": "<p><strong>Spend a Fear</strong>. A Restrained creature within Very Close range is swallowed. The first time the Sarlacc is spotlighted on each later GM turn, they mark a Hit Point. The Sarlacc spits them out when it takes Major damage or greater, or when an explosive is set off in its maw.</p>",
     "resource": null,
@@ -441,7 +441,7 @@
        "consumeOnSuccess": false
       },
       "name": "Spend 1 Fear",
-      "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sarlacc.webp",
       "range": "veryClose",
       "target": {
        "type": "any",
@@ -475,7 +475,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/sarlacc.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",
@@ -493,7 +493,7 @@
    "attribute": "resources.stress"
   },
   "ring": {
-   "enabled": true,
+   "enabled": false,
    "colors": {
     "ring": "#c8a24a",
     "background": "#05070d"
@@ -501,7 +501,7 @@
    "effects": 1,
    "subject": {
     "scale": 1,
-    "texture": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/sarlacc.webp"
    }
   },
   "appendNumber": false,

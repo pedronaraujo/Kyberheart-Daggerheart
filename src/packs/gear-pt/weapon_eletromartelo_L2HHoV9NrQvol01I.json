@@ -2,7 +2,7 @@
  "_id": "L2HHoV9NrQvol01I",
  "name": "Eletromartelo",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/electrohammer.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 18000,
  "system": {
@@ -52,7 +52,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/electrohammer.webp",
    "_id": "mzi5nQhvZXjuFD03",
    "baseAction": true,
    "systemPath": "attack",

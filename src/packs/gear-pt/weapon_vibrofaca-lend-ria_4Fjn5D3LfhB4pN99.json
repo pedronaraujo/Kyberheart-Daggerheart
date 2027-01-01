@@ -2,7 +2,7 @@
  "_id": "4Fjn5D3LfhB4pN99",
  "name": "Vibrofaca Lendária",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibroknife.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 19600,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibroknife.webp",
    "_id": "DnczDqomnjVon6OP",
    "baseAction": true,
    "systemPath": "attack",

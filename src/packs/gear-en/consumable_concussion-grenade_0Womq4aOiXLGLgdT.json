@@ -2,7 +2,7 @@
  "_id": "0Womq4aOiXLGLgdT",
  "name": "Concussion Grenade",
  "type": "consumable",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/concussion-grenade.webp",
  "folder": "E4pVMb7lECYvquS9",
  "sort": 1300,
  "system": {
@@ -33,7 +33,7 @@
      "consumeOnSuccess": false
     },
     "name": "Attack",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/concussion-grenade.webp",
     "range": "far",
     "target": {
      "type": "any",

@@ -2,7 +2,7 @@
  "_id": "RXR6RUuK8TsTI4VF",
  "name": "Gerador de Campo Furtivo",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/stealth-field-generator.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 3700,
  "system": {
@@ -24,7 +24,7 @@
      "consumeOnSuccess": false
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/stealth-field-generator.webp",
     "range": "",
     "target": {
      "type": "self",
@@ -56,7 +56,7 @@
  "effects": [
   {
    "name": "Gerador de Campo Furtivo",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/stealth-field-generator.webp",
    "_id": "bcKhQvXhBrympCQ2",
    "type": "base",
    "system": {

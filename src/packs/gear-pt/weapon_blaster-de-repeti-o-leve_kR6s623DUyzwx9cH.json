@@ -2,7 +2,7 @@
  "_id": "kR6s623DUyzwx9cH",
  "name": "Blaster de Repetição Leve",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/light-repeating-blaster.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 3200,
  "system": {
@@ -52,7 +52,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/light-repeating-blaster.webp",
    "_id": "FbgcnrdQgdobQWV0",
    "baseAction": true,
    "systemPath": "attack",

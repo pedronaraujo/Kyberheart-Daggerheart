@@ -2,7 +2,7 @@
  "_id": "a8QzIXw6P35BKaMj",
  "name": "Heavy Tool Staff",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/heavy-tool-staff.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 19000,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/heavy-tool-staff.webp",
    "_id": "j9Cm7jsFvQpZNPT1",
    "baseAction": true,
    "systemPath": "attack",

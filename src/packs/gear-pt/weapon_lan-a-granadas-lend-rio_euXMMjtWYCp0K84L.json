@@ -2,7 +2,7 @@
  "_id": "euXMMjtWYCp0K84L",
  "name": "Lança-Granadas Lendário",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/grenade-launcher.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 4700,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Respingo",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/grenade-launcher.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -53,7 +53,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/grenade-launcher.webp",
    "_id": "NWNi8nwVRn4VptBh",
    "baseAction": true,
    "systemPath": "attack",

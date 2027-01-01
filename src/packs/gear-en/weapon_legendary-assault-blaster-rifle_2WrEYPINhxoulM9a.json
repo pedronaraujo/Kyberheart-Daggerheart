@@ -2,7 +2,7 @@
  "_id": "2WrEYPINhxoulM9a",
  "name": "Legendary Assault Blaster Rifle",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/assault-blaster-rifle.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 1500,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/assault-blaster-rifle.webp",
    "_id": "Q4TFFNuA7MaRGzCq",
    "baseAction": true,
    "systemPath": "attack",

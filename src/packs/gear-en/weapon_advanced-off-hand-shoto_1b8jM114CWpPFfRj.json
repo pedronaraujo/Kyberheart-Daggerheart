@@ -2,7 +2,7 @@
  "_id": "1b8jM114CWpPFfRj",
  "name": "Advanced Off-Hand Shoto",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/off-hand-shoto.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 19900,
  "system": {
@@ -23,7 +23,7 @@
      "consumeOnSuccess": false
     },
     "name": "Attune Crystal",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/off-hand-shoto.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -44,7 +44,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/off-hand-shoto.webp",
    "_id": "v3l1eCqIB7dnrsYO",
    "baseAction": true,
    "systemPath": "attack",

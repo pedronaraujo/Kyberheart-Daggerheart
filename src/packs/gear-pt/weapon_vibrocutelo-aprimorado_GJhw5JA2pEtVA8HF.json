@@ -2,7 +2,7 @@
  "_id": "GJhw5JA2pEtVA8HF",
  "name": "Vibrocutelo Aprimorado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibrocutlass.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 12500,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibrocutlass.webp",
    "_id": "R6aMJx8AnyWRnIir",
    "baseAction": true,
    "systemPath": "attack",

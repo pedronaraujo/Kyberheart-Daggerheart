@@ -2,7 +2,7 @@
  "_id": "JzZSG5FoikZW0CCR",
  "name": "Advanced Vibroblade",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibroblade.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 2600,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibroblade.webp",
    "_id": "JglthyhTMZ3dlGbP",
    "baseAction": true,
    "systemPath": "attack",

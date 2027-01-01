@@ -2,7 +2,7 @@
  "_id": "jjZKVYEDrJuX0KMi",
  "name": "Células Perfurantes",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/armor-piercing-cells.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 1300,
  "system": {
@@ -24,7 +24,7 @@
      "consumeOnSuccess": false
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/armor-piercing-cells.webp",
     "range": "",
     "target": {
      "type": "any",

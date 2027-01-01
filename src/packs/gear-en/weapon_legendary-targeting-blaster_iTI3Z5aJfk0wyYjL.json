@@ -2,7 +2,7 @@
  "_id": "iTI3Z5aJfk0wyYjL",
  "name": "Legendary Targeting Blaster",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/targeting-blaster.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 14300,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/targeting-blaster.webp",
    "_id": "ESZ9dsJbCkZG9306",
    "baseAction": true,
    "systemPath": "attack",

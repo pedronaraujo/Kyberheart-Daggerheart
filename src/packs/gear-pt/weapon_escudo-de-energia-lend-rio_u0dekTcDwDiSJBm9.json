@@ -2,7 +2,7 @@
  "_id": "u0dekTcDwDiSJBm9",
  "name": "Escudo de Energia Lendário",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/energy-shield.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 23200,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/energy-shield.webp",
    "_id": "NHUhOZ6tGwxdBAqD",
    "baseAction": true,
    "systemPath": "attack",

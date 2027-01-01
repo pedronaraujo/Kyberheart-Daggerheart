@@ -2,7 +2,7 @@
  "_id": "RQHAI95ZONV0Iy0z",
  "name": "Caixa Misteriosa de Suprimentos",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/mystery-supply-crate.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 3300,
  "system": {
@@ -24,7 +24,7 @@
      "consumeOnSuccess": false
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/mystery-supply-crate.webp",
     "range": "",
     "target": {
      "type": "any",

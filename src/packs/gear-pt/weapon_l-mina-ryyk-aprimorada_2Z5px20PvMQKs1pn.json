@@ -2,7 +2,7 @@
  "_id": "2Z5px20PvMQKs1pn",
  "name": "Lâmina Ryyk Aprimorada",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/ryyk-blade.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 23800,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/ryyk-blade.webp",
    "_id": "IZBYI67H1GgUcIKC",
    "baseAction": true,
    "systemPath": "attack",

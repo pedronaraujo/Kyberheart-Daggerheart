@@ -2,7 +2,7 @@
  "_id": "6URqYodh5x81svPS",
  "name": "Arco Avançado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/bow.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 10600,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/bow.webp",
    "_id": "WdG61eScjwEP6p26",
    "baseAction": true,
    "systemPath": "attack",

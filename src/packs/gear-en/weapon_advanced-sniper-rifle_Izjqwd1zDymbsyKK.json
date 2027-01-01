@@ -2,7 +2,7 @@
  "_id": "Izjqwd1zDymbsyKK",
  "name": "Advanced Sniper Rifle",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/sniper-rifle.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 1800,
  "system": {
@@ -52,7 +52,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/sniper-rifle.webp",
    "_id": "DYMNmaEVvnAp1vbt",
    "baseAction": true,
    "systemPath": "attack",

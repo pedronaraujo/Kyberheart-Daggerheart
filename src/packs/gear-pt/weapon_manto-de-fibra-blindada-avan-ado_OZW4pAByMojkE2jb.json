@@ -2,7 +2,7 @@
  "_id": "OZW4pAByMojkE2jb",
  "name": "Manto de Fibra Blindada Avançado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/armorweave-cloak.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 25500,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/armorweave-cloak.webp",
    "_id": "zTxXclUqCree7WeX",
    "baseAction": true,
    "systemPath": "attack",

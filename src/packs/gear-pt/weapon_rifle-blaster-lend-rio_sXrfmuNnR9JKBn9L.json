@@ -2,7 +2,7 @@
  "_id": "sXrfmuNnR9JKBn9L",
  "name": "Rifle Blaster Lendário",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/blaster-rifle.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 700,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/blaster-rifle.webp",
    "_id": "OehMU4h9RXmfjyXj",
    "baseAction": true,
    "systemPath": "attack",

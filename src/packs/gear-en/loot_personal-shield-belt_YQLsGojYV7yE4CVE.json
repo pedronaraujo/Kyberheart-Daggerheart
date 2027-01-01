@@ -2,7 +2,7 @@
  "_id": "YQLsGojYV7yE4CVE",
  "name": "Personal Shield Belt",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/personal-shield-belt.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 7500,
  "system": {
@@ -24,7 +24,7 @@
      "consumeOnSuccess": false
     },
     "name": "Use",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/personal-shield-belt.webp",
     "range": "",
     "target": {
      "type": "any",

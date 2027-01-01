@@ -2,7 +2,7 @@
  "_id": "zozT4PgcGVqrgBAG",
  "name": "Rifle Blaster Aprimorado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/blaster-rifle.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 500,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/blaster-rifle.webp",
    "_id": "3OajlhlngrxwmXMy",
    "baseAction": true,
    "systemPath": "attack",

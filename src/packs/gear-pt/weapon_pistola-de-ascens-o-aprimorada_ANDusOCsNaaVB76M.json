@@ -2,7 +2,7 @@
  "_id": "ANDusOCsNaaVB76M",
  "name": "Pistola de Ascensão Aprimorada",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/ascension-gun.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 22200,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/ascension-gun.webp",
    "_id": "zXlVjPg1MNgMpbav",
    "baseAction": true,
    "systemPath": "attack",

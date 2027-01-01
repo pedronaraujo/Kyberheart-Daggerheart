@@ -2,7 +2,7 @@
  "_id": "Jmgwo8uNtJG04G7i",
  "name": "Tac Comlink",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/tac-comlink.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 5900,
  "system": {
@@ -33,7 +33,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend 5 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/tac-comlink.webp",
     "range": "",
     "target": {
      "type": "any",

@@ -2,7 +2,7 @@
  "_id": "C9lSyPjsgzkuzhle",
  "name": "Electro-Prod",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/electro-prod.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 19100,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/electro-prod.webp",
    "_id": "4rQI5INP27JbJ8iZ",
    "baseAction": true,
    "systemPath": "attack",

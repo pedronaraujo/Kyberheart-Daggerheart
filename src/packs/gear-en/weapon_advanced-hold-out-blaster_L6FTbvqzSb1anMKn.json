@@ -2,7 +2,7 @@
  "_id": "L6FTbvqzSb1anMKn",
  "name": "Advanced Hold-Out Blaster",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/hold-out-blaster.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 20300,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/hold-out-blaster.webp",
    "_id": "4l3bTJCkCDQ4DIYX",
    "baseAction": true,
    "systemPath": "attack",

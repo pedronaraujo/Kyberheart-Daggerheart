@@ -2,7 +2,7 @@
  "_id": "gJnzeLbZ98MFYArT",
  "name": "Legendary Blaster Carbine",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/blaster-carbine.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 1100,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/blaster-carbine.webp",
    "_id": "g98XNCa6rYaelW99",
    "baseAction": true,
    "systemPath": "attack",

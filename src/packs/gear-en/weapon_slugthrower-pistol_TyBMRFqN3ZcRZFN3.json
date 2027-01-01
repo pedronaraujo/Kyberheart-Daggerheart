@@ -2,7 +2,7 @@
  "_id": "TyBMRFqN3ZcRZFN3",
  "name": "Slugthrower Pistol",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/slugthrower-pistol.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 13600,
  "system": {
@@ -43,7 +43,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/slugthrower-pistol.webp",
    "_id": "fFzNnAIrJ9yqQHpd",
    "baseAction": true,
    "systemPath": "attack",

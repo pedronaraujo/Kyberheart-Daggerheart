@@ -2,7 +2,7 @@
  "_id": "I8u3z24dlSxh7aQM",
  "name": "Improved Fusioncutter",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/fusioncutter.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 14500,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/fusioncutter.webp",
    "_id": "3t6ie7Jz961ZM4fr",
    "baseAction": true,
    "systemPath": "attack",

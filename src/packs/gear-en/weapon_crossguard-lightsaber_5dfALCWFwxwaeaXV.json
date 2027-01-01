@@ -2,7 +2,7 @@
  "_id": "5dfALCWFwxwaeaXV",
  "name": "Crossguard Lightsaber",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/crossguard-lightsaber.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 16000,
  "system": {
@@ -23,7 +23,7 @@
      "consumeOnSuccess": false
     },
     "name": "Attune Crystal",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/crossguard-lightsaber.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -44,7 +44,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/crossguard-lightsaber.webp",
    "_id": "nIclauHgJcQFfCLj",
    "baseAction": true,
    "systemPath": "attack",

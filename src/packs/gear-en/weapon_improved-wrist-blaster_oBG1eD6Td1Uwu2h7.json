@@ -2,7 +2,7 @@
  "_id": "oBG1eD6Td1Uwu2h7",
  "name": "Improved Wrist Blaster",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/wrist-blaster.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 20600,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/wrist-blaster.webp",
    "_id": "NsfR1HkKLtLuhNos",
    "baseAction": true,
    "systemPath": "attack",
