@@ -1,0 +1,29 @@
+{
+ "_id": "R0OpOTh7zzRYcijX",
+ "name": "Canopy Clans",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 10000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Being part of the Canopy Clans means you grew up among the treetop villages of a forest world, like the Ewok settlements of Endor or the wroshyr-tree cities of Kashyyyk. Your people build high above the forest floor and defend their homes with cunning rather than heavy weapons. Children learn to climb before they can run, and every clan member knows how to turn vines, logs, and stones into deadly traps against invaders.</p><p>Canopy Clan members are often clever, fierce, loyal, nurturing, playful, and territorial.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.Zno0VRtVLJmgyMyz"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "canopy-clans"
+  }
+ },
+ "effects": [],
+ "_key": "!items!R0OpOTh7zzRYcijX"
+}

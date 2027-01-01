@@ -1,0 +1,27 @@
+{
+ "_id": "4yvt4c81HjeqoQ36",
+ "name": "Forbidden Lore",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 10,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 34,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>You have advantage on rolls to recall or recognize the ways of the Sith and the dark side, decipher ancient texts and artifacts, or hide your true intentions.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!4yvt4c81HjeqoQ36"
+}

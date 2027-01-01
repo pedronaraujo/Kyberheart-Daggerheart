@@ -1,0 +1,66 @@
+{
+ "_id": "JxJMOCtGX4Exkqjy",
+ "name": "Bad Taste",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 11,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Under strain, the sacs along your ribs fill with a foul, irritating oil. When a living creature within Melee range makes a successful attack against you, you can <strong>mark a Stress</strong> to make it recoil. It lets go if it was holding you, and it has disadvantage on its next attack against you.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "q1chefBRyAoro2RR": {
+    "type": "effect",
+    "_id": "q1chefBRyAoro2RR",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "range": "melee",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!JxJMOCtGX4Exkqjy"
+}

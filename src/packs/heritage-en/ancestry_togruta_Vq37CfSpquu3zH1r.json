@@ -1,0 +1,37 @@
+{
+ "_id": "Vq37CfSpquu3zH1r",
+ "name": "Togruta",
+ "type": "ancestry",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "3gJifwpIbOtlY0lD",
+ "sort": 13000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Tall near-humans from Shili with colorful skin, white facial markings, three head-tails, and two large horns called montrals.</p>",
+  "gmNotes": "",
+  "features": [
+   {
+    "type": "primary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-en.Item.r7fXKshyrmkJWEg9"
+   },
+   {
+    "type": "secondary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-en.Item.KyZm4VHan1IiDBFN"
+   }
+  ],
+  "loreReference": null
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "ancestry": "togruta"
+  }
+ },
+ "effects": [],
+ "_key": "!items!Vq37CfSpquu3zH1r"
+}

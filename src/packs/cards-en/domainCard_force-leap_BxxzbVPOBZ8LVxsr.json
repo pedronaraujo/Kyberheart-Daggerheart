@@ -1,0 +1,75 @@
+{
+ "_id": "BxxzbVPOBZ8LVxsr",
+ "name": "Force Leap",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 42000,
+ "system": {
+  "description": "<p><em>The Force carries you over the chasm and onto the catwalk above.</em></p><p>When you move to a point within Close range, you can leap there, including up onto high ledges or across gaps, without making a roll. You can <strong>spend a Hope</strong> to leap to a point you can see within Far range instead. If you spend the Hope, land within Melee range of an adversary, and immediately make an attack against them, gain a +1 bonus to the attack roll.</p>",
+  "domain": "kh-force",
+  "recallCost": 1,
+  "level": 1,
+  "type": "spell",
+  "actions": {
+   "v1pRjBdPc66Y9zpE": {
+    "type": "effect",
+    "_id": "v1pRjBdPc66Y9zpE",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Spend 1 Hope",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 45,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "force-leap"
+  }
+ },
+ "_key": "!items!BxxzbVPOBZ8LVxsr"
+}

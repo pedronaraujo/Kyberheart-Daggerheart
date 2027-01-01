@@ -1,0 +1,111 @@
+{
+ "_id": "OMZBeJfRV8Zq25rJ",
+ "name": "Gone to Ground",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "JOOoREMjHHJJfL2U",
+ "sort": 10,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 18,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><strong>Spend 3 Hope</strong> to become Hidden, even while observed. Adversaries lose track of you until you move into their line of sight or make an attack.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "2KlPME7nNOmGRxU4": {
+    "type": "effect",
+    "_id": "2KlPME7nNOmGRxU4",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 3,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Spend 3 Hope",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "",
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "dehQILhiMc2XULlP",
+      "onSave": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [
+  {
+   "name": "Gone to Ground",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "_id": "dehQILhiMc2XULlP",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": "",
+     "type": "temporary"
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": false,
+   "statuses": [
+    "hidden"
+   ],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!OMZBeJfRV8Zq25rJ.dehQILhiMc2XULlP"
+  }
+ ],
+ "flags": {},
+ "_key": "!items!OMZBeJfRV8Zq25rJ"
+}

@@ -1,0 +1,94 @@
+{
+ "weapon": {
+  "khOverheats": {
+   "name": "Overheats",
+   "text": "After you make an attack with this weapon, roll a d6. On a 1, you must mark a Stress to vent the weapon before you can fire it again."
+  },
+  "khSplash": {
+   "name": "Splash",
+   "text": "On a successful attack, you can mark a Stress to deal half the damage to each other adversary within Very Close range of the target."
+  },
+  "khStunning": {
+   "name": "Stunning",
+   "text": "When you succeed with Hope on an attack, the target has disadvantage on its next attack roll."
+  },
+  "khIon": {
+   "name": "Ion",
+   "text": "On a successful attack, a droid, vehicle, or starship must mark a Stress. Anyone this weapon defeats is knocked out."
+  },
+  "khSlinger": {
+   "name": "Slinger",
+   "text": "When you throw a consumable at a point within Far range, you can choose a point within Very Far range instead."
+  },
+  "khQuiet": {
+   "name": "Quiet",
+   "text": "When you make an attack with this weapon while Hidden, you stay Hidden on a success with Hope."
+  },
+  "khConcealed": {
+   "name": "Concealed",
+   "text": "You have advantage on rolls to hide this weapon, and a casual search won’t find it."
+  },
+  "khParry": {
+   "name": "Parry",
+   "text": "When a ranged attack targets you, you can spend a Hope to gain a +2 bonus to your Evasion against it."
+  },
+  "khFlexible": {
+   "name": "Flexible",
+   "text": "+1 to Evasion."
+  },
+  "khLowPower": {
+   "name": "Low-Power",
+   "text": "When a target would mark any number of Hit Points from an attack with this weapon, they mark that many Stress instead."
+  },
+  "khCommanding": {
+   "name": "Commanding",
+   "text": "Before you make a Presence Roll, you can mark a Stress to gain a +2 bonus to the result."
+  },
+  "khRaking": {
+   "name": "Raking",
+   "text": "When you make an attack, you can mark any number of Stress to target that many additional creatures within range."
+  },
+  "khUnreliable": {
+   "name": "Unreliable",
+   "text": "When you roll with Fear on an attack with this weapon, it jams: you have disadvantage on your next attack."
+  },
+  "khSnaring": {
+   "name": "Snaring",
+   "text": "On a successful attack, you can spend a Hope to make the target temporarily Restrained."
+  }
+ },
+ "armor": {
+  "khRecon": {
+   "name": "Recon",
+   "text": "You gain a +2 bonus to rolls you make to scout ahead, spot an ambush, or track a target."
+  },
+  "khHiddenPockets": {
+   "name": "Hidden Pockets",
+   "text": "You have advantage on rolls to hide a small item or a One-Handed weapon on your body, and a casual search won’t find it."
+  },
+  "khWeathered": {
+   "name": "Weathered",
+   "text": "You have advantage on rolls to endure scorching heat, driving rain, and sandstorms."
+  },
+  "khCamouflaged": {
+   "name": "Camouflaged",
+   "text": "You gain a +2 bonus to rolls you make to hide or move unseen in forests, jungles, and brush."
+  },
+  "khInsulated": {
+   "name": "Insulated",
+   "text": "You have advantage on rolls to endure extreme cold, snow, and ice."
+  },
+  "khFiltered": {
+   "name": "Filtered",
+   "text": "You can breathe safely in smoke, toxic gas, or thin atmosphere while the helmet is on."
+  },
+  "khSealed": {
+   "name": "Sealed",
+   "text": "You can survive in vacuum or a hazardous atmosphere while the armor is intact."
+  },
+  "khMuffled": {
+   "name": "Muffled",
+   "text": "You gain a +2 bonus to rolls you make to move silently."
+  }
+ }
+}

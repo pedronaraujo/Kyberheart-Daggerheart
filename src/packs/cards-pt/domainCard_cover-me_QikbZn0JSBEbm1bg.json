@@ -1,0 +1,75 @@
+{
+ "_id": "QikbZn0JSBEbm1bg",
+ "name": "Cover Me",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 28000,
+ "system": {
+  "description": "<p><em>Suppressing fire buys your squadmate a second chance.</em></p><p>When an ally within Close range fails a roll, you can <strong>spend 2 Hope</strong> to allow them to reroll either their Hope or Fear Die.</p>",
+  "domain": "kh-command",
+  "recallCost": 2,
+  "level": 4,
+  "type": "ability",
+  "actions": {
+   "gkbE8cEhMp4shU7K": {
+    "type": "effect",
+    "_id": "gkbE8cEhMp4shU7K",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 2,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "friendly",
+     "amount": 1
+    },
+    "name": "Gastar 2 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "close",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 43,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "cover-me"
+  }
+ },
+ "_key": "!items!QikbZn0JSBEbm1bg"
+}

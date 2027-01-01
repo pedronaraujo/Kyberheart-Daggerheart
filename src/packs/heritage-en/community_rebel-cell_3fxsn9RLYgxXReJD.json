@@ -1,0 +1,29 @@
+{
+ "_id": "3fxsn9RLYgxXReJD",
+ "name": "Rebel Cell",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 3000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 34,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Being part of a Rebel Cell means you grew up in the resistance: a small, isolated group fighting a much greater power from the shadows. Cells survived by secrecy and nerve, knowing only enough about other cells to work with them. You learned to strike and vanish, to make do with salvaged weapons, and to look like an ordinary civilian when the patrols came through.</p><p>Rebels are often defiant, hopeful, idealistic, resourceful, scrappy, and wary.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-en.Item.lEJxNFIIawO6NnvV"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "rebel-cell"
+  }
+ },
+ "effects": [],
+ "_key": "!items!3fxsn9RLYgxXReJD"
+}

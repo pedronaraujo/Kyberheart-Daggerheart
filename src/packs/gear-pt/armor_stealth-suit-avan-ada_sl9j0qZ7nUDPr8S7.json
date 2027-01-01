@@ -1,0 +1,49 @@
+{
+ "_id": "sl9j0qZ7nUDPr8S7",
+ "name": "Stealth Suit Avançada",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "DBEWOwjHlbo6mhNN",
+ "sort": 5200,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 5
+  },
+  "description": "",
+  "actions": {},
+  "tier": 3,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 11,
+   "severe": 27
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "shifting": {
+    "value": "shifting",
+    "effectIds": [],
+    "actionIds": [
+     "Nn33zCIcWe6LQMDH"
+    ],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "stealth-suit"
+  }
+ },
+ "_key": "!items!sl9j0qZ7nUDPr8S7"
+}

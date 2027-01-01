@@ -1,0 +1,77 @@
+{
+ "_id": "8wMcLfkMZIqePjhU",
+ "name": "Death Sticks",
+ "type": "consumable",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "folder": "E4pVMb7lECYvquS9",
+ "sort": 800,
+ "system": {
+  "description": "<p>Gain advantage on your next action roll. After your next rest, mark 2 Stress. Illegal.</p>",
+  "quantity": 1,
+  "actions": {
+   "LvhFLfhCEGdi9ix6": {
+    "type": "effect",
+    "_id": "LvhFLfhCEGdi9ix6",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 2,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     },
+     {
+      "scalable": false,
+      "key": "quantity",
+      "value": 1,
+      "step": null,
+      "itemId": "8wMcLfkMZIqePjhU",
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Mark 2 Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "consumeOnUse": true
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 9,
+   "rarity": "common"
+  }
+ },
+ "_key": "!items!8wMcLfkMZIqePjhU"
+}

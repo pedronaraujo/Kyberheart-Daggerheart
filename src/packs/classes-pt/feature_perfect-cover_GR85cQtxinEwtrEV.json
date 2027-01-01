@@ -1,0 +1,66 @@
+{
+ "_id": "GR85cQtxinEwtrEV",
+ "name": "Perfect Cover",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "JOOoREMjHHJJfL2U",
+ "sort": 101,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 19,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>While impersonating someone you’ve observed, you can <strong>mark a Stress</strong> to reroll a failed roll to keep up the deception.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "PaBFe2xIvxEQv9kO": {
+    "type": "effect",
+    "_id": "PaBFe2xIvxEQv9kO",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!GR85cQtxinEwtrEV"
+}

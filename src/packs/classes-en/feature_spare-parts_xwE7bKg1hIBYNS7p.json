@@ -1,0 +1,151 @@
+{
+ "_id": "xwE7bKg1hIBYNS7p",
+ "name": "Spare Parts",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "Letb13knekjciqao",
+ "sort": 11,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 28,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>You start with a number of Parts tokens equal to your Knowledge (minimum 1), and gain that many at the end of each rest. When you take a few minutes to strip a wrecked droid, vehicle, or machine, gain one more. You can hold up to 6. Spend a token to do one of the following:</p><p><strong>Improvise:</strong> Jury-rig a mundane tool, part, or device the situation requires. It breaks after one use.</p><p><strong>Boost:</strong> Tune a weapon held by you or an ally within Melee range. Its next successful attack before your next rest adds a <strong>d6</strong> to the damage roll. At level 5, it’s a <strong>d8</strong>. A weapon can have only one Boost at a time.</p><p><strong>Work Around:</strong> Gain advantage on a roll to repair, modify, disable, or slice technology.</p>",
+  "gmNotes": "",
+  "resource": {
+   "type": "simple",
+   "value": 0,
+   "max": "6",
+   "icon": "fa-solid fa-gears",
+   "recovery": null,
+   "progression": "decreasing",
+   "diceStates": {},
+   "dieFaces": "d4"
+  },
+  "actions": {
+   "2bm0eUdKFFrX8T2h": {
+    "type": "effect",
+    "_id": "2bm0eUdKFFrX8T2h",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "resource",
+      "value": 1,
+      "step": null,
+      "itemId": "xwE7bKg1hIBYNS7p",
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Improvise",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "Uurdy8viUniADiM2": {
+    "type": "effect",
+    "_id": "Uurdy8viUniADiM2",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "resource",
+      "value": 1,
+      "step": null,
+      "itemId": "xwE7bKg1hIBYNS7p",
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Boost",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "IUsMC0BcpNBJ1v6e": {
+    "type": "effect",
+    "_id": "IUsMC0BcpNBJ1v6e",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "resource",
+      "value": 1,
+      "step": null,
+      "itemId": "xwE7bKg1hIBYNS7p",
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Work Around",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!xwE7bKg1hIBYNS7p"
+}

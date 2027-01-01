@@ -1,0 +1,90 @@
+{
+ "_id": "lEy6m9yWlH07b8fM",
+ "name": "Ceasefire",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "S2ewTxxoUZ52vUf5",
+ "sort": 102,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 15,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Once per long rest, <strong>spend 3 Hope</strong> and make a <strong>Presence Roll</strong> against the highest Difficulty among the adversaries who can hear you. On a success, they stop fighting until someone attacks them or the scene ends.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "Jn7tageTSw8hnMb3": {
+    "type": "attack",
+    "_id": "Jn7tageTSw8hnMb3",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 3,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 3 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "trait",
+     "trait": "presence",
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!lEy6m9yWlH07b8fM"
+}

@@ -1,0 +1,75 @@
+{
+ "_id": "CPd9ZR83e43dxVbx",
+ "name": "Taunting Flyby",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 134000,
+ "system": {
+  "description": "<p><em>You buzz their position close enough to read their name tags.</em></p><p><strong>Mark a Stress</strong> to buzz a position on the ground in a ship or vehicle you’re piloting. Each adversary within Close range of your path must make a Reaction Roll (14). Those who fail are distracted, and the next attack against each of them has advantage.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 1,
+  "level": 4,
+  "type": "ability",
+  "actions": {
+   "RapPmUSrgkw51c67": {
+    "type": "effect",
+    "_id": "RapPmUSrgkw51c67",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Mark 1 Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 58,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "taunting-flyby"
+  }
+ },
+ "_key": "!items!CPd9ZR83e43dxVbx"
+}

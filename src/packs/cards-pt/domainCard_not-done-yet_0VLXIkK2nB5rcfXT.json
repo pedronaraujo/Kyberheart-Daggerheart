@@ -1,0 +1,104 @@
+{
+ "_id": "0VLXIkK2nB5rcfXT",
+ "name": "Not Done Yet",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 14000,
+ "system": {
+  "description": "<p><em>You’ve been knocked down before. You got up then, too.</em></p><p>Once per long rest, when you would make a death move, you can <strong>spend a Hope</strong> to clear a Hit Point instead.</p>",
+  "domain": "kh-blade",
+  "recallCost": 2,
+  "level": 7,
+  "type": "ability",
+  "actions": {
+   "GVl79JtcRUI8r88o": {
+    "type": "healing",
+    "_id": "GVl79JtcRUI8r88o",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "hitPoints": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "hitPoints",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "name": "Recuperar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 40,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "not-done-yet"
+  }
+ },
+ "_key": "!items!0VLXIkK2nB5rcfXT"
+}

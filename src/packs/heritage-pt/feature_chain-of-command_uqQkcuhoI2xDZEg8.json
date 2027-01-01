@@ -1,0 +1,27 @@
+{
+ "_id": "uqQkcuhoI2xDZEg8",
+ "name": "Chain of Command",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 40,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 34,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>You have advantage on rolls to recall regulations and protocol, read rank and authority, or bluff or bully your way past bureaucracy.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!uqQkcuhoI2xDZEg8"
+}

@@ -1,0 +1,48 @@
+{
+ "_id": "ecYMBXYlGDURtjjq",
+ "name": "Bastion",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "bz0oSGd0dKs4gfa7",
+ "sort": 1,
+ "system": {
+  "description": "<p>Play the Bastion if you want to guard others with a calm mind and a deflecting blade.</p>",
+  "spellcastingTrait": "instinct",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.mcTn1K7Zr6Me368y"
+   },
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.rakaPExdhLQC3AkE"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.SDzMqbABg58UjScB"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.7kFfybsfcxObKIUH"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.NxQ4As5H68LUgyD1"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 17,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-en.Item.GJTLdSvebdgOKpRd",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!ecYMBXYlGDURtjjq"
+}

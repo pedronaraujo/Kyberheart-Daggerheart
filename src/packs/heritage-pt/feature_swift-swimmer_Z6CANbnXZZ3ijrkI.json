@@ -1,0 +1,27 @@
+{
+ "_id": "Z6CANbnXZZ3ijrkI",
+ "name": "Swift Swimmer",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 30,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>You can breathe and move naturally underwater, and you can hold your breath on land for a very long time.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!Z6CANbnXZZ3ijrkI"
+}

@@ -1,0 +1,37 @@
+{
+ "_id": "yvxxtd2L7Q95gEfH",
+ "name": "Kel Dor",
+ "type": "ancestry",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "3gJifwpIbOtlY0lD",
+ "sort": 7000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Tall, leathery-skinned humanoids from Dorin, who wear goggles to protect their eyes and masks to keep out oxygen, which is poisonous to them.</p>",
+  "gmNotes": "",
+  "features": [
+   {
+    "type": "primary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-en.Item.QRqU7Hs7HTi093AN"
+   },
+   {
+    "type": "secondary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-en.Item.nT67Dz6hv7GSWAkU"
+   }
+  ],
+  "loreReference": null
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "ancestry": "kel-dor"
+  }
+ },
+ "effects": [],
+ "_key": "!items!yvxxtd2L7Q95gEfH"
+}

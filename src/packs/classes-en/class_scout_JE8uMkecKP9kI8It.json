@@ -1,0 +1,89 @@
+{
+ "_id": "JE8uMkecKP9kI8It",
+ "name": "Scout",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "idZOg6Yi9esgyu3x",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 24,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Play this class if you want to go in first, know the wild places better than anyone, and see danger before it sees you.</em></p><p>Scouts are explorers and trackers who travel ahead of everyone else, learning the land before the rest of the party has to cross it. Most of the galaxy lies far beyond the reach of its cities, from the forests of Kashyyyk to the ice fields of Hoth, and few of those places are kind to a careless traveler.</p><p>Some scouts grew up on frontier worlds, and others trained with military units. Either way, they know how to read terrain, find water and shelter, and spot danger before it arrives. Armies send them ahead of the main force, hidden bases depend on their patrols, and settlers hire them to find a safe road through hostile country. Many scouts trust their own senses over any sensor readout, and some get along better with animals than with people. They are usually the first into a dangerous place.</p><p><strong>Clothes:</strong> A camouflage poncho, forest fatigues, sun-bleached desert wraps, a cold-weather parka, a helmet with a cracked visor</p><p><strong>Personality:</strong> A hawk, a wolf, a park ranger, a compass, a shadow</p><p><strong>Experiences:</strong> Former Scout Trooper, Echo Base Patrol, Forward Observer, Sleeps with One Eye Open, Single File to Hide Their Numbers, Smelled Bad on the Outside</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-shadow",
+   "kh-hunt"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-en.Item.KAd8szXbeqhqN9QZ",
+   "Compendium.kyberheart-daggerheart.gear-en.Item.YDjhxeC9HRPgmfGM"
+  ],
+  "hitPoints": 6,
+  "evasion": 12,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.nxXjcgJabDWyKFND"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.ZX5vNVsp21af1qL9"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.KBeju5Pj0CIISeLg"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.KAd8szXbeqhqN9QZ",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.YDjhxeC9HRPgmfGM"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 2,
+    "strength": 0,
+    "finesse": 1,
+    "instinct": 1,
+    "presence": -1,
+    "knowledge": 0
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-en.Item.8PKe9ofRbf9P19Kp",
+   "suggestedSecondaryWeapon": null,
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-en.Item.Zo10djwHfHuN976R"
+  },
+  "backgroundQuestions": [
+   "Which world taught you how to survive, and what nearly killed you there?",
+   "You once led people to safety through hostile territory. Who didn’t make it, and why?",
+   "What do you keep scanning the horizon for, even when there’s no reason to?"
+  ],
+  "connections": [
+   "What did you notice about me that nobody else did?",
+   "I got us lost once. Why won’t you let me forget it?",
+   "What did I teach you about staying alive out there?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "scout"
+  }
+ },
+ "effects": [],
+ "_key": "!items!JE8uMkecKP9kI8It"
+}

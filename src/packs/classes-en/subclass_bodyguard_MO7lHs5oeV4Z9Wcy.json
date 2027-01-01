@@ -1,0 +1,40 @@
+{
+ "_id": "MO7lHs5oeV4Z9Wcy",
+ "name": "Bodyguard",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "3vIhH3U5uMFOr30n",
+ "sort": 2,
+ "system": {
+  "description": "<p>Play the Bodyguard if you want to take the hits meant for the people you protect.</p>",
+  "spellcastingTrait": "instinct",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.RTF4KIE39gCXBQvo"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.8iolkeqNkZmUo1h8"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.McfVTQdYOnnHbERU"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 31,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-en.Item.ywqtvr4nvTqF3W3d",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!MO7lHs5oeV4Z9Wcy"
+}

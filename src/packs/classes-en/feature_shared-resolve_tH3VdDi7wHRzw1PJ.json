@@ -1,0 +1,66 @@
+{
+ "_id": "tH3VdDi7wHRzw1PJ",
+ "name": "Shared Resolve",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "S2ewTxxoUZ52vUf5",
+ "sort": 11,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 14,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>At the beginning of each session, give yourself and each of your allies a Resolve Die, a <strong>d6</strong>. A PC can spend their Resolve Die to roll it and add the result to their action roll or Reaction Roll, or to clear a number of Stress equal to the result. Once per scene, when you succeed with Hope on a Presence Roll, you can <strong>mark a Stress</strong> to give a Resolve Die back to an ally who can hear you and has spent theirs. At the end of each session, clear all unspent Resolve Dice. At level 5, your Resolve Dice increase to <strong>d8s</strong>.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "Mvv2JPdE8UELu0uQ": {
+    "type": "effect",
+    "_id": "Mvv2JPdE8UELu0uQ",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "scene",
+     "consumeOnSuccess": false
+    },
+    "name": "Mark 1 Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!tH3VdDi7wHRzw1PJ"
+}

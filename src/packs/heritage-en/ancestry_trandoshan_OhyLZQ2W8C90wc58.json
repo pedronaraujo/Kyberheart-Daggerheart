@@ -1,0 +1,37 @@
+{
+ "_id": "OhyLZQ2W8C90wc58",
+ "name": "Trandoshan",
+ "type": "ancestry",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "3gJifwpIbOtlY0lD",
+ "sort": 14000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Scaly, reptilian humanoids from Trandosha, with sharp claws and jaws full of pointed teeth.</p>",
+  "gmNotes": "",
+  "features": [
+   {
+    "type": "primary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-en.Item.VjaWvBzcDIwajypm"
+   },
+   {
+    "type": "secondary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-en.Item.8aABtS8wHBwPGrCh"
+   }
+  ],
+  "loreReference": null
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "ancestry": "trandoshan"
+  }
+ },
+ "effects": [],
+ "_key": "!items!OhyLZQ2W8C90wc58"
+}

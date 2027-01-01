@@ -1,0 +1,23 @@
+{
+ "_id": "kocKICEO0KtERpiy",
+ "name": "A sealed letter from a teacher you’ve never met",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "jqE38QKzaVZWM9me",
+ "system": {
+  "description": "",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 12,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!kocKICEO0KtERpiy"
+}

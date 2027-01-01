@@ -1,0 +1,113 @@
+{
+ "_id": "HTramtmsjeE5FIT6",
+ "name": "Field Remedies",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "5ZsNnxr1bbEddDFG",
+ "sort": 94000,
+ "system": {
+  "description": "<p><em>Crushed roots, boiled moss, and a steady hand.</em></p><p>Once per long rest, you can break out the remedies you’ve gathered from the wild. You and all allies within Close range clear a Hit Point.</p><p><strong>Spend 2 Hope</strong> to allow you and all allies within Close range to clear 2 Hit Points instead.</p>",
+  "domain": "kh-hunt",
+  "recallCost": 2,
+  "level": 5,
+  "type": "spell",
+  "actions": {
+   "4g1EzUurfZzm5Fyv": {
+    "type": "healing",
+    "_id": "4g1EzUurfZzm5Fyv",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 2,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Spend 2 Hope",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {
+      "hitPoints": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "flat",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "hitPoints",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 52,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "field-remedies"
+  }
+ },
+ "_key": "!items!HTramtmsjeE5FIT6"
+}

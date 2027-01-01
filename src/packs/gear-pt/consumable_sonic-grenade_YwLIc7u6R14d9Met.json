@@ -1,0 +1,115 @@
+{
+ "_id": "YwLIc7u6R14d9Met",
+ "name": "Sonic Grenade",
+ "type": "consumable",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "folder": "E4pVMb7lECYvquS9",
+ "sort": 3000,
+ "system": {
+  "description": "<p>Choose a point within Far range. Each target within Close range of it must succeed on an Agility Reaction Roll (16) or take 3d6 physical damage and mark 1d4 Stress.</p>",
+  "quantity": 1,
+  "actions": {
+   "R5PNakSvgNXeZURq": {
+    "type": "attack",
+    "_id": "R5PNakSvgNXeZURq",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "quantity",
+      "value": 1,
+      "step": null,
+      "itemId": "YwLIc7u6R14d9Met",
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Atacar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": {
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "flat",
+       "flatMultiplier": 3,
+       "dice": "d6",
+       "bonus": null
+      },
+      "applyTo": "hitPoints",
+      "base": false,
+      "resultBased": false,
+      "valueAlt": null,
+      "fullRestore": false,
+      "itemId": null,
+      "type": [
+       "physical"
+      ],
+      "includeBase": false,
+      "direct": false
+     },
+     "resources": {}
+    },
+    "roll": {
+     "type": null,
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": "agility",
+     "difficulty": 16,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "consumeOnUse": true
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 31,
+   "rarity": "rare"
+  }
+ },
+ "_key": "!items!YwLIc7u6R14d9Met"
+}

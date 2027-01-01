@@ -1,0 +1,47 @@
+{
+ "_id": "9VpUeVYHq7fMxLYo",
+ "name": "Padded Jacket Avançada",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "DBEWOwjHlbo6mhNN",
+ "sort": 3400,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 5
+  },
+  "description": "",
+  "actions": {},
+  "tier": 3,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 10,
+   "severe": 25
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "khInsulated": {
+    "value": "khInsulated",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "padded-jacket"
+  }
+ },
+ "_key": "!items!9VpUeVYHq7fMxLYo"
+}

@@ -1,0 +1,48 @@
+{
+ "_id": "mmnBq7xe5s8Rfhyn",
+ "name": "Mechanic",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "Letb13knekjciqao",
+ "sort": 1,
+ "system": {
+  "description": "<p>Play the Mechanic if you want a loyal droid at your side and every machine in the party running.</p>",
+  "spellcastingTrait": "knowledge",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.tIjOrEqEHEfrmPFH"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.Jo4x44a21feypN0U"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.3KsG0vOzbamPragu"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.hc9EifocZQWSOTci"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.7v3YzY4vnxrIvCZr"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 29,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-pt.Item.j8cSjcdQleUcuIeC",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!mmnBq7xe5s8Rfhyn"
+}

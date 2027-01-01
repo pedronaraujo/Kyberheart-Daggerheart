@@ -1,0 +1,27 @@
+{
+ "_id": "qpUaTccRqs3YWZkd",
+ "name": "Purposeful Design",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/droid.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Decide who built you and for what purpose, and choose your droid class: <strong>Class 1, specialist:</strong> medic, surgeon, navigator, analyst. <strong>Class 2, technical:</strong> astromech, mechanic, artisan. <strong>Class 3, protocol:</strong> diplomat, translator, spokesperson. <strong>Class 4, combat:</strong> soldier, commando, tactician, combat pilot. <strong>Class 5, labor:</strong> lifter, power, loader.</p><p>At character creation, gain an additional Experience at +2 that reflects your class and purpose.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!qpUaTccRqs3YWZkd"
+}

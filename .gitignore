@@ -1,1 +1,4 @@
 mock.html
+node_modules/
+data/_faltando_pt.json
+__pycache__/

@@ -1,0 +1,90 @@
+{
+ "_id": "J0znFmk9CNvyxeau",
+ "name": "Force Pull",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 46000,
+ "system": {
+  "description": "<p><em>The lightsaber leaps out of the snow and into your hand.</em></p><p>Pull an unattended object you can see within Far range into your hand. To pull an object a creature is holding, or the creature itself, make a <strong>Focus Roll</strong> against them. On a success, the object flies to your hand, or the creature is pulled into Melee range of you.</p>",
+  "domain": "kh-force",
+  "recallCost": 1,
+  "level": 2,
+  "type": "spell",
+  "actions": {
+   "mh9ioVMj7d1RsFhh": {
+    "type": "attack",
+    "_id": "mh9ioVMj7d1RsFhh",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 45,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "force-pull"
+  }
+ },
+ "_key": "!items!J0znFmk9CNvyxeau"
+}

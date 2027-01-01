@@ -1,0 +1,57 @@
+{
+ "_id": "78whajmbs3RGRA5x",
+ "name": "Redline",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "trsxwpjxFSgqZstk",
+ "sort": 101,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 21,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Push the Limit’s bonus increases to +3. Once per rest, you can use it without marking a Stress.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "17hPrcgQ3PdxI82c": {
+    "type": "effect",
+    "_id": "17hPrcgQ3PdxI82c",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!78whajmbs3RGRA5x"
+}

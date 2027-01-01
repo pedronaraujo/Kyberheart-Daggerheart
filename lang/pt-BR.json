@@ -1,0 +1,221 @@
+{
+  "KH": {
+    "Settings": {
+      "mode": {
+        "name": "Jogo desta mesa",
+        "hint": "Em Kyberheart, os jogadores só veem ancestralidades, classes, cartas e equipamentos do Kyberheart. Nada é apagado: você pode voltar quando quiser.",
+        "daggerheart": "Daggerheart",
+        "kyberheart": "Kyberheart"
+      },
+      "frame": {
+        "name": "Moldura da ficha",
+        "hint": "Cada jogador escolhe a sua.",
+        "dark": "Escura",
+        "light": "Clara"
+      },
+      "cover": {
+        "name": "Fundo das fichas",
+        "hint": "Imagem de fundo padrão das fichas de Kyberheart. Deixe vazio para usar o espaçoporto."
+      }
+    },
+    "Sheet": {
+      "character": "Ficha Kyberheart"
+    },
+    "Aurebesh": {
+      "title": "Tradutor de Aurebesh",
+      "input": "Escreva normalmente",
+      "placeholder": "Doca 7. Somente pessoal autorizado.",
+      "combined": "Letras combinadas (CH, SH, TH...)",
+      "reveal": "Mostrar a tradução embaixo",
+      "color": "Cor",
+      "gold": "Dourado",
+      "blue": "Azul",
+      "red": "Vermelho",
+      "green": "Verde",
+      "white": "Branco",
+      "holo": "Holograma para todos",
+      "chat": "Chat",
+      "journal": "Journal",
+      "copy": "Copiar",
+      "copied": "Copiado. Cole onde a fonte KH Aurebesh estiver em uso.",
+      "empty": "Escreva algo primeiro.",
+      "journalName": "Nome do journal",
+      "journalDefault": "Mensagem interceptada"
+    },
+    "Dark": {
+      "label": "Escuridão",
+      "fallen": "No lado sombrio",
+      "gainTip": "Ganhar um marcador de Escuridão e rolar para ver se cai",
+      "clearTip": "Remover um marcador",
+      "callTip": "Chamar o lado sombrio: vantagem no próximo Teste de Foco ou ataque com arma da Força e, depois, um marcador",
+      "fallTip": "Escolher cair",
+      "redeemTip": "Voltar à luz (exige 0 marcadores)",
+      "fallAsk": "Cair para o lado sombrio sem rolar? Depois, reescreva uma das suas Experiências.",
+      "gain": "Escuridão: {n} de 6",
+      "rollTitle": "Escuridão: {n} de 6",
+      "fell": "Dado de Medo {r}, igual ou menor que {n}: <strong>{name} cai para o lado sombrio.</strong> Reescreva uma das suas Experiências.",
+      "held": "Dado de Medo {r}, maior que {n}: {name} resiste.",
+      "choseFall": "{name} se entrega ao lado sombrio",
+      "clear": "Um marcador se dissipa. Escuridão: {n} de 6",
+      "redeem": "{name} volta à luz e ganha uma cicatriz",
+      "calling": "Chama o lado sombrio",
+      "callingHint": "Vantagem no próximo Teste de Foco ou ataque com arma da Força.",
+      "fromCall": "Chamou o lado sombrio",
+      "fromCard": "Usou {name}",
+      "noStress": "Um personagem caído precisa ter um Estresse para marcar."
+    },
+    "Kyber": {
+      "title": "Sintonizar Cristal Kyber",
+      "hint": "Ataques com esta arma usam o atributo sintonizado do cristal.",
+      "trait": "Atributo sintonizado",
+      "focus": "atributo de Foco",
+      "color": "Cor do cristal",
+      "random": "Deixar o cristal revelar (d6)",
+      "blue": "Azul",
+      "green": "Verde",
+      "yellow": "Amarelo",
+      "purple": "Roxo",
+      "red": "Vermelho (sangrado)",
+      "white": "Branco (curado)",
+      "ok": "Sintonizar",
+      "reveal": "O cristal brilha: {color}",
+      "done": "{item}: {trait}, cristal {color}."
+    },
+    "Domain": {
+      "blade": {
+        "label": "Lâmina",
+        "description": "Combate corpo a corpo: sabres de luz, vibrolâminas e armas pesadas."
+      },
+      "command": {
+        "label": "Comando",
+        "description": "Liderança e táticas que mantêm o grupo unido sob fogo."
+      },
+      "force": {
+        "label": "Força",
+        "description": "Para quem sente e usa a Força, como os Jedi e os Sith."
+      },
+      "gunplay": {
+        "label": "Tiroteio",
+        "description": "Blasters e explosivos, do tiro preciso ao fogo de cobertura."
+      },
+      "hunt": {
+        "label": "Caça",
+        "description": "Rastreio, armadilhas e sobrevivência."
+      },
+      "influence": {
+        "label": "Influência",
+        "description": "Palavras e reputação: persuasão, barganha e mentiras."
+      },
+      "navigation": {
+        "label": "Navegação",
+        "description": "Naves e veículos, nos controles e sob pressão."
+      },
+      "shadow": {
+        "label": "Sombra",
+        "description": "Furtividade, disfarce e sabotagem."
+      },
+      "shield": {
+        "label": "Escudo",
+        "description": "Proteção e resistência para você e seus aliados."
+      },
+      "tech": {
+        "label": "Tecnologia",
+        "description": "Máquinas, invasão de sistemas e medicina."
+      }
+    },
+    "Feature": {
+      "weapon": {
+        "khOverheats": {
+          "name": "Overheats",
+          "text": "After you make an attack with this weapon, roll a d6. On a 1, you must mark a Stress to vent the weapon before you can fire it again."
+        },
+        "khSplash": {
+          "name": "Splash",
+          "text": "On a successful attack, you can mark a Stress to deal half the damage to each other adversary within Very Close range of the target."
+        },
+        "khStunning": {
+          "name": "Stunning",
+          "text": "When you succeed with Hope on an attack, the target has disadvantage on its next attack roll."
+        },
+        "khIon": {
+          "name": "Ion",
+          "text": "On a successful attack, a droid, vehicle, or starship must mark a Stress. Anyone this weapon defeats is knocked out."
+        },
+        "khSlinger": {
+          "name": "Slinger",
+          "text": "When you throw a consumable at a point within Far range, you can choose a point within Very Far range instead."
+        },
+        "khQuiet": {
+          "name": "Quiet",
+          "text": "When you make an attack with this weapon while Hidden, you stay Hidden on a success with Hope."
+        },
+        "khConcealed": {
+          "name": "Concealed",
+          "text": "You have advantage on rolls to hide this weapon, and a casual search won’t find it."
+        },
+        "khParry": {
+          "name": "Parry",
+          "text": "When a ranged attack targets you, you can spend a Hope to gain a +2 bonus to your Evasion against it."
+        },
+        "khFlexible": {
+          "name": "Flexible",
+          "text": "+1 to Evasion."
+        },
+        "khLowPower": {
+          "name": "Low-Power",
+          "text": "When a target would mark any number of Hit Points from an attack with this weapon, they mark that many Stress instead."
+        },
+        "khCommanding": {
+          "name": "Commanding",
+          "text": "Before you make a Presence Roll, you can mark a Stress to gain a +2 bonus to the result."
+        },
+        "khRaking": {
+          "name": "Raking",
+          "text": "When you make an attack, you can mark any number of Stress to target that many additional creatures within range."
+        },
+        "khUnreliable": {
+          "name": "Unreliable",
+          "text": "When you roll with Fear on an attack with this weapon, it jams: you have disadvantage on your next attack."
+        },
+        "khSnaring": {
+          "name": "Snaring",
+          "text": "On a successful attack, you can spend a Hope to make the target temporarily Restrained."
+        }
+      },
+      "armor": {
+        "khRecon": {
+          "name": "Recon",
+          "text": "You gain a +2 bonus to rolls you make to scout ahead, spot an ambush, or track a target."
+        },
+        "khHiddenPockets": {
+          "name": "Hidden Pockets",
+          "text": "You have advantage on rolls to hide a small item or a One-Handed weapon on your body, and a casual search won’t find it."
+        },
+        "khWeathered": {
+          "name": "Weathered",
+          "text": "You have advantage on rolls to endure scorching heat, driving rain, and sandstorms."
+        },
+        "khCamouflaged": {
+          "name": "Camouflaged",
+          "text": "You gain a +2 bonus to rolls you make to hide or move unseen in forests, jungles, and brush."
+        },
+        "khInsulated": {
+          "name": "Insulated",
+          "text": "You have advantage on rolls to endure extreme cold, snow, and ice."
+        },
+        "khFiltered": {
+          "name": "Filtered",
+          "text": "You can breathe safely in smoke, toxic gas, or thin atmosphere while the helmet is on."
+        },
+        "khSealed": {
+          "name": "Sealed",
+          "text": "You can survive in vacuum or a hazardous atmosphere while the armor is intact."
+        },
+        "khMuffled": {
+          "name": "Muffled",
+          "text": "You gain a +2 bonus to rolls you make to move silently."
+        }
+      }
+    }
+  }
+}

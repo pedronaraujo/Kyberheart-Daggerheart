@@ -1,0 +1,40 @@
+{
+ "_id": "vWzkrUUD5LKgD1gP",
+ "name": "Commando",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "EXGnHLbHlVKitJBY",
+ "sort": 1,
+ "system": {
+  "description": "<p>Play the Commando if you want to strike behind enemy lines and blow up what matters.</p>",
+  "spellcastingTrait": "instinct",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.2kdAPogOU4p6LSe5"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.yzcdfP9Dti7eCUDk"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.3YDMITPcgLbvDwiL"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 27,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-pt.Item.ch9Mdu8MGGGZfqr5",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!vWzkrUUD5LKgD1gP"
+}

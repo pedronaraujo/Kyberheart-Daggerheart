@@ -1,0 +1,66 @@
+{
+ "_id": "DLYwRIoyYhpj0gsg",
+ "name": "Contortion",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 81,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>When you would become Restrained, you can <strong>mark a Stress</strong> to twist free and avoid the condition.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "t3M2bwph7Opon5wc": {
+    "type": "effect",
+    "_id": "t3M2bwph7Opon5wc",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!DLYwRIoyYhpj0gsg"
+}

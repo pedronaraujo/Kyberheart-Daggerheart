@@ -1,0 +1,27 @@
+{
+ "_id": "bshA7RG1NrqE8Ao2",
+ "name": "Single Combat",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "bz0oSGd0dKs4gfa7",
+ "sort": 121,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 17,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>When you’re within Melee range of only one adversary, you gain a +1 bonus to your attack rolls against them.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!bshA7RG1NrqE8Ao2"
+}

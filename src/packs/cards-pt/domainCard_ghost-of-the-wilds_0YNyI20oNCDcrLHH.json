@@ -1,0 +1,120 @@
+{
+ "_id": "0YNyI20oNCDcrLHH",
+ "name": "Ghost of the Wilds",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 166000,
+ "system": {
+  "description": "<p><em>Every shot that misses gives you an opening.</em></p><p>When an attack made against you fails, you have advantage on your next action roll, and you can <strong>spend a Hope</strong> to become Hidden until you next make an action roll.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 2,
+  "level": 10,
+  "type": "ability",
+  "actions": {
+   "WB6VU9NTXvrEE45d": {
+    "type": "effect",
+    "_id": "WB6VU9NTXvrEE45d",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "",
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "Jd8iWNiMltV5CHWQ",
+      "onSave": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 62,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Ghost of the Wilds",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "_id": "Jd8iWNiMltV5CHWQ",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": "",
+     "type": "temporary"
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": false,
+   "statuses": [
+    "hidden"
+   ],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!0YNyI20oNCDcrLHH.Jd8iWNiMltV5CHWQ"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "ghost-of-the-wilds"
+  }
+ },
+ "_key": "!items!0YNyI20oNCDcrLHH"
+}

@@ -1,0 +1,66 @@
+{
+ "_id": "dc8ut4d6MdgITHpO",
+ "name": "Rallying Strike",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 31000,
+ "system": {
+  "description": "<p><em>One great hit turns the tide of the whole fight.</em></p><p>Once per rest, when you critically succeed on an attack, you and all allies who can see or hear you can clear a Hit Point or <strong>1d4</strong> Stress.</p>",
+  "domain": "kh-command",
+  "recallCost": 1,
+  "level": 5,
+  "type": "ability",
+  "actions": {
+   "DVfn1A9HhVeb6XA7": {
+    "type": "effect",
+    "_id": "DVfn1A9HhVeb6XA7",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 43,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "rallying-strike"
+  }
+ },
+ "_key": "!items!dc8ut4d6MdgITHpO"
+}

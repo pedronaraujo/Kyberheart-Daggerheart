@@ -1,0 +1,47 @@
+{
+ "_id": "tl5fi4c53Jlt5SDq",
+ "name": "Camouflage Poncho Avançada",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "DBEWOwjHlbo6mhNN",
+ "sort": 2200,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 5
+  },
+  "description": "",
+  "actions": {},
+  "tier": 3,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 10,
+   "severe": 25
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "khCamouflaged": {
+    "value": "khCamouflaged",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "camouflage-poncho"
+  }
+ },
+ "_key": "!items!tl5fi4c53Jlt5SDq"
+}

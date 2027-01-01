@@ -1,0 +1,169 @@
+{
+ "_id": "Uqc899xRWW5H7bLM",
+ "name": "Scoped Heavy Blaster Lendário",
+ "type": "weapon",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "folder": "6aU57ZWQownh0spP",
+ "sort": 3900,
+ "system": {
+  "description": "<p><em>RT-97C</em></p>",
+  "actions": {},
+  "tier": 4,
+  "equipped": false,
+  "secondary": false,
+  "burden": "twoHanded",
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "_id": "yLodaQ0fdjgQVy9f",
+   "baseAction": true,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryFar",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": "strength",
+    "difficulty": null,
+    "bonus": null,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 12
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   },
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": []
+  },
+  "rules": {
+   "attack": {
+    "roll": {
+     "trait": null
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 93,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "heavy": {
+    "value": "heavy",
+    "effectIds": [
+     "HjLJA9fwlau4khcO"
+    ],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [
+  {
+   "name": "Heavy",
+   "description": "",
+   "img": "icons/commodities/metal/ingot-worn-iron.webp",
+   "_id": "HjLJA9fwlau4khcO",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.evasion",
+      "type": "add",
+      "value": -1,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!Uqc899xRWW5H7bLM.HjLJA9fwlau4khcO"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "scoped-heavy-blaster"
+  }
+ },
+ "_key": "!items!Uqc899xRWW5H7bLM"
+}

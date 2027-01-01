@@ -1,0 +1,66 @@
+{
+ "_id": "8NuIYnQ3J996hZvW",
+ "name": "Wookiee Rage",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 161,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>When an attack makes you mark a Hit Point, you can <strong>mark a Stress</strong> to deal an extra <strong>d8</strong> damage on your next successful attack against a target within Melee range.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "dWGsnQTjv3aWU5JM": {
+    "type": "effect",
+    "_id": "dWGsnQTjv3aWU5JM",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+    "range": "melee",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!8NuIYnQ3J996hZvW"
+}

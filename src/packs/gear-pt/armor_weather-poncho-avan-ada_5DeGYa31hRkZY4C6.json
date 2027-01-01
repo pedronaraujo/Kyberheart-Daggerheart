@@ -1,0 +1,47 @@
+{
+ "_id": "5DeGYa31hRkZY4C6",
+ "name": "Weather Poncho Avançada",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "DBEWOwjHlbo6mhNN",
+ "sort": 1800,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 5
+  },
+  "description": "",
+  "actions": {},
+  "tier": 3,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 10,
+   "severe": 25
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "khWeathered": {
+    "value": "khWeathered",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "weather-poncho"
+  }
+ },
+ "_key": "!items!5DeGYa31hRkZY4C6"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "VpPB5Aw5nb59W9pG",
+ "name": "Double Cardio",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 170,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>You have advantage on rolls to endure hostile environments or long exertion, such as extreme heat or cold, thin atmosphere, or a long chase.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!VpPB5Aw5nb59W9pG"
+}

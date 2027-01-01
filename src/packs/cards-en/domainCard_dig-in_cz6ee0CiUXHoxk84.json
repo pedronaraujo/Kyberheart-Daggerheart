@@ -1,0 +1,75 @@
+{
+ "_id": "cz6ee0CiUXHoxk84",
+ "name": "Dig In",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 21000,
+ "system": {
+  "description": "<p><em>You drag the crates into a line, and the bolts splash against durasteel.</em></p><p>Once per rest, <strong>mark a Stress</strong> to throw up cover at a point within Very Close range. When you or an ally within Very Close range of the cover takes damage from an attack made from beyond Melee range, you can reduce the severity by one threshold. When you do, roll a <strong>d6</strong>. On a result of 3 or lower, the cover is destroyed. Otherwise, it lasts until the end of the scene. This cover doesn’t give attackers disadvantage.</p>",
+  "domain": "kh-command",
+  "recallCost": 1,
+  "level": 1,
+  "type": "ability",
+  "actions": {
+   "NjDtMl3WhhtamiCT": {
+    "type": "effect",
+    "_id": "NjDtMl3WhhtamiCT",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Mark 1 Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 42,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "dig-in"
+  }
+ },
+ "_key": "!items!cz6ee0CiUXHoxk84"
+}

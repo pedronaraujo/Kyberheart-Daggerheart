@@ -1,0 +1,66 @@
+{
+ "_id": "oTLrSik3wxc2HFHC",
+ "name": "Push the Limit",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "trsxwpjxFSgqZstk",
+ "sort": 100,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 21,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>After you see the result of a roll to pilot a vehicle or an Agility Roll to maneuver, you can <strong>mark a Stress</strong> to gain a +2 bonus to the result.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "l4NqNWdWqC5MkkhQ": {
+    "type": "effect",
+    "_id": "l4NqNWdWqC5MkkhQ",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Mark 1 Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!oTLrSik3wxc2HFHC"
+}

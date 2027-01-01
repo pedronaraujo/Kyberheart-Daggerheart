@@ -1,0 +1,27 @@
+{
+ "_id": "NxQ4As5H68LUgyD1",
+ "name": "Master’s Guard",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "bz0oSGd0dKs4gfa7",
+ "sort": 104,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 17,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>You can use Lightsaber Defense against melee attacks as well as ranged attacks. Additionally, while you wield a lightsaber, allies within Very Close range gain a +1 bonus to their Evasion against ranged attacks.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!NxQ4As5H68LUgyD1"
+}

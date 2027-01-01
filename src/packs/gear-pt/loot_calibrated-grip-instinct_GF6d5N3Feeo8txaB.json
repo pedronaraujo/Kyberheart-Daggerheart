@@ -1,0 +1,29 @@
+{
+ "_id": "GF6d5N3Feeo8txaB",
+ "name": "Calibrated Grip (Instinct)",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "awy7gvyLmGR3ceLP",
+ "sort": 5500,
+ "system": {
+  "description": "<p>Attach to a weapon. You can attack with it using Instinct.</p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 56,
+   "table": "loot"
+  }
+ },
+ "_key": "!items!GF6d5N3Feeo8txaB"
+}

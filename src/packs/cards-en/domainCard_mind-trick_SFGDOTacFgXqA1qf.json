@@ -1,0 +1,90 @@
+{
+ "_id": "SFGDOTacFgXqA1qf",
+ "name": "Mind Trick",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 44000,
+ "system": {
+  "description": "<p><em>A calm voice, a small gesture, and the checkpoint guard waves you through.</em></p><p>Make a <strong>Focus Roll</strong> against a target within Close range who can hear you. On a success, they temporarily accept one simple statement or suggestion you make, as long as it doesn’t put them or their allies in obvious danger. When the effect ends, they don’t realize they were influenced.</p><p>Droids are immune to this Technique, and the GM can decide that some strong-willed beings are too.</p>",
+  "domain": "kh-force",
+  "recallCost": 0,
+  "level": 1,
+  "type": "spell",
+  "actions": {
+   "5vQ4SlZGV8Ds7gvs": {
+    "type": "attack",
+    "_id": "5vQ4SlZGV8Ds7gvs",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Focus Roll",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 45,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "mind-trick"
+  }
+ },
+ "_key": "!items!SFGDOTacFgXqA1qf"
+}

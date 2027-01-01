@@ -1,0 +1,204 @@
+{
+ "_id": "96nw2Ru2n0ghSPk2",
+ "name": "Improved Shoto Lightsaber",
+ "type": "weapon",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "folder": "cPgmmcW9HcRE0iyE",
+ "sort": 15700,
+ "system": {
+  "description": "",
+  "actions": {
+   "eWcGLWRIiq2NKioP": {
+    "type": "effect",
+    "_id": "eWcGLWRIiq2NKioP",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Attune Crystal",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "tier": 2,
+  "equipped": false,
+  "secondary": false,
+  "burden": "oneHanded",
+  "attack": {
+   "name": "Attack",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "_id": "VaJNCshWdA3enLp3",
+   "baseAction": true,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": "instinct",
+    "difficulty": null,
+    "bonus": null,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "magical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   },
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": []
+  },
+  "rules": {
+   "attack": {
+    "roll": {
+     "trait": null
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 93,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "khFlexible": {
+    "value": "khFlexible",
+    "effectIds": [
+     "hbSkcEfRIkg1WeeN"
+    ],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [
+  {
+   "name": "Flexible",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "_id": "hbSkcEfRIkg1WeeN",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.evasion",
+      "type": "add",
+      "value": 1,
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": "",
+     "type": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!96nw2Ru2n0ghSPk2.hbSkcEfRIkg1WeeN"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "shoto-lightsaber",
+   "attuned": true,
+   "attuneAction": "eWcGLWRIiq2NKioP",
+   "lightsaber": true
+  }
+ },
+ "_key": "!items!96nw2Ru2n0ghSPk2"
+}

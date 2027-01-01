@@ -1,0 +1,219 @@
+{
+ "_id": "EGkDAimAyEqyCMAS",
+ "name": "Iron Constitution",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "8xT4ReqrysmgqFQ1",
+ "sort": 181000,
+ "system": {
+  "description": "<p><em>It takes a lot more than that to put you down.</em></p><p>When you choose this card, permanently gain two of the following benefits:</p><p>One Stress slot One Hit Point slot +2 bonus to your damage thresholds</p><p>Then place this card in your vault permanently.</p>",
+  "domain": "kh-shield",
+  "recallCost": 0,
+  "level": 7,
+  "type": "ability",
+  "actions": {
+   "eQFPfgdGP5hLpVDX": {
+    "type": "effect",
+    "_id": "eQFPfgdGP5hLpVDX",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "mrY8snzyFybkva3x",
+      "onSave": false
+     },
+     {
+      "_id": "VdRZeSfcoMwnDMav",
+      "onSave": false
+     },
+     {
+      "_id": "NugfBhPSdFndv7Rk",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Use",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 64,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Iron Constitution",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "transfer": false,
+   "_id": "mrY8snzyFybkva3x",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.resources.hitPoints.max",
+      "type": "add",
+      "value": 1,
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!EGkDAimAyEqyCMAS.mrY8snzyFybkva3x"
+  },
+  {
+   "name": "Iron Constitution",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "transfer": false,
+   "_id": "VdRZeSfcoMwnDMav",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.resources.stress.max",
+      "type": "add",
+      "value": 1,
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!EGkDAimAyEqyCMAS.VdRZeSfcoMwnDMav"
+  },
+  {
+   "name": "Iron Constitution",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "transfer": false,
+   "_id": "NugfBhPSdFndv7Rk",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.damageThresholds.major",
+      "type": "add",
+      "value": 2,
+      "priority": null,
+      "phase": "initial"
+     },
+     {
+      "key": "system.damageThresholds.severe",
+      "type": "add",
+      "value": 2,
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!EGkDAimAyEqyCMAS.NugfBhPSdFndv7Rk"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "iron-constitution"
+  }
+ },
+ "_key": "!items!EGkDAimAyEqyCMAS"
+}

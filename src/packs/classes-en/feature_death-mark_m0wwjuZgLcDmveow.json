@@ -1,0 +1,57 @@
+{
+ "_id": "m0wwjuZgLcDmveow",
+ "name": "Death Mark",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "JOOoREMjHHJJfL2U",
+ "sort": 122,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 19,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Kill Shot adds <strong>d10s</strong> instead of <strong>d8s</strong>. Additionally, once per rest, you can use Kill Shot against an adversary who is aware of you.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "J2Kgm0hSrGGTFL3z": {
+    "type": "effect",
+    "_id": "J2Kgm0hSrGGTFL3z",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Use",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!m0wwjuZgLcDmveow"
+}

@@ -1,0 +1,37 @@
+{
+ "_id": "DyNv3WDlT4quJKyh",
+ "name": "Droid",
+ "type": "ancestry",
+ "img": "modules/kyberheart-daggerheart/assets/art/ancestries/droid.webp",
+ "folder": "3gJifwpIbOtlY0lD",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Mechanical beings built to serve in countless roles, with varying degrees of artificial intelligence.</p>",
+  "gmNotes": "",
+  "features": [
+   {
+    "type": "primary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.qpUaTccRqs3YWZkd"
+   },
+   {
+    "type": "secondary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.TQICJ62EAVSwkHt5"
+   }
+  ],
+  "loreReference": null
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "ancestry": "droid"
+  }
+ },
+ "effects": [],
+ "_key": "!items!DyNv3WDlT4quJKyh"
+}

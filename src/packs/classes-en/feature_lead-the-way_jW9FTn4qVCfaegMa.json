@@ -1,0 +1,27 @@
+{
+ "_id": "jW9FTn4qVCfaegMa",
+ "name": "Lead the Way",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "idZOg6Yi9esgyu3x",
+ "sort": 102,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 25,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Allies who follow your lead through dangerous terrain have advantage on rolls to traverse it, including Reaction Rolls against its hazards.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!jW9FTn4qVCfaegMa"
+}

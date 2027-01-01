@@ -1,0 +1,27 @@
+{
+ "_id": "YnGOIqg3nodQj8SF",
+ "name": "Trailblazer",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "idZOg6Yi9esgyu3x",
+ "sort": 100,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 25,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>When you lead the party through unfamiliar terrain, you find the safest available route without a roll, unless something actively conceals it.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!YnGOIqg3nodQj8SF"
+}

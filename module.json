@@ -1,0 +1,166 @@
+{
+  "id": "kyberheart-daggerheart",
+  "title": "Kyberheart",
+  "description": "Transforma a mesa de Daggerheart em Kyberheart: classes, heranças, cartas, equipamentos, lado sombrio, fichas próprias e tradutor de Aurebesh. Obra de fã não oficial e não comercial.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Pedro Tostes",
+      "url": "https://github.com/pedronaraujo"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "daggerheart",
+        "type": "system",
+        "compatibility": {
+          "minimum": "2.15.0",
+          "verified": "2.15.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/kh-sheet.css",
+    "styles/kh.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    }
+  ],
+  "socket": true,
+  "packs": [
+    {
+      "name": "cards-en",
+      "label": "Kyberheart: Cards",
+      "path": "packs/cards-en",
+      "type": "Item",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "classes-en",
+      "label": "Kyberheart: Classes",
+      "path": "packs/classes-en",
+      "type": "Item",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "heritage-en",
+      "label": "Kyberheart: Ancestries & Communities",
+      "path": "packs/heritage-en",
+      "type": "Item",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "gear-en",
+      "label": "Kyberheart: Equipment",
+      "path": "packs/gear-en",
+      "type": "Item",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cards-pt",
+      "label": "Kyberheart: Cartas",
+      "path": "packs/cards-pt",
+      "type": "Item",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "classes-pt",
+      "label": "Kyberheart: Classes",
+      "path": "packs/classes-pt",
+      "type": "Item",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "heritage-pt",
+      "label": "Kyberheart: Ancestralidades e Comunidades",
+      "path": "packs/heritage-pt",
+      "type": "Item",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "gear-pt",
+      "label": "Kyberheart: Equipamento",
+      "path": "packs/gear-pt",
+      "type": "Item",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Kyberheart (English)",
+      "sorting": "m",
+      "color": "#7d5a1c",
+      "packs": [
+        "cards-en",
+        "classes-en",
+        "heritage-en",
+        "gear-en"
+      ]
+    },
+    {
+      "name": "Kyberheart",
+      "sorting": "m",
+      "color": "#7d5a1c",
+      "packs": [
+        "cards-pt",
+        "classes-pt",
+        "heritage-pt",
+        "gear-pt"
+      ]
+    }
+  ],
+  "url": "https://github.com/pedronaraujo/kyberheart-daggerheart",
+  "manifest": "https://github.com/pedronaraujo/kyberheart-daggerheart/releases/latest/download/module.json",
+  "download": "https://github.com/pedronaraujo/kyberheart-daggerheart/releases/download/v0.1.0/module.zip",
+  "license": "LICENSE"
+}

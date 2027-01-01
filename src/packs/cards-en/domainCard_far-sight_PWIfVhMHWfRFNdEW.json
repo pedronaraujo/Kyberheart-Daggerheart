@@ -1,0 +1,90 @@
+{
+ "_id": "PWIfVhMHWfRFNdEW",
+ "name": "Far Sight",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 59000,
+ "system": {
+  "description": "<p><em>You see a distant place as though you stand in it.</em></p><p>Once per rest, make a <strong>Focus Roll (15)</strong>. On a success, your sight leaves your body, and you clearly see and hear any place you have been before as though you are standing there in this moment. You can move freely there and are not constrained by a physical body. This Technique can’t be detected by mundane means. Your sight returns to your body when you take damage or use another Technique.</p>",
+  "domain": "kh-force",
+  "recallCost": 0,
+  "level": 9,
+  "type": "spell",
+  "actions": {
+   "cF4e4iYaCc0z2NKW": {
+    "type": "attack",
+    "_id": "cF4e4iYaCc0z2NKW",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 15,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Focus Roll",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 47,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "far-sight"
+  }
+ },
+ "_key": "!items!PWIfVhMHWfRFNdEW"
+}

@@ -1,0 +1,40 @@
+{
+ "_id": "LjL1ZIafknbYWF4u",
+ "name": "Smuggler",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "tKmqUlv9kG6gFOvp",
+ "sort": 1,
+ "system": {
+  "description": "<p>Play the Smuggler if you want a contact in every port and a talent for getting things where they shouldn’t go.</p>",
+  "spellcastingTrait": "presence",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.Qnsc2ELGB8kHMXIZ"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.E5bxOPjyI9gaojur"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.9W36UVXsU4vrcubQ"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 23,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-en.Item.Az0fErmRzgEFPbhB",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!LjL1ZIafknbYWF4u"
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "U4ycx25sSuEgzb1m",
+ "name": "Survival Kit",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "FIv0H5acXdU65r4o",
+ "sort": 1200,
+ "system": {
+  "description": "<p>Wilderness survival</p><p><em>1 handful</em></p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "price": "1 handful"
+  }
+ },
+ "_key": "!items!U4ycx25sSuEgzb1m"
+}

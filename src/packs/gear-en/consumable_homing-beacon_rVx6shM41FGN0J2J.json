@@ -1,0 +1,30 @@
+{
+ "_id": "rVx6shM41FGN0J2J",
+ "name": "Homing Beacon",
+ "type": "consumable",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "folder": "E4pVMb7lECYvquS9",
+ "sort": 1800,
+ "system": {
+  "description": "<p>Secretly attach it to a ship, vehicle, or creature within Melee range. Until someone finds it (an Instinct Roll (15) to search) or you switch it off, you know where the target is, even after it jumps to hyperspace.</p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "consumeOnUse": true
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 19,
+   "rarity": "uncommon"
+  }
+ },
+ "_key": "!items!rVx6shM41FGN0J2J"
+}

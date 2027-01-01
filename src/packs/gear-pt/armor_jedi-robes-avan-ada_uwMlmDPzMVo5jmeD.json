@@ -1,0 +1,93 @@
+{
+ "_id": "uwMlmDPzMVo5jmeD",
+ "name": "Jedi Robes Avançada",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "DBEWOwjHlbo6mhNN",
+ "sort": 600,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 5
+  },
+  "description": "",
+  "actions": {},
+  "tier": 3,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 9,
+   "severe": 23
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "channeling": {
+    "value": "channeling",
+    "effectIds": [
+     "Zj5rbrPjHFQBIxsO"
+    ],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [
+  {
+   "name": "Channeling",
+   "description": "",
+   "img": "icons/magic/symbols/rune-sigil-horned-blue.webp",
+   "_id": "Zj5rbrPjHFQBIxsO",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.bonuses.roll.bonus",
+      "type": "add",
+      "value": 1,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!uwMlmDPzMVo5jmeD.Zj5rbrPjHFQBIxsO"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "jedi-robes"
+  }
+ },
+ "_key": "!items!uwMlmDPzMVo5jmeD"
+}

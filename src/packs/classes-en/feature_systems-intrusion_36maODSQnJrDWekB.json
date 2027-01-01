@@ -1,0 +1,66 @@
+{
+ "_id": "36maODSQnJrDWekB",
+ "name": "Systems Intrusion",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "Letb13knekjciqao",
+ "sort": 120,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 29,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>When you make a roll to slice a computer, security system, or droid, you can <strong>mark a Stress</strong> after seeing the result to gain a +2 bonus to the roll.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "K1ak6W8f8fsfLBny": {
+    "type": "effect",
+    "_id": "K1ak6W8f8fsfLBny",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Mark 1 Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!36maODSQnJrDWekB"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "48rENY7xhM92nJrn",
+ "name": "Tight Formation",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "trsxwpjxFSgqZstk",
+ "sort": 121,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 21,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>On Your Wing’s bonus increases to +3.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!48rENY7xhM92nJrn"
+}

@@ -1,0 +1,118 @@
+{
+ "_id": "b9muESXyplLzuyV4",
+ "name": "Decisive Strike",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 17000,
+ "system": {
+  "description": "<p><em>One stroke ends the duel.</em></p><p>Once per long rest, <strong>spend a Hope</strong> to make an attack roll. The GM tells you which targets within range it would succeed against. Choose one of these targets and force them to mark 5 Hit Points.</p>",
+  "domain": "kh-blade",
+  "recallCost": 3,
+  "level": 9,
+  "type": "ability",
+  "actions": {
+   "3EWD8NlXvGUAaxhA": {
+    "type": "attack",
+    "_id": "3EWD8NlXvGUAaxhA",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "resources": {
+      "hitPoints": {
+       "base": false,
+       "applyTo": "hitPoints",
+       "resultBased": false,
+       "value": {
+        "multiplier": "flat",
+        "flatMultiplier": 0,
+        "dice": "d6",
+        "bonus": 5,
+        "custom": {
+         "enabled": false,
+         "formula": ""
+        }
+       },
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     },
+     "main": null
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "attack",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 41,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "decisive-strike"
+  }
+ },
+ "_key": "!items!b9muESXyplLzuyV4"
+}

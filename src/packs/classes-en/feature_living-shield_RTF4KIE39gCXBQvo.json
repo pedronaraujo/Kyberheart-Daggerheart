@@ -1,0 +1,27 @@
+{
+ "_id": "RTF4KIE39gCXBQvo",
+ "name": "Living Shield",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "3vIhH3U5uMFOr30n",
+ "sort": 120,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 31,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>When you use your Protector feature, reduce the severity of the damage you take from that attack by one threshold.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!RTF4KIE39gCXBQvo"
+}

@@ -1,0 +1,66 @@
+{
+ "_id": "zLnU08IPkvcyBdnB",
+ "name": "Stay on Target",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 66000,
+ "system": {
+  "description": "<p><em>Your voice crackles over the comm: “Steady. Hold your line.”</em></p><p>Once per rest, after an ally who can hear you (including over a comlink) attempts an action roll but before the consequences take place, you can talk them through it. When you do, your ally can reroll their dice.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 0,
+  "level": 2,
+  "type": "ability",
+  "actions": {
+   "hqp3etGhYXFelUru": {
+    "type": "effect",
+    "_id": "hqp3etGhYXFelUru",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": 0,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Use",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 48,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "stay-on-target"
+  }
+ },
+ "_key": "!items!zLnU08IPkvcyBdnB"
+}

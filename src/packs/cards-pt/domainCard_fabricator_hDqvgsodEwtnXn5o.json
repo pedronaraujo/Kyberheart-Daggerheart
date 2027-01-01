@@ -1,0 +1,75 @@
+{
+ "_id": "hDqvgsodEwtnXn5o",
+ "name": "Fabricator",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 199000,
+ "system": {
+  "description": "<p><em>Cut, weld, and reshape anything in reach.</em></p><p><strong>Spend a Hope</strong> to reshape a section of metal, plastoid, stone, or other material you’re touching using your fabrication tools. The area of the material can be no larger than you. For example, you can form a rudimentary tool or create a door. You can only affect the material within Close range of where you’re touching it.</p>",
+  "domain": "kh-tech",
+  "recallCost": 1,
+  "level": 5,
+  "type": "spell",
+  "actions": {
+   "L163RL8ggbrPWo0o": {
+    "type": "effect",
+    "_id": "L163RL8ggbrPWo0o",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 67,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "fabricator"
+  }
+ },
+ "_key": "!items!hDqvgsodEwtnXn5o"
+}

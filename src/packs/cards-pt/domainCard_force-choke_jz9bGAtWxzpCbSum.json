@@ -1,0 +1,158 @@
+{
+ "_id": "jz9bGAtWxzpCbSum",
+ "name": "Force Choke",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 45000,
+ "system": {
+  "description": "<p><em>Two fingers close, and their breath stops.</em></p><p>Make a <strong>Focus Roll</strong> against a target within Close range. On a success, you seize them in the Force, dealing <strong>d20+3</strong> Force damage, and they’re temporarily Restrained.</p><p>Using this Technique on a living being gives you a Darkness token.</p>",
+  "domain": "kh-force",
+  "recallCost": 1,
+  "level": 2,
+  "type": "spell",
+  "actions": {
+   "dOJN0zolss5jldkg": {
+    "type": "attack",
+    "_id": "dOJN0zolss5jldkg",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [
+     {
+      "_id": "hVrTtgHiaTkSDth7",
+      "onSave": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": {
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "flat",
+       "flatMultiplier": 1,
+       "dice": "d20",
+       "bonus": 3
+      },
+      "applyTo": "hitPoints",
+      "base": false,
+      "resultBased": false,
+      "valueAlt": null,
+      "fullRestore": false,
+      "itemId": null,
+      "type": [
+       "magical"
+      ],
+      "includeBase": false,
+      "direct": false
+     },
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 45,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Force Choke",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+   "_id": "hVrTtgHiaTkSDth7",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": "",
+     "type": "temporary"
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": false,
+   "statuses": [
+    "restrained"
+   ],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!jz9bGAtWxzpCbSum.hVrTtgHiaTkSDth7"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "force-choke",
+   "darkness": true
+  }
+ },
+ "_key": "!items!jz9bGAtWxzpCbSum"
+}

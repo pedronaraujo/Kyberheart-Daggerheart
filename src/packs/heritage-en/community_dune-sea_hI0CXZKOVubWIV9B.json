@@ -1,0 +1,29 @@
+{
+ "_id": "hI0CXZKOVubWIV9B",
+ "name": "Dune Sea",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 11000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Being part of the Dune Sea means you grew up on a desert world like Tatooine or Geonosis, where water is scarce and the suns are harsh. Moisture farmers, scavengers, traders, and nomads all learn the same lessons: read the wind, ration every drop, and pick wrecks clean before someone else does. Desert folk are wary of strangers and know how far it is to the next settlement.</p><p>Dune Sea folk are often hardy, independent, patient, resourceful, stubborn, and tight-lipped.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-en.Item.tv7YAqutRXPYfLqA"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "dune-sea"
+  }
+ },
+ "effects": [],
+ "_key": "!items!hI0CXZKOVubWIV9B"
+}

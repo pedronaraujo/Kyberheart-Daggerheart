@@ -1,0 +1,72 @@
+{
+ "_id": "w1d0OjCcYlgriBUv",
+ "name": "Mighty Frame",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 160,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Gain an additional Hit Point slot at character creation.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [
+  {
+   "name": "Mighty Frame",
+   "type": "base",
+   "_id": "P0dBu7lxkWIJ3ed2",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+   "system": {
+    "changes": [
+     {
+      "key": "system.resources.hitPoints.max",
+      "type": "add",
+      "value": 1,
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!w1d0OjCcYlgriBUv.P0dBu7lxkWIJ3ed2"
+  }
+ ],
+ "flags": {},
+ "_key": "!items!w1d0OjCcYlgriBUv"
+}

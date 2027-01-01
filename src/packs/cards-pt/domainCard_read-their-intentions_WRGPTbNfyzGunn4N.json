@@ -1,0 +1,170 @@
+{
+ "_id": "WRGPTbNfyzGunn4N",
+ "name": "Read Their Intentions",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 115000,
+ "system": {
+  "description": "<p><em>Years at the negotiating table taught you to read people.</em></p><p><strong>Spend a Hope</strong> to read the surface intentions of a target within Far range from their words and body language. Make a <strong>Focus Roll</strong> against the target to read deeper, more hidden motives.</p><p>On a roll with Fear, the target might, at the GM’s discretion, realize you’re reading them.</p>",
+  "domain": "kh-influence",
+  "recallCost": 2,
+  "level": 5,
+  "type": "spell",
+  "actions": {
+   "P0ER6Djuu6i3ZyBg": {
+    "type": "effect",
+    "_id": "P0ER6Djuu6i3ZyBg",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "AVnIS7ZgpOsomhVf",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "far",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "HtTHMm30wcHeGl9d": {
+    "type": "attack",
+    "_id": "HtTHMm30wcHeGl9d",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "far",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 55,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Read Their Intentions",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+   "transfer": false,
+   "_id": "AVnIS7ZgpOsomhVf",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!WRGPTbNfyzGunn4N.AVnIS7ZgpOsomhVf"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "read-their-intentions"
+  }
+ },
+ "_key": "!items!WRGPTbNfyzGunn4N"
+}

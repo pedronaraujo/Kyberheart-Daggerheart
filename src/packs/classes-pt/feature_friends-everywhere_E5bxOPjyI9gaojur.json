@@ -1,0 +1,57 @@
+{
+ "_id": "E5bxOPjyI9gaojur",
+ "name": "Friends Everywhere",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "tKmqUlv9kG6gFOvp",
+ "sort": 101,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 23,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>You can use I Know a Guy twice per session, and your contacts count as an Experience at +3 instead of +2.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "QBNWcffnhZrZ2ma1": {
+    "type": "effect",
+    "_id": "QBNWcffnhZrZ2ma1",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "2",
+     "recovery": "session",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!E5bxOPjyI9gaojur"
+}

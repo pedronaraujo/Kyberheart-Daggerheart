@@ -1,0 +1,29 @@
+{
+ "_id": "yKb2LgOU5QS0wODH",
+ "name": "Spacer",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 12000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Being a Spacer means you were raised aboard starships and space stations, rarely setting foot on a planet for long. Home was a freighter crew, a mining platform, or a trade convoy jumping from port to port. You grew up knowing every hatch and crawlspace aboard, which spaceport officials could be bribed, and which superstitions kept a ship lucky. Many spacers feel uneasy on a planet.</p><p>Spacers are often adaptable, free-spirited, practical, restless, superstitious, and tight-knit.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-en.Item.xkXNzQ7hXsilSmSm"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "spacer"
+  }
+ },
+ "effects": [],
+ "_key": "!items!yKb2LgOU5QS0wODH"
+}

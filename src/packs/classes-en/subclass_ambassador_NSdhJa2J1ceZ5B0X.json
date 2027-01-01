@@ -1,0 +1,40 @@
+{
+ "_id": "NSdhJa2J1ceZ5B0X",
+ "name": "Ambassador",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "S2ewTxxoUZ52vUf5",
+ "sort": 1,
+ "system": {
+  "description": "<p>Play the Ambassador if you want to end conflicts at the negotiating table.</p>",
+  "spellcastingTrait": "presence",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.pjxl0L0BaRbBT4LA"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.KrKyDxsykNAbdKcm"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.lEy6m9yWlH07b8fM"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 15,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-en.Item.BDrDaTcXPgIw9sAi",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!NSdhJa2J1ceZ5B0X"
+}

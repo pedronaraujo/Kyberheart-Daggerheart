@@ -1,0 +1,85 @@
+{
+ "_id": "BDrDaTcXPgIw9sAi",
+ "name": "Envoy",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "S2ewTxxoUZ52vUf5",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 14,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Play this class if you want to win without firing a shot, lead your allies, and change minds no one else can.</em></p><p>Envoys are leaders and diplomats who change the course of events with words more often than weapons. Many are senators, ambassadors, or Rebel officers, and they know how to read a room, win over a crowd, and steer a negotiation toward the outcome they want.</p><p>In the last years of the Republic, thousands of worlds sent representatives to the Senate on Coruscant to argue, bargain, and vote. When the Emperor dissolved the Senate, many of those voices fell silent, but some kept speaking in secret, and the Rebel Alliance grew out of their efforts. Few envoys have any special power of their own, and their greatest strength is usually the trust of the people who follow them. While some prefer to settle conflicts at the negotiating table, others lead from the front once the fighting has started. Many envoys measure their success by how many of their allies come home safely.</p><p><strong>Clothes:</strong> Senatorial robes, an elaborate headdress, a practical white jumpsuit, a sash of office, a borrowed Rebel uniform</p><p><strong>Personality:</strong> A chess player, a conductor, a lighthouse, a peacock, a river</p><p><strong>Experiences:</strong> Speechwriter, Senate Backroom Deals, Voted Out of the Senate, Rebel Cell Leader, On a Diplomatic Mission, Aggressive Negotiations</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-command",
+   "kh-influence"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.piltYBPBj9Tf3Qt7",
+   "Compendium.kyberheart-daggerheart.gear-pt.Item.pTB7N8IGtJSjTopp"
+  ],
+  "hitPoints": 6,
+  "evasion": 10,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.2U1HOlNp4KxHJumi"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.tH3VdDi7wHRzw1PJ"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.piltYBPBj9Tf3Qt7",
+    "Compendium.kyberheart-daggerheart.gear-pt.Item.pTB7N8IGtJSjTopp"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 0,
+    "strength": -1,
+    "finesse": 0,
+    "instinct": 1,
+    "presence": 2,
+    "knowledge": 1
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.LjHtiiJWLE0VuexU",
+   "suggestedSecondaryWeapon": "Compendium.kyberheart-daggerheart.gear-pt.Item.RNROR2gwNV6B18D8",
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-pt.Item.cvsAQgEaKYPa8Dhk"
+  },
+  "backgroundQuestions": [
+   "Which world or people do you speak for, and what do they need most?",
+   "What treaty or deal did you broker that fell apart, and who paid the price?",
+   "Who in power owes you a favor, and who wants you silenced?"
+  ],
+  "connections": [
+   "Why do I listen to you, even when I disagree?",
+   "What did you once say to me that I’ve never forgotten?",
+   "What did I do that nearly ruined one of your negotiations?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "envoy"
+  }
+ },
+ "effects": [],
+ "_key": "!items!BDrDaTcXPgIw9sAi"
+}

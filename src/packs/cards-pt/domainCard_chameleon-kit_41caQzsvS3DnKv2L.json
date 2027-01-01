@@ -1,0 +1,228 @@
+{
+ "_id": "41caQzsvS3DnKv2L",
+ "name": "Chameleon Kit",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 164000,
+ "system": {
+  "description": "<p><em>Become part of the scenery, then take everything they have.</em></p><p><strong><em>Object Mimicry:</em></strong> Make a <strong>Focus Roll (15)</strong>. On a success, a holo-camouflage field disguises you as an inanimate object no larger than twice your normal size. You can remain in this shape until you take damage.</p><p><strong><em>Total Compromise:</em></strong> Once per long rest, make a <strong>Focus Roll</strong> against a target within Close range. On a success, you’ve exposed every weakness they have, and they become permanently Vulnerable. They can’t clear this condition by any means.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 4,
+  "level": 9,
+  "type": "grimoire",
+  "actions": {
+   "a0PXlNBDIiOIKqKJ": {
+    "type": "attack",
+    "_id": "a0PXlNBDIiOIKqKJ",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "orVBEqgxc3eTt3L8",
+      "onSave": false
+     }
+    ],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 15,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Object Mimicry",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "self",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "ktMwQp0JeaXzgY9w": {
+    "type": "attack",
+    "_id": "ktMwQp0JeaXzgY9w",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "VBzkG2UgFJYX4Z0c",
+      "onSave": false
+     }
+    ],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Total Compromise",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "close",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 62,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Object Mimicry",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "transfer": false,
+   "_id": "orVBEqgxc3eTt3L8",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!41caQzsvS3DnKv2L.orVBEqgxc3eTt3L8"
+  },
+  {
+   "name": "Total Compromise",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "transfer": false,
+   "_id": "VBzkG2UgFJYX4Z0c",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [
+    "vulnerable"
+   ],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!41caQzsvS3DnKv2L.VBzkG2UgFJYX4Z0c"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "chameleon-kit"
+  }
+ },
+ "_key": "!items!41caQzsvS3DnKv2L"
+}

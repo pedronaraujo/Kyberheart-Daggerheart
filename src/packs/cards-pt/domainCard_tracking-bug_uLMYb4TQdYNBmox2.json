@@ -1,0 +1,75 @@
+{
+ "_id": "uLMYb4TQdYNBmox2",
+ "name": "Tracking Bug",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "5ZsNnxr1bbEddDFG",
+ "sort": 98000,
+ "system": {
+  "description": "<p><em>A tracking bug the size of a grain of sand.</em></p><p><strong>Mark a Stress</strong> to plant a tracking bug on a creature, ship, or vehicle you touch, or on a target you succeed against with a ranged attack. Until your next long rest, it works as a Homing Beacon: you know where the target is, even after it jumps to hyperspace. Once per rest, when you catch up with a bugged target, you and each ally within Close range of you have advantage on your first action roll against it.</p>",
+  "domain": "kh-hunt",
+  "recallCost": 1,
+  "level": 7,
+  "type": "spell",
+  "actions": {
+   "xeheL0tjBRmjKrVk": {
+    "type": "effect",
+    "_id": "xeheL0tjBRmjKrVk",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 53,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "tracking-bug"
+  }
+ },
+ "_key": "!items!uLMYb4TQdYNBmox2"
+}

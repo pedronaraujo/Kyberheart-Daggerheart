@@ -1,0 +1,27 @@
+{
+ "_id": "sGIODY0rn3GVv1cj",
+ "name": "Squad Tactics",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "EXGnHLbHlVKitJBY",
+ "sort": 11,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 26,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>When you Help an Ally, you can roll a <strong>d8</strong> as your advantage die.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!sGIODY0rn3GVv1cj"
+}

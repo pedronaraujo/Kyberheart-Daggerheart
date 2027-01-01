@@ -1,0 +1,37 @@
+{
+ "_id": "d2loseK9D7E3DP6P",
+ "name": "Jawa",
+ "type": "ancestry",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "3gJifwpIbOtlY0lD",
+ "sort": 6000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Small, hooded scavengers from Tatooine, with glowing eyes beneath their robes.</p>",
+  "gmNotes": "",
+  "features": [
+   {
+    "type": "primary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.9WIAbbumtB9rYODb"
+   },
+   {
+    "type": "secondary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.TDRC6RUyVeisanhu"
+   }
+  ],
+  "loreReference": null
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "ancestry": "jawa"
+  }
+ },
+ "effects": [],
+ "_key": "!items!d2loseK9D7E3DP6P"
+}

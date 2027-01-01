@@ -1,0 +1,23 @@
+{
+ "_id": "6vnf8ip0qzMiV1Id",
+ "name": "A toolkit inherited from your mentor",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "jqE38QKzaVZWM9me",
+ "system": {
+  "description": "",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 28,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!6vnf8ip0qzMiV1Id"
+}

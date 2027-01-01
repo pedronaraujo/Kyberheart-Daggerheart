@@ -1,0 +1,75 @@
+{
+ "_id": "idvWRerlj1pje1k2",
+ "name": "Daredevil Leap",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 133000,
+ "system": {
+  "description": "<p><em>You jump from your speeder onto theirs at full throttle.</em></p><p><strong>Mark a Stress</strong> to leap from a moving vehicle onto another within Close range, or from the ground onto one passing by, without a roll. If you land on an enemy vehicle, your next attack against its driver or rider has advantage, and on a success you can throw them off and take the controls.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 1,
+  "level": 4,
+  "type": "ability",
+  "actions": {
+   "o40VYtNqMxjqLN7L": {
+    "type": "effect",
+    "_id": "o40VYtNqMxjqLN7L",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Mark 1 Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 58,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "daredevil-leap"
+  }
+ },
+ "_key": "!items!idvWRerlj1pje1k2"
+}

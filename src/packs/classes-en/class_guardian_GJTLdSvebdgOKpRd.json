@@ -1,0 +1,89 @@
+{
+ "_id": "GJTLdSvebdgOKpRd",
+ "name": "Guardian",
+ "type": "class",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "bz0oSGd0dKs4gfa7",
+ "sort": 0,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 16,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p><em>Play this class if you want to carry a lightsaber into battle and use the Force to protect your friends or overpower your enemies.</em></p><p>Guardians are Force users who fight with a lightsaber and carry the Force into every movement, from a deflected blaster bolt to a leap across a chasm. For a thousand generations, the Jedi Knights served as guardians of peace and justice in the Republic, and many of them spent their lives in the field: keeping order on distant worlds, protecting diplomats, and, once the Clone Wars began, leading armies. The Sith trained their apprentices for battle as well, though for very different ends.</p><p>After the Empire hunted the Jedi nearly to extinction, a lightsaber became a dangerous thing to carry. A guardian might be a survivor of that purge, a student trained in secret by a teacher in hiding, or someone who found an old blade and learned to use it alone. While some fight to protect the people around them, others look for the strongest opponent in the room and test themselves against them. Most guardians are at their best once the fighting starts.</p><p><strong>Clothes:</strong> Hooded robes, a belted tunic with a saber at the hip, worn padded armor, a weathered travel cloak, a black armored tunic</p><p><strong>Personality:</strong> A sentry, a wall, a drawn blade, a wildfire, a storm</p><p><strong>Experiences:</strong> Commanded Clones as a Padawan, Temple Guard, Fled the Inquisitorius, Built My Own Lightsaber, Trained with the Blast Shield Down, I Have the High Ground</p>",
+  "gmNotes": "",
+  "domains": [
+   "kh-force",
+   "kh-blade"
+  ],
+  "classItems": [
+   "Compendium.kyberheart-daggerheart.gear-en.Item.rl6B0r5SRdFm5PVg",
+   "Compendium.kyberheart-daggerheart.gear-en.Item.t5x4ucP8PdsnI4Uy"
+  ],
+  "hitPoints": 6,
+  "evasion": 10,
+  "features": [
+   {
+    "type": "hope",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.Dvn2rFoksELLZfPW"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.0wB80mhd6zDlbizy"
+   },
+   {
+    "type": "class",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.zSeVGbktWGVfk8Tb"
+   }
+  ],
+  "inventory": {
+   "take": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.iG7PnS5aCRZE4rif",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.wg2EhQnPnfPULB4A",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.iaD8EzZSmoxTIhce"
+   ],
+   "choiceA": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.lWHo3MJUKDBWla3r",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.Mrr4FnYzHEmDk3jh"
+   ],
+   "choiceB": [
+    "Compendium.kyberheart-daggerheart.gear-en.Item.rl6B0r5SRdFm5PVg",
+    "Compendium.kyberheart-daggerheart.gear-en.Item.t5x4ucP8PdsnI4Uy"
+   ]
+  },
+  "characterGuide": {
+   "suggestedTraits": {
+    "agility": 1,
+    "strength": 1,
+    "finesse": 0,
+    "instinct": 2,
+    "presence": 0,
+    "knowledge": -1
+   },
+   "suggestedPrimaryWeapon": "Compendium.kyberheart-daggerheart.gear-en.Item.sKaDps97DPKAt4ki",
+   "suggestedSecondaryWeapon": null,
+   "suggestedArmor": "Compendium.kyberheart-daggerheart.gear-en.Item.TELyfbSO6gH2BNWF"
+  },
+  "backgroundQuestions": [
+   "Who first recognized your connection to the Force, and what did they ask of you in return?",
+   "Who taught you to fight with a lightsaber, and what happened to them?",
+   "You once lost a fight that mattered. Who beat you, and what did it cost?"
+  ],
+  "connections": [
+   "I once used the Force to save your life. What did it cost me?",
+   "Why do you always stand behind me when the shooting starts?",
+   "What did you see me do in a fight that you still can’t explain?"
+  ],
+  "isMulticlass": false
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "class": "guardian"
+  }
+ },
+ "effects": [],
+ "_key": "!items!GJTLdSvebdgOKpRd"
+}

@@ -1,0 +1,112 @@
+{
+ "_id": "Lf4d7cYsL3v5orrL",
+ "name": "Shortcut",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 141000,
+ "system": {
+  "description": "<p><em>Any pilot can take the long way.</em></p><p>Once per session, take a shortcut through a region no sane pilot flies, such as a maelstrom, an asteroid cluster, or a gravity well. The journey takes one step less time (see Hyperspace), and pursuers can’t follow you through it. Make an <strong>Agility Roll (16)</strong>; on a failure, the ship takes <strong>2d10</strong> physical damage on the way.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 2,
+  "level": 8,
+  "type": "ability",
+  "actions": {
+   "Nh3hKnXqtOBWtYX3": {
+    "type": "attack",
+    "_id": "Nh3hKnXqtOBWtYX3",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "session",
+     "consumeOnSuccess": false
+    },
+    "name": "Agility Roll",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": {
+      "value": {
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "multiplier": "flat",
+       "flatMultiplier": 2,
+       "dice": "d10",
+       "bonus": null
+      },
+      "applyTo": "hitPoints",
+      "base": false,
+      "resultBased": false,
+      "valueAlt": null,
+      "fullRestore": false,
+      "itemId": null,
+      "type": [
+       "physical"
+      ],
+      "includeBase": false,
+      "direct": false
+     },
+     "resources": {}
+    },
+    "roll": {
+     "type": "trait",
+     "trait": "agility",
+     "difficulty": 16,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 59,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "shortcut"
+  }
+ },
+ "_key": "!items!Lf4d7cYsL3v5orrL"
+}

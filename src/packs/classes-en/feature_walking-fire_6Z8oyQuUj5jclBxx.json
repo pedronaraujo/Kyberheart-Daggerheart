@@ -1,0 +1,66 @@
+{
+ "_id": "6Z8oyQuUj5jclBxx",
+ "name": "Walking Fire",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "EXGnHLbHlVKitJBY",
+ "sort": 122,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 27,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Once per rest, <strong>spend a Hope</strong> to make an attack against every adversary within Very Close range of a point within your weapon’s range. Each target you hit is suppressed.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "eEZ9gUcdn8zBMdKx": {
+    "type": "effect",
+    "_id": "eEZ9gUcdn8zBMdKx",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Spend 1 Hope",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!6Z8oyQuUj5jclBxx"
+}

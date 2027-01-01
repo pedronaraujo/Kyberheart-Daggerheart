@@ -1,0 +1,49 @@
+{
+ "_id": "OzVVwmis4KzcjnUK",
+ "name": "Veteran’s Armor",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "0DH3iKr4d1UoZICu",
+ "sort": 6500,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 5
+  },
+  "description": "<p><em>Captain Rex’s armor</em></p>",
+  "actions": {},
+  "tier": 2,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 11,
+   "severe": 23
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "hopeful": {
+    "value": "hopeful",
+    "effectIds": [],
+    "actionIds": [
+     "QRTnCYxJfuJHdnyV"
+    ],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "veterans-armor"
+  }
+ },
+ "_key": "!items!OzVVwmis4KzcjnUK"
+}

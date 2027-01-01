@@ -1,0 +1,163 @@
+{
+ "_id": "L2HHoV9NrQvol01I",
+ "name": "Electrohammer",
+ "type": "weapon",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "folder": "AbRJsvdgnAUBwDFQ",
+ "sort": 18000,
+ "system": {
+  "description": "<p><em>Purge troopers</em></p>",
+  "actions": {
+   "VPYxY0MAAKT1jaI7": {
+    "type": "effect",
+    "chatDisplay": true,
+    "name": "Devastating",
+    "description": "",
+    "img": "icons/skills/melee/strike-flail-destructive-yellow.webp",
+    "cost": [
+     {
+      "key": "stress",
+      "value": 1,
+      "itemId": null,
+      "scalable": false,
+      "step": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "_id": "VPYxY0MAAKT1jaI7",
+    "effects": [],
+    "systemPath": "actions",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "actionType": "action",
+    "triggers": [],
+    "areas": [],
+    "uses": {
+     "value": null,
+     "max": null,
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    }
+   }
+  },
+  "tier": 3,
+  "equipped": false,
+  "secondary": false,
+  "burden": "twoHanded",
+  "attack": {
+   "name": "Attack",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "_id": "mzi5nQhvZXjuFD03",
+   "baseAction": true,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": "strength",
+    "difficulty": null,
+    "bonus": null,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 7
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   },
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": []
+  },
+  "rules": {
+   "attack": {
+    "roll": {
+     "trait": null
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 93,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "devastating": {
+    "value": "devastating",
+    "effectIds": [],
+    "actionIds": [
+     "VPYxY0MAAKT1jaI7"
+    ],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "electrohammer"
+  }
+ },
+ "_key": "!items!L2HHoV9NrQvol01I"
+}

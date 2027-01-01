@@ -1,0 +1,47 @@
+{
+ "_id": "Zo10djwHfHuN976R",
+ "name": "Scout Armor",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "0Uu0utccGWba302D",
+ "sort": 800,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 3
+  },
+  "description": "<p><em>Scout trooper armor</em></p>",
+  "actions": {},
+  "tier": 1,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 6,
+   "severe": 13
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "khRecon": {
+    "value": "khRecon",
+    "effectIds": [],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "scout-armor"
+  }
+ },
+ "_key": "!items!Zo10djwHfHuN976R"
+}

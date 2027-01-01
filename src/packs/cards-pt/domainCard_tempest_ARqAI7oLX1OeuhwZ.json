@@ -1,0 +1,121 @@
+{
+ "_id": "ARqAI7oLX1OeuhwZ",
+ "name": "Tempest",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/tempest.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 61000,
+ "system": {
+  "description": "<p><em>Lightning and raw Force energy tear through the battlefield.</em></p><p>Make a <strong>Focus Roll</strong> against all adversaries within Far range. <strong>Mark any number of Stress</strong> to unleash a storm of raw Force energy and lightning. Targets you succeed against take <strong>d20+2</strong> Force damage for each Stress marked.</p>",
+  "domain": "kh-force",
+  "recallCost": 1,
+  "level": 10,
+  "type": "spell",
+  "actions": {
+   "58svjTGEeD5lixBO": {
+    "type": "attack",
+    "_id": "58svjTGEeD5lixBO",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": true,
+      "key": "stress",
+      "value": 1,
+      "step": 1,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar X Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/tempest.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": {
+      "value": {
+       "custom": {
+        "enabled": true,
+        "formula": "(@scale)d20+(2*@scale)"
+       },
+       "multiplier": "prof",
+       "flatMultiplier": 1,
+       "dice": "d6",
+       "bonus": null
+      },
+      "applyTo": "hitPoints",
+      "base": false,
+      "resultBased": false,
+      "valueAlt": null,
+      "fullRestore": false,
+      "itemId": null,
+      "type": [
+       "magical"
+      ],
+      "includeBase": false,
+      "direct": false
+     },
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 47,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "tempest"
+  }
+ },
+ "_key": "!items!ARqAI7oLX1OeuhwZ"
+}

@@ -1,0 +1,75 @@
+{
+ "_id": "fB1s8EnGMIvwgihk",
+ "name": "Call the Shots",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 135000,
+ "system": {
+  "description": "<p><em>“Break left on my mark. Mark!”</em></p><p>Once per scene, in a space fight, <strong>spend a Hope</strong> while at least one allied ship is within Close range of your ship. Until the end of the scene, each allied ship within Close range of your ship gains a +1 bonus to its Evasion, and when one of you hits a target, the next ally to attack that target has advantage.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 2,
+  "level": 5,
+  "type": "ability",
+  "actions": {
+   "D9tWtsUtpiwYpaXN": {
+    "type": "effect",
+    "_id": "D9tWtsUtpiwYpaXN",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "scene",
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 58,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "call-the-shots"
+  }
+ },
+ "_key": "!items!fB1s8EnGMIvwgihk"
+}

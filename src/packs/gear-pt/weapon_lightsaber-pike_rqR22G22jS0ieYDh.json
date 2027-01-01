@@ -1,0 +1,218 @@
+{
+ "_id": "rqR22G22jS0ieYDh",
+ "name": "Lightsaber Pike",
+ "type": "weapon",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "folder": "AbRJsvdgnAUBwDFQ",
+ "sort": 18200,
+ "system": {
+  "description": "<p><em>Jedi Temple Guards</em></p>",
+  "actions": {
+   "tneDy3Z0ADL7JPQH": {
+    "type": "damage",
+    "chatDisplay": true,
+    "name": "Braced",
+    "description": "",
+    "img": "icons/skills/melee/hand-grip-sword-red.webp",
+    "cost": [
+     {
+      "key": "stress",
+      "value": 2,
+      "itemId": null,
+      "scalable": false,
+      "step": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "damage": {
+     "resources": {
+      "hitPoints": {
+       "applyTo": "hitPoints",
+       "value": {
+        "multiplier": "flat",
+        "flatMultiplier": 0,
+        "dice": "d6",
+        "bonus": 2,
+        "custom": {
+         "enabled": false,
+         "formula": ""
+        }
+       },
+       "base": false,
+       "resultBased": false,
+       "fullRestore": false,
+       "valueAlt": null,
+       "itemId": null
+      }
+     },
+     "main": null
+    },
+    "_id": "tneDy3Z0ADL7JPQH",
+    "effects": [],
+    "systemPath": "actions",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "actionType": "action",
+    "triggers": [],
+    "areas": [],
+    "uses": {
+     "value": null,
+     "max": null,
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    }
+   },
+   "F9ay0PoGaZrhiQPk": {
+    "type": "effect",
+    "_id": "F9ay0PoGaZrhiQPk",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Sintonizar Cristal",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "tier": 3,
+  "equipped": false,
+  "secondary": false,
+  "burden": "twoHanded",
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "_id": "s4EU471xf6VGg6TO",
+   "baseAction": true,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryClose",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": "instinct",
+    "difficulty": null,
+    "bonus": null,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 5
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "magical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   },
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": []
+  },
+  "rules": {
+   "attack": {
+    "roll": {
+     "trait": null
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 93,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "braced": {
+    "value": "braced",
+    "effectIds": [],
+    "actionIds": [
+     "tneDy3Z0ADL7JPQH"
+    ],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "lightsaber-pike",
+   "attuned": true,
+   "attuneAction": "F9ay0PoGaZrhiQPk",
+   "lightsaber": true
+  }
+ },
+ "_key": "!items!rqR22G22jS0ieYDh"
+}

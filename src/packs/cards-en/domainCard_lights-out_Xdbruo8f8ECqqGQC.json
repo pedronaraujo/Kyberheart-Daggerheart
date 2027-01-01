@@ -1,0 +1,201 @@
+{
+ "_id": "Xdbruo8f8ECqqGQC",
+ "name": "Lights Out",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 208000,
+ "system": {
+  "description": "<p><em>Every light in the facility dies at once.</em></p><p>Make a <strong>Focus Roll (16)</strong>. Once per long rest on a success, plunge the entire area within Far range into complete darkness that only you and your allies can see through. Attack rolls have disadvantage when targeting you or an ally within this darkness.</p><p>Additionally, when you or an ally succeeds with Hope against an adversary within this darkness, the target must mark a Stress.</p><p>This effect lasts until the GM spends a Fear on their turn to clear it or you take Severe damage.</p>",
+  "domain": "kh-tech",
+  "recallCost": 2,
+  "level": 10,
+  "type": "spell",
+  "actions": {
+   "CYeqXnsh0mK5GQJS": {
+    "type": "attack",
+    "_id": "CYeqXnsh0mK5GQJS",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": true
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "7gmgAdWvyf8DmBe1",
+      "onSave": false
+     }
+    ],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 16,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Focus Roll",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "far",
+    "areas": [
+     {
+      "name": "Eclipse",
+      "type": "placed",
+      "shape": "emanation",
+      "size": "far",
+      "effects": [],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   },
+   "AC8A5na1E5PCuuMW": {
+    "type": "damage",
+    "_id": "AC8A5na1E5PCuuMW",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {
+      "stress": {
+       "value": {
+        "custom": {
+         "enabled": true,
+         "formula": "1"
+        },
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "bonus": null
+       },
+       "applyTo": "stress",
+       "base": false,
+       "resultBased": false,
+       "valueAlt": null,
+       "fullRestore": false,
+       "itemId": null
+      }
+     }
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "name": "Recover",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 68,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Lights Out",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "transfer": false,
+   "_id": "7gmgAdWvyf8DmBe1",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.disadvantageSources",
+      "value": "Attacking you or an ally within this eclipse's shadow",
+      "priority": null,
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!Xdbruo8f8ECqqGQC.7gmgAdWvyf8DmBe1"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "lights-out"
+  }
+ },
+ "_key": "!items!Xdbruo8f8ECqqGQC"
+}

@@ -1,0 +1,40 @@
+{
+ "_id": "QPeWOhdZL09aDP6q",
+ "name": "Assassin",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "JOOoREMjHHJJfL2U",
+ "sort": 2,
+ "system": {
+  "description": "<p>Play the Assassin if you want to end a fight before your target knows it started.</p>",
+  "spellcastingTrait": "finesse",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.sDe8q2xx4ZSvdaBW"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.hOBZb5bC7Mr1Uyvs"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.m0wwjuZgLcDmveow"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 19,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-pt.Item.PFo3sCdoaBzweWuU",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!QPeWOhdZL09aDP6q"
+}

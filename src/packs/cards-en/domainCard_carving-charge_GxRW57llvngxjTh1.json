@@ -1,0 +1,66 @@
+{
+ "_id": "GxRW57llvngxjTh1",
+ "name": "Carving Charge",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 9000,
+ "system": {
+  "description": "<p><em>Cut a path straight through them.</em></p><p>Once per rest, choose up to two adversaries within Close range and make one attack against them with a melee weapon. You move through them as part of the attack and end within Melee range of either one. Targets you succeed against take your weapon’s damage.</p>",
+  "domain": "kh-blade",
+  "recallCost": 1,
+  "level": 5,
+  "type": "ability",
+  "actions": {
+   "KXKkQwTgOTvX8Ugx": {
+    "type": "effect",
+    "_id": "KXKkQwTgOTvX8Ugx",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Use",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 40,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "carving-charge"
+  }
+ },
+ "_key": "!items!GxRW57llvngxjTh1"
+}

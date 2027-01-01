@@ -1,0 +1,36 @@
+{
+ "_id": "73QsEAZZnERgCMRo",
+ "name": "Ace of Aces",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 143000,
+ "system": {
+  "description": "<p><em>Few pilots alive can match you.</em></p><p>Gain a permanent +2 bonus to two of your Experiences or a permanent +3 bonus to one of your Experiences. Then place this card in your vault permanently.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 0,
+  "level": 9,
+  "type": "ability",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 59,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "ace-of-aces"
+  }
+ },
+ "_key": "!items!73QsEAZZnERgCMRo"
+}

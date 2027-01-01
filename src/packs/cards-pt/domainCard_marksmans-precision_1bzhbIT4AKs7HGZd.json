@@ -1,0 +1,75 @@
+{
+ "_id": "1bzhbIT4AKs7HGZd",
+ "name": "Marksman’s Precision",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 72000,
+ "system": {
+  "description": "<p><em>Breathe out. Squeeze.</em></p><p>When you make an attack with a ranged weapon against a target beyond Close range, you can <strong>mark a Stress</strong> to take careful aim. You have advantage on the attack, and on a success you add a <strong>d8</strong> to the damage roll.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 1,
+  "level": 5,
+  "type": "ability",
+  "actions": {
+   "lwRksL0kEuPefdQ8": {
+    "type": "effect",
+    "_id": "lwRksL0kEuPefdQ8",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 49,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "marksmans-precision"
+  }
+ },
+ "_key": "!items!1bzhbIT4AKs7HGZd"
+}

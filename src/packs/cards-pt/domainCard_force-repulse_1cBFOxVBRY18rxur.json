@@ -1,0 +1,90 @@
+{
+ "_id": "1cBFOxVBRY18rxur",
+ "name": "Force Repulse",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 49000,
+ "system": {
+  "description": "<p><em>A wave of the Force bursts outward, scattering everyone around you.</em></p><p>Make a <strong>Focus Roll</strong> against all targets within Melee range. Targets you succeed against are forced back to Far range. Roll a number of <strong>d8s</strong> equal to your Focus trait, add 3, and deal that much Force damage to each of them.</p>",
+  "domain": "kh-force",
+  "recallCost": 2,
+  "level": 4,
+  "type": "spell",
+  "actions": {
+   "lC8XnvpZ8yd8zxgR": {
+    "type": "attack",
+    "_id": "lC8XnvpZ8yd8zxgR",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "melee",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 46,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "force-repulse"
+  }
+ },
+ "_key": "!items!1cBFOxVBRY18rxur"
+}

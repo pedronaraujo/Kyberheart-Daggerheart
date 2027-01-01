@@ -1,0 +1,72 @@
+{
+ "_id": "QRqU7Hs7HTi093AN",
+ "name": "Thick Skin",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "keODt56OVcR8LtAC",
+ "sort": 70,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>When you take Minor damage, you can <strong>mark 2 Stress</strong> instead of marking a Hit Point. You can also survive in vacuum for several minutes.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [
+  {
+   "name": "Thick Skin",
+   "type": "base",
+   "_id": "VNl4KaYIzHoaC4lH",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+   "system": {
+    "changes": [
+     {
+      "key": "system.rules.damageReduction.stressDamageReduction.minor.cost",
+      "type": "override",
+      "value": 2,
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!QRqU7Hs7HTi093AN.VNl4KaYIzHoaC4lH"
+  }
+ ],
+ "flags": {},
+ "_key": "!items!QRqU7Hs7HTi093AN"
+}

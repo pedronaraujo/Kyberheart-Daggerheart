@@ -1,0 +1,169 @@
+{
+ "_id": "6wc1xNWaoTH5jify",
+ "name": "Improved Cycler Rifle",
+ "type": "weapon",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "folder": "cPgmmcW9HcRE0iyE",
+ "sort": 8500,
+ "system": {
+  "description": "",
+  "actions": {},
+  "tier": 2,
+  "equipped": false,
+  "secondary": false,
+  "burden": "twoHanded",
+  "attack": {
+   "name": "Attack",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "_id": "jfmcicfOMKWiPh7F",
+   "baseAction": true,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryFar",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": "finesse",
+    "difficulty": null,
+    "bonus": null,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 6
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   },
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": []
+  },
+  "rules": {
+   "attack": {
+    "roll": {
+     "trait": null
+    }
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 93,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "cumbersome": {
+    "value": "cumbersome",
+    "effectIds": [
+     "XZtz5dF8Lfy2e4M3"
+    ],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [
+  {
+   "name": "Cumbersome",
+   "description": "",
+   "img": "icons/commodities/metal/mail-plate-steel.webp",
+   "_id": "XZtz5dF8Lfy2e4M3",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.traits.finesse.value",
+      "type": "add",
+      "value": -1,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!6wc1xNWaoTH5jify.XZtz5dF8Lfy2e4M3"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "cycler-rifle"
+  }
+ },
+ "_key": "!items!6wc1xNWaoTH5jify"
+}

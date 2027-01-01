@@ -1,0 +1,57 @@
+{
+ "_id": "Qnsc2ELGB8kHMXIZ",
+ "name": "I Know a Guy",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "tKmqUlv9kG6gFOvp",
+ "sort": 100,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 23,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Once per session, when you arrive in a settlement, you can establish a contact there. Give them a name and say how you know them. The contact can provide information, an introduction, or a minor service. Until your next long rest, you can use the contact as an Experience (+2) on rolls their help applies to.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "36eI5a7HDU96uFYJ": {
+    "type": "effect",
+    "_id": "36eI5a7HDU96uFYJ",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "session",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!Qnsc2ELGB8kHMXIZ"
+}

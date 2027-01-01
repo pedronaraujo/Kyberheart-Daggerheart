@@ -1,0 +1,40 @@
+{
+ "_id": "dd6bOSY1Mjsl4V5J",
+ "name": "Hotshot",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "trsxwpjxFSgqZstk",
+ "sort": 1,
+ "system": {
+  "description": "<p>Play the Hotshot if you want to push every machine past its limits.</p>",
+  "spellcastingTrait": "agility",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.oTLrSik3wxc2HFHC"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.78whajmbs3RGRA5x"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.tJnnk8e2VuLDhsAP"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 21,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-pt.Item.LQSU0wI7vjtnsgUU",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!dd6bOSY1Mjsl4V5J"
+}

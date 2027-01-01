@@ -1,0 +1,29 @@
+{
+ "_id": "gcA58OrHEGZEtW4d",
+ "name": "Homestead",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 8000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 35,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Being from a Homestead means you grew up in a farming or herding settlement, like the ones on the grasslands of Naboo, where shaaks graze. Most homesteads are small, and some are a single family and its droids, a long way from the nearest spaceport. The work follows the seasons. Neighbors share tools, trade parts of their harvests, and help each other rebuild after a storm or a raid. Under the Empire, some homesteaders have been forced off land their families worked for generations. Many see few strangers and hear galactic news late, but travelers can often count on a meal and a place to sleep.</p><p>Homesteaders are often generous, hardworking, modest, neighborly, sincere, and trusting.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-en.Item.o4BEVuRK8OrEGDKT"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "homestead"
+  }
+ },
+ "effects": [],
+ "_key": "!items!gcA58OrHEGZEtW4d"
+}

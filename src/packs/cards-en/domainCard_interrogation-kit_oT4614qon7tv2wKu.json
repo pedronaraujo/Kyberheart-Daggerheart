@@ -1,0 +1,170 @@
+{
+ "_id": "oT4614qon7tv2wKu",
+ "name": "Interrogation Kit",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "gYwgGf3muIEhcgDt",
+ "sort": 162000,
+ "system": {
+  "description": "<p><em>Nobody keeps a secret from you for long.</em></p><p><strong><em>Mind Probe:</em></strong> Make a <strong>Focus Roll</strong> against a Restrained or captive target within Melee range. On a success, your interrogation probe reads their memories: ask the GM a question. The GM describes any memories the target has pertaining to the answer.</p><p><strong><em>Encrypted Link:</em></strong> Once per long rest, <strong>spend a Hope</strong> to choose two willing creatures. When one of them would mark Stress, they can choose between the two of them who marks it. This link lasts until their next rest.</p>",
+  "domain": "kh-shadow",
+  "recallCost": 2,
+  "level": 8,
+  "type": "grimoire",
+  "actions": {
+   "LwbojhGrVVfdTvfv": {
+    "type": "attack",
+    "_id": "LwbojhGrVVfdTvfv",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Mind Probe",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "far",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "rqfUjFsNzQtE2wdq": {
+    "type": "effect",
+    "_id": "rqfUjFsNzQtE2wdq",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "key": "hope",
+      "value": 1,
+      "scalable": false,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "2rOZLaYeEpSmd0B8",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "any",
+     "amount": 2
+    },
+    "name": "Encrypted Link",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 62,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Encrypted Link",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "transfer": false,
+   "_id": "2rOZLaYeEpSmd0B8",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!oT4614qon7tv2wKu.2rOZLaYeEpSmd0B8"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "interrogation-kit"
+  }
+ },
+ "_key": "!items!oT4614qon7tv2wKu"
+}

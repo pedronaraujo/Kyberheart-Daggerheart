@@ -1,0 +1,75 @@
+{
+ "_id": "HxKahzzeqWc1WcZ3",
+ "name": "Survivor",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "5ZsNnxr1bbEddDFG",
+ "sort": 104000,
+ "system": {
+  "description": "<p><em>You’ve survived worse planets than this one.</em></p><p>You and your allies within Close range aren’t harmed by extreme heat or cold, thin air, hunger, or thirst, and have advantage on Reaction Rolls against an environment’s features. Additionally, once per rest, when you or an ally within Close range would take Severe damage, you can <strong>mark a Stress</strong> to reduce the severity by one threshold.</p>",
+  "domain": "kh-hunt",
+  "recallCost": 2,
+  "level": 10,
+  "type": "ability",
+  "actions": {
+   "tzFvNYF7LnbSnyfE": {
+    "type": "effect",
+    "_id": "tzFvNYF7LnbSnyfE",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 53,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "survivor"
+  }
+ },
+ "_key": "!items!HxKahzzeqWc1WcZ3"
+}

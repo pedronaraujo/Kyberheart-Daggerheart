@@ -1,0 +1,28 @@
+{
+ "_id": "HXfd7ZqtKZDqV6Hr",
+ "name": "Thermal Scanner",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "FIv0H5acXdU65r4o",
+ "sort": 900,
+ "system": {
+  "description": "<p>You can see warm bodies through smoke, darkness, and thin walls within Close range.</p><p><em>2 handfuls</em></p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "price": "2 handfuls"
+  }
+ },
+ "_key": "!items!HXfd7ZqtKZDqV6Hr"
+}

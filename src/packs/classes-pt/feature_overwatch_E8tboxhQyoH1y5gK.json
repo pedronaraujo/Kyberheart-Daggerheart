@@ -1,0 +1,66 @@
+{
+ "_id": "E8tboxhQyoH1y5gK",
+ "name": "Overwatch",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "idZOg6Yi9esgyu3x",
+ "sort": 122,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 25,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Once per GM turn, when an adversary within Far range makes an attack against an ally, you can <strong>mark a Stress</strong> to make a ranged attack against it first. If you deal Major damage or more, its attack fails.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "qKQEMSu50gafrwi7": {
+    "type": "effect",
+    "_id": "qKQEMSu50gafrwi7",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "far",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "reaction",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!E8tboxhQyoH1y5gK"
+}

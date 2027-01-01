@@ -1,0 +1,216 @@
+{
+ "_id": "jdouQcLRNSbhjAP6",
+ "name": "Trained Beast",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "5ZsNnxr1bbEddDFG",
+ "sort": 92000,
+ "system": {
+  "description": "<p><em>A whistle, and your convor drops from the canopy onto your shoulder.</em></p><p><strong>Spend a Hope</strong> to call a small trained creature (such as a convor, a Loth-cat, or a Kowakian monkey-lizard) to your side until your next rest, you use Trained Beast again, or the creature is targeted by an attack. If you <strong>spend an additional Hope</strong>, the creature can fly.</p><p>You can communicate with it, make a <strong>Focus Roll</strong> to command it to perform simple tasks, and <strong>mark a Stress</strong> to see through its eyes. When you deal damage to an adversary within Melee range of your beast, add a <strong>d6</strong> to your damage roll.</p>",
+  "domain": "kh-hunt",
+  "recallCost": 1,
+  "level": 4,
+  "type": "spell",
+  "actions": {
+   "f8ds8MXJpKF3z2ts": {
+    "type": "effect",
+    "_id": "f8ds8MXJpKF3z2ts",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": true,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [
+     {
+      "_id": "07QVBfcJ9WzZfohq",
+      "onSave": false
+     }
+    ],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Gastar X Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "enNRdiXoe2I7DHnS": {
+    "type": "attack",
+    "_id": "enNRdiXoe2I7DHnS",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Teste de Foco",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "hZKFadFf8OimdQoL": {
+    "type": "effect",
+    "_id": "hZKFadFf8OimdQoL",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 52,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Trained Beast",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "transfer": false,
+   "_id": "07QVBfcJ9WzZfohq",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.bonuses.damage.dice",
+      "type": "add",
+      "value": "d6",
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!jdouQcLRNSbhjAP6.07QVBfcJ9WzZfohq"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "trained-beast"
+  }
+ },
+ "_key": "!items!jdouQcLRNSbhjAP6"
+}

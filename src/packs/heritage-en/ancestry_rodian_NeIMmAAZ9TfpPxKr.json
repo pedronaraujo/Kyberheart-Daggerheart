@@ -1,0 +1,37 @@
+{
+ "_id": "NeIMmAAZ9TfpPxKr",
+ "name": "Rodian",
+ "type": "ancestry",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "3gJifwpIbOtlY0lD",
+ "sort": 11000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 33,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Reptilian humanoids from Rodia, with suction-cupped fingers and large eyes that see heat.</p>",
+  "gmNotes": "",
+  "features": [
+   {
+    "type": "primary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-en.Item.AVXAU4rB3CbwXlwP"
+   },
+   {
+    "type": "secondary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-en.Item.k1UUhB8Zf8MC0W2b"
+   }
+  ],
+  "loreReference": null
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "ancestry": "rodian"
+  }
+ },
+ "effects": [],
+ "_key": "!items!NeIMmAAZ9TfpPxKr"
+}

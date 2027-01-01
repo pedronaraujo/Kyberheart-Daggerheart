@@ -1,0 +1,111 @@
+{
+ "_id": "nLogAWiQaffw7dZz",
+ "name": "Sensor Ghost",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 138000,
+ "system": {
+  "description": "<p><em>Cut the engines, play dead, and drift with the debris.</em></p><p>Once per rest, while flying, you can go dark. Your ship is Hidden from sensors until it fires, accelerates, or the GM spends a Fear to have a patrol stumble onto you.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 1,
+  "level": 6,
+  "type": "ability",
+  "actions": {
+   "KgOfKr5RaFjkC2vn": {
+    "type": "effect",
+    "_id": "KgOfKr5RaFjkC2vn",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "",
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "TnKaMf3Ejax0KzZM",
+      "onSave": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 58,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Sensor Ghost",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "_id": "TnKaMf3Ejax0KzZM",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "duration": {
+     "description": "",
+     "type": "temporary"
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": false,
+   "statuses": [
+    "hidden"
+   ],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!nLogAWiQaffw7dZz.TnKaMf3Ejax0KzZM"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "sensor-ghost"
+  }
+ },
+ "_key": "!items!nLogAWiQaffw7dZz"
+}

@@ -1,0 +1,108 @@
+{
+ "_id": "w1LbDdWd1nP89jDP",
+ "name": "Deployable Barrier",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "8xT4ReqrysmgqFQ1",
+ "sort": 178000,
+ "system": {
+  "description": "<p><em>Two pylons, a flick of a switch, and a wall of energy.</em></p><p>Make a <strong>Focus Roll (15)</strong>. Once per rest on a success, <strong>spend a Hope</strong> to project a temporary energy barrier between two points within Far range. It can be up to 50 feet high and form at any angle. Creatures or objects in its path are shunted to a side of your choice. The barrier stays up until your next rest or you use Deployable Barrier again.</p>",
+  "domain": "kh-shield",
+  "recallCost": 2,
+  "level": 5,
+  "type": "spell",
+  "actions": {
+   "THcBg3besQlWbBff": {
+    "type": "attack",
+    "_id": "THcBg3besQlWbBff",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "consumeOnSuccess": true,
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": true
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 15,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Spend 1 Hope",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "range": "",
+    "areas": [
+     {
+      "name": "Manifest Wall",
+      "type": "placed",
+      "shape": "line",
+      "size": "far",
+      "effects": [],
+      "hasHole": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 64,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "deployable-barrier"
+  }
+ },
+ "_key": "!items!w1LbDdWd1nP89jDP"
+}

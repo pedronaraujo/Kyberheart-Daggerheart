@@ -1,0 +1,58 @@
+{
+ "_id": "DRTaV1a7gMFf9uie",
+ "name": "Squad Shield",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "FIv0H5acXdU65r4o",
+ "sort": 2400,
+ "system": {
+  "description": "<p>Once per long rest, raise a barrier for yourself and allies within Very Close range. Ranged attacks against anyone behind it have disadvantage until you move or the scene ends.</p><p><em>1 bag</em></p>",
+  "quantity": 1,
+  "actions": {
+   "UPhZn9C8I7CobwjT": {
+    "type": "effect",
+    "_id": "UPhZn9C8I7CobwjT",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "price": "1 bag"
+  }
+ },
+ "_key": "!items!DRTaV1a7gMFf9uie"
+}

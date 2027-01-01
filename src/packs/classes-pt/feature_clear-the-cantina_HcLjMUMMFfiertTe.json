@@ -1,0 +1,66 @@
+{
+ "_id": "HcLjMUMMFfiertTe",
+ "name": "Clear the Cantina",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "tKmqUlv9kG6gFOvp",
+ "sort": 123,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 23,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Once per rest, <strong>spend a Hope</strong> to make an attack against every adversary within Close range. Roll damage separately for each target you hit.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "nUeIhEbjiA1lQj0X": {
+    "type": "effect",
+    "_id": "nUeIhEbjiA1lQj0X",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!HcLjMUMMFfiertTe"
+}

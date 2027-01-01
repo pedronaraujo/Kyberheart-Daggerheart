@@ -1,0 +1,90 @@
+{
+ "_id": "xhp50fZthJbpk25e",
+ "name": "Kill Switch",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 207000,
+ "system": {
+  "description": "<p><em>You know the shutdown codes of most droids and machines.</em></p><p>Make a <strong>Focus Roll (18)</strong>. Once per long rest on a success, the GM tells you which droids, vehicles, and machines within Far range have a Difficulty of 18 or lower. <strong>Mark a Stress</strong> for each one you wish to affect. They’re permanently shut down and can’t be reactivated by any means. This doesn’t affect starships.</p>",
+  "domain": "kh-tech",
+  "recallCost": 4,
+  "level": 9,
+  "type": "spell",
+  "actions": {
+   "ex5B2pdJYplOaP7e": {
+    "type": "attack",
+    "_id": "ex5B2pdJYplOaP7e",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": true
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": 18,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    },
+    "name": "Focus Roll",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "far",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 68,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "kill-switch"
+  }
+ },
+ "_key": "!items!xhp50fZthJbpk25e"
+}

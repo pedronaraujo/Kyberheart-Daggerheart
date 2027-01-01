@@ -1,0 +1,68 @@
+{
+ "_id": "50iUscvvoTGCZOBZ",
+ "name": "Holographic Disguise Matrix",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "awy7gvyLmGR3ceLP",
+ "sort": 1000,
+ "system": {
+  "description": "<p>Record the appearance of someone you can see. Spend a Hope to project that guise over yourself as a hologram.</p>",
+  "quantity": 1,
+  "actions": {
+   "QYRUptlyDJIacfct": {
+    "type": "effect",
+    "_id": "QYRUptlyDJIacfct",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Spend 1 Hope",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 11,
+   "table": "loot"
+  }
+ },
+ "_key": "!items!50iUscvvoTGCZOBZ"
+}

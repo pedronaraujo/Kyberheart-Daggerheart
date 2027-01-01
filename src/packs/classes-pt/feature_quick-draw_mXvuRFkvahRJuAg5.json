@@ -1,0 +1,27 @@
+{
+ "_id": "mXvuRFkvahRJuAg5",
+ "name": "Quick Draw",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "tKmqUlv9kG6gFOvp",
+ "sort": 122,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 23,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>The +2 bonus from Fast on the Draw now applies to your first attack roll against each different adversary in a scene.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!mXvuRFkvahRJuAg5"
+}

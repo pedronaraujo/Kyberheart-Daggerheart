@@ -1,0 +1,66 @@
+{
+ "_id": "hMrjmTpDx4JJXWE1",
+ "name": "Fearsome Reputation",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "5ZsNnxr1bbEddDFG",
+ "sort": 101000,
+ "system": {
+  "description": "<p><em>They know your helmet, and they know what it means.</em></p><p>Once per long rest, choose any targets within Very Close range to recognize you and what you’ve done. The targets must succeed on a Reaction Roll (16) or become temporarily Horrified. While Horrified, they’re Vulnerable.</p><p>Steal a number of Fear from the GM equal to the number of targets that are Horrified (up to the number of Fear in the GM’s pool). Discard the stolen Fear. Each Horrified target marks 2 Stress, and any Minions among them flee.</p>",
+  "domain": "kh-hunt",
+  "recallCost": 2,
+  "level": 9,
+  "type": "spell",
+  "actions": {
+   "VD3jh63D4MftnYIp": {
+    "type": "effect",
+    "_id": "VD3jh63D4MftnYIp",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 53,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "fearsome-reputation"
+  }
+ },
+ "_key": "!items!hMrjmTpDx4JJXWE1"
+}

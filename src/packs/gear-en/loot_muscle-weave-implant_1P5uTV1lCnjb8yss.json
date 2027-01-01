@@ -1,0 +1,75 @@
+{
+ "_id": "1P5uTV1lCnjb8yss",
+ "name": "Muscle-Weave Implant",
+ "type": "loot",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "folder": "awy7gvyLmGR3ceLP",
+ "sort": 4100,
+ "system": {
+  "description": "<p>+1 to Strength. Counts as your one implant.</p>",
+  "quantity": 1,
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": ""
+ },
+ "effects": [
+  {
+   "name": "Muscle-Weave Implant",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+   "_id": "zJLFhCxM0VocFl2n",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.traits.strength.value",
+      "type": "add",
+      "value": 1,
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": "",
+     "type": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!1P5uTV1lCnjb8yss.zJLFhCxM0VocFl2n"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "roll": 42,
+   "table": "loot"
+  }
+ },
+ "_key": "!items!1P5uTV1lCnjb8yss"
+}

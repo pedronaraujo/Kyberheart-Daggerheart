@@ -1,0 +1,66 @@
+{
+ "_id": "PUFoh1j58YrWHzUI",
+ "name": "Force Flip",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "1eShWd6wVmDctBXw",
+ "sort": 47000,
+ "system": {
+  "description": "<p><em>The blade sweeps where you were standing a heartbeat ago.</em></p><p>Once per rest, when a creature within Melee range would deal damage to you, you can avoid the attack and safely flip out of Melee range of them, to a point within Close range.</p>",
+  "domain": "kh-force",
+  "recallCost": 1,
+  "level": 3,
+  "type": "ability",
+  "actions": {
+   "lJ10aV97Jx9dtocd": {
+    "type": "effect",
+    "_id": "lJ10aV97Jx9dtocd",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "range": "melee",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 45,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "force-flip"
+  }
+ },
+ "_key": "!items!PUFoh1j58YrWHzUI"
+}

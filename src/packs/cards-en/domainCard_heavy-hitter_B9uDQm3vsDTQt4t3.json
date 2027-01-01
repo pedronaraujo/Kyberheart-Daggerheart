@@ -1,0 +1,108 @@
+{
+ "_id": "B9uDQm3vsDTQt4t3",
+ "name": "Heavy Hitter",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 4000,
+ "system": {
+  "description": "<p><em>Every swing carries your full weight behind it.</em></p><p>On a successful attack using a weapon with a Melee range, gain a bonus to your damage roll equal to the trait you used for the attack.</p>",
+  "domain": "kh-blade",
+  "recallCost": 1,
+  "level": 2,
+  "type": "ability",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 39,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Heavy Hitter",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "type": "bonus",
+      "phase": "initial",
+      "priority": 20,
+      "affects": "damage",
+      "value": {
+       "multiplier": "custom",
+       "custom": "@system.traits.strength.value",
+       "flatMultiplier": "0",
+       "dice": "d6",
+       "bonus": "0"
+      },
+      "damageType": null
+     }
+    ],
+    "duration": {
+     "description": "",
+     "type": ""
+    },
+    "conditionals": [
+     {
+      "type": "actionType",
+      "actionTypes": [
+       "attack"
+      ],
+      "traits": []
+     },
+     {
+      "type": "weaponRestriction",
+      "weaponType": "anyWeapon"
+     }
+    ],
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": []
+   },
+   "_id": "0HhVm1h0c7CcgnSr",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+   "disabled": false,
+   "start": {
+    "time": 0,
+    "combat": null,
+    "combatant": null,
+    "initiative": null,
+    "round": null,
+    "turn": null
+   },
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!B9uDQm3vsDTQt4t3.0HhVm1h0c7CcgnSr"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "heavy-hitter"
+  }
+ },
+ "_key": "!items!B9uDQm3vsDTQt4t3"
+}

@@ -1,0 +1,75 @@
+{
+ "_id": "UIzmok9CT9fjmCGz",
+ "name": "Two Guns",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 73000,
+ "system": {
+  "description": "<p><em>One for the one in front of you, one for whoever’s coming up behind.</em></p><p>While you wield a one-handed ranged primary weapon and a ranged secondary weapon, when you succeed on an attack with your primary weapon, you can <strong>mark a Stress</strong> to fire both: roll one of your secondary weapon’s damage dice and add it to the damage you deal.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 1,
+  "level": 5,
+  "type": "ability",
+  "actions": {
+   "WlvAS7BB91FOaDZ1": {
+    "type": "effect",
+    "_id": "WlvAS7BB91FOaDZ1",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 49,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "two-guns"
+  }
+ },
+ "_key": "!items!UIzmok9CT9fjmCGz"
+}

@@ -1,0 +1,79 @@
+{
+ "_id": "4VJyjZd7VaYXLrR7",
+ "name": "Heavy Swing",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "folder": "VI57ET7E500c8AA7",
+ "sort": 13000,
+ "system": {
+  "description": "<p><em>Even a glancing blow from you leaves a dent.</em></p><p>When you fail an attack with a melee weapon, you can <strong>mark a Stress</strong> to deal weapon damage using half your Proficiency.</p>",
+  "domain": "kh-blade",
+  "recallCost": 1,
+  "level": 7,
+  "type": "ability",
+  "actions": {
+   "Wy7k25bclTl6U0wc": {
+    "type": "damage",
+    "_id": "Wy7k25bclTl6U0wc",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "consumeOnSuccess": false,
+      "itemId": null
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "name": "Mark 1 Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "range": "",
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 40,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "heavy-swing"
+  }
+ },
+ "_key": "!items!4VJyjZd7VaYXLrR7"
+}

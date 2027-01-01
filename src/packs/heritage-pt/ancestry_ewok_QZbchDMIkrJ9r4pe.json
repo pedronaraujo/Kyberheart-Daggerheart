@@ -1,0 +1,37 @@
+{
+ "_id": "QZbchDMIkrJ9r4pe",
+ "name": "Ewok",
+ "type": "ancestry",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "3gJifwpIbOtlY0lD",
+ "sort": 2000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Small, furry people from the forest moon of Endor, quick and hard to pin down.</p>",
+  "gmNotes": "",
+  "features": [
+   {
+    "type": "primary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.ieZUg1rcpDxjJ7y0"
+   },
+   {
+    "type": "secondary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.geYQfm2c1CWgUqZT"
+   }
+  ],
+  "loreReference": null
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "ancestry": "ewok"
+  }
+ },
+ "effects": [],
+ "_key": "!items!QZbchDMIkrJ9r4pe"
+}

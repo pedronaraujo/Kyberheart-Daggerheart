@@ -1,0 +1,75 @@
+{
+ "_id": "42yzEWB5iCxfgGWw",
+ "name": "Read the Room",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "folder": "Wb30ImlrhBYo46Uv",
+ "sort": 107000,
+ "system": {
+  "description": "<p><em>One glance at the senate chamber, and you know who’s really in charge.</em></p><p>When you enter a social scene, you can <strong>spend any number of Hope</strong> and ask the GM that many questions from the following list:</p><p>Who holds the real power here? Who is lying or hiding something? What does a person of my choice fear? Who here might help us, and at what price?</p><p>Until the end of the scene, gain a +1 bonus to Presence Rolls against anyone you learned about this way.</p>",
+  "domain": "kh-influence",
+  "recallCost": 0,
+  "level": 1,
+  "type": "ability",
+  "actions": {
+   "6HFBSayHihpkWb3g": {
+    "type": "effect",
+    "_id": "6HFBSayHihpkWb3g",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": true,
+      "key": "hope",
+      "value": 1,
+      "step": 1,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Spend X Hope",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 54,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "read-the-room"
+  }
+ },
+ "_key": "!items!42yzEWB5iCxfgGWw"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "zSeVGbktWGVfk8Tb",
+ "name": "Force Grace",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "folder": "bz0oSGd0dKs4gfa7",
+ "sort": 12,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 16,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>You can perform harmless feats of balance with the Force at will, such as keeping your footing on a narrow ledge or a lurching ship, or landing safely from a fall within Far range.</p><p>Like any Force user, you can attempt feats of the Force without a card for them, such as moving an object with your mind (see Feats of the Force under The Force and Damage Types).</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!zSeVGbktWGVfk8Tb"
+}

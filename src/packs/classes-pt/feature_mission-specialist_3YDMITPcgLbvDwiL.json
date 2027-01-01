@@ -1,0 +1,57 @@
+{
+ "_id": "3YDMITPcgLbvDwiL",
+ "name": "Mission Specialist",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "EXGnHLbHlVKitJBY",
+ "sort": 102,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 27,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Your Special Operations Experience increases to +3. Once per rest, when you make a roll that uses it, you can roll a <strong>d20</strong> as your Hope Die.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {
+   "HTBbjHbVP0PYcfct": {
+    "type": "effect",
+    "_id": "HTBbjHbVP0PYcfct",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Usar",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!3YDMITPcgLbvDwiL"
+}

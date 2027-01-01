@@ -1,0 +1,101 @@
+{
+ "_id": "qgRXfE8g5qBfiS5U",
+ "name": "Honor Guard Armor",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "0DH3iKr4d1UoZICu",
+ "sort": 5400,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 4
+  },
+  "description": "<p><em>Royal Guard armor; Senate Guard armor</em></p>",
+  "actions": {},
+  "tier": 2,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 9,
+   "severe": 20
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "reinforced": {
+    "value": "reinforced",
+    "effectIds": [
+     "fLZ3ggcsiuPAo6He"
+    ],
+    "actionIds": [],
+    "config": {}
+   }
+  }
+ },
+ "effects": [
+  {
+   "name": "Reinforced",
+   "description": "",
+   "img": "icons/magic/defensive/shield-barrier-glowing-triangle-green.webp",
+   "_id": "fLZ3ggcsiuPAo6He",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.damageThresholds.major",
+      "type": "add",
+      "value": 2,
+      "priority": null,
+      "phase": "initial"
+     },
+     {
+      "key": "system.damageThresholds.severe",
+      "type": "add",
+      "value": 2,
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!qgRXfE8g5qBfiS5U.fLZ3ggcsiuPAo6He"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "honor-guard-armor"
+  }
+ },
+ "_key": "!items!qgRXfE8g5qBfiS5U"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "8iolkeqNkZmUo1h8",
+ "name": "Ever Vigilant",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "3vIhH3U5uMFOr30n",
+ "sort": 121,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 31,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>You can use Protector on an ally within Close range instead of Very Close range. When you do, you move into Melee range of them.</p>",
+  "gmNotes": "",
+  "resource": null,
+  "actions": {},
+  "featureForm": "passive",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!8iolkeqNkZmUo1h8"
+}

@@ -1,0 +1,126 @@
+{
+ "_id": "dLLmJBprf36WQkqT",
+ "name": "Parade-Ground Voice",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "folder": "25eECqp8MYccr7Bb",
+ "sort": 25000,
+ "system": {
+  "description": "<p><em>When you bark, people listen.</em></p><p>Once per scene, <strong>spend a Hope</strong> to call a formation. Until the end of the scene, allies who stay within Close range of you gain a +1 bonus to their Evasion.</p>",
+  "domain": "kh-command",
+  "recallCost": 1,
+  "level": 2,
+  "type": "ability",
+  "actions": {
+   "tQghBWu9HRiuXrkV": {
+    "type": "effect",
+    "_id": "tQghBWu9HRiuXrkV",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "scene",
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [
+     {
+      "_id": "bwS0VowleuLP0Fog",
+      "onSave": false
+     }
+    ],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 42,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Parade-Ground Voice",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+   "_id": "bwS0VowleuLP0Fog",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.evasion",
+      "type": "add",
+      "value": 1,
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": "",
+     "type": "temporary"
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "disabled": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": false,
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!dLLmJBprf36WQkqT.bwS0VowleuLP0Fog"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "parade-ground-voice"
+  }
+ },
+ "_key": "!items!dLLmJBprf36WQkqT"
+}

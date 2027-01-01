@@ -1,0 +1,45 @@
+{
+ "_id": "TFmYhB6gDalTLJZ7",
+ "name": "Flight Plan",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 127000,
+ "system": {
+  "description": "<p><em>You plotted the attack run before you ever left the hangar.</em></p><p>When you rest before a planned attack run, chase, or jump, describe your plan and place 2 tokens on this card. During it, you can spend a token to give yourself or an ally at one of your ship’s stations advantage on a roll. When you next rest, clear all unspent tokens.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 1,
+  "level": 1,
+  "type": "ability",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 57,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": {
+   "type": "simple",
+   "value": 0,
+   "max": "2",
+   "icon": "fa-solid fa-circle-dot",
+   "recovery": null,
+   "progression": "decreasing",
+   "diceStates": {},
+   "dieFaces": "d4"
+  },
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "flight-plan"
+  }
+ },
+ "_key": "!items!TFmYhB6gDalTLJZ7"
+}

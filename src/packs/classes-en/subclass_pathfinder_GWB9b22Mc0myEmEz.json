@@ -1,0 +1,44 @@
+{
+ "_id": "GWB9b22Mc0myEmEz",
+ "name": "Pathfinder",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "folder": "idZOg6Yi9esgyu3x",
+ "sort": 1,
+ "system": {
+  "description": "<p>Play the Pathfinder if you want to lead your allies safely through the galaxy’s most dangerous places.</p>",
+  "spellcastingTrait": "instinct",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.YnGOIqg3nodQj8SF"
+   },
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.f8xj9Evbayh2BwAb"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.jW9FTn4qVCfaegMa"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.l247xysu2AIGCBhc"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 25,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-en.Item.JE8uMkecKP9kI8It",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!GWB9b22Mc0myEmEz"
+}

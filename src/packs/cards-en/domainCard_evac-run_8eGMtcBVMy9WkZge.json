@@ -1,0 +1,75 @@
+{
+ "_id": "8eGMtcBVMy9WkZge",
+ "name": "Evac Run",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "folder": "ypeZasTWvSeVcVJY",
+ "sort": 139000,
+ "system": {
+  "description": "<p><em>“Everybody in! Now!”</em></p><p>Once per long rest, when your crew needs to get out, <strong>mark a Stress</strong> to bring your ship or vehicle down within Close range of them, wherever it is in the scene. Each ally within Close range of it can climb aboard as part of the same move, and it lifts off before any adversary can act.</p>",
+  "domain": "kh-navigation",
+  "recallCost": 1,
+  "level": 7,
+  "type": "ability",
+  "actions": {
+   "KVZ2VTKB3aCx3KXN": {
+    "type": "effect",
+    "_id": "KVZ2VTKB3aCx3KXN",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "longRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Mark 1 Stress",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 58,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "evac-run"
+  }
+ },
+ "_key": "!items!8eGMtcBVMy9WkZge"
+}

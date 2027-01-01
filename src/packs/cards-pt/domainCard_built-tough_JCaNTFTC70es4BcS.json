@@ -1,0 +1,96 @@
+{
+ "_id": "JCaNTFTC70es4BcS",
+ "name": "Built Tough",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "8xT4ReqrysmgqFQ1",
+ "sort": 168000,
+ "system": {
+  "description": "<p><em>Who needs armor when you’re built like a Wookiee?</em></p><p>When you choose not to equip armor, you have a base Armor Score of 3 + your Strength and use the following as your base damage thresholds:</p><p>Tier 1: 9/19 Tier 2: 11/24 Tier 3: 13/31 Tier 4: 15/38</p>",
+  "domain": "kh-shield",
+  "recallCost": 0,
+  "level": 1,
+  "type": "ability",
+  "actions": {},
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 63,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [
+  {
+   "name": "Built Tough",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "type": "armor",
+      "phase": "initial",
+      "value": {
+       "current": 0,
+       "max": "3 + @system.traits.strength.value",
+       "interaction": "inactive",
+       "damageThresholds": {
+        "major": "9 + (@tier - 1) * 2",
+        "severe": "19 + (@tier - 1) * 5 + max(0, (@tier -2) * 2 )"
+       }
+      },
+      "priority": 20
+     }
+    ],
+    "duration": {
+     "type": "",
+     "description": ""
+    },
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "conditionals": []
+   },
+   "_id": "RHHGIfVWrUfe9kVe",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "disabled": false,
+   "start": {
+    "time": 0,
+    "combat": null,
+    "combatant": null,
+    "initiative": null,
+    "round": null,
+    "turn": null
+   },
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!JCaNTFTC70es4BcS.RHHGIfVWrUfe9kVe"
+  }
+ ],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "built-tough"
+  }
+ },
+ "_key": "!items!JCaNTFTC70es4BcS"
+}

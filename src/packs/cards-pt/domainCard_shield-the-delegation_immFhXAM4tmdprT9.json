@@ -1,0 +1,75 @@
+{
+ "_id": "immFhXAM4tmdprT9",
+ "name": "Shield the Delegation",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "folder": "8xT4ReqrysmgqFQ1",
+ "sort": 172000,
+ "system": {
+  "description": "<p><em>Senators, envoys, and refugees don’t die on your watch.</em></p><p>When an attack targets an ally or NPC within Very Close range of you, you can <strong>mark a Stress</strong> to become the target instead. Whenever you become an attack’s target in someone else’s place, with this card or another feature, and the attack hits you, reduce the damage by your Strength (minimum 1).</p>",
+  "domain": "kh-shield",
+  "recallCost": 1,
+  "level": 2,
+  "type": "ability",
+  "actions": {
+   "YYKqvrrVWghni2B4": {
+    "type": "effect",
+    "_id": "YYKqvrrVWghni2B4",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "reaction",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "stress",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Marcar 1 Estresse",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 63,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "shield-the-delegation"
+  }
+ },
+ "_key": "!items!immFhXAM4tmdprT9"
+}

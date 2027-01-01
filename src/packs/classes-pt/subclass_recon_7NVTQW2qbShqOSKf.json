@@ -1,0 +1,40 @@
+{
+ "_id": "7NVTQW2qbShqOSKf",
+ "name": "Recon",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "idZOg6Yi9esgyu3x",
+ "sort": 2,
+ "system": {
+  "description": "<p>Play the Recon if you want to find the enemy’s weak points and set them up for the kill.</p>",
+  "spellcastingTrait": "agility",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.OKZ5Oj5AWqekUMSm"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.lxiEc9CicakW0vZJ"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-pt.Item.E8tboxhQyoH1y5gK"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 25,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-pt.Item.JE8uMkecKP9kI8It",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!7NVTQW2qbShqOSKf"
+}

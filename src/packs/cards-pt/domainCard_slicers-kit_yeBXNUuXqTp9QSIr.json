@@ -1,0 +1,166 @@
+{
+ "_id": "yeBXNUuXqTp9QSIr",
+ "name": "Slicer’s Kit",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "folder": "dErD4vcCLQrJGqEm",
+ "sort": 191000,
+ "system": {
+  "description": "<p><em>Every system has a back door, if you know where to knock.</em></p><p><strong><em>Override:</em></strong> Make a <strong>Focus Roll</strong> against a droid or machine (not a vehicle) within Very Close range. On a success, it shuts down until it takes damage or the GM spends a Fear to reboot it.</p><p><strong><em>Ion Burst:</em></strong> Once per rest, <strong>spend any number of Hope</strong> to fire an ion charge at a target within Close range. Roll a number of <strong>d6s</strong> equal to the Hope spent and deal that much physical damage to the target. A droid, vehicle, or starship also marks a Stress.</p><p><strong><em>Comm Tap:</em></strong> <strong>Spend a Hope</strong> to tap into a comlink, comm channel, or computer terminal you can see. Until your next rest or you use Comm Tap again, you can listen in and send messages through it.</p>",
+  "domain": "kh-tech",
+  "recallCost": 2,
+  "level": 1,
+  "type": "grimoire",
+  "actions": {
+   "MziO7SypSfSHeZ2a": {
+    "type": "attack",
+    "_id": "MziO7SypSfSHeZ2a",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Override",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "veryClose",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": [],
+    "damage": {
+     "main": null,
+     "resources": {}
+    },
+    "roll": {
+     "type": "spellcast",
+     "trait": null,
+     "difficulty": null,
+     "bonus": null,
+     "advState": "neutral",
+     "diceRolling": {
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "compare": null,
+      "treshold": null
+     },
+     "useDefault": false
+    },
+    "save": {
+     "trait": null,
+     "difficulty": null,
+     "damageMod": "none"
+    }
+   },
+   "HI0jKs1UcDMjZsZ8": {
+    "type": "effect",
+    "_id": "HI0jKs1UcDMjZsZ8",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": true,
+      "key": "hope",
+      "value": 1,
+      "step": 1,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "1",
+     "recovery": "shortRest",
+     "consumeOnSuccess": false
+    },
+    "name": "Ion Burst",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "close",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   },
+   "rbvA31RSi1wmuzzf": {
+    "type": "effect",
+    "_id": "rbvA31RSi1wmuzzf",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Comm Tap",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 66,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "slicers-kit"
+  }
+ },
+ "_key": "!items!yeBXNUuXqTp9QSIr"
+}

@@ -1,0 +1,37 @@
+{
+ "_id": "DYbCaF0xG9zwYjXy",
+ "name": "Ithorian",
+ "type": "ancestry",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/ancestries.webp",
+ "folder": "3gJifwpIbOtlY0lD",
+ "sort": 5000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 32,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>People from the forest world of Ithor, often called hammerheads, with curved necks and a mouth on each side.</p>",
+  "gmNotes": "",
+  "features": [
+   {
+    "type": "primary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.l42zuA0XKK0rNWSb"
+   },
+   {
+    "type": "secondary",
+    "item": "Compendium.kyberheart-daggerheart.heritage-pt.Item.biN1I98t2w4pEMSF"
+   }
+  ],
+  "loreReference": null
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "ancestry": "ithorian"
+  }
+ },
+ "effects": [],
+ "_key": "!items!DYbCaF0xG9zwYjXy"
+}

@@ -1,0 +1,75 @@
+{
+ "_id": "Z5hOE01nHVxlP7wX",
+ "name": "Lock On",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/lock-on.webp",
+ "folder": "GQgm0cYLWac2s6fN",
+ "sort": 64000,
+ "system": {
+  "description": "<p><em>The targeting computer chimes. You’ve got them.</em></p><p><strong>Spend a Hope</strong> to lock onto a target you can see within Very Far range. Your next attack against that target, made with your own weapon or with a vehicle’s weapon you fire, has advantage.</p>",
+  "domain": "kh-gunplay",
+  "recallCost": 1,
+  "level": 1,
+  "type": "ability",
+  "actions": {
+   "GeDlaWQf91GERR3u": {
+    "type": "effect",
+    "_id": "GeDlaWQf91GERR3u",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": false,
+      "key": "hope",
+      "value": 1,
+      "step": null,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar 1 Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/lock-on.webp",
+    "range": "veryFar",
+    "target": {
+     "type": "any",
+     "amount": 1
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 48,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "lock-on"
+  }
+ },
+ "_key": "!items!Z5hOE01nHVxlP7wX"
+}

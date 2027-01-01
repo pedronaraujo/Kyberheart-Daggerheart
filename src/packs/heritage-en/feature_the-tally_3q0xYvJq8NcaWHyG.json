@@ -1,0 +1,125 @@
+{
+ "_id": "3q0xYvJq8NcaWHyG",
+ "name": "The Tally",
+ "type": "feature",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "eumg9EtV1rOvc2dW",
+ "sort": 160,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>When your attack deals Major or Severe damage to an adversary, or you defeat or capture an adversary that isn’t a Minion, place a token on your community card (one token per attack). You can hold a number of tokens equal to your level. Before you make an action roll, you can spend any number of these tokens to gain a +1 bonus to the roll for each token spent. At the end of each session, clear all unspent tokens.</p>",
+  "gmNotes": "",
+  "resource": {
+   "type": "simple",
+   "value": 0,
+   "max": "@system.levelData.level.current",
+   "icon": "fa-solid fa-water",
+   "recovery": "session",
+   "diceStates": {},
+   "dieFaces": "d4",
+   "progression": "increasing"
+  },
+  "actions": {
+   "6BSjtKdew80M5qCQ": {
+    "type": "effect",
+    "_id": "6BSjtKdew80M5qCQ",
+    "systemPath": "actions",
+    "baseAction": false,
+    "description": "",
+    "chatDisplay": true,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "actionType": "action",
+    "triggers": [
+     {
+      "trigger": "fearRoll",
+      "triggeringActorType": "self",
+      "command": "const { max, value } = this.item.system.resource;\nconst maxValue = actor.system.levelData.level.current;\nconst afterUpdate = value+1;\nif (afterUpdate > maxValue) return;\n\nui.notifications.info(game.i18n.localize('DAGGERHEART.UI.Notifications.knowTheTide'));\nreturn { updates: [{\n  key: 'resource',\n  itemId: this.item.id,\n  target: this.item,\n  value: 1,\n}]};"
+     }
+    ],
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "effects": [],
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "name": "Use",
+    "range": "",
+    "areas": [],
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp"
+   }
+  },
+  "featureForm": "action",
+  "granter": null,
+  "actorResources": []
+ },
+ "effects": [
+  {
+   "name": "The Tally",
+   "type": "ephemeral",
+   "system": {
+    "changes": [
+     {
+      "key": "system.bonuses.roll.bonus",
+      "type": "add",
+      "value": "@scale",
+      "priority": null,
+      "phase": "initial"
+     }
+    ],
+    "duration": {
+     "description": ""
+    },
+    "conditionals": [],
+    "rangeDependence": null,
+    "stacking": null,
+    "targetDispositions": [],
+    "costs": [
+     {
+      "scalable": true,
+      "type": "resource",
+      "value": 1,
+      "step": null
+     }
+    ]
+   },
+   "_id": "dR2fzaqnTKlRm55G",
+   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!3q0xYvJq8NcaWHyG.dR2fzaqnTKlRm55G"
+  }
+ ],
+ "flags": {},
+ "_key": "!items!3q0xYvJq8NcaWHyG"
+}

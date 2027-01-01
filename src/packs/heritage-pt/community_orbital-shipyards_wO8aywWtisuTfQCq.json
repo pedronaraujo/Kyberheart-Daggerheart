@@ -1,0 +1,29 @@
+{
+ "_id": "wO8aywWtisuTfQCq",
+ "name": "Orbital Shipyards",
+ "type": "community",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/communities.webp",
+ "folder": "S46PLd4cXWjG5QrR",
+ "sort": 13000,
+ "system": {
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 36,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "description": "<p>Being part of the Orbital Shipyards means you grew up among the great starship builders of worlds like Kuat, Mon Cala, and Corellia. You were raised among drydocks, design studios, and test flights, where engineers argued over hull plating at dinner and every child could name a ship’s class from its silhouette. Shipyard folk are good at finding the weak points in a ship’s design.</p><p>Shipyard folk are often inventive, methodical, meticulous, proud, technical, and visionary.</p>",
+  "gmNotes": "",
+  "features": [
+   "Compendium.kyberheart-daggerheart.heritage-pt.Item.eQ0Fr7yti1EKZXt2"
+  ]
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "community": "orbital-shipyards"
+  }
+ },
+ "effects": [],
+ "_key": "!items!wO8aywWtisuTfQCq"
+}

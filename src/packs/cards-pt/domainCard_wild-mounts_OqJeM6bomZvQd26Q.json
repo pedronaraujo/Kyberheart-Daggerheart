@@ -1,0 +1,75 @@
+{
+ "_id": "OqJeM6bomZvQd26Q",
+ "name": "Wild Mounts",
+ "type": "domainCard",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "folder": "5ZsNnxr1bbEddDFG",
+ "sort": 96000,
+ "system": {
+  "description": "<p><em>Dewbacks, tauntauns, varactyls: you can ride anything.</em></p><p>Where such beasts live, <strong>spend any number of Hope</strong> to find and tame that many riding beasts, with no roll, for you and your allies to ride until your next long rest. They use the Mounts rules.</p>",
+  "domain": "kh-hunt",
+  "recallCost": 0,
+  "level": 6,
+  "type": "spell",
+  "actions": {
+   "JeIA82mZRz92JaTF": {
+    "type": "effect",
+    "_id": "JeIA82mZRz92JaTF",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [
+     {
+      "scalable": true,
+      "key": "hope",
+      "value": 1,
+      "step": 1,
+      "itemId": null,
+      "consumeOnSuccess": false
+     }
+    ],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Gastar X Esperança",
+    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "range": "",
+    "target": {
+     "type": "any",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 52,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "inVault": false,
+  "vaultActive": false,
+  "loadoutIgnore": false,
+  "domainTouched": null
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "card": "wild-mounts"
+  }
+ },
+ "_key": "!items!OqJeM6bomZvQd26Q"
+}

@@ -1,0 +1,49 @@
+{
+ "_id": "OHZNcptsss6slffx",
+ "name": "Advanced Blast Vest",
+ "type": "armor",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/armor.webp",
+ "folder": "DBEWOwjHlbo6mhNN",
+ "sort": 2600,
+ "system": {
+  "armor": {
+   "current": 0,
+   "max": 5
+  },
+  "description": "<p><em>Rebel fleet trooper vest</em></p>",
+  "actions": {},
+  "tier": 3,
+  "equipped": false,
+  "baseThresholds": {
+   "major": 11,
+   "severe": 27
+  },
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 95,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "gmNotes": "",
+  "resource": null,
+  "quantity": 1,
+  "itemFeatures": {
+   "resilient": {
+    "value": "resilient",
+    "effectIds": [],
+    "actionIds": [
+     "IzM88FIxQ35P5VB2"
+    ],
+    "config": {}
+   }
+  }
+ },
+ "effects": [],
+ "flags": {
+  "kyberheart-daggerheart": {
+   "base": "blast-vest"
+  }
+ },
+ "_key": "!items!OHZNcptsss6slffx"
+}

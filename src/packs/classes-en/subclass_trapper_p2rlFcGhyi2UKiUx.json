@@ -1,0 +1,40 @@
+{
+ "_id": "p2rlFcGhyi2UKiUx",
+ "name": "Trapper",
+ "type": "subclass",
+ "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "folder": "nKSgIZ70cKt5y7NH",
+ "sort": 1,
+ "system": {
+  "description": "<p>Play the Trapper if you want to bring your targets in alive.</p>",
+  "spellcastingTrait": "instinct",
+  "features": [
+   {
+    "type": "foundation",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.2BcUiNn6UhBuguNK"
+   },
+   {
+    "type": "specialization",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.heHcfPBbWBnWZrWw"
+   },
+   {
+    "type": "mastery",
+    "item": "Compendium.kyberheart-daggerheart.classes-en.Item.0xJg9ULelekRHtpp"
+   }
+  ],
+  "featureState": 1,
+  "isMulticlass": false,
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 11,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  },
+  "linkedClass": "Compendium.kyberheart-daggerheart.classes-en.Item.CahPDZ4eOUqvaqM9",
+  "gmNotes": ""
+ },
+ "effects": [],
+ "flags": {},
+ "_key": "!items!p2rlFcGhyi2UKiUx"
+}
