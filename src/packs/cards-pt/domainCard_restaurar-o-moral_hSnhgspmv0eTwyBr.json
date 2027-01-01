@@ -2,7 +2,7 @@
  "_id": "hSnhgspmv0eTwyBr",
  "name": "Restaurar o Moral",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/restore-morale.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 33000,
  "system": {
@@ -79,7 +79,7 @@
      "useDefault": false
     },
     "name": "Recuperar: PV",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/restore-morale.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -155,7 +155,7 @@
      "useDefault": false
     },
     "name": "Recuperar: Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/restore-morale.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -193,7 +193,7 @@
      "amount": null
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/restore-morale.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

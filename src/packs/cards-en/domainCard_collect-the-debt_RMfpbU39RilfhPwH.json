@@ -2,7 +2,7 @@
  "_id": "RMfpbU39RilfhPwH",
  "name": "Collect the Debt",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/collect-the-debt.webp",
  "folder": "5ZsNnxr1bbEddDFG",
  "sort": 103000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend 3 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/collect-the-debt.webp",
     "range": "far",
     "target": {
      "type": "any",

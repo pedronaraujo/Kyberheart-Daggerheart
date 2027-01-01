@@ -2,7 +2,7 @@
  "_id": "blkQOe5QyX7FhsAJ",
  "name": "Countermeasures Kit",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/countermeasures-kit.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 158000,
  "system": {
@@ -41,7 +41,7 @@
      "amount": null
     },
     "name": "Deflector Pulse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/countermeasures-kit.webp",
     "range": "veryClose",
     "baseAction": false,
     "originItem": {
@@ -70,7 +70,7 @@
      "amount": null
     },
     "name": "Mag-Clamp",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/countermeasures-kit.webp",
     "range": "far",
     "baseAction": false,
     "originItem": {
@@ -145,7 +145,7 @@
      "damageMod": "none"
     },
     "name": "Laser Tripwire",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/countermeasures-kit.webp",
     "range": "",
     "areas": [
      {

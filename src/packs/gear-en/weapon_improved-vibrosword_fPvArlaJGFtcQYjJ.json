@@ -2,7 +2,7 @@
  "_id": "fPvArlaJGFtcQYjJ",
  "name": "Improved Vibrosword",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibrosword.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 2100,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibrosword.webp",
    "_id": "caJdwMDmYoPlhV3t",
    "baseAction": true,
    "systemPath": "attack",

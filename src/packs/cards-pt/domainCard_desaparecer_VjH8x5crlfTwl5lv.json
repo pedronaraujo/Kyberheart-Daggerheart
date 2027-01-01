@@ -2,7 +2,7 @@
  "_id": "VjH8x5crlfTwl5lv",
  "name": "Desaparecer",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/vanish.webp",
  "folder": "1eShWd6wVmDctBXw",
  "sort": 56000,
  "system": {
@@ -46,7 +46,7 @@
      "amount": null
     },
     "name": "Gastar X Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/vanish.webp",
     "range": "self",
     "baseAction": false,
     "originItem": {
@@ -73,7 +73,7 @@
  "effects": [
   {
    "name": "Desaparecer",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/vanish.webp",
    "transfer": false,
    "_id": "EvME3dUI2P4Dtvib",
    "type": "base",

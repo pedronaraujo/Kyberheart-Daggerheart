@@ -2,7 +2,7 @@
  "_id": "Lf4d7cYsL3v5orrL",
  "name": "Shortcut",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/shortcut.webp",
  "folder": "ypeZasTWvSeVcVJY",
  "sort": 141000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Agility Roll",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/shortcut.webp",
     "range": "",
     "target": {
      "type": "any",

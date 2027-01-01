@@ -1,0 +1,401 @@
+{
+ "_id": "ZRs7dfOIf4ktRfRQ",
+ "name": "OOM Command Droid",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/oom-command-droid.webp",
+ "folder": "QN7HJprQxr838mdD",
+ "sort": 3700,
+ "system": {
+  "description": "<p>An OOM-series command battle droid, picked out by yellow markings, relaying orders to a company of B1s.</p><p><em>Seen in: The Phantom Menace · The Clone Wars</em></p>",
+  "motivesAndTactics": "Relay orders, throw more droids at the problem, roger roger",
+  "type": "leader",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 6,
+   "severe": 11
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "Q4RGuIP1l2YeWYWC": {
+    "name": "Droid Command",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "E-5 Blaster Rifle",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/oom-command-droid.webp",
+   "_id": "akTLeNrvVcPDzq1w",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 147,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Chain of Command",
+   "type": "feature",
+   "_id": "9FGrckasuYKG958g",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/oom-command-droid.webp",
+   "system": {
+    "description": "<p>B1 Battle Droids within Far range of the command droid get +2 to their attack rolls.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!ZRs7dfOIf4ktRfRQ.9FGrckasuYKG958g"
+  },
+  {
+   "name": "Roger, Roger",
+   "type": "feature",
+   "_id": "tJFVaRH3BXp0ziNJ",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/oom-command-droid.webp",
+   "system": {
+    "description": "<p><strong>Spend 2 Fear</strong> to spotlight the command droid and up to <strong>1d4+1</strong> allied droids within Far range.</p>",
+    "resource": null,
+    "actions": {
+     "WVrb7REhq6UoFlKN": {
+      "type": "effect",
+      "_id": "WVrb7REhq6UoFlKN",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 2 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/oom-command-droid.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!ZRs7dfOIf4ktRfRQ.tJFVaRH3BXp0ziNJ"
+  },
+  {
+   "name": "Reinforcements",
+   "type": "feature",
+   "_id": "7Ir9Bq2ox9rVJZhc",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/oom-command-droid.webp",
+   "system": {
+    "description": "<p><strong>Mark a Stress</strong> to bring <strong>1d4</strong> B1 Battle Droids into the scene at Far range.</p>",
+    "resource": null,
+    "actions": {
+     "21HtpjRxtWu6qXuA": {
+      "type": "summon",
+      "_id": "21HtpjRxtWu6qXuA",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/oom-command-droid.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-en.Actor.Lsw0cZbCfenfwZzE",
+        "count": "1d4"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!ZRs7dfOIf4ktRfRQ.7Ir9Bq2ox9rVJZhc"
+  },
+  {
+   "name": "Momentum",
+   "type": "feature",
+   "_id": "kMjZDfSRVtpNHeTS",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/oom-command-droid.webp",
+   "system": {
+    "description": "<p>When the command droid makes a successful attack against a PC, you gain a Fear.</p>",
+    "resource": null,
+    "actions": {
+     "UyMo3TfLpgj6r3pH": {
+      "type": "healing",
+      "_id": "UyMo3TfLpgj6r3pH",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gain 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/oom-command-droid.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "fear": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "fear",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!ZRs7dfOIf4ktRfRQ.kMjZDfSRVtpNHeTS"
+  }
+ ],
+ "prototypeToken": {
+  "name": "OOM Command Droid",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/oom-command-droid.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/oom-command-droid.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "droid": true,
+   "seenIn": "The Phantom Menace · The Clone Wars"
+  }
+ },
+ "_key": "!actors!ZRs7dfOIf4ktRfRQ",
+ "effects": []
+}

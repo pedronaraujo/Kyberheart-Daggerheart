@@ -1,0 +1,434 @@
+{
+ "_id": "zqzrvlMoCSsMHYfx",
+ "name": "MC80 Star Cruiser",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+ "folder": "HLc2ZJpEq8RAkTBS",
+ "sort": 3800,
+ "system": {
+  "description": "<p>A Mon Calamari star cruiser, organic in shape and layered with redundant shields: the heart of a Rebel or New Republic fleet.</p><p><em>Seen in: Return of the Jedi · Rogue One</em></p>",
+  "motivesAndTactics": "Command the fleet, endure, turn the battle",
+  "type": "leader",
+  "typeData": null,
+  "tier": 4,
+  "difficulty": 18,
+  "notes": "",
+  "damageThresholds": {
+   "major": 33,
+   "severe": 64
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 12
+   },
+   "stress": {
+    "value": 0,
+    "max": 7
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Turbolaser Batteries",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+   "_id": "bpNYFp40CasXy19z",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryFar",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 5,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 4,
+      "dice": "d10",
+      "bonus": 10
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 168,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Redundant Shields",
+   "type": "feature",
+   "_id": "zAMvTqPkL8ohp0FI",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+   "system": {
+    "description": "<p>Twice per scene, when the cruiser would mark Hit Points, reduce the severity by one threshold.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!zqzrvlMoCSsMHYfx.zAMvTqPkL8ohp0FI"
+  },
+  {
+   "name": "Fleet Command",
+   "type": "feature",
+   "_id": "XtX5TGP0TpPGXeAn",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+   "system": {
+    "description": "<p><strong>Spend 2 Fear</strong> to spotlight the cruiser and up to three allied ships within Very Far range.</p>",
+    "resource": null,
+    "actions": {
+     "MbnMSd7jCpzGlNOl": {
+      "type": "effect",
+      "_id": "MbnMSd7jCpzGlNOl",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 2 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+      "range": "veryFar",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!zqzrvlMoCSsMHYfx.XtX5TGP0TpPGXeAn"
+  },
+  {
+   "name": "Launch Fighters",
+   "type": "feature",
+   "_id": "ABRxZvaljHyFbui1",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+   "system": {
+    "description": "<p>Once per scene, <strong>spend a Fear</strong> to bring two T-65B X-wings or two RZ-1 A-wings into the scene at Far range.</p>",
+    "resource": null,
+    "actions": {
+     "iDHxYHJW0e2LzJnu": {
+      "type": "summon",
+      "_id": "iDHxYHJW0e2LzJnu",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements: T-65B X-wing",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-en.Actor.VeRjQAMnQrKwUUBL",
+        "count": "2"
+       }
+      ]
+     },
+     "POrvressIz5bMG9N": {
+      "type": "summon",
+      "_id": "POrvressIz5bMG9N",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements: RZ-1 A-wing",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-en.Actor.09jPkjPFqFC15EpY",
+        "count": "2"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!zqzrvlMoCSsMHYfx.ABRxZvaljHyFbui1"
+  },
+  {
+   "name": "Momentum",
+   "type": "feature",
+   "_id": "yHnZmsOhc3EfDJXS",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+   "system": {
+    "description": "<p>When the cruiser makes a successful attack against a PC’s ship, you gain a Fear.</p>",
+    "resource": null,
+    "actions": {
+     "ckUFJh5T5FjfB1ty": {
+      "type": "healing",
+      "_id": "ckUFJh5T5FjfB1ty",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gain 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "fear": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "fear",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!zqzrvlMoCSsMHYfx.yHnZmsOhc3EfDJXS"
+  }
+ ],
+ "prototypeToken": {
+  "name": "MC80 Star Cruiser",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 4,
+  "height": 4,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/mc80-star-cruiser.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/mc80-star-cruiser.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 3,
+   "seenIn": "Return of the Jedi · Rogue One"
+  }
+ },
+ "_key": "!actors!zqzrvlMoCSsMHYfx",
+ "effects": []
+}

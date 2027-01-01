@@ -1,0 +1,394 @@
+{
+ "_id": "cEnngmKzh5GG4WwR",
+ "name": "Dragonsnake",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
+ "folder": "phvZn34harWuKggN",
+ "sort": 7600,
+ "system": {
+  "description": "<p>Uma serpente do pântano com barbatanas que espera sob águas turvas que algo se aproxime demais.</p><p><em>Visto em: The Empire Strikes Back</em></p>",
+  "motivesAndTactics": "Espreitar submerso, emboscar, arrastar para o fundo, afogar",
+  "type": "skulk",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 14,
+  "notes": "",
+  "damageThresholds": {
+   "major": 9,
+   "severe": 18
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Mordida",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
+   "_id": "l9ifh060eMmHB19D",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 157,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Submerso",
+   "type": "feature",
+   "_id": "symiZQCPQg5eEKId",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
+   "system": {
+    "description": "<p>Enquanto estiver na água, o Dragonsnake fica Escondido até fazer um ataque.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!cEnngmKzh5GG4WwR.symiZQCPQg5eEKId"
+  },
+  {
+   "name": "Não Digere Metal",
+   "type": "feature",
+   "_id": "bWFLCJ3zbWoPcIeD",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
+   "system": {
+    "description": "<p>Quando o Dragonsnake for fazer um droide engolido marcar um Ponto de Vida, em vez disso ele o cospe para qualquer ponto em alcance Distante, e o droide marca um Estresse.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!cEnngmKzh5GG4WwR.bWFLCJ3zbWoPcIeD"
+  },
+  {
+   "name": "Arrastar para o Fundo",
+   "type": "feature",
+   "_id": "hRspUbUXc1a2yCDL",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para atacar um alvo em alcance Adjacente. Em um sucesso, o alvo é puxado para baixo d’água e fica Imobilizado. Enquanto estiver preso, marca um Estresse cada vez que o Dragonsnake receber o holofote, até se soltar com um Teste de Força (14) bem-sucedido.</p>",
+    "resource": null,
+    "actions": {
+     "0yxsluMPZNLmoa4i": {
+      "type": "attack",
+      "_id": "0yxsluMPZNLmoa4i",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
+      "range": "melee",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "x53ZNq6fvwGLKtd7",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Arrastar para o Fundo",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
+     "_id": "x53ZNq6fvwGLKtd7",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "restrained"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!cEnngmKzh5GG4WwR.hRspUbUXc1a2yCDL.x53ZNq6fvwGLKtd7"
+    }
+   ],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!cEnngmKzh5GG4WwR.hRspUbUXc1a2yCDL"
+  },
+  {
+   "name": "Engolir",
+   "type": "feature",
+   "_id": "ikq4apxdsRifypMC",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para engolir uma criatura que esteja segurando debaixo d’água. Na primeira vez que o Dragonsnake receber o holofote em cada turno do Mestre posterior, ela marca um Ponto de Vida. Ele a cospe quando receber dano Maior ou superior.</p>",
+    "resource": null,
+    "actions": {
+     "uPKHjJhgXtu9y1dN": {
+      "type": "effect",
+      "_id": "uPKHjJhgXtu9y1dN",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dragonsnake.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!cEnngmKzh5GG4WwR.ikq4apxdsRifypMC"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Dragonsnake",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/dragonsnake.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/dragonsnake.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Empire Strikes Back"
+  }
+ },
+ "_key": "!actors!cEnngmKzh5GG4WwR",
+ "effects": []
+}

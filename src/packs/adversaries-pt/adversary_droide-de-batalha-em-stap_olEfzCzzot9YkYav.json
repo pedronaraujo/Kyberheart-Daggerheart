@@ -1,0 +1,389 @@
+{
+ "_id": "olEfzCzzot9YkYav",
+ "name": "Droide de Batalha em STAP",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stap-battle-droid.webp",
+ "folder": "QN7HJprQxr838mdD",
+ "sort": 4100,
+ "system": {
+  "description": "<p>Um droide B1 pilotando uma plataforma aérea individual, feita para reconhecimento veloz e passadas metralhando.</p><p><em>Visto em: The Phantom Menace</em></p>",
+  "motivesAndTactics": "Patrulhar, metralhar, correr mais que o inimigo, voltar para relatar",
+  "type": "skulk",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 6,
+   "severe": 11
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 3
+   },
+   "stress": {
+    "value": 0,
+    "max": 2
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Blasters Duplos",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stap-battle-droid.webp",
+   "_id": "doL9NYYvUQSvmoou",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 2
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 148,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Voador Veloz",
+   "type": "feature",
+   "_id": "PEMiMmb8y6Q4wrFh",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stap-battle-droid.webp",
+   "system": {
+    "description": "<p>O STAP pode se mover até o alcance Distante como parte de uma ação.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!olEfzCzzot9YkYav.PEMiMmb8y6Q4wrFh"
+  },
+  {
+   "name": "Passada Metralhando",
+   "type": "feature",
+   "_id": "S4g0PIAWFonb2KmJ",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stap-battle-droid.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para voar em linha reta até um ponto em alcance Muito Distante, fazendo um ataque contra todos os alvos em alcance Muito Próximo da trajetória. Os alvos em que tiver sucesso recebem <strong>1d8+2</strong> de dano físico.</p>",
+    "resource": null,
+    "actions": {
+     "Bmzgc1wqhKaWax5x": {
+      "type": "attack",
+      "_id": "Bmzgc1wqhKaWax5x",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stap-battle-droid.webp",
+      "range": "veryFar",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d8",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!olEfzCzzot9YkYav.S4g0PIAWFonb2KmJ"
+  },
+  {
+   "name": "Tombo",
+   "type": "feature",
+   "_id": "FgXCOfdlrgymRpB7",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stap-battle-droid.webp",
+   "system": {
+    "description": "<p>Quando o STAP marca seu último Ponto de Vida, a plataforma cai. Cada criatura em alcance Muito Próximo deve ter sucesso em um Teste de Reação de Agilidade (12) ou receber <strong>1d6+2</strong> de dano físico.</p>",
+    "resource": null,
+    "actions": {
+     "26ezQaCb65yQghDP": {
+      "type": "attack",
+      "_id": "26ezQaCb65yQghDP",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Teste de Reação",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stap-battle-droid.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d6",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 12,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!olEfzCzzot9YkYav.FgXCOfdlrgymRpB7"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Droide de Batalha em STAP",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/stap-battle-droid.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/stap-battle-droid.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "droid": true,
+   "seenIn": "The Phantom Menace"
+  }
+ },
+ "_key": "!actors!olEfzCzzot9YkYav",
+ "effects": []
+}

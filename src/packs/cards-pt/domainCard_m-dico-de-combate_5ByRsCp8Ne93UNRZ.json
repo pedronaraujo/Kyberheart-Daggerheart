@@ -2,7 +2,7 @@
  "_id": "5ByRsCp8Ne93UNRZ",
  "name": "Médico de Combate",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/combat-medic.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 203000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/combat-medic.webp",
     "range": "close",
     "target": {
      "type": "any",

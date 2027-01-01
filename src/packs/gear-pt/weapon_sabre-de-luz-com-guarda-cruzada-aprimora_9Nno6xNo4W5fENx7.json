@@ -2,7 +2,7 @@
  "_id": "9Nno6xNo4W5fENx7",
  "name": "Sabre de Luz com Guarda Cruzada Aprimorado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/crossguard-lightsaber.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 16100,
  "system": {
@@ -23,7 +23,7 @@
      "consumeOnSuccess": false
     },
     "name": "Sintonizar Cristal",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/crossguard-lightsaber.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -44,7 +44,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/crossguard-lightsaber.webp",
    "_id": "6j6jJkhhPLTY1PgB",
    "baseAction": true,
    "systemPath": "attack",

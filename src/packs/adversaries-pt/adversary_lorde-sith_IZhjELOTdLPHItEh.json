@@ -1,0 +1,822 @@
+{
+ "_id": "IZhjELOTdLPHItEh",
+ "name": "Lorde Sith",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+ "folder": "zKjEMQvNegbDSaws",
+ "sort": 5700,
+ "system": {
+  "description": "<p>Um Lorde Sombrio dos Sith no auge do poder: o vilão do fim da campanha.</p>",
+  "motivesAndTactics": "Corromper, dominar, punir o fracasso, esmagar a esperança",
+  "type": "solo",
+  "typeData": null,
+  "tier": 4,
+  "difficulty": 20,
+  "notes": "",
+  "damageThresholds": {
+   "major": 34,
+   "severe": 62
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 10
+   },
+   "stress": {
+    "value": 0,
+    "max": 8
+   }
+  },
+  "experiences": {
+   "Gk0BGVmPn7RLcCh4": {
+    "name": "Domínio do Lado Sombrio",
+    "value": 4,
+    "description": ""
+   },
+   "wXbDQtUQaZAl51RE": {
+    "name": "Intimidação",
+    "value": 4,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Sabre de Luz",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+   "_id": "nmRdgSUafIThTY5K",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 8,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 4,
+      "dice": "d10",
+      "bonus": 12
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "magical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 151,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Implacável (3)",
+   "type": "feature",
+   "_id": "aR1Vxruij8ZR5fmR",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+   "system": {
+    "description": "<p>O Lorde Sith pode receber o holofote até três vezes por turno do Mestre. Gaste Medo normalmente para colocar o holofote nele.</p>",
+    "resource": null,
+    "actions": {
+     "5Phk2T8osmiXBgVX": {
+      "type": "effect",
+      "_id": "5Phk2T8osmiXBgVX",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "2",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mais um Holofote",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!IZhjELOTdLPHItEh.aR1Vxruij8ZR5fmR"
+  },
+  {
+   "name": "Aura de Pavor",
+   "type": "feature",
+   "_id": "wszPv4TmtPQeVFYT",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+   "system": {
+    "description": "<p>PJs em alcance Próximo do Lorde Sith não podem gastar Esperança para usar Experiências.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!IZhjELOTdLPHItEh.wszPv4TmtPQeVFYT"
+  },
+  {
+   "name": "Aterrorizante",
+   "type": "feature",
+   "_id": "R8xOMC5ZfJ7IgBcp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+   "system": {
+    "description": "<p>Quando o Lorde Sith fizer um ataque bem-sucedido, todos os PJs em alcance Próximo perdem uma Esperança e você ganha um Medo.</p>",
+    "resource": null,
+    "actions": {
+     "kc9r2RoU3l5JUUQc": {
+      "type": "damage",
+      "_id": "kc9r2RoU3l5JUUQc",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Perder 1 Esperança",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "hope": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "hope",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      }
+     },
+     "f0WCuADhgX3XcC1J": {
+      "type": "healing",
+      "_id": "f0WCuADhgX3XcC1J",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Ganhar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "fear": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "fear",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!IZhjELOTdLPHItEh.R8xOMC5ZfJ7IgBcp"
+  },
+  {
+   "name": "Defletir",
+   "type": "feature",
+   "_id": "PnCXkwNm5Bj9D9hD",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+   "system": {
+    "description": "<p>Quando um ataque físico à distância mirar o Lorde Sith, <strong>marque um Estresse</strong> e role um <strong>d6</strong>. Com um resultado de 3 ou mais, o ataque falha.</p>",
+    "resource": null,
+    "actions": {
+     "N3gNFRpO7OC2ew4R": {
+      "type": "effect",
+      "_id": "N3gNFRpO7OC2ew4R",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!IZhjELOTdLPHItEh.PnCXkwNm5Bj9D9hD"
+  },
+  {
+   "name": "Estrangulamento da Força",
+   "type": "feature",
+   "_id": "JMayH0RzxiU62byI",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong>. Um alvo em alcance Distante deve ter sucesso em um Teste de Reação de Força (20) ou ficar temporariamente Imobilizado e marcar 3 de Estresse.</p>",
+    "resource": null,
+    "actions": {
+     "MGWEI5dNNLGzq2uv": {
+      "type": "attack",
+      "_id": "MGWEI5dNNLGzq2uv",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "42KqJ6wxoE4jWNtj",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "3"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "strength",
+       "difficulty": 20,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Estrangulamento da Força",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+     "_id": "42KqJ6wxoE4jWNtj",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "restrained"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!IZhjELOTdLPHItEh.JMayH0RzxiU62byI.42KqJ6wxoE4jWNtj"
+    }
+   ],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!IZhjELOTdLPHItEh.JMayH0RzxiU62byI"
+  },
+  {
+   "name": "Relâmpago da Força",
+   "type": "feature",
+   "_id": "Tf2QYPOm41Rr1iiK",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Cada alvo em alcance Próximo deve fazer um Teste de Reação de Agilidade (20). Os alvos que falharem recebem <strong>4d8+12</strong> de dano da Força e marcam um Estresse. Os alvos que tiverem sucesso recebem metade do dano.</p>",
+    "resource": null,
+    "actions": {
+     "iQKI2Q4efwzdW354": {
+      "type": "attack",
+      "_id": "iQKI2Q4efwzdW354",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 4,
+         "dice": "d8",
+         "bonus": 12
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "magical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 20,
+       "damageMod": "half"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 500,
+   "_key": "!actors.items!IZhjELOTdLPHItEh.Tf2QYPOm41Rr1iiK"
+  },
+  {
+   "name": "Lado Sombrio Ascendente",
+   "type": "feature",
+   "_id": "89biUoYFkzYZX5d5",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+   "system": {
+    "description": "<p>Na primeira vez que o Lorde Sith for marcar seu último Ponto de Vida, <strong>gaste 2 de Medo</strong>. Em vez disso, ele recupera 4 Pontos de Vida, e seu ataque padrão causa <strong>1d10</strong> de dano extra pelo resto da cena.</p>",
+    "resource": null,
+    "actions": {
+     "I4RrPT2hYTk5f3vS": {
+      "type": "healing",
+      "_id": "I4RrPT2hYTk5f3vS",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 2 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sith-lord.webp",
+      "range": "",
+      "target": {
+       "type": "self",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "hitPoints": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "4"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "hitPoints",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 600,
+   "_key": "!actors.items!IZhjELOTdLPHItEh.89biUoYFkzYZX5d5"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Lorde Sith",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/sith-lord.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/sith-lord.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {}
+ },
+ "_key": "!actors!IZhjELOTdLPHItEh",
+ "effects": []
+}

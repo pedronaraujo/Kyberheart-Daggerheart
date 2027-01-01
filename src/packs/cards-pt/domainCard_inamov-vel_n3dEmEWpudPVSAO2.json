@@ -2,7 +2,7 @@
  "_id": "n3dEmEWpudPVSAO2",
  "name": "Inamovível",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/immovable.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 186000,
  "system": {
@@ -46,7 +46,7 @@
      "amount": null
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/immovable.webp",
     "range": "self",
     "baseAction": false,
     "originItem": {
@@ -80,7 +80,7 @@
      "amount": 1
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/immovable.webp",
     "range": "veryClose",
     "baseAction": false,
     "originItem": {
@@ -107,7 +107,7 @@
  "effects": [
   {
    "name": "Inamovível",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/immovable.webp",
    "transfer": false,
    "_id": "paikmISNdaFhKDpk",
    "type": "base",
@@ -143,7 +143,7 @@
   },
   {
    "name": "Inamovível",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/immovable.webp",
    "transfer": false,
    "_id": "tsLkJhqae46VlQGb",
    "type": "base",

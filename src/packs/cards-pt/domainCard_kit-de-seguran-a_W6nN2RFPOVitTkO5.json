@@ -2,7 +2,7 @@
  "_id": "W6nN2RFPOVitTkO5",
  "name": "Kit de Segurança",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/security-kit.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 193000,
  "system": {
@@ -56,7 +56,7 @@
      "damageMod": "none"
     },
     "name": "Fechadura Criptografada",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/security-kit.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -118,7 +118,7 @@
      "damageMod": "none"
     },
     "name": "Maçarico de Corte",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/security-kit.webp",
     "range": "far",
     "baseAction": false,
     "originItem": {
@@ -171,7 +171,7 @@
      "damageMod": "none"
     },
     "name": "Varredura de Sensores",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/security-kit.webp",
     "range": "close",
     "baseAction": false,
     "originItem": {

@@ -1,0 +1,270 @@
+{
+ "_id": "rqyWowyCRvivECxU",
+ "name": "Dune Sea Crossing",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 200,
+ "system": {
+  "potentialAdversaries": {
+   "tyfbnTXYUy9laNbm": {
+    "label": "Sand People",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.dY6zSObDLdSxWE3t",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.hfUi3mO3VpIqdQBG"
+    ]
+   },
+   "uzXFeWcPcJLh4tqP": {
+    "label": "Scavengers",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.9WqYMccCBoZj3lLP"
+    ]
+   }
+  },
+  "notes": "<p>Sand People (Tusken Raider, Tusken Sniper, Massiff Pack), Scavengers (Jawa Salvage Clan)</p>",
+  "difficulty": 11,
+  "tier": 1,
+  "description": "<p>An endless desert under burning suns, where water is life and the sand hides old wrecks.</p>",
+  "type": "traversal",
+  "impulses": "Bake, bury, wear down the unprepared",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 169,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Water Supply",
+   "type": "feature",
+   "_id": "dK6ihI5jkqB3Rhrn",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+   "system": {
+    "description": "<p>When the crossing begins, place tokens on this stat block equal to 1 + the number of PCs. Remove one at the end of each rest and whenever a PC fails a roll to navigate the dunes. When a token would be removed and none are left, each PC marks a Hit Point and a Stress. A PC can use a downtime move to search for water (a moisture farm, a cistern, a vaporator) and add a token on a successful Instinct or Knowledge Roll.</p><section class=\"secret\" id=\"secret-eCUVoujfhddq75vP\"><p><em>Who’s carrying the water? What would they trade for one more canteen?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!rqyWowyCRvivECxU.dK6ihI5jkqB3Rhrn"
+  },
+  {
+   "name": "Shifting Dunes",
+   "type": "feature",
+   "_id": "zLGVjAeGrPDzApSO",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+   "system": {
+    "description": "<p>Navigating the dunes requires an Instinct or Knowledge Roll. On a failure, the party loses its way and the journey takes much longer.</p><section class=\"secret\" id=\"secret-s0CMlNRENT0FbwQk\"><p><em>What landmark do they steer by? What familiar shape on the horizon turns out to be wrong?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!rqyWowyCRvivECxU.zLGVjAeGrPDzApSO"
+  },
+  {
+   "name": "Wreck in the Sand",
+   "type": "feature",
+   "_id": "UxH6xA3wjHzjwjfn",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+   "system": {
+    "description": "<p>A PC who searches a half-buried wreck with a successful Instinct or Knowledge Roll finds salvage: roll on the Loot table at Common rarity.</p><section class=\"secret\" id=\"secret-qTOZ3fpcsw0NQX8I\"><p><em>What ship was this? What else is sheltering inside?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!rqyWowyCRvivECxU.UxH6xA3wjHzjwjfn"
+  },
+  {
+   "name": "Raiders on the Ridge",
+   "type": "feature",
+   "_id": "NGh3GNBUyQeOOwr1",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+   "system": {
+    "description": "<p>Reveal Sand People watching the party from a ridge at Far range.</p><section class=\"secret\" id=\"secret-meImCLgRFdADzoGy\"><p><em>What do they want? What sign tells the PCs they’ve been spotted?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!rqyWowyCRvivECxU.NGh3GNBUyQeOOwr1"
+  },
+  {
+   "name": "Sandstorm",
+   "type": "feature",
+   "_id": "HaAOKa755wHtvCF7",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. Ranged attacks beyond Close range have disadvantage, and each PC caught in the open must succeed on an Agility or Strength Reaction Roll or take <strong>1d6+2</strong> physical damage.</p><section class=\"secret\" id=\"secret-xrenSjLDQaHbz38Y\"><p><em>Where can the party take shelter? What does the storm uncover when it passes?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "EfRexCrbDPR6iyx6": {
+      "type": "attack",
+      "_id": "EfRexCrbDPR6iyx6",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d6",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 11,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!rqyWowyCRvivECxU.HaAOKa755wHtvCF7"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Dune Sea Crossing",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!rqyWowyCRvivECxU",
+ "effects": []
+}

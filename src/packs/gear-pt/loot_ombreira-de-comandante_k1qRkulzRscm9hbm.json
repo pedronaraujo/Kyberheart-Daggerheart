@@ -2,7 +2,7 @@
  "_id": "k1qRkulzRscm9hbm",
  "name": "Ombreira de Comandante",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/commanders-pauldron.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 7300,
  "system": {
@@ -24,7 +24,7 @@
      "consumeOnSuccess": false
     },
     "name": "Recuperar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/commanders-pauldron.webp",
     "range": "close",
     "target": {
      "type": "any",

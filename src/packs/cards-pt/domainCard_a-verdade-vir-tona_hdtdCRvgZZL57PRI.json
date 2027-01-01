@@ -2,7 +2,7 @@
  "_id": "hdtdCRvgZZL57PRI",
  "name": "A Verdade Virá à Tona",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/truth-will-out.webp",
  "folder": "Wb30ImlrhBYo46Uv",
  "sort": 109000,
  "system": {
@@ -75,7 +75,7 @@
      "damageMod": "none"
     },
     "name": "Teste de Foco",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/truth-will-out.webp",
     "range": "close",
     "baseAction": false,
     "originItem": {
@@ -114,7 +114,7 @@
     "conditionals": []
    },
    "_id": "CeYIDfN6R7Fb5H3r",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/truth-will-out.webp",
    "disabled": false,
    "duration": {
     "value": null,

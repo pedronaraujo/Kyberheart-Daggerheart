@@ -19,7 +19,11 @@
       }
     },
     "Sheet": {
-      "character": "Kyberheart Sheet"
+      "character": "Kyberheart Sheet",
+      "craft": "Kyberheart Ship or Vehicle",
+      "droid": "Kyberheart Droid",
+      "adversary": "Kyberheart Adversary",
+      "environment": "Kyberheart Environment"
     },
     "Aurebesh": {
       "title": "Aurebesh Translator",
@@ -80,6 +84,894 @@
       "ok": "Attune",
       "reveal": "The crystal glows: {color}",
       "done": "{item}: {trait}, {color} crystal."
+    },
+    "Play": {
+      "noGM": "This needs a GM online.",
+      "noHope": "Not enough Hope.",
+      "noPC": "No character available.",
+      "noTarget": "Target something first (T key).",
+      "who": "Who acts?",
+      "ok": "Confirm",
+      "out": {
+        "crit": "critical success",
+        "sh": "success with Hope",
+        "sf": "success with Fear",
+        "fh": "failure with Hope",
+        "ff": "failure with Fear"
+      }
+    },
+    "Act": {
+      "evasive": {
+        "name": "Evasive Action",
+        "rule": "Agility. +2 Evasion until an attack succeeds or the scene ends. Doesn’t stack.",
+        "text": "Evasion goes up by 2 until an attack succeeds against it or the scene ends.",
+        "fail": "The enemy keeps you in their sights."
+      },
+      "tail": {
+        "name": "Get on Its Tail",
+        "rule": "Agility vs. the target. Move within Very Close range; it becomes Vulnerable.",
+        "text": "You move within Very Close range and lock on: the target is temporarily Vulnerable.",
+        "fail": "The target slips out of your sights."
+      },
+      "shake": {
+        "name": "Shake the Tail",
+        "rule": "Agility. Clear a lock or Vulnerable and move up to one range away.",
+        "text": "The lock breaks and you move up to one range away.",
+        "fail": "They’re still on you."
+      },
+      "afterburn": {
+        "name": "Afterburn",
+        "rule": "Mark 1 Stress. Move anywhere within Far range without a roll.",
+        "text": "It surges to any point within Far range.",
+        "fail": ""
+      },
+      "strafe": {
+        "name": "Strafing Run",
+        "rule": "Mark 1 Stress. Attack up to two targets within Very Close range of each other.",
+        "text": "Fire a weapon at up to two targets within Very Close range of each other. Roll damage once for both.",
+        "fail": ""
+      },
+      "ram": {
+        "name": "Ram",
+        "rule": "Agility vs. the target. Proficiency d10s + 4 (+3 per tier). You mark 1 Hull, or 2 on a failure.",
+        "text": "You slam into the target. Your craft marks 1 Hull.",
+        "fail": "You miss and scrape the hull: mark 2 Hull."
+      },
+      "slip": {
+        "name": "Slip Through",
+        "rule": "Agility vs. the tier’s Difficulty. Pass a hazard; pursuers react or mark a Stress.",
+        "text": "You pass the hazard unharmed. Each pursuer must succeed on an Agility Reaction Roll against your result or mark a Stress.",
+        "fail": "The hazard catches you."
+      },
+      "draw": {
+        "name": "Draw Fire",
+        "rule": "Spend 1 Hope. Attacks on an allied craft within Close range target you instead.",
+        "text": "Enemy attacks that would target an ally within Close range target this craft instead, until one succeeds or the scene ends.",
+        "fail": ""
+      },
+      "dock": {
+        "name": "Dock and Clamp",
+        "rule": "Agility vs. the target. Freighters and capital ships only. It becomes Restrained and boarding begins.",
+        "text": "Clamps lock: the target is Restrained. Boarding begins.",
+        "fail": "The clamps slide off the hull."
+      },
+      "rundown": {
+        "name": "Run Them Down",
+        "rule": "Mark 1 Stress. Agility vs. each creature in a line: 1d10+3 (+3 per tier) and Vulnerable.",
+        "text": "You plow through. The target is temporarily Vulnerable.",
+        "fail": "They dive out of the way."
+      },
+      "bootleg": {
+        "name": "Bootlegger Turn",
+        "rule": "Agility. Pursuers within Close range react or overshoot to Far range.",
+        "text": "Each pursuer within Close range must succeed on an Agility Reaction Roll against your result or overshoot to Far range. Your gunners have advantage on their next attack against them.",
+        "fail": "You lose speed in the turn."
+      },
+      "pointdef": {
+        "name": "Point Defense",
+        "rule": "Spend 1 Hope. Agility Reaction Roll against a missile’s attack result.",
+        "text": "The missile is shot down.",
+        "fail": "The missile gets through."
+      },
+      "plot": {
+        "name": "Plot a Course",
+        "rule": "Knowledge or Instinct. Set a hyperspace route.",
+        "text": "",
+        "fail": ""
+      },
+      "scan": {
+        "name": "Scan",
+        "rule": "Instinct vs. the target. Ask the GM one question about it, or two with Hope.",
+        "text": "Ask the GM one question about the ship, such as its thresholds, weak points, or next move. Two if you rolled with Hope.",
+        "fail": "Only static."
+      },
+      "targeting": {
+        "name": "Targeting Data",
+        "rule": "Knowledge vs. the target. It can’t become Hidden and your weapons reach one range farther.",
+        "text": "Until the end of the scene, the target can’t become Hidden from your ship, and your weapons attack it one range farther.",
+        "fail": "The firing solution won’t hold."
+      },
+      "repair": {
+        "name": "Repair Systems",
+        "rule": "Knowledge vs. the tier’s Difficulty. Clear 1 ship Stress, or 2 with Hope.",
+        "text": "The ship clears a Stress, or 2 with Hope.",
+        "fail": "Something shorts out: the ship marks a Stress."
+      },
+      "reroute": {
+        "name": "Reroute Power",
+        "rule": "Knowledge vs. the tier’s Difficulty. Mark 1 ship Stress to clear a Shield Slot, or restore a Critical System for the scene.",
+        "text": "Power flows where you need it.",
+        "fail": "The conduits won’t respond."
+      },
+      "overload": {
+        "name": "Overload",
+        "rule": "Mark 1 ship Stress. The Pilot or a Gunner has advantage on their next roll.",
+        "text": "The Pilot or a Gunner has advantage on their next roll.",
+        "fail": ""
+      },
+      "hail": {
+        "name": "Hail",
+        "rule": "Presence. Talk, bluff, or negotiate with another ship.",
+        "text": "They’re listening.",
+        "fail": "They don’t buy it."
+      },
+      "jam": {
+        "name": "Jam Signals",
+        "rule": "Knowledge vs. the target. Disadvantage on its next attack; no reinforcements.",
+        "text": "The enemy ship has disadvantage on its next attack roll and can’t call for reinforcements until it clears the jamming.",
+        "fail": "They cut through the noise."
+      },
+      "coordinate": {
+        "name": "Coordinate",
+        "rule": "Spend 1 Hope. Help an Ally with any ship action, rolling a d8.",
+        "text": "Help an Ally with any ship action, rolling a d8 advantage die.",
+        "fail": ""
+      }
+    },
+    "St": {
+      "pilot": "Pilot",
+      "driver": "Driver",
+      "rider": "Rider",
+      "gunner": "Gunner",
+      "tailgunner": "Tail Gunner",
+      "navigator": "Navigator",
+      "engineer": "Engineer",
+      "comms": "Comms",
+      "fires": "also fires",
+      "empty": "Empty",
+      "improvised": "No station",
+      "improvisedTip": "Anyone aboard can try these, some with disadvantage."
+    },
+    "Sys": {
+      "engines": "Engines",
+      "drive": "Drive",
+      "weapons": "Weapons",
+      "shields": "Shields",
+      "sensors": "Sensors",
+      "life": "Life Support",
+      "hyperdrive": "Hyperdrive",
+      "controls": "Controls"
+    },
+    "SysFx": {
+      "engines": "The ship can’t move beyond Very Close range.",
+      "drive": "The vehicle can’t move beyond Very Close range.",
+      "weapons": "It can’t attack.",
+      "shields": "It can’t mark Shield Slots.",
+      "sensors": "Navigator and Comms actions have disadvantage; on the ground, attacks beyond Close range do.",
+      "life": "Start a consequence countdown (4). At 0, the air runs out.",
+      "hyperdrive": "The ship can’t jump.",
+      "controls": "The driver’s maneuvers have disadvantage."
+    },
+    "Sev": {
+      "0": "none",
+      "1": "Minor",
+      "2": "Major",
+      "3": "Severe"
+    },
+    "Scale": {
+      "0": "Personal",
+      "1": "Fighter",
+      "2": "Freighter",
+      "3": "Capital",
+      "tip": "Scale changes damage severity between ships of different sizes. It’s applied for you."
+    },
+    "Speed": {
+      "slow": "Slow",
+      "standard": "Standard",
+      "fast": "Fast",
+      "blazing": "Blazing"
+    },
+    "SpeedFx": {
+      "ship": {
+        "slow": "Disadvantage to escape or catch a faster ship.",
+        "standard": "No modifier.",
+        "fast": "Advantage to escape or catch a slower ship.",
+        "blazing": "As Fast, and moves one additional range."
+      },
+      "ground": {
+        "slow": "Moves within Close range.",
+        "standard": "Moves within Far range.",
+        "fast": "Moves within Far range; advantage against slower vehicles in a chase.",
+        "blazing": "Moves within Very Far range; advantage against slower vehicles in a chase."
+      }
+    },
+    "WFn": {
+      "ion": "Ion",
+      "powerful": "Powerful",
+      "quick": "Quick",
+      "splash": "Splash",
+      "rear": "Rear",
+      "slow": "Slow Tracking",
+      "screen": "Screen",
+      "bomber": "Bomber",
+      "tow": "Tow Cable"
+    },
+    "WF": {
+      "ion": "A droid, vehicle, or starship hit must also mark a Stress.",
+      "powerful": "Roll an additional damage die and discard the lowest.",
+      "quick": "You can mark a Stress on the craft to target another enemy within range.",
+      "splash": "On a success, you can mark a Stress on the craft to deal half the damage to each other enemy within Very Close range of the target.",
+      "rear": "Advantage on attacks against a ship within Very Close range.",
+      "slow": "Attacks against Fighter-scale ships have disadvantage.",
+      "screen": "Gunners have advantage on Point Defense.",
+      "bomber": "Ignores the scale penalty against Capital ships.",
+      "tow": "On a success against a walker’s legs, the cable wraps it. On its next move, it trips: 3 Hit Points and Vulnerable until the end of the scene."
+    },
+    "Craft": {
+      "fire": "Fire",
+      "weaponsDown": "The weapons are down.",
+      "empty": "Out of ammunition. It reloads during a rest.",
+      "noStation": "This needs the right station.",
+      "nothing": "Nothing to do here.",
+      "askResult": "Missile’s attack result",
+      "damage": "{n} damage, adjusted for scale.",
+      "clearShield": "Clear 1 Shield Slot (1 Stress)",
+      "restore": "Restore {s}",
+      "tooSmall": "Personal weapons can’t normally harm a ship.",
+      "scaleUp": "Larger attacker: {a} damage becomes {b}.",
+      "scaleDown": "Smaller attacker: {a} damage becomes {b}.",
+      "ask": {
+        "shield": "{s} damage incoming. Mark a Shield Slot to reduce it to {t}? ({n} free)",
+        "armor": "{s} damage incoming. Mark an Armor Slot to reduce it to {t}? ({n} free)"
+      },
+      "used": {
+        "shield": "The shields absorb part of the hit.",
+        "armor": "The plating absorbs part of the hit."
+      },
+      "thrown": "Severe damage on an open vehicle: each rider must succeed on an Agility Reaction Roll ({dc}) or be thrown off and mark a Stress.",
+      "mountOut": "The mount marks its last Stress: its riders are thrown off, and it flees or collapses until your next long rest.",
+      "critical": "Critical System",
+      "breakdown": "Breakdown",
+      "down": "down",
+      "working": "Working. Click to mark as down.",
+      "tier": "Tier",
+      "class": "Hyperdrive",
+      "noHyper": "No hyperdrive",
+      "ring": "Docking ring",
+      "open": "Open",
+      "enclosed": "Enclosed",
+      "openTip": "Riders can be targeted directly.",
+      "enclosedTip": "Attacks have to go through the vehicle.",
+      "image": "Change image",
+      "evasion": "Evasion",
+      "hull": "Hull",
+      "stress": "Stress",
+      "shields": "Shields",
+      "armor": "Armor",
+      "tab": {
+        "crew": "Crew and Weapons",
+        "hull": "Ship and Repairs",
+        "notes": "Log"
+      },
+      "weapons": "Weapons",
+      "unarmed": "Unarmed.",
+      "features": "Features",
+      "upgrades": "Upgrades",
+      "upPrice": {
+        "1": "2 handfuls each",
+        "2": "3 handfuls each",
+        "3": "1 bag each",
+        "4": "3 bags each"
+      },
+      "repairs": "Repairs and Refit",
+      "notesPh": "Who owns it on paper? What does the crew still owe? What always breaks at the worst moment?",
+      "noSlots": "All upgrade slots are full. Install it anyway?"
+    },
+    "Wreck": {
+      "title": "{name}: last Hull",
+      "ship": "The pilot chooses a ship death move.",
+      "vehicle": "The driver chooses a crash move.",
+      "blaze": {
+        "name": "Blaze of Glory",
+        "text": "One final action that automatically critically succeeds. Then the ship is destroyed; the crew escapes in pods or a shuttle if the fiction allows."
+      },
+      "crash": {
+        "name": "Crash Landing",
+        "ok": {
+          "ship": "The ship survives but is out of the scene until repaired at a drydock.",
+          "vehicle": "It grinds to a stop and everyone gets out. It’s out of action until repaired."
+        },
+        "fail": {
+          "ship": "The crew survives, but the ship is lost.",
+          "vehicle": "It’s destroyed, and everyone aboard marks a Hit Point."
+        }
+      },
+      "risk": {
+        "name": "Risk It All",
+        "ok": "It holds together and clears {n} Hull.",
+        "fail": {
+          "ship": "The ship is destroyed.",
+          "vehicle": "It’s destroyed, and everyone aboard marks a Hit Point."
+        },
+        "tie": "A miracle: all Hull and Stress clear."
+      }
+    },
+    "Fix": {
+      "patch": {
+        "name": "Patch Up",
+        "tip": "Short rest, needs a Tool Kit: 1d4 + tier in Stress and Shield or Armor Slots, or fix one system.",
+        "ask": "Distribute up to {n}."
+      },
+      "or": "Or fix",
+      "overhaul": {
+        "name": "Overhaul",
+        "tip": "Long rest, needs a Tool Kit: clear all Stress and slots, fix all systems, and clear 1d4 Hull."
+      },
+      "drydock": {
+        "name": "Drydock",
+        "tip": "Pay to clear all Hull.",
+        "ask": "Clear {h} Hull for {c} per Hull?"
+      },
+      "garage": "Garage",
+      "reload": {
+        "name": "Reload",
+        "tip": "Limited weapons reload during a rest."
+      },
+      "refit": {
+        "name": "Refit",
+        "tip": "Long rest at a drydock or garage: raise it to the next tier.",
+        "ask": "Refit to Tier {t}. Cost: {c}. Choose a slot:"
+      },
+      "maxTier": "It’s already at Tier 4.",
+      "cost": {
+        "1": "1 handful",
+        "2": "2 handfuls",
+        "3": "1 bag",
+        "4": "2 bags"
+      },
+      "refitCost": {
+        "2": "5 handfuls",
+        "3": "3 bags",
+        "4": "1 chest"
+      }
+    },
+    "Jump": {
+      "title": "Hyperspace Jump",
+      "route": "Route",
+      "known": "Known hyperlane",
+      "uncharted": "Uncharted or distant",
+      "dangerous": "Dangerous region",
+      "course": "Course",
+      "normal": "Normal",
+      "slower": "Slower: advantage, one step longer",
+      "faster": "Faster: disadvantage, one step less",
+      "trait": "Trait (Instinct for a route you’ve flown)",
+      "go": "Punch it!",
+      "cant": "The ship can’t jump: Restrained or Hyperdrive down.",
+      "t": {
+        "hour": "under an hour",
+        "hours": "a few hours",
+        "day": "about a day",
+        "days": "several days",
+        "weeks": "weeks"
+      },
+      "arrive": "You arrive where you meant to. Travel time: {t}.",
+      "class2": "Pursuers with a faster hyperdrive arrive first.",
+      "fear": "The GM chooses one: the ship marks a Stress, the trip takes one step longer, or someone is waiting for you.",
+      "mis": "The ship marks a Stress. Roll on the Misjump table.",
+      "mis2": "The ship marks a Stress. Roll twice on the Misjump table, and the GM chooses one.",
+      "roll": "Roll misjump",
+      "intro": "To use your ship’s hyperdrive class and station, use Plot a Course on its sheet. This one assumes Class 1.",
+      "time": "Time",
+      "tip": "The party can take one rest during a trip: short if it takes a few hours, long if it takes a day or more.",
+      "vacuum": "Exposed to vacuum",
+      "vacuumText": "Countdown (3), or (6) with a Rebreather. It advances only when that PC takes an action. Once it ends, they mark a Hit Point whenever they act. Droids and sealed armor are safe."
+    },
+    "Up": {
+      "hull": {
+        "name": "Reinforced Hull",
+        "text": "+1 Hull slot."
+      },
+      "shield": {
+        "name": "Shield Generator",
+        "text": "+1 Shield Slot."
+      },
+      "engine": {
+        "name": "Engine Boost",
+        "text": "+1 to Evasion."
+      },
+      "weapon": {
+        "name": "Weapon Upgrade",
+        "text": "Increase one weapon’s damage die by one size, up to a d12."
+      },
+      "sensor": {
+        "name": "Sensor Array",
+        "text": "Advantage on Scan."
+      },
+      "pods": {
+        "name": "Escape Pods",
+        "text": "The crew always survives the ship’s destruction."
+      },
+      "socket": {
+        "name": "Astromech Socket",
+        "text": "A droid companion can ride along and Help."
+      },
+      "hyper": {
+        "name": "Hyperdrive Upgrade",
+        "text": "Improve the Hyperdrive Class by one step."
+      },
+      "smuggling": {
+        "name": "Smuggling Compartments",
+        "text": "Hidden cargo takes a Finesse or Instinct Roll (16) to find. Advantage to hide cargo during inspections."
+      }
+    },
+    "Ops": {
+      "title": "Operations",
+      "tab": {
+        "tracks": "Countdowns",
+        "heat": "Heat",
+        "squad": "Squad",
+        "jump": "Hyperspace",
+        "jobs": "Jobs",
+        "kyber": "Kyber",
+        "tables": "Tables"
+      },
+      "trackName": "Name (optional)",
+      "start": "Start",
+      "dc": "Difficulty",
+      "roll": "Roll",
+      "trait": "Trait",
+      "adv": "Modifier",
+      "advantage": "Advantage",
+      "disadvantage": "Disadvantage",
+      "buyTime": "Buy time",
+      "buyTimeTip": "Once per PC: distract an officer, send a false report, cut a relay. On a success, Trace goes up by 1.",
+      "complication": "Complication (d6)",
+      "blind": "Jump blind",
+      "noTracks": "No countdowns running.",
+      "session": "Start the session",
+      "sessionTip": "The GM gains Fear equal to half the Heat, and the squad’s calls refresh.",
+      "sessionFear": "Heat follows the party: the GM gains {n} Fear.",
+      "sessionCalm": "The trail is cold. No extra Fear."
+    },
+    "Sec": {
+      "civilian": "Civilian",
+      "commercial": "Commercial",
+      "imperial": "Imperial",
+      "secret": "Top secret"
+    },
+    "Track": {
+      "chase": {
+        "name": "Chase",
+        "a": "Escape",
+        "b": "Caught",
+        "aEnd": "You break away, jump to hyperspace, or lose them in the clouds.",
+        "bEnd": "You’re cornered, tractored, or boarded.",
+        "tip": "Maneuvers, Plot a Course, and Repair Systems made on the ship’s sheet advance this by themselves. Faster than them? Start Escape at 5. Slower? Start Caught at 3."
+      },
+      "ground": {
+        "name": "Ground Chase",
+        "a": "Escape",
+        "b": "Caught",
+        "aEnd": "You lose them.",
+        "bEnd": "You’re cornered.",
+        "tip": "Driving maneuvers made on the vehicle’s sheet advance this by themselves. On foot counts as Slow."
+      },
+      "jump": {
+        "name": "Emergency Jump",
+        "a": "Jump",
+        "b": "",
+        "aEnd": "The ship jumps and arrives where you meant to.",
+        "bEnd": "",
+        "tip": "Starts at 4, or 6 near a planet. At 2 or lower, you can jump blind: mark a Stress and roll a misjump."
+      },
+      "slice": {
+        "name": "Deep Slice",
+        "a": "Access",
+        "b": "Trace",
+        "aEnd": "You’re in. Choose two: control the doors; shut down cameras, alarms, turrets, or a shield generator; download data; plant a false order or record; control one droid or turret; erase the crew’s records (clear 1 Heat).",
+        "bEnd": "The system catches you and locks you out. The GM chooses: alarms, security, a feedback surge (2 Stress), wiped data, or the slice is traced back to you (1 Heat).",
+        "tip": "Without a Slicing Unit, rolls have disadvantage. A Computer Spike gives advantage once.",
+        "knowledge": "slice the system",
+        "finesse": "bypass the hardware"
+      },
+      "hunt": {
+        "name": "Bounty Hunt",
+        "a": "Trail",
+        "b": "Tipped Off",
+        "aEnd": "You find the target, and they don’t know it. Choose when and where. Your first roll against them has advantage.",
+        "bEnd": "The target learns you’re coming: they run, set an ambush, hire protection, or a rival gets there first.",
+        "tip": "Each kind of lead works once per hunt. A Tracking Fob starts Trail 1 lower.",
+        "agility": "follow someone close to them",
+        "strength": "pressure someone who owes them",
+        "finesse": "search their home or ship",
+        "instinct": "read tracks and signs",
+        "presence": "ask around cantinas and docks",
+        "knowledge": "check logs and records"
+      },
+      "boarding": {
+        "name": "Boarding",
+        "a": "Boarding",
+        "b": "Break Free",
+        "aEnd": "The attackers are through the hatch. Use the Boarding Corridor environment.",
+        "bEnd": "The clamp gives way, and the ship can move off.",
+        "tip": "Written for the party boarding. If you’re the ones being boarded, swap the two values.",
+        "agility": "match or twist the ship",
+        "strength": "force or brace the hatch",
+        "finesse": "cut or weld the lock",
+        "instinct": "find the weak spot",
+        "presence": "order a surrender or rally the crew",
+        "knowledge": "slice the controls or surge the clamp"
+      },
+      "custom": {
+        "name": "Linked Countdowns",
+        "a": "Progress",
+        "b": "Consequence",
+        "aEnd": "The goal is reached.",
+        "bEnd": "The consequence arrives.",
+        "tip": "Both advance with the same roll."
+      }
+    },
+    "Heat": {
+      "title": "Heat",
+      "use": "Track Heat",
+      "off": "This table isn’t tracking Heat.",
+      "pursuer": "The Pursuer",
+      "pursuerPh": "The Empire, a Hutt cartel…",
+      "coolN": "Cool.",
+      "wantedN": "Wanted.",
+      "huntedN": "Hunted.",
+      "cool": "Nobody important is looking for you yet.",
+      "wanted": "The Pursuer posts bounties. Checkpoints, patrols, and informants are looking for you. Once per session, when a PC rolls with Fear in public, the GM can spend a Fear to have them find you.",
+      "hunted": "A dedicated hunter comes in person. Heat can’t drop until the party defeats, deceives, or truly escapes them; then it drops to 3.",
+      "max": "Heat is already at 6: the GM gains a Fear instead.",
+      "locked": "The party is Hunted. Did they defeat, deceive, or truly escape the hunter? Heat drops to 3.",
+      "up": "{p} is paying closer attention.",
+      "down": "{p} loses the trail a little.",
+      "g1": "+1 Evidence, exposure, or a failure with Fear",
+      "g2": "+2 A major blow in the open",
+      "l1": "−1 Lay low, new papers, new sector, wiped records",
+      "l2": "−2 Throw them off the trail",
+      "papers": "The crew has forged papers (burned the next time Heat rises)",
+      "when": "When does Heat rise?",
+      "whenText": "<ul><li>Witnesses or evidence of a crime against the Pursuer.</li><li>Using the Force or a lightsaber where its agents can see.</li><li>Using real names after you’re Wanted.</li><li>Failing with Fear to avoid its notice.</li><li>2 for a major blow in the open. Several in one scene count once, for the most serious.</li></ul>"
+    },
+    "Squad": {
+      "title": "Squad",
+      "use": "A squad fights with the party",
+      "off": "No squad with the party.",
+      "name": "Squad name",
+      "leader": "Leader",
+      "maxTip": "Slots: number of PCs + tier",
+      "tip": "Once per scene, each PC can mark a Squad to call on them.",
+      "usedUp": "You already called on the squad this scene.",
+      "cover": {
+        "name": "Covering Fire",
+        "text": "When an adversary within Far range attacks you or an ally, give the attack disadvantage."
+      },
+      "hit": {
+        "name": "Take the Hit",
+        "text": "Mark 1 fewer Hit Point from an attack. A trooper steps in front of the blast and falls or is badly wounded."
+      },
+      "lead": {
+        "name": "Follow My Lead",
+        "text": "Help an Ally without spending a Hope."
+      },
+      "order": "Give an order",
+      "orderTip": "Presence Roll to send the squad on a task without you.",
+      "out": {
+        "sh": "They do it.",
+        "sf": "They do it, but mark a Squad.",
+        "fh": "They’re driven back. Mark a Squad.",
+        "ff": "They’re driven back. Mark 2 Squad."
+      },
+      "broken": "The squad is broken",
+      "brokenText": "Each PC marks a Stress. Nobody can call on the squad until it has a clear slot again.",
+      "short": "Short rest: clear 1",
+      "long": "Reinforcements: clear all",
+      "scene": "New scene",
+      "clone": {
+        "name": "Clone Troopers",
+        "spec": "Concentrated Fire",
+        "text": "When you succeed on an attack against a target within Far range, add {n}d6 to the damage roll."
+      },
+      "rebel": {
+        "name": "Rebel Soldiers",
+        "spec": "Fall Back",
+        "text": "You and each ally within Close range can immediately move to a point within Close range."
+      },
+      "gungan": {
+        "name": "Gungan Warriors",
+        "spec": "Raise Shields",
+        "text": "Until the GM’s next turn ends, attacks from beyond Close range have disadvantage against you and allies within Very Close range."
+      },
+      "ewok": {
+        "name": "Ewok Warriors",
+        "spec": "Spring a Trap",
+        "text": "A target within Far range must succeed on an Agility Reaction Roll (13) or become temporarily Vulnerable."
+      },
+      "militia": {
+        "name": "Town Militia",
+        "spec": "Know the Ground",
+        "text": "The GM tells you about a shortcut, a hiding place, or a weak point nearby. The first roll that uses it has advantage."
+      },
+      "wing": {
+        "name": "Starfighter Wing",
+        "spec": "Strafing Run",
+        "text": "When someone aboard your ship succeeds on an attack against another ship, the target also marks a Stress."
+      }
+    },
+    "Jobs": {
+      "smuggling": "Smuggling",
+      "prep": "Prepare the run",
+      "prepTip": "Each PC can make one preparation before the run.",
+      "prepOk": "The party can use this once during the run for advantage on a roll it helps with.",
+      "prepFear": "The party can use this once for advantage, but the GM adds a flaw.",
+      "prepFail": "It doesn’t pan out.",
+      "pr": {
+        "agility": "Fly the route first and time the patrols",
+        "strength": "Rebuild the hold to make room behind the walls",
+        "finesse": "Pack the cargo inside a load of legal goods",
+        "instinct": "Watch the port and learn which guards are careless",
+        "presence": "Find an official who can be bought",
+        "knowledge": "Forge a manifest, or plot a quieter route"
+      },
+      "inspect": "Inspection",
+      "inspectTip": "Customs, a checkpoint, or a boarding party.",
+      "in": {
+        "presence": "bluff",
+        "finesse": "hide cargo or pass forged papers",
+        "knowledge": "argue the rules"
+      },
+      "hidden": "Smuggling Compartments or forged IDs",
+      "bribe": "Bribe of 1 to 3 handfuls (kept even on a failure)",
+      "cargo": "Cargo",
+      "legal": "Legal",
+      "restricted": "Restricted",
+      "illegal": "Illegal",
+      "pass": "They wave you through.",
+      "passFear": "You get through, but the GM chooses one: the inspector takes a handful of credits, holds the ship until the next day, or plants a tracker.",
+      "scan": "The hidden cargo isn’t found yet, but the inspector sends for a scanning crew. You can act before it arrives.",
+      "found": {
+        "legal": "Nothing illegal aboard, though officials may still want their cut.",
+        "restricted": "Without a permit, it’s seized, and the crew pays a fine of 1d4 handfuls of credits.",
+        "illegal": "It’s seized, and the officers move to arrest the crew and impound the ship."
+      },
+      "bounties": "Bounties",
+      "noBounties": "No pucks on the table.",
+      "target": "Target",
+      "reward": "Reward",
+      "terms": {
+        "alive": "Alive",
+        "either": "Dead or alive",
+        "dead": "Dead"
+      },
+      "pay": {
+        "1": "Tier 1 rate",
+        "2": "Tier 2 rate",
+        "3": "Tier 3 rate",
+        "4": "Tier 4 rate"
+      },
+      "pro": "Is the target a professional? (Trail starts at 6 instead of 4)",
+      "debt": "Debt",
+      "debts": "Debts",
+      "noDebts": "Nobody is owed anything. For now.",
+      "creditor": "Creditor",
+      "amount": "Amount",
+      "due": "Deadline",
+      "paid": "Paid",
+      "debtSession": "Once this session, the GM can bring the debt to {c} into the story. When they do, each PC who owes it gains a Hope."
+    },
+    "Kyb": {
+      "intro": "Kyber projects use the Work on a Project downtime move. Start one, then work on it each rest.",
+      "attune": "Attune a crystal",
+      "heal": "Heal a bled crystal",
+      "bleed": "Bleed a crystal",
+      "attuneTip": "Countdown 3 with the Force domain, 6 without. Instinct or Focus Roll (13).",
+      "healTip": "Countdown 4, Roll (15). Not while you have Darkness tokens or have fallen.",
+      "bleedTip": "Countdown 3, no roll. Each time: 2 Stress and a Darkness token.",
+      "work": "Work on it",
+      "left": "Countdown: {a} → {b}",
+      "noLight": "Not while you have Darkness tokens or have fallen.",
+      "attuneEnd": "The crystal is yours. Choose its attuned trait.",
+      "healEnd": "The crystal glows white. Gain 2 Hope.",
+      "bleedEnd": "The crystal bleeds red.",
+      "which": "Which weapon holds it?",
+      "build": "Building a lightsaber",
+      "buildText": "With an attuned crystal, a Tool Kit, and a long rest, build any lightsaber of your tier or lower, except unique relics. Drag it from the compendium."
+    },
+    "Tab": {
+      "chase": {
+        "name": "Chase complication",
+        "1": "Asteroid field: each ship must make a Slip Through roll or mark a Hull.",
+        "2": "Debris cloud: each ship marks a Stress.",
+        "3": "New contact: an enemy flight appears at Far range.",
+        "4": "Gravity well: Afterburn costs an additional Stress until you escape it.",
+        "5": "Flak barrage: each ship must succeed on an Agility Reaction Roll (11) or mark a Shield Slot.",
+        "6": "System glitch: one Critical System fails until repaired."
+      },
+      "ground": {
+        "name": "Ground chase complication",
+        "1": "Narrow gap: each driver or rider must make a Slip Through roll, or their vehicle or mount marks a Stress.",
+        "2": "Crowd: swerve around them and tick Caught down 1, or scatter them and mark 1 Heat.",
+        "3": "Rough ground: each vehicle or mount marks a Stress, unless it ignores difficult terrain or flies.",
+        "4": "Roadblock: unless the next maneuver is a Bootlegger Turn, tick Caught down 1.",
+        "5": "New pursuer: an adversary on a speeder or a mount joins the chase at Far range.",
+        "6": "Sudden drop: each driver must succeed on an Agility Reaction Roll against the tier’s Difficulty, or their vehicle marks a Hull. A mount marks a Stress instead."
+      },
+      "critical": {
+        "name": "Critical System",
+        "1": "Engines",
+        "2": "Weapons",
+        "3": "Shields",
+        "4": "Sensors",
+        "5": "Life Support",
+        "6": "Hyperdrive"
+      },
+      "breakdown": {
+        "name": "Vehicle breakdown",
+        "1": "Drive",
+        "2": "Weapons",
+        "3": "Controls",
+        "4": "Sensors"
+      },
+      "misjump": {
+        "name": "Misjump",
+        "1": "Burnout: the Hyperdrive fails.",
+        "2": "Mass shadow: you come out too close to a planet. The pilot must succeed on an Agility Reaction Roll against the tier’s Difficulty, or the ship marks 2 Hull.",
+        "3": "Asteroids: you come out inside an Asteroid Field.",
+        "4": "Radiation: you pass too near a supernova. The Sensors fail.",
+        "5": "Wrong system: you come out in a system the GM chooses, and someone there has seen you.",
+        "6": "Derelict: you come out beside a drifting ship. If you search it, roll on the Loot table at Common rarity."
+      },
+      "smuggle": {
+        "name": "Smuggling complication",
+        "1": "New checkpoint: nobody warned you about this one.",
+        "2": "Patrol: a ship hails you and demands to board.",
+        "3": "Hijackers: pirates or a rival crew want the cargo.",
+        "4": "Bad cargo: it’s leaking, it’s alive, or it isn’t what the client said.",
+        "5": "Informant: someone sold your route to the authorities.",
+        "6": "Trouble at the drop: the buyer is late, broke, or dead."
+      },
+      "bounty": {
+        "name": "Bounty complication",
+        "1": "Wrong person: the target didn’t do what the puck says.",
+        "2": "Rival hunter: someone else is after the same bounty.",
+        "3": "Better offer: the target offers more than the reward to be let go.",
+        "4": "Powerful friends: a crime lord, a senator, or an Imperial officer is protecting the target.",
+        "5": "Dishonest client: the client lied about who the target is or why they’re wanted.",
+        "6": "New terms: the client changes the deal when you deliver."
+      },
+      "quirk": {
+        "name": "Droid quirk",
+        "1": "Worrier: constantly quotes odds and frets about danger.",
+        "2": "Blunt Statistician: states probabilities with brutal honesty.",
+        "3": "Sassy: answers in rude beeps and whistles.",
+        "4": "Cantankerous: grumbles and schemes, but would never abandon its crew.",
+        "5": "Overprotective: fusses over your safety.",
+        "6": "Scavenger: hoards spare parts and junk.",
+        "7": "Rebel: insists on equal rights and independence.",
+        "8": "Cheerful Optimist: upbeat even in disaster.",
+        "9": "Rule-Follower: insists on proper procedure.",
+        "10": "Skittish: shy and easily startled, and says no to danger."
+      }
+    },
+    "Droid": {
+      "offline": "Offline until your next long rest or the Repair Droid downtime move.",
+      "partner": "Partner",
+      "noPartner": "Choose a partner first.",
+      "alone": "Act alone",
+      "aloneTip": "Once per rest, one action without a command roll.",
+      "aloneText": "The droid takes one action on its own, as long as it fits its programming.",
+      "usedUp": "Already used since the last rest. Have you rested?",
+      "help": "Help an Ally",
+      "helpTip": "You spend 1 Hope; the droid rolls the advantage die.",
+      "helpFrame": "d8 (its specialty)",
+      "repair": "Repair Droid",
+      "repairTip": "Downtime move, needs a Tool Kit: 1d4 + tier Stress, or all of it on a long rest.",
+      "short": "Short rest",
+      "long": "Long rest",
+      "online": "Back online.",
+      "troubleBtn": "Quirk trouble",
+      "troubleTip": "Once per session, when its quirk causes trouble, you gain a Hope.",
+      "trouble": "Its quirk causes trouble. Its partner gains a Hope.",
+      "upgrades": "Upgrades",
+      "die": "Damage die",
+      "range": "Range",
+      "up": {
+        "resilient": {
+          "name": "Resilient Core",
+          "text": "Your droid gains an additional Stress slot."
+        },
+        "evasive": {
+          "name": "Evasive Servos",
+          "text": "Your droid gains a permanent +2 bonus to its Evasion."
+        },
+        "vicious": {
+          "name": "Vicious Weapons",
+          "text": "Increase your droid’s damage die or range by one step (d6 to d8, Melee to Very Close, and so on)."
+        },
+        "armored": {
+          "name": "Armored Chassis",
+          "text": "When your droid takes damage, you can mark one of your Armor Slots instead of one of its Stress."
+        },
+        "programming": {
+          "name": "Upgraded Programming",
+          "text": "Your droid gains a permanent +1 bonus to an Experience of your choice."
+        },
+        "partner": {
+          "name": "Trusted Partner",
+          "text": "Use this as an additional Hope slot your character can mark."
+        },
+        "maintenance": {
+          "name": "Maintenance Time",
+          "text": "Once per rest, when you take time during a quiet moment to tune up your droid, you can gain a Hope, or you and your droid can both clear a Stress."
+        },
+        "emergency": {
+          "name": "Emergency Protocol",
+          "text": "When you mark your last Hit Point, your droid rushes to your side. Roll a number of d6s equal to its unmarked Stress slots and mark them. If any roll a 6, your droid gets you back up: clear your last Hit Point and return to the scene."
+        },
+        "sensors": {
+          "name": "Sensor Suite",
+          "text": "Once per rest, when your droid scans an area, ask the GM one question about it. The GM answers honestly."
+        },
+        "tool": {
+          "name": "Tool Mount",
+          "text": "Once per rest, when you repair, slice, or modify something with your droid within Very Close range, roll with advantage."
+        },
+        "utility": {
+          "name": "Utility Compartment",
+          "text": "Once per session, spend a Hope to have your droid produce a mundane item from its compartment that’s useful to your situation."
+        },
+        "medical": {
+          "name": "Medical Module",
+          "text": "Once per rest, when you use the Tend to Wounds downtime move with your droid’s help, clear 1 additional Hit Point."
+        },
+        "thrusters": {
+          "name": "Thrusters",
+          "text": "Your droid can fly. Once per rest, it can carry one ally within Close range along with it."
+        },
+        "deflector": {
+          "name": "Deflector Projector",
+          "text": "Your droid can mark a Stress to give an ally within Close range a +2 bonus to their Evasion against one attack."
+        },
+        "guardian": {
+          "name": "Guardian Protocol",
+          "text": "Once per rest, when an attack targets an ally within Very Close range of your droid, it can mark a Stress to become the target instead."
+        },
+        "intimidation": {
+          "name": "Intimidation Subroutine",
+          "text": "When your droid succeeds on an attack, the target must mark a Stress."
+        },
+        "loyalty": {
+          "name": "Loyalty Protocol",
+          "text": "Once per long rest, when the damage from an attack would mark your droid’s last Stress or your last Hit Point and you’re within Close range of each other, you or your droid can rush to the other’s side and take that damage instead."
+        }
+      }
+    },
+    "Cards": {
+      "graze": "{t} marks a Stress.",
+      "planSet": "The plan is set: 2 tokens on the card.",
+      "planUse": "Spends a token: advantage on a roll for you or an ally at one of your ship’s stations.",
+      "study": "Watches the target: {n} tokens on the card.",
+      "studyAsk": "Tokens to spend",
+      "studyUse": "Spends tokens: +{n} to the action roll against the studied creature.",
+      "bugged": "The bug is on {t}. You see and hear what they see and hear until you use another Technique or rest.",
+      "armorOk": "A 6! Reduce the severity by one threshold without marking an Armor Slot.",
+      "armorNo": "No 6. Mark the Armor Slot as usual.",
+      "noExp": "No Experiences to raise.",
+      "ace": "Choose two Experiences for +2 each, or a single one for +3.",
+      "aceDone": "+{n} to the chosen Experiences. The card goes to the vault."
     },
     "Domain": {
       "blade": {

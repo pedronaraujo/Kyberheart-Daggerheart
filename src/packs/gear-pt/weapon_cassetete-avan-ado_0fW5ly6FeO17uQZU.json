@@ -2,7 +2,7 @@
  "_id": "0fW5ly6FeO17uQZU",
  "name": "Cassetete Avançado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/truncheon.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 7000,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/truncheon.webp",
    "_id": "OTe0k26NVipI03Xy",
    "baseAction": true,
    "systemPath": "attack",

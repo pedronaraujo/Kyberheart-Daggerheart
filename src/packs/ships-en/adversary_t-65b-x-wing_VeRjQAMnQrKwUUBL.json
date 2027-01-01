@@ -1,0 +1,440 @@
+{
+ "_id": "VeRjQAMnQrKwUUBL",
+ "name": "T-65B X-wing",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
+ "folder": "iRHXX4MrUXNllFf4",
+ "sort": 1600,
+ "system": {
+  "description": "<p>A T-65B X-wing with an astromech riding behind the pilot: the Rebel Alliance’s strike fighter, and later the New Republic’s.</p><p><em>Seen in: A New Hope · The Mandalorian</em></p>",
+  "motivesAndTactics": "Cover the bombers, fight in pairs, make the attack run",
+  "type": "standard",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 14,
+  "notes": "",
+  "damageThresholds": {
+   "major": 10,
+   "severe": 20
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Laser Cannons",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
+   "_id": "ir7o70W3p1WS0q4B",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d8",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 163,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Astromech Repairs",
+   "type": "feature",
+   "_id": "yxb5TIKCj1HtjZWA",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
+   "system": {
+    "description": "<p>Once per scene, when the X-wing marks Hit Points, <strong>mark a Stress</strong> to clear 1 Hit Point.</p>",
+    "resource": null,
+    "actions": {
+     "zB0W6ujnDy1xgV5A": {
+      "type": "healing",
+      "_id": "zB0W6ujnDy1xgV5A",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "hitPoints": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "hitPoints",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!VeRjQAMnQrKwUUBL.yxb5TIKCj1HtjZWA"
+  },
+  {
+   "name": "Proton Torpedoes",
+   "type": "feature",
+   "_id": "MSBgRMAKa5yofrs8",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong> to make an attack against a ship within Far range. On a success, deal <strong>2d10+6</strong> physical damage. This attack ignores the scale penalty.</p>",
+    "resource": null,
+    "actions": {
+     "sqOeMncvPUBjs8X8": {
+      "type": "attack",
+      "_id": "sqOeMncvPUBjs8X8",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d10",
+         "bonus": 6
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!VeRjQAMnQrKwUUBL.MSBgRMAKa5yofrs8"
+  },
+  {
+   "name": "Call It In",
+   "type": "feature",
+   "_id": "mMSBVmI5Ug1ir3B6",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
+   "system": {
+    "description": "<p>Once per scene, <strong>mark a Stress</strong> to start a consequence countdown (3). At 0, another T-65B X-wing arrives at Far range. An X-wing that arrives this way can’t use Call It In.</p>",
+    "resource": null,
+    "actions": {
+     "knWcexeGauqkkVfi": {
+      "type": "countdown",
+      "_id": "knWcexeGauqkkVfi",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Call It In",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/ships/t-65b-x-wing.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "3",
+         "current": 3,
+         "start": 3
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!VeRjQAMnQrKwUUBL.mMSBVmI5Ug1ir3B6"
+  }
+ ],
+ "prototypeToken": {
+  "name": "T-65B X-wing",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/t-65b-x-wing.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/t-65b-x-wing.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 1,
+   "seenIn": "A New Hope · The Mandalorian"
+  }
+ },
+ "_key": "!actors!VeRjQAMnQrKwUUBL",
+ "effects": []
+}

@@ -2,7 +2,7 @@
  "_id": "N1VvmvsYu0NO8fpv",
  "name": "Blaster Pesado com Luneta Aprimorado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/scoped-heavy-blaster.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 3700,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/scoped-heavy-blaster.webp",
    "_id": "93vxHFH42EKEHz5Q",
    "baseAction": true,
    "systemPath": "attack",

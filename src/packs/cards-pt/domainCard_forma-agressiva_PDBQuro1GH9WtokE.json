@@ -2,7 +2,7 @@
  "_id": "PDBQuro1GH9WtokE",
  "name": "Forma Agressiva",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/aggressive-form.webp",
  "folder": "VI57ET7E500c8AA7",
  "sort": 3000,
  "system": {
@@ -41,7 +41,7 @@
      "amount": null
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/aggressive-form.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

@@ -2,7 +2,7 @@
  "_id": "XGEvAlNLSXts2c1W",
  "name": "Nada Mais a Perder",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/nothing-left-to-lose.webp",
  "folder": "GQgm0cYLWac2s6fN",
  "sort": 83000,
  "system": {
@@ -71,7 +71,7 @@
     "effects": [],
     "name": "Marcar 4 Estresse",
     "range": "",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp"
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/nothing-left-to-lose.webp"
    }
   },
   "attribution": {

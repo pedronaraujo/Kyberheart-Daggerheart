@@ -2,7 +2,7 @@
  "_id": "rqR22G22jS0ieYDh",
  "name": "Lightsaber Pike",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/lightsaber-pike.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 18200,
  "system": {
@@ -83,7 +83,7 @@
      "consumeOnSuccess": false
     },
     "name": "Attune Crystal",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/lightsaber-pike.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -104,7 +104,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/lightsaber-pike.webp",
    "_id": "s4EU471xf6VGg6TO",
    "baseAction": true,
    "systemPath": "attack",

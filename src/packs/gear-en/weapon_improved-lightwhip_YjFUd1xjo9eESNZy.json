@@ -2,7 +2,7 @@
  "_id": "YjFUd1xjo9eESNZy",
  "name": "Improved Lightwhip",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/lightwhip.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 16900,
  "system": {
@@ -23,7 +23,7 @@
      "consumeOnSuccess": false
     },
     "name": "Attune Crystal",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/lightwhip.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -44,7 +44,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/lightwhip.webp",
    "_id": "D6Jjc9vYowHE7UZT",
    "baseAction": true,
    "systemPath": "attack",

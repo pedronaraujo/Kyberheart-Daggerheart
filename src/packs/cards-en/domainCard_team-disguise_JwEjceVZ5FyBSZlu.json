@@ -2,7 +2,7 @@
  "_id": "JwEjceVZ5FyBSZlu",
  "name": "Team Disguise",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/team-disguise.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 159000,
  "system": {
@@ -37,7 +37,7 @@
      "amount": null
     },
     "name": "Disguise",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/team-disguise.webp",
     "range": "close",
     "baseAction": false,
     "originItem": {
@@ -80,7 +80,7 @@
      }
     ],
     "name": "Countdown",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/team-disguise.webp",
     "range": "",
     "baseAction": false,
     "triggers": [],
@@ -104,7 +104,7 @@
  "effects": [
   {
    "name": "Team Disguise",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/team-disguise.webp",
    "transfer": false,
    "_id": "bHlSr1iFs9Y09cEP",
    "type": "base",

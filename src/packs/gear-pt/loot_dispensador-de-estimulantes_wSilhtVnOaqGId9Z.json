@@ -2,7 +2,7 @@
  "_id": "wSilhtVnOaqGId9Z",
  "name": "Dispensador de Estimulantes",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/stim-dispenser.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 7200,
  "system": {

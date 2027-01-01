@@ -2,7 +2,7 @@
  "_id": "yRoxsFWfECaS9fPo",
  "name": "Pistola Blaster Pesada",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/heavy-blaster-pistol.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 7600,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/heavy-blaster-pistol.webp",
    "_id": "3twY3X1fW6I2sfJP",
    "baseAction": true,
    "systemPath": "attack",

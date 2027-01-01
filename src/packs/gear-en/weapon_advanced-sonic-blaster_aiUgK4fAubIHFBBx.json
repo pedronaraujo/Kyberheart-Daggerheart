@@ -2,7 +2,7 @@
  "_id": "aiUgK4fAubIHFBBx",
  "name": "Advanced Sonic Blaster",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/sonic-blaster.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 13400,
  "system": {
@@ -52,7 +52,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/sonic-blaster.webp",
    "_id": "gY5FZZpDdNnyAPRt",
    "baseAction": true,
    "systemPath": "attack",

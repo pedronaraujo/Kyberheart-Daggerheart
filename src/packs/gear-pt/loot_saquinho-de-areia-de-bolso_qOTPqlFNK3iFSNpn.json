@@ -2,7 +2,7 @@
  "_id": "qOTPqlFNK3iFSNpn",
  "name": "Saquinho de Areia de Bolso",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/pocket-sand-pouch.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 3000,
  "system": {
@@ -24,7 +24,7 @@
      "consumeOnSuccess": false
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/pocket-sand-pouch.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -56,7 +56,7 @@
  "effects": [
   {
    "name": "Saquinho de Areia de Bolso",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/pocket-sand-pouch.webp",
    "_id": "0wWyZq2RoGxTBEz5",
    "type": "base",
    "system": {

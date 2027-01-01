@@ -1,0 +1,286 @@
+{
+ "_id": "zgLI7noQZArbF63l",
+ "name": "Palácio do Chefão do Crime",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 1100,
+ "system": {
+  "potentialAdversaries": {
+   "AK8Ahme1JkmXyPtA": {
+    "label": "A Corte",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.1rvF8PhWcJcfg5l1",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.7ZAafK2Bf031dVbQ",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.5LuLe8UQSJFNqNQw"
+    ]
+   },
+   "fPxhbafF8FDcrVaf": {
+    "label": "Capangas",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.l4nGWD8uByVKjVqT",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.z1s6q4bvjFsHSj0G"
+    ]
+   },
+   "R02AvhNKrvJu3K1d": {
+    "label": "O Fosso",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.yVCdUFdsRRiIrnSG"
+    ]
+   }
+  },
+  "notes": "<p>A Corte (Chefão do Crime Hutt ou Chefão do Crime, Mordomo, Monge B’omarr, Contrabandista, Caçador de Recompensas), Capangas (Guarda Gamorreano, Caçador de Recompensas de Elite), O Fosso (Rancor)</p>",
+  "difficulty": 14,
+  "tier": 2,
+  "description": "<p>Uma fortaleza de decadência onde um chefão do crime preside sua corte entre caçadores de recompensas, músicos e parasitas, como o palácio de Jabba em Tatooine.</p>",
+  "type": "social",
+  "impulses": "Bajular o mestre, testar os recém-chegados, alimentar o fosso",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 172,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Presentes para o Mestre",
+   "type": "feature",
+   "_id": "ILjpgUtlXYX8gK5g",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
+   "system": {
+    "description": "<p>Ninguém se aproxima do trono de mãos vazias. Um PJ que apresente um presente à altura, como uma bolsa de créditos, um item raro ou um droide valioso, tem vantagem no primeiro Teste de Presença com o chefão do crime. Um PJ que não leve nada tem desvantagem nesse teste.</p><section class=\"secret\" id=\"secret-sC4HNmg8nDmGJ9OA\"><p><em>O que o chefão do crime coleciona? Que presente seria um insulto?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!zgLI7noQZArbF63l.ILjpgUtlXYX8gK5g"
+  },
+  {
+   "name": "Intrigas da Corte",
+   "type": "feature",
+   "_id": "gNc75whYLgNuSMb6",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
+   "system": {
+    "description": "<p>Um PJ pode circular pelo salão com um Teste de Presença ou Instinto. Em um sucesso, descobre um dos detalhes abaixo, ou dois em um sucesso crítico. Em uma falha, alguém percebe que ele anda fazendo perguntas, e ele marca um Estresse.</p><ul><li>Quem está nas graças do chefão do crime e quem está prestes a perdê-las</li><li>O que o chefão do crime quer e não consegue ter</li><li>Quem na corte está tramando contra o trono</li><li>Onde o palácio guarda seus prisioneiros e seu tesouro <em>Quem na corte está disposto a falar? O que quer em troca?</em></li></ul>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!zgLI7noQZArbF63l.gNc75whYLgNuSMb6"
+  },
+  {
+   "name": "Apresentação Obrigatória",
+   "type": "feature",
+   "_id": "QG5Kq9yguZKU3PqD",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
+   "system": {
+    "description": "<p>O chefão do crime exige entretenimento. Cada PJ pode participar com um teste de ação: uma canção, uma dança, uma proeza de força ou uma luta contra um guarda. Um PJ que tenha sucesso se torna um Convidado Favorecido. Uma vez antes de partir, um Convidado Favorecido pode pedir um favor ao chefão do crime e ser ouvido. Depois disso, a condição termina.</p><section class=\"secret\" id=\"secret-f0q6mlbtuyweE56I\"><p><em>O que o chefão do crime acha engraçado? O que acontece com os artistas que o entediam?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!zgLI7noQZArbF63l.QG5Kq9yguZKU3PqD"
+  },
+  {
+   "name": "O Alçapão",
+   "type": "feature",
+   "_id": "1Nb9n2ZI6sDiAMOy",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Um PJ diante do trono precisa ter sucesso em um Teste de Reação de Agilidade ou cairá por um alçapão no fosso das feras abaixo, onde um Rancor o espera. Sair escalando exige um Teste de Força ou Agilidade. Se o grupo não estiver pronto para um Solo de patamar 3, ajuste o Rancor para o patamar 2 com Mudar o Patamar de um Adversário.</p><section class=\"secret\" id=\"secret-SYiLx25Uj1toTEYR\"><p><em>Como os outros vão tirá-lo de lá? O que mais o fosso já engoliu?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "M10LP9BS48wEkgSb": {
+      "type": "attack",
+      "_id": "M10LP9BS48wEkgSb",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 14,
+       "damageMod": "none"
+      }
+     },
+     "HkD692HSCUUyKha6": {
+      "type": "summon",
+      "_id": "HkD692HSCUUyKha6",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.yVCdUFdsRRiIrnSG",
+        "count": "1"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!zgLI7noQZArbF63l.1Nb9n2ZI6sDiAMOy"
+  },
+  {
+   "name": "Vendidos",
+   "type": "feature",
+   "_id": "2K8o5JpwFezdCcwJ",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
+   "system": {
+    "description": "<p>Quando um PJ falhar com Medo em um teste para enganar a corte, um informante o entrega. Você ganha um Medo, e um Guarda Gamorreano por PJ avança para capturá-lo.</p><section class=\"secret\" id=\"secret-I52t29lJJrPkGUY5\"><p><em>Quem os entregou, e quanto recebeu por isso?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!zgLI7noQZArbF63l.2K8o5JpwFezdCcwJ"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Palácio do Chefão do Crime",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/crime-lords-palace.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!zgLI7noQZArbF63l",
+ "effects": []
+}

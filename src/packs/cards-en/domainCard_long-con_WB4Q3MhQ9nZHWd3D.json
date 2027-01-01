@@ -2,7 +2,7 @@
  "_id": "WB4Q3MhQ9nZHWd3D",
  "name": "Long Con",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/long-con.webp",
  "folder": "Wb30ImlrhBYo46Uv",
  "sort": 123000,
  "system": {
@@ -65,7 +65,7 @@
     },
     "effects": [],
     "name": "Attack",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/long-con.webp",
     "range": "far",
     "baseAction": false,
     "originItem": {
@@ -101,7 +101,7 @@
  "effects": [
   {
    "name": "Long Con",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/long-con.webp",
    "transfer": false,
    "_id": "GsyDN4jzca3lKhb1",
    "type": "base",

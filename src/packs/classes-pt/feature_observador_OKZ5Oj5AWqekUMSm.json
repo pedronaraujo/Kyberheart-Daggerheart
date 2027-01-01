@@ -2,7 +2,7 @@
  "_id": "OKZ5Oj5AWqekUMSm",
  "name": "Observador",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/recon.webp",
  "folder": "idZOg6Yi9esgyu3x",
  "sort": 120,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Teste de Foco",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/recon.webp",
     "range": "far",
     "target": {
      "type": "any",
@@ -94,7 +94,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/recon.webp",
     "range": "far",
     "target": {
      "type": "any",
@@ -121,7 +121,7 @@
  "effects": [
   {
    "name": "Observador",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/subclasses/recon.webp",
    "_id": "pY3j2zBUHgQdkNag",
    "type": "base",
    "system": {

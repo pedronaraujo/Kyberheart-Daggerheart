@@ -2,7 +2,7 @@
  "_id": "zSRWVpaKzpciwQH9",
  "name": "Advanced Scatterblaster",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/scatterblaster.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 5400,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/scatterblaster.webp",
    "_id": "K0uH0JueNGqJQgUX",
    "baseAction": true,
    "systemPath": "attack",

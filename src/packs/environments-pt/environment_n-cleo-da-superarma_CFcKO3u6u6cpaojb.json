@@ -1,0 +1,387 @@
+{
+ "_id": "CFcKO3u6u6cpaojb",
+ "name": "Núcleo da Superarma",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 1700,
+ "system": {
+  "potentialAdversaries": {
+   "EJpkdFS3XyhbhLtw": {
+    "label": "Defensores da Estação",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.W2688yepxDUHrHfz",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.l53mBusYlVxvcksb",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.HyCv0rG1tSoQXRBT"
+    ]
+   },
+   "WAbBVfU8CAd0oOxi": {
+    "label": "Lado Sombrio",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.IZhjELOTdLPHItEh"
+    ]
+   }
+  },
+  "notes": "<p>Defensores da Estação (Soldado da Marinha Imperial, Stormtrooper, Guarda Real Imperial como tropas de elite, Oficial Imperial), Lado Sombrio (Lorde Sith)</p>",
+  "difficulty": 20,
+  "tier": 4,
+  "description": "<p>O coração de uma estação de batalha capaz de destruir planetas, zumbindo com poder suficiente para acabar com um mundo.</p>",
+  "type": "event",
+  "impulses": "Carregar, disparar, acabar com mundos",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 175,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Sequência de Disparo",
+   "type": "feature",
+   "_id": "eazs5z6FGekQSGJB",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+   "system": {
+    "description": "<p>Quando os PJs chegarem, inicie uma contagem regressiva de consequência (8). Ela avança sempre que um PJ falhar em um teste ou rolar com Medo. Em 0, a arma dispara.</p><section class=\"secret\" id=\"secret-d2Ee9APfFqGy0Guo\"><p><em>Qual é o alvo? Quem vai morrer se ela disparar?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "0diL6RR1wvLkCehr": {
+      "type": "countdown",
+      "_id": "0diL6RR1wvLkCehr",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Sequência de Disparo",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "8",
+         "current": 8,
+         "start": 8
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!CFcKO3u6u6cpaojb.eazs5z6FGekQSGJB"
+  },
+  {
+   "name": "Fraqueza Estrutural",
+   "type": "feature",
+   "_id": "4hY0Kl8KAssQplbW",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+   "system": {
+    "description": "<p>Um PJ que tenha sucesso em um Teste de Conhecimento encontra o ponto fraco da estação. Inicie uma contagem regressiva de progresso (5); ataques bem-sucedidos contra o ponto fraco a avançam. Em 0, o núcleo começa a entrar em colapso.</p><section class=\"secret\" id=\"secret-9bd60neOmxu98ptU\"><p><em>Quanto tempo os PJs terão para escapar?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "ePC19o9NOC9AkoED": {
+      "type": "countdown",
+      "_id": "ePC19o9NOC9AkoED",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Fraqueza Estrutural",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "5",
+         "current": 5,
+         "start": 5
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!CFcKO3u6u6cpaojb.4hY0Kl8KAssQplbW"
+  },
+  {
+   "name": "Poço do Reator",
+   "type": "feature",
+   "_id": "wYxaqIsNPABEiYIq",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+   "system": {
+    "description": "<p>Uma criatura derrubada em direção à beirada do poço precisa ter sucesso em um Teste de Reação de Agilidade ou cairá.</p><section class=\"secret\" id=\"secret-f4MgEENArG107grT\"><p><em>O que há lá no fundo?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "vnsSDMfs9cuUYhRM": {
+      "type": "attack",
+      "_id": "vnsSDMfs9cuUYhRM",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Teste de Reação",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 20,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!CFcKO3u6u6cpaojb.wYxaqIsNPABEiYIq"
+  },
+  {
+   "name": "Surto de Energia",
+   "type": "feature",
+   "_id": "uboaTxB6dQlTFnBy",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Cada criatura em alcance Próximo do núcleo precisa fazer um Teste de Reação de Agilidade. Em uma falha, sofre <strong>4d8+3</strong> de dano físico; em um sucesso, sofre metade do dano.</p><section class=\"secret\" id=\"secret-zkhwpYLhAzEUxqO7\"><p><em>O que o surto deixa fora de operação?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "aEb61fcrmRtGb2T2": {
+      "type": "attack",
+      "_id": "aEb61fcrmRtGb2T2",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 4,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 20,
+       "damageMod": "half"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!CFcKO3u6u6cpaojb.uboaTxB6dQlTFnBy"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Núcleo da Superarma",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!CFcKO3u6u6cpaojb",
+ "effects": []
+}

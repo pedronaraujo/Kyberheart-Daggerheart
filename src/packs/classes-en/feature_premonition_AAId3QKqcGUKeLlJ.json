@@ -2,7 +2,7 @@
  "_id": "AAId3QKqcGUKeLlJ",
  "name": "Premonition",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/mystic.webp",
  "folder": "YAhXkjL5yAs5toFv",
  "sort": 101,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Use",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/mystic.webp",
     "range": "",
     "target": {
      "type": "any",

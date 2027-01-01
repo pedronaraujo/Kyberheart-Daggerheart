@@ -1,0 +1,494 @@
+{
+ "_id": "IuyWoR95IcvpOAlA",
+ "name": "Stormtrooper Commander",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-commander.webp",
+ "folder": "uFs5EwQFHECPku7F",
+ "sort": 1000,
+ "system": {
+  "description": "<p>A ranking stormtrooper in command of a detachment, rank shown by the color of the pauldron, armed with an E-11 and a belt of grenades.</p><p><em>Seen in: A New Hope · Rebels</em></p>",
+  "motivesAndTactics": "Command the detachment, flush out cover, take them alive, report success",
+  "type": "leader",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 14,
+  "notes": "",
+  "damageThresholds": {
+   "major": 13,
+   "severe": 26
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 6
+   },
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {
+   "nebdENkncdfGqEBx": {
+    "name": "Commander",
+    "value": 3,
+    "description": ""
+   },
+   "hruqDzKAkCq4yL4b": {
+    "name": "Imperial Training",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "E-11 Blaster Rifle",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-commander.webp",
+   "_id": "rlVwoPmsBxzkqhIS",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d8",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 139,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Concentrate Fire",
+   "type": "feature",
+   "_id": "nWq6KSh82pm0Eedj",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-commander.webp",
+   "system": {
+    "description": "<p><strong>Spend 2 Fear</strong> to spotlight the Commander and up to <strong>1d4+1</strong> allies within Far range. They must all attack the same target.</p>",
+    "resource": null,
+    "actions": {
+     "2ksm3XMD5GBDKwse": {
+      "type": "effect",
+      "_id": "2ksm3XMD5GBDKwse",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 2 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-commander.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!IuyWoR95IcvpOAlA.nWq6KSh82pm0Eedj"
+  },
+  {
+   "name": "Thermal Detonator",
+   "type": "feature",
+   "_id": "lW0YGWf1qlqDZySV",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-commander.webp",
+   "system": {
+    "description": "<p><strong>Mark a Stress</strong>. Each creature within Very Close range of a point within Far range must succeed on an Agility Reaction Roll (14) or take <strong>2d10+3</strong> physical damage.</p>",
+    "resource": null,
+    "actions": {
+     "Fffo6oSMqxUo3nBN": {
+      "type": "attack",
+      "_id": "Fffo6oSMqxUo3nBN",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-commander.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d10",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 14,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!IuyWoR95IcvpOAlA.lW0YGWf1qlqDZySV"
+  },
+  {
+   "name": "Reinforce the Line",
+   "type": "feature",
+   "_id": "JAlRm97aXFHlwgcC",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-commander.webp",
+   "system": {
+    "description": "<p>Once per scene, <strong>mark a Stress</strong> to bring a Stormtrooper Sergeant and a Stormtrooper Squad, one Minion per PC, into the scene at Far range.</p>",
+    "resource": null,
+    "actions": {
+     "ZZyOUnhZVQeipWql": {
+      "type": "summon",
+      "_id": "ZZyOUnhZVQeipWql",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-commander.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-en.Actor.mcyeXdDdHTXGPev2",
+        "count": "1"
+       },
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-en.Actor.uvucCPhw7GLdsg8Q",
+        "count": "@partySize"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!IuyWoR95IcvpOAlA.JAlRm97aXFHlwgcC"
+  },
+  {
+   "name": "Momentum",
+   "type": "feature",
+   "_id": "qC304eZIMeKLaV2K",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-commander.webp",
+   "system": {
+    "description": "<p>When the Commander makes a successful attack against a PC, you gain a Fear.</p>",
+    "resource": null,
+    "actions": {
+     "LlOmeRTLeS7FUlOu": {
+      "type": "healing",
+      "_id": "LlOmeRTLeS7FUlOu",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gain 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-commander.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "fear": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "fear",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!IuyWoR95IcvpOAlA.qC304eZIMeKLaV2K"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Stormtrooper Commander",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/stormtrooper-commander.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/stormtrooper-commander.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "A New Hope · Rebels"
+  }
+ },
+ "_key": "!actors!IuyWoR95IcvpOAlA",
+ "effects": []
+}

@@ -2,7 +2,7 @@
  "_id": "NoC2WtoxQWvxtm4r",
  "name": "Unleashed Fury",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/unleashed-fury.webp",
  "folder": "VI57ET7E500c8AA7",
  "sort": 10000,
  "system": {
@@ -79,7 +79,7 @@
      "useDefault": false
     },
     "name": "Spend 1 Hope: 1 HP",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/unleashed-fury.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -155,7 +155,7 @@
      "useDefault": false
     },
     "name": "Spend 1 Hope: 1 Armor Slot",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/unleashed-fury.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -216,7 +216,7 @@
     },
     "effects": [],
     "name": "Spend 1 Hope: target marks 1 HP",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/unleashed-fury.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

@@ -2,7 +2,7 @@
  "_id": "cpsHvlAfTqspK9gT",
  "name": "Bandolier",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/bandolier.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 6700,
  "system": {
@@ -33,7 +33,7 @@
      "consumeOnSuccess": false
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/bandolier.webp",
     "range": "",
     "target": {
      "type": "any",

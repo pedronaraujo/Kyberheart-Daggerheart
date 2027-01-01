@@ -2,7 +2,7 @@
  "_id": "QGHngaipGQYJjOUp",
  "name": "Vibrossoqueira Lendária",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibroknuckler.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 23600,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibroknuckler.webp",
    "_id": "sC6j469oPOnY7dqN",
    "baseAction": true,
    "systemPath": "attack",

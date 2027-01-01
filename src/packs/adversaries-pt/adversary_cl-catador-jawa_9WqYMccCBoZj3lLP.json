@@ -1,0 +1,401 @@
+{
+ "_id": "9WqYMccCBoZj3lLP",
+ "name": "Clã Catador Jawa",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jawa-salvage-clan.webp",
+ "folder": "phvZn34harWuKggN",
+ "sort": 7000,
+ "system": {
+  "description": "<p>Um bando tagarela de catadores encapuzados com blasters de íons, querendo levar embora qualquer droide ou peça que não esteja parafusada no chão.</p><p><em>Visto em: A New Hope</em></p>",
+  "motivesAndTactics": "Catar, negociar, atingir droides com íons, carregar o saque",
+  "type": "support",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 11,
+  "notes": "",
+  "damageThresholds": {
+   "major": 5,
+   "severe": 10
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "vxTha8dgjxzUB0JR": {
+    "name": "Catar Sucata",
+    "value": 4,
+    "description": ""
+   },
+   "tUM3N80qTnhYPtBh": {
+    "name": "Pechinchar",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Blasters de Íons",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jawa-salvage-clan.webp",
+   "_id": "UsBMrzww4SJnLmec",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": 2
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 155,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Íon",
+   "type": "feature",
+   "_id": "ADlIcgmgtxUNreNR",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jawa-salvage-clan.webp",
+   "system": {
+    "description": "<p>Quando o ataque padrão do Clã tiver sucesso contra um droide, veículo ou nave, o alvo marca um Estresse. Quem for derrotado pelo ataque é nocauteado.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!9WqYMccCBoZj3lLP.ADlIcgmgtxUNreNR"
+  },
+  {
+   "name": "Rajada de Íons",
+   "type": "feature",
+   "_id": "XneHYLf4X8Qv1mQG",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jawa-salvage-clan.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para fazer um ataque contra um droide, veículo ou nave em alcance Distante. Em um sucesso, cause <strong>1d6+2</strong> de dano físico, e o alvo marca 2 de Estresse.</p>",
+    "resource": null,
+    "actions": {
+     "FO1qeXuYZlAIS6Y8": {
+      "type": "attack",
+      "_id": "FO1qeXuYZlAIS6Y8",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jawa-salvage-clan.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d6",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "2"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!9WqYMccCBoZj3lLP.XneHYLf4X8Qv1mQG"
+  },
+  {
+   "name": "Carregar Embora",
+   "type": "feature",
+   "_id": "9ToPT0t8t7b0wCDq",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jawa-salvage-clan.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para arrastar um droide Vulnerável ou desligado, ou um item desacompanhado, até o alcance Distante em direção ao sandcrawler.</p>",
+    "resource": null,
+    "actions": {
+     "2UMKUdmnJyOWAbJ1": {
+      "type": "effect",
+      "_id": "2UMKUdmnJyOWAbJ1",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jawa-salvage-clan.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!9WqYMccCBoZj3lLP.9ToPT0t8t7b0wCDq"
+  },
+  {
+   "name": "Utinni!",
+   "type": "feature",
+   "_id": "suTZtTCotFVpE24C",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jawa-salvage-clan.webp",
+   "system": {
+    "description": "<p>O Clã se dispersa quando marcar metade ou mais de seus PV. Qualquer PJ pode então negociar com ele em vez de lutar.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!9WqYMccCBoZj3lLP.suTZtTCotFVpE24C"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Clã Catador Jawa",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/jawa-salvage-clan.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/jawa-salvage-clan.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "A New Hope"
+  }
+ },
+ "_key": "!actors!9WqYMccCBoZj3lLP",
+ "effects": []
+}

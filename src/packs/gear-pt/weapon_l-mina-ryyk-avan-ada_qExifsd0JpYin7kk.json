@@ -2,7 +2,7 @@
  "_id": "qExifsd0JpYin7kk",
  "name": "Lâmina Ryyk Avançada",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/ryyk-blade.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 23900,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/ryyk-blade.webp",
    "_id": "JaCOfWu95ka3Vdg6",
    "baseAction": true,
    "systemPath": "attack",

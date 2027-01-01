@@ -2,7 +2,7 @@
  "_id": "LStlWOSUvsp7EYrS",
  "name": "Exfil Beacon",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/exfil-beacon.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 156000,
  "system": {
@@ -41,7 +41,7 @@
      "amount": null
     },
     "name": "Plant Beacon",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/exfil-beacon.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -79,7 +79,7 @@
      "amount": null
     },
     "name": "Return to Beacon",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/exfil-beacon.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

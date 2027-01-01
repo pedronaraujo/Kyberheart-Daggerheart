@@ -2,7 +2,7 @@
  "_id": "Iub9SN712o4wq9bs",
  "name": "Give In to Anger",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/give-in-to-anger.webp",
  "folder": "1eShWd6wVmDctBXw",
  "sort": 53000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Use",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/give-in-to-anger.webp",
     "range": "",
     "target": {
      "type": "any",

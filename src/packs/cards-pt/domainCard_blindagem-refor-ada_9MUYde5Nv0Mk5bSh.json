@@ -2,7 +2,7 @@
  "_id": "9MUYde5Nv0Mk5bSh",
  "name": "Blindagem Reforçada",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/reinforced-plating.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 176000,
  "system": {
@@ -56,7 +56,7 @@
     "conditionals": []
    },
    "_id": "3GRhpFin5rH2mZFh",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/reinforced-plating.webp",
    "disabled": false,
    "duration": {
     "value": null,

@@ -2,7 +2,7 @@
  "_id": "OjhfeL5PoaSM3M2p",
  "name": "Bowcaster",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/bowcaster.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 4800,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/bowcaster.webp",
    "_id": "vRmCwzC1ageUVTg8",
    "baseAction": true,
    "systemPath": "attack",

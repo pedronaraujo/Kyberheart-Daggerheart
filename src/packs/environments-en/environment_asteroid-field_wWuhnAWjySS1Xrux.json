@@ -1,0 +1,316 @@
+{
+ "_id": "wWuhnAWjySS1Xrux",
+ "name": "Asteroid Field",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
+ "folder": "yCYOskAWLaP2LDRE",
+ "sort": 1900,
+ "system": {
+  "potentialAdversaries": {
+   "EMKFdyaMvhsgbQBl": {
+    "label": "Imperial Patrol",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.upx4qPjd4c08qZek",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.4Tj6PzlQpeilGi87"
+    ]
+   },
+   "d9l3z25JBpz70CCc": {
+    "label": "Separatist Patrol",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.ctw4upDf7xLk34BZ"
+    ]
+   },
+   "DPLj4qmyF5b13mzl": {
+    "label": "Pirates",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.p0mtGrfroJt09WHa",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.TLT9lfB1S22ayM6C"
+    ]
+   },
+   "sVBIzzf0TUrIkYQn": {
+    "label": "Hull Pests",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.e1r0SArmtrjPGHy0"
+    ]
+   }
+  },
+  "notes": "<p>Imperial Patrol (TIE Fighter Flight, TIE Interceptor), Separatist Patrol (Vulture Droid Flight), Pirates (YT-1300 Light Freighter, Firespray Hunter), Hull Pests (Mynock Swarm)</p>",
+  "difficulty": 11,
+  "tier": 1,
+  "description": "<p>A tumbling belt of rock and debris.</p>",
+  "type": "traversal",
+  "impulses": "Punish the reckless, hide the clever, collide",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 176,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Tumbling Rocks",
+   "type": "feature",
+   "_id": "aKF5fDlDHmJle4m7",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
+   "system": {
+    "description": "<p>A ship that moves farther than Very Close range through the field must succeed on an Agility Reaction Roll or mark a Stress.</p><section class=\"secret\" id=\"secret-1jp2ePlps6L2f4nq\"><p><em>Who’s flying, and how good are the odds?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "juJMrB9dGvVqOO2f": {
+      "type": "attack",
+      "_id": "juJMrB9dGvVqOO2f",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reaction Roll",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 11,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!wWuhnAWjySS1Xrux.aKF5fDlDHmJle4m7"
+  },
+  {
+   "name": "Cover",
+   "type": "feature",
+   "_id": "QNvlBjP3lnOnBEpJ",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
+   "system": {
+    "description": "<p>A ship that flies close to the larger rocks can become Hidden.</p><section class=\"secret\" id=\"secret-Mbc0cYHAXpvu7OFn\"><p><em>Which rock is big enough to hide a ship? Is it really a rock?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!wWuhnAWjySS1Xrux.QNvlBjP3lnOnBEpJ"
+  },
+  {
+   "name": "Collision Course",
+   "type": "feature",
+   "_id": "c538XGlpntckkGyK",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong> to send a massive asteroid tumbling through the fight. Each ship within Close range of it must succeed on an Agility Reaction Roll or take <strong>1d8+3</strong> physical damage.</p><section class=\"secret\" id=\"secret-D03Q2HleGi7cLUJ0\"><p><em>What knocked it loose? Can the PCs steer a pursuer into it?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "uu0krvNqCjbggfWg": {
+      "type": "attack",
+      "_id": "uu0krvNqCjbggfWg",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 11,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!wWuhnAWjySS1Xrux.c538XGlpntckkGyK"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Asteroid Field",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!wWuhnAWjySS1Xrux",
+ "effects": []
+}

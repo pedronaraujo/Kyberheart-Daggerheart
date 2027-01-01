@@ -1,0 +1,442 @@
+{
+ "_id": "evorRx5adeDUPY2T",
+ "name": "Rebel Heavy Trooper",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-heavy-trooper.webp",
+ "folder": "BdaQGX3cPmjjx1pS",
+ "sort": 1900,
+ "system": {
+  "description": "<p>A Rebel gunner dug in behind a tripod-mounted repeating blaster, who turns a trench or a doorway into a strongpoint.</p><p><em>Seen in: The Empire Strikes Back · Legion</em></p>",
+  "motivesAndTactics": "Lock down a lane, suppress, shrug off fire, cover the squad",
+  "type": "bruiser",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 7,
+   "severe": 14
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 6
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "92l5TbEUgvC0xA8Y": {
+    "name": "Heavy Weapons",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Heavy Repeating Blaster",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-heavy-trooper.webp",
+   "_id": "kJY8GzUDm3Oz4Xjc",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d12",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 142,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Brace the Tripod",
+   "type": "feature",
+   "_id": "bem8i3q1kdFisFii",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-heavy-trooper.webp",
+   "system": {
+    "description": "<p><strong>Mark a Stress</strong>. Until the Heavy Trooper moves, their standard attack deals <strong>1d12+4</strong> physical damage and they can’t be knocked back.</p>",
+    "resource": null,
+    "actions": {
+     "uwutBuR2MfdDcIeg": {
+      "type": "attack",
+      "_id": "uwutBuR2MfdDcIeg",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-heavy-trooper.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d12",
+         "bonus": 4
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!evorRx5adeDUPY2T.bem8i3q1kdFisFii"
+  },
+  {
+   "name": "Suppressing Fire",
+   "type": "feature",
+   "_id": "fQaYoYCVCv7dDmhF",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-heavy-trooper.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. All targets in a line within Far range must succeed on an Agility Reaction Roll (13) or take <strong>1d8+2</strong> physical damage. Targets who fail can’t move closer to the Heavy Trooper until the Heavy Trooper is next spotlighted.</p>",
+    "resource": null,
+    "actions": {
+     "ugQKS4zOUqIPf6Lq": {
+      "type": "attack",
+      "_id": "ugQKS4zOUqIPf6Lq",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-heavy-trooper.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d8",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 13,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!evorRx5adeDUPY2T.fQaYoYCVCv7dDmhF"
+  },
+  {
+   "name": "Take Cover!",
+   "type": "feature",
+   "_id": "bn0cdCddD6D3vLZA",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-heavy-trooper.webp",
+   "system": {
+    "description": "<p>When the Heavy Trooper or an ally within Very Close range takes damage from an attack made from Far range or beyond, <strong>mark a Stress</strong> to reduce the damage by one threshold.</p>",
+    "resource": null,
+    "actions": {
+     "PmJVI46hVVAexCe6": {
+      "type": "effect",
+      "_id": "PmJVI46hVVAexCe6",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-heavy-trooper.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!evorRx5adeDUPY2T.bn0cdCddD6D3vLZA"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Rebel Heavy Trooper",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/rebel-heavy-trooper.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/rebel-heavy-trooper.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Empire Strikes Back · Legion"
+  }
+ },
+ "_key": "!actors!evorRx5adeDUPY2T",
+ "effects": []
+}

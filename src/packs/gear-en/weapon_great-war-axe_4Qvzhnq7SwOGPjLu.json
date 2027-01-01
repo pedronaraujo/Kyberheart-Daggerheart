@@ -2,7 +2,7 @@
  "_id": "4Qvzhnq7SwOGPjLu",
  "name": "Great War-Axe",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/great-war-axe.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 17600,
  "system": {
@@ -43,7 +43,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/great-war-axe.webp",
    "_id": "ar7Of45erXJyIYQT",
    "baseAction": true,
    "systemPath": "attack",

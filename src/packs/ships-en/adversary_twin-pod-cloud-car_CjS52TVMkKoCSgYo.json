@@ -1,0 +1,267 @@
+{
+ "_id": "CjS52TVMkKoCSgYo",
+ "name": "Twin-Pod Cloud Car",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
+ "folder": "iRHXX4MrUXNllFf4",
+ "sort": 900,
+ "system": {
+  "description": "<p>A Storm IV Twin-Pod cloud car of Cloud City’s Wing Guard: two pilot pods joined by an engine, patrolling Bespin’s clouds.</p><p><em>Seen in: The Empire Strikes Back</em></p>",
+  "motivesAndTactics": "Patrol the clouds, escort, turn back intruders",
+  "type": "skulk",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 13,
+  "notes": "",
+  "damageThresholds": {
+   "major": 6,
+   "severe": 11
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 3
+   },
+   "stress": {
+    "value": 0,
+    "max": 2
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Blaster Cannons",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
+   "_id": "1hJq5KNrw9KMs7wZ",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 2
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 162,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Atmosphere Only",
+   "type": "feature",
+   "_id": "yRSC3iXdbx8wuXIQ",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
+   "system": {
+    "description": "<p>The cloud car has no hyperdrive and only flies within a planet’s atmosphere.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!CjS52TVMkKoCSgYo.yRSC3iXdbx8wuXIQ"
+  },
+  {
+   "name": "Two Pilots",
+   "type": "feature",
+   "_id": "OzlAK3nAOUlVOasc",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
+   "system": {
+    "description": "<p>The first time each scene the cloud car would mark a Stress, it doesn’t.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!CjS52TVMkKoCSgYo.OzlAK3nAOUlVOasc"
+  },
+  {
+   "name": "Escort Formation",
+   "type": "feature",
+   "_id": "bcbj3gitDe2Ifuhe",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
+   "system": {
+    "description": "<p>When another cloud car within Close range is targeted by an attack, <strong>mark a Stress</strong> to give that attack disadvantage.</p>",
+    "resource": null,
+    "actions": {
+     "thPfh1MtQoH2KgWk": {
+      "type": "effect",
+      "_id": "thPfh1MtQoH2KgWk",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/twin-pod-cloud-car.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!CjS52TVMkKoCSgYo.bcbj3gitDe2Ifuhe"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Twin-Pod Cloud Car",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/twin-pod-cloud-car.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/twin-pod-cloud-car.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 1,
+   "seenIn": "The Empire Strikes Back"
+  }
+ },
+ "_key": "!actors!CjS52TVMkKoCSgYo",
+ "effects": []
+}

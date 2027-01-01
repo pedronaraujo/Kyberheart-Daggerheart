@@ -1,0 +1,234 @@
+{
+ "_id": "iHZnYtAVOLaLBuD8",
+ "name": "Ion Storm",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/ion-storm.webp",
+ "folder": "yCYOskAWLaP2LDRE",
+ "sort": 2000,
+ "system": {
+  "potentialAdversaries": {
+   "fPw96Qx359rgTIXi": {
+    "label": "Imperial Patrol",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.upx4qPjd4c08qZek",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.4Tj6PzlQpeilGi87"
+    ]
+   },
+   "K1oU4YzqfXJyAiaC": {
+    "label": "Separatist Patrol",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.ctw4upDf7xLk34BZ"
+    ]
+   },
+   "rzLEhd09R7gMckes": {
+    "label": "Smugglers",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.p0mtGrfroJt09WHa",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.TLT9lfB1S22ayM6C"
+    ]
+   }
+  },
+  "notes": "<p>Imperial Patrol (TIE Fighter Flight, TIE Interceptor), Separatist Patrol (Vulture Droid Flight), Smugglers (YT-1300 Light Freighter, Firespray Hunter)</p>",
+  "difficulty": 11,
+  "tier": 1,
+  "description": "<p>A crackling nebula full of static and charged particles.</p>",
+  "type": "exploration",
+  "impulses": "Blind, scramble, hide",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 176,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Static Interference",
+   "type": "feature",
+   "_id": "ThoSh9WbANVyHp9u",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/ion-storm.webp",
+   "system": {
+    "description": "<p>Attacks made from Far range or beyond have disadvantage.</p><section class=\"secret\" id=\"secret-VJlkHEDkyu7x6SFt\"><p><em>What do the sensors show? What do they miss?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!iHZnYtAVOLaLBuD8.ThoSh9WbANVyHp9u"
+  },
+  {
+   "name": "Drifting Derelict",
+   "type": "feature",
+   "_id": "AOtWpU7pA8YYhc2i",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/ion-storm.webp",
+   "system": {
+    "description": "<p>A dead ship drifts in the storm. A crew that docks and searches it with a successful Instinct or Knowledge Roll finds salvage: roll on the Loot table at Common rarity, or recover a ship’s log with a clue.</p><section class=\"secret\" id=\"secret-e5VCOHVtMnvLMrQd\"><p><em>What killed this ship? Is anyone, or anything, still aboard?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!iHZnYtAVOLaLBuD8.AOtWpU7pA8YYhc2i"
+  },
+  {
+   "name": "Ion Surge",
+   "type": "feature",
+   "_id": "zViYu2uowpbnZ5E1",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/ion-storm.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. Each ship must succeed on a Knowledge Reaction Roll or mark a Stress.</p><section class=\"secret\" id=\"secret-VztX5XBbZ0F6jtIV\"><p><em>Which systems flicker out first? Who’s left flying blind?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "dFt76hh83f4hgpKk": {
+      "type": "attack",
+      "_id": "dFt76hh83f4hgpKk",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/ion-storm.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "knowledge",
+       "difficulty": 11,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!iHZnYtAVOLaLBuD8.zViYu2uowpbnZ5E1"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Ion Storm",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/ion-storm.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/ion-storm.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!iHZnYtAVOLaLBuD8",
+ "effects": []
+}

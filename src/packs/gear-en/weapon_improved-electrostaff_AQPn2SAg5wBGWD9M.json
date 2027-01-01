@@ -2,7 +2,7 @@
  "_id": "AQPn2SAg5wBGWD9M",
  "name": "Improved Electrostaff",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/electrostaff.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 10900,
  "system": {
@@ -57,7 +57,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/electrostaff.webp",
    "_id": "2kxVFm7dP8WKbqQB",
    "baseAction": true,
    "systemPath": "attack",

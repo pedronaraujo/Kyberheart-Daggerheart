@@ -2,7 +2,7 @@
  "_id": "U7L4DFaKQg2doWgU",
  "name": "Improved Spear",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/spear.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 9300,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/spear.webp",
    "_id": "d9rXABS31wxvMXsi",
    "baseAction": true,
    "systemPath": "attack",

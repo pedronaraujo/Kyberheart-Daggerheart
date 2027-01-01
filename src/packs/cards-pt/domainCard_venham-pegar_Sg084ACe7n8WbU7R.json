@@ -2,7 +2,7 @@
  "_id": "Sg084ACe7n8WbU7R",
  "name": "Venham Pegar",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/come-and-get-it.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 175000,
  "system": {
@@ -80,7 +80,7 @@
      "damageMod": "none"
     },
     "name": "Recuperar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/come-and-get-it.webp",
     "range": "close",
     "baseAction": false,
     "originItem": {
@@ -107,7 +107,7 @@
  "effects": [
   {
    "name": "Venham Pegar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/come-and-get-it.webp",
    "transfer": false,
    "_id": "LrxkLhJ6bV5JvH2K",
    "type": "base",

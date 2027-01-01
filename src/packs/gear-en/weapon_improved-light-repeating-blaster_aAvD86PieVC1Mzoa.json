@@ -2,7 +2,7 @@
  "_id": "aAvD86PieVC1Mzoa",
  "name": "Improved Light Repeating Blaster",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/light-repeating-blaster.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 3300,
  "system": {
@@ -52,7 +52,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/light-repeating-blaster.webp",
    "_id": "gbhKdUTLYUto6maO",
    "baseAction": true,
    "systemPath": "attack",

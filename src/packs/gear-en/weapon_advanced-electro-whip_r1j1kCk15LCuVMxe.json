@@ -2,7 +2,7 @@
  "_id": "r1j1kCk15LCuVMxe",
  "name": "Advanced Electro-Whip",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/electro-whip.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 21900,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/electro-whip.webp",
    "_id": "fRrnuwDOJuGm3roS",
    "baseAction": true,
    "systemPath": "attack",

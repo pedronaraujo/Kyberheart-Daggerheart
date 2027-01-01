@@ -2,7 +2,7 @@
  "_id": "jEdH4dBlXcHLDnb9",
  "name": "Soro da Verdade",
  "type": "consumable",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/truth-serum.webp",
  "folder": "E4pVMb7lECYvquS9",
  "sort": 4100,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 2 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/truth-serum.webp",
     "range": "melee",
     "target": {
      "type": "any",

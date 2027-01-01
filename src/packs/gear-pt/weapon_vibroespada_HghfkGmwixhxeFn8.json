@@ -2,7 +2,7 @@
  "_id": "HghfkGmwixhxeFn8",
  "name": "Vibroespada",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibrosword.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 2000,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibrosword.webp",
    "_id": "jDTugrdRdbCNw0si",
    "baseAction": true,
    "systemPath": "attack",

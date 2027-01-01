@@ -2,7 +2,7 @@
  "_id": "fvoZgPAlK2hXfcTx",
  "name": "Legendary Ascension Gun",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/ascension-gun.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 22400,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/ascension-gun.webp",
    "_id": "ZCct1mRnqtDBjEKg",
    "baseAction": true,
    "systemPath": "attack",

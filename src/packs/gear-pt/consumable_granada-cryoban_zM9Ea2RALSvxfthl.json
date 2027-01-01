@@ -2,7 +2,7 @@
  "_id": "zM9Ea2RALSvxfthl",
  "name": "Granada CryoBan",
  "type": "consumable",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/cryoban-grenade.webp",
  "folder": "E4pVMb7lECYvquS9",
  "sort": 2900,
  "system": {
@@ -33,7 +33,7 @@
      "consumeOnSuccess": false
     },
     "name": "Atacar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/cryoban-grenade.webp",
     "range": "far",
     "target": {
      "type": "any",
@@ -112,7 +112,7 @@
  "effects": [
   {
    "name": "Granada CryoBan",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/cryoban-grenade.webp",
    "_id": "rSFMvtriBeZjiJoZ",
    "type": "base",
    "system": {

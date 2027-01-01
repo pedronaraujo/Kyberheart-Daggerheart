@@ -1,0 +1,379 @@
+{
+ "_id": "BHOEemHVZNZZKzUD",
+ "name": "AT-TE",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+ "folder": "wuZY62djJgM6zOma",
+ "sort": 3400,
+ "system": {
+  "description": "<p>Um Executor Tático Todo-Terreno: seis pernas, um canhão de aceleração de massa no dorso e um esquadrão de soldados a bordo.</p><p><em>Visto em: Attack of the Clones · The Clone Wars · The Bad Batch</em></p>",
+  "motivesAndTactics": "Avançar sem parar, escalar penhascos, bombardear posições, entregar tropas",
+  "type": "bruiser",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 16,
+  "notes": "",
+  "damageThresholds": {
+   "major": 22,
+   "severe": 40
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 10
+   },
+   "stress": {
+    "value": 0,
+    "max": 5
+   }
+  },
+  "experiences": {
+   "C9XEKk2Voubp8fLf": {
+    "name": "Guerra de Cerco",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Canhão de Aceleração de Massa",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+   "_id": "ew7CLutUhP2VNXF4",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryFar",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 3,
+      "dice": "d12",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 145,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Veículo Terrestre",
+   "type": "feature",
+   "_id": "ZEyoyq37AxjkvCTB",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+   "system": {
+    "description": "<p>Escala pessoal: as armas dos personagens o ferem normalmente, e ele não pode ser empurrado para trás. Veja Veículos Terrestres.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!BHOEemHVZNZZKzUD.ZEyoyq37AxjkvCTB"
+  },
+  {
+   "name": "Escalador de Penhascos",
+   "type": "feature",
+   "_id": "Iadw0tZSeOZUwzRa",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+   "system": {
+    "description": "<p>As seis pernas do AT-TE permitem que ele escale penhascos íngremes e muralhas.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!BHOEemHVZNZZKzUD.Iadw0tZSeOZUwzRa"
+  },
+  {
+   "name": "Torretas Antipessoal",
+   "type": "feature",
+   "_id": "JtLH5fMawmqxm0jg",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong>. Faça um ataque contra todos os alvos em alcance Próximo. Os alvos contra os quais o AT-TE tiver sucesso sofrem <strong>3d6+3</strong> de dano físico.</p>",
+    "resource": null,
+    "actions": {
+     "VqYonAv1t5W8kqeR": {
+      "type": "attack",
+      "_id": "VqYonAv1t5W8kqeR",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d6",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!BHOEemHVZNZZKzUD.JtLH5fMawmqxm0jg"
+  },
+  {
+   "name": "Compartimento de Tropas",
+   "type": "feature",
+   "_id": "QN5erKgCifX8Lc5b",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+   "system": {
+    "description": "<p>Uma vez por cena, <strong>gaste um Medo</strong> para trazer à cena <strong>1d4+1</strong> Soldados Clones (ou Stormtroopers na era Imperial) em alcance Muito Próximo.</p>",
+    "resource": null,
+    "actions": {
+     "aSSjaUQudKLTWDUt": {
+      "type": "summon",
+      "_id": "aSSjaUQudKLTWDUt",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.hpJdsdh3OILQByeq",
+        "count": "1d4+1"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!BHOEemHVZNZZKzUD.QN5erKgCifX8Lc5b"
+  }
+ ],
+ "prototypeToken": {
+  "name": "AT-TE",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/at-te.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/at-te.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "vehicle": true,
+   "seenIn": "Attack of the Clones · The Clone Wars · The Bad Batch"
+  }
+ },
+ "_key": "!actors!BHOEemHVZNZZKzUD",
+ "effects": []
+}

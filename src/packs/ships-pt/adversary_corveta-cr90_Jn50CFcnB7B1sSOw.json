@@ -1,0 +1,290 @@
+{
+ "_id": "Jn50CFcnB7B1sSOw",
+ "name": "Corveta CR90",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/cr90-corvette.webp",
+ "folder": "2ULVw57nFgVbuMvO",
+ "sort": 2000,
+ "system": {
+  "description": "",
+  "motivesAndTactics": "",
+  "type": "standard",
+  "typeData": null,
+  "tier": 4,
+  "difficulty": 10,
+  "notes": "",
+  "damageThresholds": {
+   "major": 22,
+   "severe": 45
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 9
+   },
+   "stress": {
+    "value": 0,
+    "max": 6
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/cr90-corvette.webp",
+   "_id": "z0rRhqfIdnelO7ya",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Furador de Bloqueio",
+   "type": "feature",
+   "_id": "IuXA9QRcWpqTHvy5",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/cr90-corvette.webp",
+   "sort": 0,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>Em uma perseguição, a contagem regressiva de Escapar começa em 4.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "blockade-runner"
+    }
+   },
+   "_key": "!actors.items!Jn50CFcnB7B1sSOw.IuXA9QRcWpqTHvy5"
+  },
+  {
+   "name": "Cápsulas de Fuga",
+   "type": "feature",
+   "_id": "vRQAHiavcZGyPpDa",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/cr90-corvette.webp",
+   "sort": 100,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>A tripulação sempre sobrevive à destruição da nave.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "escape-pods"
+    }
+   },
+   "_key": "!actors.items!Jn50CFcnB7B1sSOw.vRQAHiavcZGyPpDa"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Corveta CR90",
+  "displayName": 30,
+  "actorLink": true,
+  "width": 4,
+  "height": 4,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/cr90-corvette.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/cr90-corvette.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "craft": {
+    "kind": "ship",
+    "scale": 3,
+    "speed": "fast",
+    "hyper": "2",
+    "seats": "",
+    "open": false,
+    "shields": {
+     "value": 0,
+     "max": 3
+    },
+    "stations": [
+     {
+      "role": "pilot",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "gunner",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "gunner",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "navigator",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "engineer",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "comms",
+      "fires": false,
+      "crew": ""
+     }
+    ],
+    "weapons": [
+     {
+      "name": "Bateria de Turbolasers",
+      "key": "turbolaser-battery",
+      "trait": "finesse",
+      "range": "veryFar",
+      "dice": "d12",
+      "bonus": 13,
+      "feats": [
+       "slow"
+      ]
+     },
+     {
+      "name": "Lasers de Defesa de Ponto",
+      "key": "point-defense-lasers",
+      "trait": "agility",
+      "range": "close",
+      "dice": "d8",
+      "bonus": 11,
+      "feats": [
+       "screen"
+      ]
+     }
+    ],
+    "down": {},
+    "upgrades": []
+   },
+   "scale": 3
+  },
+  "core": {
+   "sheetClass": "kyberheart-daggerheart.KyberheartCraftSheet"
+  }
+ },
+ "_key": "!actors!Jn50CFcnB7B1sSOw",
+ "effects": []
+}

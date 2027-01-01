@@ -2,7 +2,7 @@
  "_id": "a10kdliFJhlfGUsE",
  "name": "Eletrobastão Avançado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/electrostaff.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 11000,
  "system": {
@@ -57,7 +57,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/electrostaff.webp",
    "_id": "IwLCRZXRTqMsz0iG",
    "baseAction": true,
    "systemPath": "attack",

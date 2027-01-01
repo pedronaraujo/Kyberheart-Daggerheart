@@ -2,7 +2,7 @@
  "_id": "6wc1xNWaoTH5jify",
  "name": "Rifle de Ciclo Aprimorado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/cycler-rifle.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 8500,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/cycler-rifle.webp",
    "_id": "jfmcicfOMKWiPh7F",
    "baseAction": true,
    "systemPath": "attack",

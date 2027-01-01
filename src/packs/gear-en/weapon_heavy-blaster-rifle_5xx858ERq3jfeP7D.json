@@ -2,7 +2,7 @@
  "_id": "5xx858ERq3jfeP7D",
  "name": "Heavy Blaster Rifle",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/heavy-blaster-rifle.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 2800,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/heavy-blaster-rifle.webp",
    "_id": "RCNTuNAa4kfcCMFO",
    "baseAction": true,
    "systemPath": "attack",

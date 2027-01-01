@@ -2,7 +2,7 @@
  "_id": "482pE48lKcv1HWU0",
  "name": "Implante de Reflexos",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/reflex-implant.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 4000,
  "system": {
@@ -21,7 +21,7 @@
  "effects": [
   {
    "name": "Implante de Reflexos",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/reflex-implant.webp",
    "_id": "iSMVkEzEQlT0wU8L",
    "type": "base",
    "system": {

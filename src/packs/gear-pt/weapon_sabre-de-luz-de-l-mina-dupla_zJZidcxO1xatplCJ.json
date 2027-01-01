@@ -2,7 +2,7 @@
  "_id": "zJZidcxO1xatplCJ",
  "name": "Sabre de Luz de Lâmina Dupla",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/double-bladed-lightsaber.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 16400,
  "system": {
@@ -60,7 +60,7 @@
      "consumeOnSuccess": false
     },
     "name": "Sintonizar Cristal",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/double-bladed-lightsaber.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -81,7 +81,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/double-bladed-lightsaber.webp",
    "_id": "TMNHdwqQjmI59QDt",
    "baseAction": true,
    "systemPath": "attack",

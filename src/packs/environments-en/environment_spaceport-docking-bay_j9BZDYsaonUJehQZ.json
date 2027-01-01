@@ -1,0 +1,225 @@
+{
+ "_id": "j9BZDYsaonUJehQZ",
+ "name": "Spaceport Docking Bay",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 100,
+ "system": {
+  "potentialAdversaries": {
+   "QIgBG0cY0twNpI7R": {
+    "label": "Port Authority",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.hpJdsdh3OILQByeq",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.HyCv0rG1tSoQXRBT",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.ItkFXMtSwgc5OanO"
+    ]
+   },
+   "x27D7Ki7NYhjvUsN": {
+    "label": "Locals",
+    "adversaries": []
+   },
+   "rDcEhRJ2NUyNx77t": {
+    "label": "Rivals",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.7ZAafK2Bf031dVbQ",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.5LuLe8UQSJFNqNQw"
+    ]
+   },
+   "ITe65hKq3nuohpKM": {
+    "label": "Stranded Travelers",
+    "adversaries": []
+   }
+  },
+  "notes": "<p>Port Authority (Imperial Bureaucrat as a dock official, Stormtrooper or Clone Trooper, Probe Droid), Locals (Junk Dealer), Rivals (Smuggler, Bounty Hunter), Stranded Travelers (Angry Mob)</p>",
+  "difficulty": 11,
+  "tier": 1,
+  "description": "<p>A busy landing bay where ships refuel, cargo changes hands, and officials take their cut.</p>",
+  "type": "social",
+  "impulses": "Move cargo, check papers, take a cut",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 169,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Papers, Please",
+   "type": "feature",
+   "_id": "cmEfvP1ebLVWWBlr",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
+   "system": {
+    "description": "<p>Arriving or departing with cargo means the ship and its hold pass inspection: a Presence Roll to bribe or bluff the inspector, or a Finesse Roll to present forged documents. On a failure, choose one: the officials find something they shouldn’t, the crew pays a fine of <strong>1d4</strong> handfuls of credits, or the ship is held until the next day.</p><section class=\"secret\" id=\"secret-BVhJyRogjpWx2zc6\"><p><em>What’s hidden in the cargo hold? Who on the dock is paying attention?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!j9BZDYsaonUJehQZ.cmEfvP1ebLVWWBlr"
+  },
+  {
+   "name": "Parts and Labor",
+   "type": "feature",
+   "_id": "RB9FOfrozJXPKffs",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
+   "system": {
+    "description": "<p>During a rest here, the crew can use the Patch Up and Overhaul downtime moves without a Tool Kit, and drydock repair prices apply.</p><section class=\"secret\" id=\"secret-tAU2zhQbRtLLK8Mk\"><p><em>Who runs the repair shop? What do they charge for asking no questions?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!j9BZDYsaonUJehQZ.RB9FOfrozJXPKffs"
+  },
+  {
+   "name": "Someone’s Watching the Ship",
+   "type": "feature",
+   "_id": "mV8k8y32LRVC6K2j",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
+   "system": {
+    "description": "<p>Reveal a droid or stranger scanning the ship’s registry.</p><section class=\"secret\" id=\"secret-wfQEBZZfEeEcrCh6\"><p><em>Who sent them? What happens if the PCs confront them?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!j9BZDYsaonUJehQZ.mV8k8y32LRVC6K2j"
+  },
+  {
+   "name": "Lockdown",
+   "type": "feature",
+   "_id": "vctVZiVUx94Xaq3N",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong> to lock down the spaceport. A tractor field holds every ship in its bay. Start a consequence countdown (4); at 0, a Stormtrooper Squad (one Minion per PC) begins searching the bays.</p><section class=\"secret\" id=\"secret-7Lbd7x6X0dmoWfjv\"><p><em>What triggered the lockdown? Who else is desperate to leave?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "ihU0AnTdpY6DU0GI": {
+      "type": "countdown",
+      "_id": "ihU0AnTdpY6DU0GI",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Lockdown",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!j9BZDYsaonUJehQZ.vctVZiVUx94Xaq3N"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Spaceport Docking Bay",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/spaceport-docking-bay.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!j9BZDYsaonUJehQZ",
+ "effects": []
+}

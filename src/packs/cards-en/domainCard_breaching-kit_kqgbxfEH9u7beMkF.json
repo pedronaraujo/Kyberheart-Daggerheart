@@ -2,7 +2,7 @@
  "_id": "kqgbxfEH9u7beMkF",
  "name": "Breaching Kit",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/breaching-kit.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 202000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Plasma Cutter",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/breaching-kit.webp",
     "range": "close",
     "target": {
      "type": "any",
@@ -80,7 +80,7 @@
      "consumeOnSuccess": false
     },
     "name": "Master Override",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/breaching-kit.webp",
     "range": "close",
     "target": {
      "type": "any",

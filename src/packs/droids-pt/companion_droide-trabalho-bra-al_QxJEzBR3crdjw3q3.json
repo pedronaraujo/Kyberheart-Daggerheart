@@ -1,0 +1,146 @@
+{
+ "_id": "QxJEzBR3crdjw3q3",
+ "name": "Droide Trabalho Braçal",
+ "type": "companion",
+ "img": "modules/kyberheart-daggerheart/assets/art/droids/labor.webp",
+ "folder": "AytS8gXMjeBf8N3t",
+ "sort": 600,
+ "system": {
+  "partner": null,
+  "evasion": 9,
+  "resources": {
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {
+   "uSLem052eqEADv6E": {
+    "name": "Carga Pesada",
+    "value": 2,
+    "description": "",
+    "core": true
+   },
+   "mEWSjZ1BBhTQ5yQc": {
+    "name": "Manutenção de Casco",
+    "value": 2,
+    "description": "",
+    "core": true
+   }
+  },
+  "attack": {
+   "name": "Maçarico de Solda",
+   "img": "modules/kyberheart-daggerheart/assets/art/droids/labor.webp",
+   "_id": "9Rtmaxx4GZ3u2eoA",
+   "systemPath": "attack",
+   "chatDisplay": false,
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": null
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   }
+  }
+ },
+ "items": [],
+ "prototypeToken": {
+  "name": "Trabalho Braçal",
+  "displayName": 30,
+  "actorLink": true,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/droids/labor.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/droids/labor.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "droidc": {
+    "frame": "labor",
+    "frameName": "Trabalho Braçal",
+    "feature": "Levantador de Peso",
+    "text": "O dado de Ajuda dele é um d8 em Testes de Força, e ele consegue carregar um item grande ou um aliado inconsciente.",
+    "upgrades": [],
+    "quirk": ""
+   }
+  },
+  "core": {
+   "sheetClass": "kyberheart-daggerheart.KyberheartDroidSheet"
+  }
+ },
+ "_key": "!actors!QxJEzBR3crdjw3q3",
+ "effects": []
+}

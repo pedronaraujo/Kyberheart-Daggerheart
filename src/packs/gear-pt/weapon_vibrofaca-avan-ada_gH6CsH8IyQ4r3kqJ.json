@@ -2,7 +2,7 @@
  "_id": "gH6CsH8IyQ4r3kqJ",
  "name": "Vibrofaca Avançada",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibroknife.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 19500,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibroknife.webp",
    "_id": "dhyg3wHTgjxGpb8u",
    "baseAction": true,
    "systemPath": "attack",

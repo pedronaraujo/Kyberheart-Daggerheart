@@ -2,7 +2,7 @@
  "_id": "Fe1Mz0QiVZBXvKq0",
  "name": "Cassetete Aprimorado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/truncheon.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 6900,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/truncheon.webp",
    "_id": "owcnrutb1v4pwtMt",
    "baseAction": true,
    "systemPath": "attack",

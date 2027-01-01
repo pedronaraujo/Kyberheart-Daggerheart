@@ -2,7 +2,7 @@
  "_id": "177W6ICnwCirmgVc",
  "name": "Vibrodagger",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibrodagger.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 8800,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibrodagger.webp",
    "_id": "EXVH0Ao10iPb1xyx",
    "baseAction": true,
    "systemPath": "attack",

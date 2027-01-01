@@ -2,7 +2,7 @@
  "_id": "KFXIixURDAxuwxGv",
  "name": "Bem Blindado",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/armored-up.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 173000,
  "system": {
@@ -49,7 +49,7 @@
     "conditionals": []
    },
    "_id": "YEaR80b4HdtTrIcG",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/armored-up.webp",
    "disabled": false,
    "duration": {
     "value": null,

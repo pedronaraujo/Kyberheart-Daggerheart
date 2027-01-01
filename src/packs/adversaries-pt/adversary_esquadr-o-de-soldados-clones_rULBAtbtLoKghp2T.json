@@ -1,0 +1,313 @@
+{
+ "_id": "rULBAtbtLoKghp2T",
+ "name": "Esquadrão de Soldados Clones",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-trooper-squad.webp",
+ "folder": "wuZY62djJgM6zOma",
+ "sort": 2700,
+ "system": {
+  "description": "<p>Soldados clones rasos do Grande Exército, avançando em esquadrões de armadura branca e atirando como um só.</p><p><em>Visto em: Attack of the Clones · Revenge of the Sith</em></p>",
+  "motivesAndTactics": "Avançar em esquadrões, atirar e avançar, cumprir ordens, nunca romper",
+  "type": "minion",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 10,
+  "notes": "",
+  "damageThresholds": {
+   "major": 0,
+   "severe": 0
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 1
+   },
+   "stress": {
+    "value": 0,
+    "max": 1
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Rifle Blaster DC-15A",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-trooper-squad.webp",
+   "_id": "9PfAS5Tu6evcGdwo",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": true,
+       "formula": "2"
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": null
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 144,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Lacaio (3)",
+   "type": "feature",
+   "_id": "FuqURD6P59ol97RD",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-trooper-squad.webp",
+   "system": {
+    "description": "<p>O Soldado Clone é derrotado quando sofre qualquer dano. Para cada 3 de dano que um PJ causar ao Soldado Clone, derrote um Lacaio adicional dentro do alcance contra o qual o ataque teria sucesso.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!rULBAtbtLoKghp2T.FuqURD6P59ol97RD"
+  },
+  {
+   "name": "Ataque em Grupo",
+   "type": "feature",
+   "_id": "s36U7ETkjD9lstAZ",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-trooper-squad.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para escolher um alvo e dar o holofote a todos os membros do Esquadrão de Soldados Clones em alcance Distante dele. Esses Lacaios fazem uma única rolagem de ataque em conjunto. Em um sucesso, eles causam 2 de dano físico cada. Some esse dano.</p>",
+    "resource": null,
+    "actions": {
+     "gfxPVkDeEz89Tj2T": {
+      "type": "attack",
+      "_id": "gfxPVkDeEz89Tj2T",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-trooper-squad.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": true,
+          "formula": "2"
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d6",
+         "bonus": null
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false,
+        "groupAttack": "far"
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!rULBAtbtLoKghp2T.s36U7ETkjD9lstAZ"
+  },
+  {
+   "name": "Atirar e Avançar",
+   "type": "feature",
+   "_id": "tQfwEYewlb62Bjhe",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-trooper-squad.webp",
+   "system": {
+    "description": "<p>Quando o esquadrão fizer um Ataque em Grupo, cada membro pode primeiro se mover em alcance Próximo.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!rULBAtbtLoKghp2T.tQfwEYewlb62Bjhe"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Esquadrão de Soldados Clones",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/clone-trooper-squad.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/clone-trooper-squad.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "Attack of the Clones · Revenge of the Sith"
+  }
+ },
+ "_key": "!actors!rULBAtbtLoKghp2T",
+ "effects": []
+}

@@ -2,7 +2,7 @@
  "_id": "ArZ2MZFYzF6UpxZE",
  "name": "Implante Sensorial",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/sensory-implant.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 4300,
  "system": {
@@ -21,7 +21,7 @@
  "effects": [
   {
    "name": "Implante Sensorial",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/sensory-implant.webp",
    "_id": "gKa9ODEldVMEWeXG",
    "type": "base",
    "system": {

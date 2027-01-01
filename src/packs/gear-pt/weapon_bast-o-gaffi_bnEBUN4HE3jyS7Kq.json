@@ -2,7 +2,7 @@
  "_id": "bnEBUN4HE3jyS7Kq",
  "name": "Bastão Gaffi",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/gaffi-stick.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 6000,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/gaffi-stick.webp",
    "_id": "cVKRxJC3hJHT7gwZ",
    "baseAction": true,
    "systemPath": "attack",

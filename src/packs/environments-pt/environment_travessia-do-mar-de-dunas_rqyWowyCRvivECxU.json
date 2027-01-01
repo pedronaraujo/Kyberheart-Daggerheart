@@ -1,0 +1,270 @@
+{
+ "_id": "rqyWowyCRvivECxU",
+ "name": "Travessia do Mar de Dunas",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 200,
+ "system": {
+  "potentialAdversaries": {
+   "tyfbnTXYUy9laNbm": {
+    "label": "Povo da Areia",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.dY6zSObDLdSxWE3t",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.hfUi3mO3VpIqdQBG"
+    ]
+   },
+   "uzXFeWcPcJLh4tqP": {
+    "label": "Catadores",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.9WqYMccCBoZj3lLP"
+    ]
+   }
+  },
+  "notes": "<p>Povo da Areia (Saqueador Tusken, Franco-Atirador Tusken, Matilha de Massiffs), Catadores (Clã Catador Jawa)</p>",
+  "difficulty": 11,
+  "tier": 1,
+  "description": "<p>Um deserto sem fim sob sóis escaldantes, onde água é vida e a areia esconde velhos destroços.</p>",
+  "type": "traversal",
+  "impulses": "Assar, soterrar, desgastar os despreparados",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 169,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Suprimento de Água",
+   "type": "feature",
+   "_id": "dK6ihI5jkqB3Rhrn",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+   "system": {
+    "description": "<p>Quando a travessia começar, coloque neste bloco de estatísticas uma quantidade de marcadores igual a 1 + o número de PJs. Remova um ao fim de cada descanso e sempre que um PJ falhar em um teste para se orientar nas dunas. Quando um marcador precisar ser removido e não restar nenhum, cada PJ marca um Ponto de Vida e um Estresse. Um PJ pode usar um movimento de descanso para procurar água (uma fazenda de umidade, uma cisterna, um vaporizador) e adiciona um marcador em um sucesso num Teste de Instinto ou Conhecimento.</p><section class=\"secret\" id=\"secret-eCUVoujfhddq75vP\"><p><em>Quem está carregando a água? O que essa pessoa trocaria por mais um cantil?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!rqyWowyCRvivECxU.dK6ihI5jkqB3Rhrn"
+  },
+  {
+   "name": "Dunas Móveis",
+   "type": "feature",
+   "_id": "zLGVjAeGrPDzApSO",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+   "system": {
+    "description": "<p>Orientar-se nas dunas exige um Teste de Instinto ou Conhecimento. Em uma falha, o grupo se perde e a jornada demora muito mais.</p><section class=\"secret\" id=\"secret-s0CMlNRENT0FbwQk\"><p><em>Que marco eles usam para se guiar? Que silhueta familiar no horizonte se revela errada?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!rqyWowyCRvivECxU.zLGVjAeGrPDzApSO"
+  },
+  {
+   "name": "Destroços na Areia",
+   "type": "feature",
+   "_id": "UxH6xA3wjHzjwjfn",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+   "system": {
+    "description": "<p>Um PJ que vasculhe um destroço semienterrado com um sucesso num Teste de Instinto ou Conhecimento encontra material aproveitável: role na tabela de Espólios na raridade Comum.</p><section class=\"secret\" id=\"secret-qTOZ3fpcsw0NQX8I\"><p><em>Que nave era esta? O que mais está abrigado lá dentro?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!rqyWowyCRvivECxU.UxH6xA3wjHzjwjfn"
+  },
+  {
+   "name": "Saqueadores na Crista",
+   "type": "feature",
+   "_id": "NGh3GNBUyQeOOwr1",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+   "system": {
+    "description": "<p>Revele o Povo da Areia observando o grupo de uma crista em alcance Distante.</p><section class=\"secret\" id=\"secret-meImCLgRFdADzoGy\"><p><em>O que eles querem? Que sinal mostra aos PJs que eles foram avistados?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!rqyWowyCRvivECxU.NGh3GNBUyQeOOwr1"
+  },
+  {
+   "name": "Tempestade de Areia",
+   "type": "feature",
+   "_id": "HaAOKa755wHtvCF7",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Ataques à distância além do alcance Próximo têm desvantagem, e cada PJ pego em campo aberto precisa ter sucesso em um Teste de Reação de Agilidade ou Força ou sofrer <strong>1d6+2</strong> de dano físico.</p><section class=\"secret\" id=\"secret-xrenSjLDQaHbz38Y\"><p><em>Onde o grupo pode se abrigar? O que a tempestade revela quando passa?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "EfRexCrbDPR6iyx6": {
+      "type": "attack",
+      "_id": "EfRexCrbDPR6iyx6",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d6",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 11,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!rqyWowyCRvivECxU.HaAOKa755wHtvCF7"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Travessia do Mar de Dunas",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/dune-sea-crossing.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!rqyWowyCRvivECxU",
+ "effects": []
+}

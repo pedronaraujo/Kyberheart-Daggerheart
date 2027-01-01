@@ -2,7 +2,7 @@
  "_id": "muAKk6UWzTdq1xi4",
  "name": "Ryyk Blade",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/ryyk-blade.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 23700,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/ryyk-blade.webp",
    "_id": "Zlxe0aC5lU40nytn",
    "baseAction": true,
    "systemPath": "attack",

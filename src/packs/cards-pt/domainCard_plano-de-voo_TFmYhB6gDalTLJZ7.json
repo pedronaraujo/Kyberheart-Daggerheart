@@ -11,7 +11,37 @@
   "recallCost": 1,
   "level": 1,
   "type": "ability",
-  "actions": {},
+  "actions": {
+   "S5UYFwDwMOnI3g9m": {
+    "type": "effect",
+    "_id": "S5UYFwDwMOnI3g9m",
+    "systemPath": "actions",
+    "description": "",
+    "chatDisplay": true,
+    "actionType": "action",
+    "cost": [],
+    "uses": {
+     "value": null,
+     "max": "",
+     "recovery": null,
+     "consumeOnSuccess": false
+    },
+    "name": "Colocar ou Gastar Marcador",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/flight-plan.webp",
+    "range": "",
+    "target": {
+     "type": "self",
+     "amount": null
+    },
+    "effects": [],
+    "baseAction": false,
+    "originItem": {
+     "type": "itemCollection"
+    },
+    "triggers": [],
+    "areas": []
+   }
+  },
   "attribution": {
    "source": "Kyberheart",
    "page": 57,

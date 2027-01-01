@@ -1,0 +1,378 @@
+{
+ "_id": "xOp9To27NEAHpClF",
+ "name": "Reek",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
+ "folder": "phvZn34harWuKggN",
+ "sort": 7800,
+ "system": {
+  "description": "<p>A three-horned, thick-skinned herbivore turned killer by starvation in the Geonosian arena.</p><p><em>Seen in: Attack of the Clones</em></p>",
+  "motivesAndTactics": "Charge, gore, trample, fixate on one foe",
+  "type": "standard",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 13,
+  "notes": "",
+  "damageThresholds": {
+   "major": 10,
+   "severe": 20
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 6
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Horns",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
+   "_id": "l0AqcbICNgISXwwT",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 157,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Thick Hide",
+   "type": "feature",
+   "_id": "hIzTnK33CVo75Jkv",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
+   "system": {
+    "description": "<p>When the Reek takes physical damage, reduce it by 2.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Thick Hide",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
+     "_id": "ZF1xPkJNOl5t8O8M",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "key": "system.resistance.physical.reduction",
+        "type": "add",
+        "value": 2,
+        "priority": null,
+        "phase": "initial"
+       }
+      ],
+      "duration": {
+       "description": "",
+       "type": ""
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!xOp9To27NEAHpClF.hIzTnK33CVo75Jkv.ZF1xPkJNOl5t8O8M"
+    }
+   ],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!xOp9To27NEAHpClF.hIzTnK33CVo75Jkv"
+  },
+  {
+   "name": "Can Be Ridden",
+   "type": "feature",
+   "_id": "CrtrWWIXtRONyyq2",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
+   "system": {
+    "description": "<p>A PC who climbs onto the Reek and succeeds on an Instinct Roll (15) calms it and rides it until it next marks a Hit Point. While riding, they can use an action to have it use Gore Charge against targets they choose. You roll its attacks.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!xOp9To27NEAHpClF.CrtrWWIXtRONyyq2"
+  },
+  {
+   "name": "Gore Charge",
+   "type": "feature",
+   "_id": "PeBR0qgwjcAKrg50",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
+   "system": {
+    "description": "<p><strong>Mark a Stress</strong> to charge in a straight line to a point within Close range, making an attack against every target in its path. Targets the Reek succeeds against take <strong>2d10+3</strong> physical damage and are knocked back to Close range.</p>",
+    "resource": null,
+    "actions": {
+     "QfwqLx6DsIR6fYFe": {
+      "type": "attack",
+      "_id": "QfwqLx6DsIR6fYFe",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d10",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!xOp9To27NEAHpClF.PeBR0qgwjcAKrg50"
+  },
+  {
+   "name": "Fixated",
+   "type": "feature",
+   "_id": "hCzDxCCgz7yjb8QQ",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/reek.webp",
+   "system": {
+    "description": "<p>When a PC damages the Reek, it can choose that PC as its fixation. Its attacks against them have advantage until the fixation changes.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!xOp9To27NEAHpClF.hCzDxCCgz7yjb8QQ"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Reek",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/reek.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/reek.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "Attack of the Clones"
+  }
+ },
+ "_key": "!actors!xOp9To27NEAHpClF",
+ "effects": []
+}

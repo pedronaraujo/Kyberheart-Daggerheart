@@ -2,7 +2,7 @@
  "_id": "0BhScUYBWjBKDitN",
  "name": "Fast on the Draw",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/gunslinger.webp",
  "folder": "tKmqUlv9kG6gFOvp",
  "sort": 120,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/gunslinger.webp",
     "range": "",
     "target": {
      "type": "any",

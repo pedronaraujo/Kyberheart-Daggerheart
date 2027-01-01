@@ -1,0 +1,293 @@
+{
+ "_id": "AHJ1gtP8xwNJFui8",
+ "name": "Caça Estelar N-1",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/n-1-starfighter.webp",
+ "folder": "iRHXX4MrUXNllFf4",
+ "sort": 600,
+ "system": {
+  "description": "<p>Um caça estelar N-1 de Naboo, cromado, das Forças de Segurança Reais, esguio e veloz, com um astromecânico viajando atrás da cabine.</p><p><em>Visto em: The Phantom Menace · The Mandalorian</em></p>",
+  "motivesAndTactics": "Defender Naboo, escoltar, atacar a nave de comando",
+  "type": "standard",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 6,
+   "severe": 11
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 3
+   },
+   "stress": {
+    "value": 0,
+    "max": 2
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Canhões Blaster Duplos",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/n-1-starfighter.webp",
+   "_id": "6HcVa7z22uOjhe2a",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 161,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Escudo Defletor",
+   "type": "feature",
+   "_id": "77DkEhC5Q2mwGCDi",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/n-1-starfighter.webp",
+   "system": {
+    "description": "<p>Na primeira vez em cada cena que o N-1 for marcar Pontos de Vida, reduza a gravidade em um limiar.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!AHJ1gtP8xwNJFui8.77DkEhC5Q2mwGCDi"
+  },
+  {
+   "name": "Torpedos de Prótons",
+   "type": "feature",
+   "_id": "qpYuL0dzt2sn3ad3",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/n-1-starfighter.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Faça um ataque contra uma nave em alcance Distante. Em um sucesso, cause <strong>1d12+4</strong> de dano físico.</p>",
+    "resource": null,
+    "actions": {
+     "xxNRvEP4SQtpahPh": {
+      "type": "attack",
+      "_id": "xxNRvEP4SQtpahPh",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/n-1-starfighter.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d12",
+         "bonus": 4
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!AHJ1gtP8xwNJFui8.qpYuL0dzt2sn3ad3"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Caça Estelar N-1",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/n-1-starfighter.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/n-1-starfighter.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 1,
+   "seenIn": "The Phantom Menace · The Mandalorian"
+  }
+ },
+ "_key": "!actors!AHJ1gtP8xwNJFui8",
+ "effects": []
+}

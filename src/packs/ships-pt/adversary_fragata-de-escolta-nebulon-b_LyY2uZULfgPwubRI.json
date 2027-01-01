@@ -1,0 +1,287 @@
+{
+ "_id": "LyY2uZULfgPwubRI",
+ "name": "Fragata de Escolta Nebulon-B",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
+ "folder": "HLc2ZJpEq8RAkTBS",
+ "sort": 3600,
+ "system": {
+  "description": "<p>Uma fragata de escolta de pescoço longo, construída para proteger comboios contra caças estelares, usada pela Rebelião e pela Nova República.</p><p><em>Visto em: The Empire Strikes Back · Rebels</em></p>",
+  "motivesAndTactics": "Proteger o comboio, abater caças, manter a linha",
+  "type": "standard",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 15,
+  "notes": "",
+  "damageThresholds": {
+   "major": 18,
+   "severe": 34
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 9
+   },
+   "stress": {
+    "value": 0,
+    "max": 5
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Turbolasers",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
+   "_id": "hgHkCxBVaKbsZzun",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 3,
+      "dice": "d10",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 167,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Cortina de Escolta",
+   "type": "feature",
+   "_id": "f4rGSSNde6EtpheS",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
+   "system": {
+    "description": "<p>Quando uma nave aliada em alcance Próximo for atacada, <strong>marque um Estresse</strong> para impor desvantagem ao ataque.</p>",
+    "resource": null,
+    "actions": {
+     "1srKDKsIoNcsRA4u": {
+      "type": "effect",
+      "_id": "1srKDKsIoNcsRA4u",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!LyY2uZULfgPwubRI.f4rGSSNde6EtpheS"
+  },
+  {
+   "name": "Complemento de Caças",
+   "type": "feature",
+   "_id": "0mgKEKuL8rXhCUDu",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
+   "system": {
+    "description": "<p>Uma vez por cena, <strong>gaste um Medo</strong> para trazer dois X-wings T-65B para a cena em alcance Distante.</p>",
+    "resource": null,
+    "actions": {
+     "ftPQ5HbXORuwhzkq": {
+      "type": "summon",
+      "_id": "ftPQ5HbXORuwhzkq",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/nebulon-b-escort-frigate.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-pt.Actor.VeRjQAMnQrKwUUBL",
+        "count": "2"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!LyY2uZULfgPwubRI.0mgKEKuL8rXhCUDu"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Fragata de Escolta Nebulon-B",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 4,
+  "height": 4,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/nebulon-b-escort-frigate.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/nebulon-b-escort-frigate.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 3,
+   "seenIn": "The Empire Strikes Back · Rebels"
+  }
+ },
+ "_key": "!actors!LyY2uZULfgPwubRI",
+ "effects": []
+}

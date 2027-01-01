@@ -1,0 +1,579 @@
+{
+ "_id": "Tf6W9WWAk85LiOY1",
+ "name": "Wampa",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
+ "folder": "phvZn34harWuKggN",
+ "sort": 7900,
+ "system": {
+  "description": "<p>A towering, white-furred predator of the ice fields that drags its prey back to its cave.</p><p><em>Seen in: The Empire Strikes Back</em></p>",
+  "motivesAndTactics": "Ambush, drag to the lair, feed, maul",
+  "type": "bruiser",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 14,
+  "notes": "",
+  "damageThresholds": {
+   "major": 14,
+   "severe": 28
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 7
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "BojZV0FhEZVCuDT0": {
+    "name": "Snow Camouflage",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Claws",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
+   "_id": "p8zDoN9wUMycRnfe",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d12",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 158,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Snow Hunter",
+   "type": "feature",
+   "_id": "Bz8WmC7ItNLuspoe",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
+   "system": {
+    "description": "<p>In snow, the Wampa is Hidden until it attacks.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!Tf6W9WWAk85LiOY1.Bz8WmC7ItNLuspoe"
+  },
+  {
+   "name": "Terrifying",
+   "type": "feature",
+   "_id": "SSfGjQ9AXvzDv6cs",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
+   "system": {
+    "description": "<p>When the Wampa makes a successful attack, all PCs within Close range lose a Hope and you gain a Fear.</p>",
+    "resource": null,
+    "actions": {
+     "8W7shbPfQiG2SKaO": {
+      "type": "damage",
+      "_id": "8W7shbPfQiG2SKaO",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Lose 1 Hope",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "hope": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "hope",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      }
+     },
+     "hAr7BXUNUZvaDUHa": {
+      "type": "healing",
+      "_id": "hAr7BXUNUZvaDUHa",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gain 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "fear": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "fear",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!Tf6W9WWAk85LiOY1.SSfGjQ9AXvzDv6cs"
+  },
+  {
+   "name": "Drag to the Lair",
+   "type": "feature",
+   "_id": "CDCSmHzEbM8Y0P3m",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
+   "system": {
+    "description": "<p>Make an attack against a target within Melee range. On a success, deal <strong>2d8+3</strong> physical damage. The target is Restrained until they break free with a successful Strength Roll (14), and the Wampa moves up to Far range away with them.</p>",
+    "resource": null,
+    "actions": {
+     "fUBtt2QuNKyedjdl": {
+      "type": "attack",
+      "_id": "fUBtt2QuNKyedjdl",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Attack",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
+      "range": "melee",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "7x2tMgXOkmMyyG6P",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Drag to the Lair",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
+     "_id": "7x2tMgXOkmMyyG6P",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "restrained"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!Tf6W9WWAk85LiOY1.CDCSmHzEbM8Y0P3m.7x2tMgXOkmMyyG6P"
+    }
+   ],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!Tf6W9WWAk85LiOY1.CDCSmHzEbM8Y0P3m"
+  },
+  {
+   "name": "Frenzy",
+   "type": "feature",
+   "_id": "MgulloTRQNAhIURb",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
+   "system": {
+    "description": "<p>When the Wampa marks Hit Points, <strong>mark a Stress</strong> to make a standard attack against the attacker if they’re within Melee range.</p>",
+    "resource": null,
+    "actions": {
+     "u2GKEBhZjDZ8a1BW": {
+      "type": "attack",
+      "_id": "u2GKEBhZjDZ8a1BW",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/wampa.webp",
+      "range": "melee",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d12",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!Tf6W9WWAk85LiOY1.MgulloTRQNAhIURb"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Wampa",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/wampa.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/wampa.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Empire Strikes Back"
+  }
+ },
+ "_key": "!actors!Tf6W9WWAk85LiOY1",
+ "effects": []
+}

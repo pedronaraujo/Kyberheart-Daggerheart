@@ -1,0 +1,422 @@
+{
+ "_id": "1iL0TiVhu5DozZrv",
+ "name": "Batedor Stormtrooper",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/scout-trooper.webp",
+ "folder": "uFs5EwQFHECPku7F",
+ "sort": 500,
+ "system": {
+  "description": "<p>Um soldado de armadura leve que patrulha a fronteira em uma moto speeder e ataca a partir de cobertura.</p><p><em>Visto em: Return of the Jedi · Rogue One · The Mandalorian</em></p>",
+  "motivesAndTactics": "Patrulhar, rastrear, reportar, atacar das sombras",
+  "type": "skulk",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 13,
+  "notes": "",
+  "damageThresholds": {
+   "major": 5,
+   "severe": 10
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "OiZZmAVKjKz4tHPZ": {
+    "name": "Reconhecimento",
+    "value": 3,
+    "description": ""
+   },
+   "DS3psRciBJwyY7RF": {
+    "name": "Furtividade",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Pistola Blaster de Batedor",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/scout-trooper.webp",
+   "_id": "t2GFi2xoL3cOQpP6",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "close",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 138,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Montado (Moto Speeder)",
+   "type": "feature",
+   "_id": "CYPAR7Bf7a7BalXp",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/scout-trooper.webp",
+   "system": {
+    "description": "<p>Enquanto estiver montado, o Batedor Stormtrooper pode se mover para qualquer lugar em alcance Muito Distante quando receber o holofote, e ataques contra ele a partir de alcance Distante ou além têm desvantagem. Quando o Batedor Stormtrooper é derrotado, sua moto speeder se espatifa.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!1iL0TiVhu5DozZrv.CYPAR7Bf7a7BalXp"
+  },
+  {
+   "name": "Do Nada",
+   "type": "feature",
+   "_id": "V7HagSsQ4PEcrj7W",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/scout-trooper.webp",
+   "system": {
+    "description": "<p>O Batedor Stormtrooper tem vantagem nos ataques enquanto estiver Escondido.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!1iL0TiVhu5DozZrv.V7HagSsQ4PEcrj7W"
+  },
+  {
+   "name": "Observador",
+   "type": "feature",
+   "_id": "RA7pW5cq7dLoCEKD",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/scout-trooper.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para marcar um alvo em alcance Distante para o esquadrão. O alvo fica temporariamente Vulnerável.</p>",
+    "resource": null,
+    "actions": {
+     "9LXeJ3b17V7DXE0v": {
+      "type": "effect",
+      "_id": "9LXeJ3b17V7DXE0v",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/scout-trooper.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "ZPWLFT0tCz7ScQzQ",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Observador",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/scout-trooper.webp",
+     "_id": "ZPWLFT0tCz7ScQzQ",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "vulnerable"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!1iL0TiVhu5DozZrv.RA7pW5cq7dLoCEKD.ZPWLFT0tCz7ScQzQ"
+    }
+   ],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!1iL0TiVhu5DozZrv.RA7pW5cq7dLoCEKD"
+  },
+  {
+   "name": "Reportar ao Comando",
+   "type": "feature",
+   "_id": "MGZnbscmziciDf5Z",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/scout-trooper.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para iniciar uma contagem regressiva de consequência (4); em 0, um Esquadrão de Stormtroopers, um Lacaio por PJ, chega em alcance Distante. Um PJ em uma moto speeder pode bloquear o sinal e encerrar a contagem regressiva com um sucesso em um Teste de Finesse ou Conhecimento (13).</p>",
+    "resource": null,
+    "actions": {
+     "6YFsYOUAuduCIZPz": {
+      "type": "countdown",
+      "_id": "6YFsYOUAuduCIZPz",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/scout-trooper.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Reportar ao Comando",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/adversaries/scout-trooper.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     },
+     "vUCR536qQN1LDGXR": {
+      "type": "summon",
+      "_id": "vUCR536qQN1LDGXR",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/scout-trooper.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uvucCPhw7GLdsg8Q",
+        "count": "@partySize"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!1iL0TiVhu5DozZrv.MGZnbscmziciDf5Z"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Batedor Stormtrooper",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/scout-trooper.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/scout-trooper.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "Return of the Jedi · Rogue One · The Mandalorian"
+  }
+ },
+ "_key": "!actors!1iL0TiVhu5DozZrv",
+ "effects": []
+}

@@ -2,7 +2,7 @@
  "_id": "ZiLdUEHbn9OhI0xu",
  "name": "Shock Shield",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/shock-shield.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 25700,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/shock-shield.webp",
    "_id": "3af0V6SM8eDtK0uz",
    "baseAction": true,
    "systemPath": "attack",

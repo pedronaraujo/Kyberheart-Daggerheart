@@ -2,7 +2,7 @@
  "_id": "CKjfJBq9xAR4CaHl",
  "name": "Rocket Launcher",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/rocket-launcher.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 18400,
  "system": {
@@ -75,7 +75,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/rocket-launcher.webp",
    "_id": "CWfParB1F92xZvdF",
    "baseAction": true,
    "systemPath": "attack",

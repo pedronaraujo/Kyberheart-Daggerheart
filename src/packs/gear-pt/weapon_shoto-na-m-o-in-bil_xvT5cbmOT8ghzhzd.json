@@ -2,7 +2,7 @@
  "_id": "xvT5cbmOT8ghzhzd",
  "name": "Shoto na Mão Inábil",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/off-hand-shoto.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 19700,
  "system": {
@@ -23,7 +23,7 @@
      "consumeOnSuccess": false
     },
     "name": "Sintonizar Cristal",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/off-hand-shoto.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -44,7 +44,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/off-hand-shoto.webp",
    "_id": "9429ycUikUUbP9cX",
    "baseAction": true,
    "systemPath": "attack",

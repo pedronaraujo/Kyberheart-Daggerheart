@@ -2,7 +2,7 @@
  "_id": "GP3DB9dnabv68o6Q",
  "name": "Arco Aprimorado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/bow.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 10500,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/bow.webp",
    "_id": "c9sgcUiGTVU6qxAM",
    "baseAction": true,
    "systemPath": "attack",

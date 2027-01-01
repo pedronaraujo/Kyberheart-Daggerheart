@@ -1,0 +1,334 @@
+{
+ "_id": "eSyGGIdlb85aly0M",
+ "name": "Nave de Ataque Droide HMP",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
+ "folder": "TyZy9BZcQUD0f9Vc",
+ "sort": 2200,
+ "system": {
+  "description": "<p>Uma pesada nave de ataque Separatista armada de mísseis que paira sobre os campos de batalha, transportando droides e fazendo chover fogo.</p><p><em>Visto em: Revenge of the Sith · The Clone Wars</em></p>",
+  "motivesAndTactics": "Bombardear, transportar droides, dominar o céu sobre o campo de batalha",
+  "type": "standard",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 13,
+  "notes": "",
+  "damageThresholds": {
+   "major": 12,
+   "severe": 24
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 7
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Canhões Laser",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
+   "_id": "8K0GA4BxsR6W75Wm",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d8",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 164,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Barragem de Mísseis",
+   "type": "feature",
+   "_id": "SFS2vwcbmmtdYCSk",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para fazer um ataque contra todas as naves, veículos e criaturas em alcance Muito Próximo de um ponto em alcance Distante. Em um sucesso, cause <strong>2d10+4</strong> de dano físico.</p>",
+    "resource": null,
+    "actions": {
+     "xeiewjd9iSYqzMPy": {
+      "type": "attack",
+      "_id": "xeiewjd9iSYqzMPy",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d10",
+         "bonus": 4
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!eSyGGIdlb85aly0M.SFS2vwcbmmtdYCSk"
+  },
+  {
+   "name": "Transportador de Droides",
+   "type": "feature",
+   "_id": "GNWHHG8vNGuq0JbO",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong>. Em uma cena que abranja ar e solo, um grupo de Droides de Batalha B1 (um Lacaio por PJ) se posiciona em alcance Próximo dos PJs.</p>",
+    "resource": null,
+    "actions": {
+     "eRmAw1K5rYQoUT0Y": {
+      "type": "summon",
+      "_id": "eRmAw1K5rYQoUT0Y",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/hmp-droid-gunship.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.Lsw0cZbCfenfwZzE",
+        "count": "@partySize"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!eSyGGIdlb85aly0M.GNWHHG8vNGuq0JbO"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Nave de Ataque Droide HMP",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/hmp-droid-gunship.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/hmp-droid-gunship.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 2,
+   "droid": true,
+   "seenIn": "Revenge of the Sith · The Clone Wars"
+  }
+ },
+ "_key": "!actors!eSyGGIdlb85aly0M",
+ "effects": []
+}

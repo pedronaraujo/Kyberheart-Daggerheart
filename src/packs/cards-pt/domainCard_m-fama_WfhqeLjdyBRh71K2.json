@@ -2,7 +2,7 @@
  "_id": "WfhqeLjdyBRh71K2",
  "name": "Má Fama",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/infamous.webp",
  "folder": "Wb30ImlrhBYo46Uv",
  "sort": 125000,
  "system": {
@@ -41,7 +41,7 @@
      "amount": null
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/infamous.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

@@ -2,7 +2,7 @@
  "_id": "tHSN75LG2hn05m6M",
  "name": "Bow",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/bow.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 10400,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/bow.webp",
    "_id": "REUZvY6UcoP8bQKB",
    "baseAction": true,
    "systemPath": "attack",

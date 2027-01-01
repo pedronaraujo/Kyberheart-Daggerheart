@@ -2,7 +2,7 @@
  "_id": "agZHccQbCkDx3C0w",
  "name": "Eletrovara Aprimorada",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/electropole.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 12900,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/electropole.webp",
    "_id": "bcUdAayXaues6mdQ",
    "baseAction": true,
    "systemPath": "attack",

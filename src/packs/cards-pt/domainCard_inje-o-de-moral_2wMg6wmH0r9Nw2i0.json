@@ -2,7 +2,7 @@
  "_id": "2wMg6wmH0r9Nw2i0",
  "name": "Injeção de Moral",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/morale-boost.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 27000,
  "system": {
@@ -51,7 +51,7 @@
      "useDefault": false
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/morale-boost.webp",
     "range": "veryClose",
     "baseAction": false,
     "originItem": {

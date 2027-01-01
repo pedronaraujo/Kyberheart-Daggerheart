@@ -2,7 +2,7 @@
  "_id": "9vmQEsjlERCFxlPH",
  "name": "Escudo Antimotim Avançado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/riot-shield.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 22700,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/riot-shield.webp",
    "_id": "nsJ3xu9nSJolNrM5",
    "baseAction": true,
    "systemPath": "attack",

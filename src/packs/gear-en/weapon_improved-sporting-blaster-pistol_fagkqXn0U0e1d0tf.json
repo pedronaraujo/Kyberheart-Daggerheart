@@ -2,7 +2,7 @@
  "_id": "fagkqXn0U0e1d0tf",
  "name": "Improved Sporting Blaster Pistol",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/sporting-blaster-pistol.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 11700,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/sporting-blaster-pistol.webp",
    "_id": "5YTlWnSyUFB2ehwL",
    "baseAction": true,
    "systemPath": "attack",

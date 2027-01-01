@@ -2,7 +2,7 @@
  "_id": "zkJXQJFOIaPIQodC",
  "name": "Legendary Curved-Hilt Lightsaber",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/curved-hilt-lightsaber.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 15500,
  "system": {
@@ -23,7 +23,7 @@
      "consumeOnSuccess": false
     },
     "name": "Attune Crystal",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/curved-hilt-lightsaber.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -44,7 +44,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/curved-hilt-lightsaber.webp",
    "_id": "GglThIjXcNgv06fv",
    "baseAction": true,
    "systemPath": "attack",

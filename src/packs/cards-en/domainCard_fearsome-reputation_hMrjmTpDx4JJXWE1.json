@@ -2,7 +2,7 @@
  "_id": "hMrjmTpDx4JJXWE1",
  "name": "Fearsome Reputation",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/fearsome-reputation.webp",
  "folder": "5ZsNnxr1bbEddDFG",
  "sort": 101000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Use",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/fearsome-reputation.webp",
     "range": "veryClose",
     "target": {
      "type": "any",

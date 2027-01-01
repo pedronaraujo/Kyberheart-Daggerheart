@@ -19,7 +19,11 @@
       }
     },
     "Sheet": {
-      "character": "Ficha Kyberheart"
+      "character": "Ficha Kyberheart",
+      "craft": "Nave ou Veículo Kyberheart",
+      "droid": "Droide Kyberheart",
+      "adversary": "Adversário Kyberheart",
+      "environment": "Ambiente Kyberheart"
     },
     "Aurebesh": {
       "title": "Tradutor de Aurebesh",
@@ -80,6 +84,894 @@
       "ok": "Sintonizar",
       "reveal": "O cristal brilha: {color}",
       "done": "{item}: {trait}, cristal {color}."
+    },
+    "Play": {
+      "noGM": "Isto precisa de um Mestre conectado.",
+      "noHope": "Esperança insuficiente.",
+      "noPC": "Nenhum personagem disponível.",
+      "noTarget": "Marque um alvo antes (tecla T).",
+      "who": "Quem age?",
+      "ok": "Confirmar",
+      "out": {
+        "crit": "sucesso crítico",
+        "sh": "sucesso com Esperança",
+        "sf": "sucesso com Medo",
+        "fh": "falha com Esperança",
+        "ff": "falha com Medo"
+      }
+    },
+    "Act": {
+      "evasive": {
+        "name": "Ação Evasiva",
+        "rule": "Agilidade. +2 de Evasão até um ataque ter sucesso ou a cena acabar. Não acumula.",
+        "text": "A Evasão sobe 2 até um ataque ter sucesso ou a cena acabar.",
+        "fail": "O inimigo mantém você na mira."
+      },
+      "tail": {
+        "name": "Colar na Cauda",
+        "rule": "Agilidade contra o alvo. Chegue ao alcance Muito Próximo; ele fica Vulnerável.",
+        "text": "Você chega ao alcance Muito Próximo e trava a mira: o alvo fica Vulnerável temporariamente.",
+        "fail": "O alvo escapa da sua mira."
+      },
+      "shake": {
+        "name": "Despistar",
+        "rule": "Agilidade. Remova uma trava de mira ou Vulnerável e afaste-se até um alcance.",
+        "text": "A trava de mira se rompe e você se afasta até um alcance.",
+        "fail": "Eles continuam atrás de você."
+      },
+      "afterburn": {
+        "name": "Pós-Combustão",
+        "rule": "Marque 1 Estresse. Mova-se para qualquer ponto em alcance Distante, sem rolar.",
+        "text": "Ela dispara para qualquer ponto em alcance Distante.",
+        "fail": ""
+      },
+      "strafe": {
+        "name": "Rasante",
+        "rule": "Marque 1 Estresse. Ataque até dois alvos em alcance Muito Próximo um do outro.",
+        "text": "Dispare uma arma contra até dois alvos em alcance Muito Próximo um do outro. Role o dano uma vez para os dois.",
+        "fail": ""
+      },
+      "ram": {
+        "name": "Abalroar",
+        "rule": "Agilidade contra o alvo. Proficiência em d10 + 4 (+3 por patamar). Você marca 1 Casco, ou 2 na falha.",
+        "text": "Você bate em cheio no alvo. Seu veículo marca 1 Casco.",
+        "fail": "Você erra e raspa o casco: marque 2 Cascos."
+      },
+      "slip": {
+        "name": "Escapar pelas Brechas",
+        "rule": "Agilidade contra a Dificuldade do patamar. Passe por um perigo; perseguidores reagem ou marcam Estresse.",
+        "text": "Você passa ileso. Cada perseguidor precisa ter sucesso num Teste de Reação de Agilidade contra o seu resultado ou marca um Estresse.",
+        "fail": "O perigo alcança você."
+      },
+      "draw": {
+        "name": "Atrair Fogo",
+        "rule": "Gaste 1 Esperança. Ataques contra um aliado em alcance Próximo passam a mirar você.",
+        "text": "Ataques inimigos contra um aliado em alcance Próximo miram este veículo, até um ter sucesso ou a cena acabar.",
+        "fail": ""
+      },
+      "dock": {
+        "name": "Acoplar",
+        "rule": "Agilidade contra o alvo. Só cargueiros e naves capitais. Ele fica Imobilizado e a abordagem começa.",
+        "text": "As travas se fecham: o alvo fica Imobilizado. A abordagem começa.",
+        "fail": "As travas escorregam pelo casco."
+      },
+      "rundown": {
+        "name": "Atropelar",
+        "rule": "Marque 1 Estresse. Agilidade contra cada criatura em linha: 1d10+3 (+3 por patamar) e Vulnerável.",
+        "text": "Você passa por cima. O alvo fica Vulnerável temporariamente.",
+        "fail": "Eles saltam para fora do caminho."
+      },
+      "bootleg": {
+        "name": "Cavalo de Pau",
+        "rule": "Agilidade. Perseguidores em alcance Próximo reagem ou passam direto até o alcance Distante.",
+        "text": "Cada perseguidor em alcance Próximo precisa ter sucesso num Teste de Reação de Agilidade contra o seu resultado ou passa direto até o alcance Distante. Seus artilheiros têm vantagem no próximo ataque contra ele.",
+        "fail": "Você perde velocidade na curva."
+      },
+      "pointdef": {
+        "name": "Defesa de Ponto",
+        "rule": "Gaste 1 Esperança. Teste de Reação de Agilidade contra o resultado do ataque do míssil.",
+        "text": "O míssil é abatido.",
+        "fail": "O míssil passa."
+      },
+      "plot": {
+        "name": "Traçar Rota",
+        "rule": "Conhecimento ou Instinto. Trace uma rota pelo hiperespaço.",
+        "text": "",
+        "fail": ""
+      },
+      "scan": {
+        "name": "Escanear",
+        "rule": "Instinto contra o alvo. Faça uma pergunta ao Mestre sobre ele, ou duas com Esperança.",
+        "text": "Faça ao Mestre uma pergunta sobre a nave, como limiares, pontos fracos ou próximo movimento. Duas, se rolou com Esperança.",
+        "fail": "Só estática."
+      },
+      "targeting": {
+        "name": "Dados de Mira",
+        "rule": "Conhecimento contra o alvo. Ele não pode ficar Escondido e suas armas alcançam um alcance a mais.",
+        "text": "Até o fim da cena, o alvo não pode ficar Escondido da sua nave, e suas armas o atacam a um alcance a mais.",
+        "fail": "A solução de tiro não se sustenta."
+      },
+      "repair": {
+        "name": "Reparar Sistemas",
+        "rule": "Conhecimento contra a Dificuldade do patamar. Limpe 1 Estresse da nave, ou 2 com Esperança.",
+        "text": "A nave limpa um Estresse, ou 2 com Esperança.",
+        "fail": "Algo entra em curto: a nave marca um Estresse."
+      },
+      "reroute": {
+        "name": "Redirecionar Energia",
+        "rule": "Conhecimento contra a Dificuldade do patamar. Marque 1 Estresse da nave para limpar um Espaço de Escudo, ou restaure um Sistema Crítico pela cena.",
+        "text": "A energia flui para onde você precisa.",
+        "fail": "Os condutos não respondem."
+      },
+      "overload": {
+        "name": "Sobrecarregar",
+        "rule": "Marque 1 Estresse da nave. O Piloto ou um Artilheiro tem vantagem na próxima rolagem.",
+        "text": "O Piloto ou um Artilheiro tem vantagem na próxima rolagem.",
+        "fail": ""
+      },
+      "hail": {
+        "name": "Contatar",
+        "rule": "Presença. Converse, blefe ou negocie com outra nave.",
+        "text": "Eles estão ouvindo.",
+        "fail": "Eles não caem nessa."
+      },
+      "jam": {
+        "name": "Bloquear Sinais",
+        "rule": "Conhecimento contra o alvo. Desvantagem no próximo ataque dele; sem reforços.",
+        "text": "A nave inimiga tem desvantagem na próxima rolagem de ataque e não pode pedir reforços até vencer o bloqueio.",
+        "fail": "Eles atravessam o ruído."
+      },
+      "coordinate": {
+        "name": "Coordenar",
+        "rule": "Gaste 1 Esperança. Ajude um Aliado em qualquer ação da nave, rolando um d8.",
+        "text": "Ajude um Aliado em qualquer ação da nave, rolando um d8 como dado de vantagem.",
+        "fail": ""
+      }
+    },
+    "St": {
+      "pilot": "Piloto",
+      "driver": "Condutor",
+      "rider": "Cavaleiro",
+      "gunner": "Artilheiro",
+      "tailgunner": "Artilheiro de Cauda",
+      "navigator": "Navegador",
+      "engineer": "Engenheiro",
+      "comms": "Comunicações",
+      "fires": "também atira",
+      "empty": "Vazio",
+      "improvised": "Sem posto",
+      "improvisedTip": "Qualquer um a bordo pode tentar, algumas com desvantagem."
+    },
+    "Sys": {
+      "engines": "Motores",
+      "drive": "Propulsão",
+      "weapons": "Armas",
+      "shields": "Escudos",
+      "sensors": "Sensores",
+      "life": "Suporte de Vida",
+      "hyperdrive": "Hiperpropulsor",
+      "controls": "Controles"
+    },
+    "SysFx": {
+      "engines": "A nave não se move além do alcance Muito Próximo.",
+      "drive": "O veículo não se move além do alcance Muito Próximo.",
+      "weapons": "Não pode atacar.",
+      "shields": "Não pode marcar Espaços de Escudo.",
+      "sensors": "Ações de Navegador e Comunicações têm desvantagem; em terra, ataques além do alcance Próximo.",
+      "life": "Comece uma contagem regressiva de consequência (4). No 0, o ar acaba.",
+      "hyperdrive": "A nave não pode saltar.",
+      "controls": "As manobras do condutor têm desvantagem."
+    },
+    "Sev": {
+      "0": "nenhum",
+      "1": "Menor",
+      "2": "Maior",
+      "3": "Severo"
+    },
+    "Scale": {
+      "0": "Pessoal",
+      "1": "Caça",
+      "2": "Cargueiro",
+      "3": "Capital",
+      "tip": "A escala muda a severidade do dano entre naves de tamanhos diferentes. Ela é aplicada por você."
+    },
+    "Speed": {
+      "slow": "Lenta",
+      "standard": "Padrão",
+      "fast": "Rápida",
+      "blazing": "Fulminante"
+    },
+    "SpeedFx": {
+      "ship": {
+        "slow": "Desvantagem para escapar de uma nave mais rápida ou alcançá-la.",
+        "standard": "Sem modificador.",
+        "fast": "Vantagem para escapar de uma nave mais lenta ou alcançá-la.",
+        "blazing": "Como Rápida, e se move um alcance a mais."
+      },
+      "ground": {
+        "slow": "Move-se em alcance Próximo.",
+        "standard": "Move-se em alcance Distante.",
+        "fast": "Move-se em alcance Distante; vantagem contra veículos mais lentos em perseguições.",
+        "blazing": "Move-se em alcance Muito Distante; vantagem contra veículos mais lentos em perseguições."
+      }
+    },
+    "WFn": {
+      "ion": "Íon",
+      "powerful": "Poderosa",
+      "quick": "Ágil",
+      "splash": "Explosiva",
+      "rear": "Traseira",
+      "slow": "Rastreio Lento",
+      "screen": "Barreira",
+      "bomber": "Bombardeiro",
+      "tow": "Cabo de Reboque"
+    },
+    "WF": {
+      "ion": "Um droide, veículo ou nave atingido também marca um Estresse.",
+      "powerful": "Role um dado de dano a mais e descarte o menor.",
+      "quick": "Você pode marcar um Estresse do veículo para mirar outro inimigo ao alcance.",
+      "splash": "Com sucesso, você pode marcar um Estresse do veículo para causar metade do dano a cada outro inimigo em alcance Muito Próximo do alvo.",
+      "rear": "Vantagem em ataques contra uma nave em alcance Muito Próximo.",
+      "slow": "Ataques contra naves de escala Caça têm desvantagem.",
+      "screen": "Artilheiros têm vantagem em Defesa de Ponto.",
+      "bomber": "Ignora a penalidade de escala contra naves Capitais.",
+      "tow": "Com sucesso contra as pernas de um andador, o cabo o enrola. No próximo movimento, ele tropeça: 3 Pontos de Vida e Vulnerável até o fim da cena."
+    },
+    "Craft": {
+      "fire": "Disparar",
+      "weaponsDown": "As armas estão fora de operação.",
+      "empty": "Sem munição. Ela recarrega num descanso.",
+      "noStation": "Isto exige o posto certo.",
+      "nothing": "Nada a fazer aqui.",
+      "askResult": "Resultado do ataque do míssil",
+      "damage": "{n} de dano, ajustado pela escala.",
+      "clearShield": "Limpar 1 Espaço de Escudo (1 Estresse)",
+      "restore": "Restaurar {s}",
+      "tooSmall": "Armas pessoais normalmente não ferem uma nave.",
+      "scaleUp": "Atacante maior: dano {a} vira {b}.",
+      "scaleDown": "Atacante menor: dano {a} vira {b}.",
+      "ask": {
+        "shield": "Dano {s} chegando. Marcar um Espaço de Escudo para reduzir a {t}? ({n} livres)",
+        "armor": "Dano {s} chegando. Marcar um Espaço de Armadura para reduzir a {t}? ({n} livres)"
+      },
+      "used": {
+        "shield": "Os escudos absorvem parte do impacto.",
+        "armor": "A blindagem absorve parte do impacto."
+      },
+      "thrown": "Dano Severo num veículo aberto: cada ocupante precisa ter sucesso num Teste de Reação de Agilidade ({dc}) ou é arremessado e marca um Estresse.",
+      "mountOut": "A montaria marca o último Estresse: os cavaleiros são derrubados, e ela foge ou desaba até o próximo descanso longo.",
+      "critical": "Sistema Crítico",
+      "breakdown": "Pane",
+      "down": "fora de operação",
+      "working": "Funcionando. Clique para marcar como fora de operação.",
+      "tier": "Patamar",
+      "class": "Hiperpropulsor",
+      "noHyper": "Sem hiperpropulsor",
+      "ring": "Anel de acoplamento",
+      "open": "Aberto",
+      "enclosed": "Fechado",
+      "openTip": "Os ocupantes podem ser alvos diretos.",
+      "enclosedTip": "Os ataques precisam passar pelo veículo.",
+      "image": "Trocar imagem",
+      "evasion": "Evasão",
+      "hull": "Casco",
+      "stress": "Estresse",
+      "shields": "Escudos",
+      "armor": "Armadura",
+      "tab": {
+        "crew": "Tripulação e Armas",
+        "hull": "Estrutura e Reparos",
+        "notes": "Diário de Bordo"
+      },
+      "weapons": "Armas",
+      "unarmed": "Sem armas.",
+      "features": "Características",
+      "upgrades": "Melhorias",
+      "upPrice": {
+        "1": "2 punhados cada",
+        "2": "3 punhados cada",
+        "3": "1 bolsa cada",
+        "4": "3 bolsas cada"
+      },
+      "repairs": "Reparos e Reforma",
+      "notesPh": "De quem ela é no papel? O que a tripulação ainda deve? O que sempre quebra na pior hora?",
+      "noSlots": "Todos os espaços de melhoria estão ocupados. Instalar mesmo assim?"
+    },
+    "Wreck": {
+      "title": "{name}: último Casco",
+      "ship": "O piloto escolhe um movimento de morte da nave.",
+      "vehicle": "O condutor escolhe um movimento de colisão.",
+      "blaze": {
+        "name": "Chama de Glória",
+        "text": "Uma última ação, com sucesso crítico automático. Depois a nave é destruída; a tripulação escapa em cápsulas ou numa nave auxiliar, se a ficção permitir."
+      },
+      "crash": {
+        "name": "Pouso Forçado",
+        "ok": {
+          "ship": "A nave sobrevive, mas fica fora da cena até ser reparada num estaleiro.",
+          "vehicle": "Ele para arrastando e todos saem. Fica fora de ação até ser reparado."
+        },
+        "fail": {
+          "ship": "A tripulação sobrevive, mas a nave está perdida.",
+          "vehicle": "É destruído, e todos a bordo marcam um Ponto de Vida."
+        }
+      },
+      "risk": {
+        "name": "Arriscar Tudo",
+        "ok": "Ela aguenta e limpa {n} Cascos.",
+        "fail": {
+          "ship": "A nave é destruída.",
+          "vehicle": "É destruído, e todos a bordo marcam um Ponto de Vida."
+        },
+        "tie": "Um milagre: todo o Casco e o Estresse são limpos."
+      }
+    },
+    "Fix": {
+      "patch": {
+        "name": "Remendar",
+        "tip": "Descanso curto, exige Kit de Ferramentas: 1d4 + patamar em Estresse e Espaços de Escudo ou Armadura, ou conserte um sistema.",
+        "ask": "Distribua até {n}."
+      },
+      "or": "Ou conserte",
+      "overhaul": {
+        "name": "Revisão Geral",
+        "tip": "Descanso longo, exige Kit de Ferramentas: limpe todo o Estresse e os espaços, conserte todos os sistemas e limpe 1d4 Cascos."
+      },
+      "drydock": {
+        "name": "Estaleiro",
+        "tip": "Pague para limpar todo o Casco.",
+        "ask": "Limpar {h} Cascos por {c} cada?"
+      },
+      "garage": "Oficina",
+      "reload": {
+        "name": "Recarregar",
+        "tip": "Armas limitadas recarregam num descanso."
+      },
+      "refit": {
+        "name": "Reformar",
+        "tip": "Descanso longo num estaleiro ou oficina: suba para o próximo patamar.",
+        "ask": "Reformar para o Patamar {t}. Custo: {c}. Escolha um espaço:"
+      },
+      "maxTier": "Já está no Patamar 4.",
+      "cost": {
+        "1": "1 punhado",
+        "2": "2 punhados",
+        "3": "1 bolsa",
+        "4": "2 bolsas"
+      },
+      "refitCost": {
+        "2": "5 punhados",
+        "3": "3 bolsas",
+        "4": "1 baú"
+      }
+    },
+    "Jump": {
+      "title": "Salto ao Hiperespaço",
+      "route": "Rota",
+      "known": "Hiperrota conhecida",
+      "uncharted": "Inexplorada ou distante",
+      "dangerous": "Região perigosa",
+      "course": "Curso",
+      "normal": "Normal",
+      "slower": "Mais lento: vantagem, um passo a mais",
+      "faster": "Mais rápido: desvantagem, um passo a menos",
+      "trait": "Atributo (Instinto para rota já voada)",
+      "go": "Pisa fundo!",
+      "cant": "A nave não pode saltar: Imobilizada ou sem Hiperpropulsor.",
+      "t": {
+        "hour": "menos de uma hora",
+        "hours": "algumas horas",
+        "day": "cerca de um dia",
+        "days": "vários dias",
+        "weeks": "semanas"
+      },
+      "arrive": "Você chega aonde queria. Tempo de viagem: {t}.",
+      "class2": "Perseguidores com hiperpropulsor mais rápido chegam antes.",
+      "fear": "O Mestre escolhe: a nave marca um Estresse, a viagem leva um passo a mais ou alguém espera por vocês.",
+      "mis": "A nave marca um Estresse. Role na tabela de Salto Errado.",
+      "mis2": "A nave marca um Estresse. Role duas vezes na tabela de Salto Errado, e o Mestre escolhe um.",
+      "roll": "Rolar salto errado",
+      "intro": "Para usar a classe e o posto da sua nave, use Traçar Rota na ficha dela. Este aqui considera Classe 1.",
+      "time": "Tempo",
+      "tip": "O grupo pode fazer um descanso por viagem: curto se levar algumas horas, longo se levar um dia ou mais.",
+      "vacuum": "Exposição ao vácuo",
+      "vacuumText": "Contagem regressiva (3), ou (6) com Respirador. Ela só avança quando o PJ age. Quando acaba, ele marca um Ponto de Vida sempre que agir. Droides e armadura selada estão seguros."
+    },
+    "Up": {
+      "hull": {
+        "name": "Casco Reforçado",
+        "text": "+1 Casco."
+      },
+      "shield": {
+        "name": "Gerador de Escudo",
+        "text": "+1 Espaço de Escudo."
+      },
+      "engine": {
+        "name": "Motor Turbinado",
+        "text": "+1 de Evasão."
+      },
+      "weapon": {
+        "name": "Arma Aprimorada",
+        "text": "Aumente o dado de dano de uma arma em um tamanho, até d12."
+      },
+      "sensor": {
+        "name": "Conjunto de Sensores",
+        "text": "Vantagem em Escanear."
+      },
+      "pods": {
+        "name": "Cápsulas de Fuga",
+        "text": "A tripulação sempre sobrevive à destruição da nave."
+      },
+      "socket": {
+        "name": "Encaixe de Astromecânico",
+        "text": "Um companheiro droide pode ir junto e Ajudar."
+      },
+      "hyper": {
+        "name": "Hiperpropulsor Aprimorado",
+        "text": "Melhore a Classe do hiperpropulsor em um passo."
+      },
+      "smuggling": {
+        "name": "Compartimentos de Contrabando",
+        "text": "Achar a carga escondida exige um Teste de Finesse ou Instinto (16). Vantagem para esconder carga em inspeções."
+      }
+    },
+    "Ops": {
+      "title": "Operações",
+      "tab": {
+        "tracks": "Contagens",
+        "heat": "Calor",
+        "squad": "Esquadrão",
+        "jump": "Hiperespaço",
+        "jobs": "Trabalhos",
+        "kyber": "Kyber",
+        "tables": "Tabelas"
+      },
+      "trackName": "Nome (opcional)",
+      "start": "Começar",
+      "dc": "Dificuldade",
+      "roll": "Rolar",
+      "trait": "Atributo",
+      "adv": "Modificador",
+      "advantage": "Vantagem",
+      "disadvantage": "Desvantagem",
+      "buyTime": "Ganhar tempo",
+      "buyTimeTip": "Uma vez por PJ: distraia um oficial, envie um relatório falso, corte um relé. Com sucesso, Rastreio sobe 1.",
+      "complication": "Complicação (d6)",
+      "blind": "Saltar às cegas",
+      "noTracks": "Nenhuma contagem em curso.",
+      "session": "Começar a sessão",
+      "sessionTip": "O Mestre ganha Medo igual à metade do Calor, e os chamados do esquadrão voltam.",
+      "sessionFear": "O Calor persegue o grupo: o Mestre ganha {n} de Medo.",
+      "sessionCalm": "A trilha está fria. Nenhum Medo extra."
+    },
+    "Sec": {
+      "civilian": "Civil",
+      "commercial": "Comercial",
+      "imperial": "Imperial",
+      "secret": "Ultrassecreto"
+    },
+    "Track": {
+      "chase": {
+        "name": "Perseguição",
+        "a": "Escapar",
+        "b": "Pego",
+        "aEnd": "Vocês se livram, saltam ao hiperespaço ou somem entre as nuvens.",
+        "bEnd": "Vocês são encurralados, presos por raio trator ou abordados.",
+        "tip": "Manobras, Traçar Rota e Reparar Sistemas feitos na ficha da nave avançam isto sozinhos. Mais rápidos? Comece Escapar em 5. Mais lentos? Comece Pego em 3."
+      },
+      "ground": {
+        "name": "Perseguição Terrestre",
+        "a": "Escapar",
+        "b": "Pego",
+        "aEnd": "Vocês despistam os perseguidores.",
+        "bEnd": "Vocês são encurralados.",
+        "tip": "Manobras feitas na ficha do veículo avançam isto sozinhas. A pé conta como Lento."
+      },
+      "jump": {
+        "name": "Salto de Emergência",
+        "a": "Salto",
+        "b": "",
+        "aEnd": "A nave salta e chega aonde vocês queriam.",
+        "bEnd": "",
+        "tip": "Começa em 4, ou 6 perto de um planeta. Em 2 ou menos, dá para saltar às cegas: marque um Estresse e role um salto errado."
+      },
+      "slice": {
+        "name": "Invasão Profunda",
+        "a": "Acesso",
+        "b": "Rastreio",
+        "aEnd": "Você entrou. Escolha dois: controlar as portas; desligar câmeras, alarmes, torretas ou um gerador de escudo; baixar dados; plantar uma ordem ou registro falso; controlar um droide ou torreta; apagar os registros da tripulação (limpar 1 de Calor).",
+        "bEnd": "O sistema pega você e o expulsa. O Mestre escolhe: alarmes, segurança, uma sobrecarga (2 Estresses), dados apagados ou a invasão é rastreada até vocês (1 de Calor).",
+        "tip": "Sem uma Unidade de Invasão, as rolagens têm desvantagem. Um Pino de Computador dá vantagem uma vez.",
+        "knowledge": "invadir o sistema",
+        "finesse": "contornar o equipamento"
+      },
+      "hunt": {
+        "name": "Caçada",
+        "a": "Trilha",
+        "b": "Alertado",
+        "aEnd": "Vocês encontram o alvo, e ele não sabe. Escolham quando e onde. A primeira rolagem contra ele tem vantagem.",
+        "bEnd": "O alvo descobre que vocês vêm aí: ele foge, arma uma emboscada, contrata proteção ou um rival chega antes.",
+        "tip": "Cada tipo de pista vale uma vez por caçada. Um Rastreador de Alvo começa Trilha 1 abaixo.",
+        "agility": "seguir alguém próximo dele",
+        "strength": "pressionar quem deve um favor a ele",
+        "finesse": "revistar a casa ou a nave dele",
+        "instinct": "ler rastros e sinais",
+        "presence": "perguntar em cantinas e docas",
+        "knowledge": "conferir registros e relatórios"
+      },
+      "boarding": {
+        "name": "Abordagem",
+        "a": "Abordagem",
+        "b": "Soltar-se",
+        "aEnd": "Os atacantes passam pela escotilha. Use o ambiente Corredor de Abordagem.",
+        "bEnd": "A trava cede, e a nave pode se afastar.",
+        "tip": "Escrito para o grupo que aborda. Se vocês é que estão sendo abordados, troque os dois valores.",
+        "agility": "acompanhar ou girar a nave",
+        "strength": "arrombar ou escorar a escotilha",
+        "finesse": "cortar ou soldar a tranca",
+        "instinct": "achar o ponto fraco",
+        "presence": "exigir rendição ou animar a tripulação",
+        "knowledge": "invadir os controles ou sobrecarregar a trava"
+      },
+      "custom": {
+        "name": "Contagens Ligadas",
+        "a": "Progresso",
+        "b": "Consequência",
+        "aEnd": "O objetivo é alcançado.",
+        "bEnd": "A consequência chega.",
+        "tip": "As duas avançam com a mesma rolagem."
+      }
+    },
+    "Heat": {
+      "title": "Calor",
+      "use": "Usar Calor",
+      "off": "Esta mesa não está usando Calor.",
+      "pursuer": "O Perseguidor",
+      "pursuerPh": "O Império, um cartel Hutt…",
+      "coolN": "Frio.",
+      "wantedN": "Procurados.",
+      "huntedN": "Caçados.",
+      "cool": "Ninguém importante procura vocês ainda.",
+      "wanted": "O Perseguidor oferece recompensas. Postos de controle, patrulhas e informantes procuram vocês. Uma vez por sessão, quando um PJ rolar com Medo em público, o Mestre pode gastar um Medo para que encontrem vocês.",
+      "hunted": "Um caçador dedicado vem em pessoa. O Calor não cai até o grupo derrotá-lo, enganá-lo ou escapar de verdade; então cai para 3.",
+      "max": "O Calor já está em 6: o Mestre ganha um Medo.",
+      "locked": "O grupo está sendo Caçado. Ele derrotou, enganou ou escapou de verdade do caçador? O Calor cai para 3.",
+      "up": "{p} presta mais atenção em vocês.",
+      "down": "{p} perde um pouco a trilha.",
+      "g1": "+1 Provas, exposição ou falha com Medo",
+      "g2": "+2 Um grande golpe às claras",
+      "l1": "−1 Ficar na encolha, papéis novos, outro setor, registros apagados",
+      "l2": "−2 Despistar o Perseguidor",
+      "papers": "A tripulação tem papéis falsos (queimados na próxima vez que o Calor subir)",
+      "when": "Quando o Calor sobe?",
+      "whenText": "<ul><li>Testemunhas ou provas de um crime contra o Perseguidor.</li><li>Usar a Força ou um sabre de luz à vista dos agentes dele.</li><li>Usar nomes verdadeiros depois de Procurados.</li><li>Falhar com Medo ao evitar a atenção dele.</li><li>2 por um grande golpe às claras. Vários na mesma cena contam uma vez, pelo mais grave.</li></ul>"
+    },
+    "Squad": {
+      "title": "Esquadrão",
+      "use": "Um esquadrão luta com o grupo",
+      "off": "Nenhum esquadrão com o grupo.",
+      "name": "Nome do esquadrão",
+      "leader": "Líder",
+      "maxTip": "Espaços: número de PJs + patamar",
+      "tip": "Uma vez por cena, cada PJ pode marcar um Esquadrão para chamá-los.",
+      "usedUp": "Você já chamou o esquadrão nesta cena.",
+      "cover": {
+        "name": "Fogo de Cobertura",
+        "text": "Quando um adversário em alcance Distante atacar você ou um aliado, dê desvantagem ao ataque."
+      },
+      "hit": {
+        "name": "Levar o Golpe",
+        "text": "Marque 1 Ponto de Vida a menos num ataque. Um soldado entra na frente do disparo e cai ou fica gravemente ferido."
+      },
+      "lead": {
+        "name": "Sigam-me",
+        "text": "Ajude um Aliado sem gastar Esperança."
+      },
+      "order": "Dar uma ordem",
+      "orderTip": "Teste de Presença para mandar o esquadrão numa tarefa sem você.",
+      "out": {
+        "sh": "Eles cumprem.",
+        "sf": "Eles cumprem, mas marque um Esquadrão.",
+        "fh": "Eles são repelidos. Marque um Esquadrão.",
+        "ff": "Eles são repelidos. Marque 2 Esquadrões."
+      },
+      "broken": "O esquadrão está quebrado",
+      "brokenText": "Cada PJ marca um Estresse. Ninguém pode chamar o esquadrão até haver um espaço livre.",
+      "short": "Descanso curto: limpar 1",
+      "long": "Reforços: limpar tudo",
+      "scene": "Nova cena",
+      "clone": {
+        "name": "Soldados Clone",
+        "spec": "Fogo Concentrado",
+        "text": "Quando você tiver sucesso num ataque contra um alvo em alcance Distante, some {n}d6 à rolagem de dano."
+      },
+      "rebel": {
+        "name": "Soldados Rebeldes",
+        "spec": "Recuar",
+        "text": "Você e cada aliado em alcance Próximo podem se mover imediatamente a um ponto em alcance Próximo."
+      },
+      "gungan": {
+        "name": "Guerreiros Gungan",
+        "spec": "Erguer Escudos",
+        "text": "Até o fim do próximo turno do Mestre, ataques de além do alcance Próximo têm desvantagem contra você e aliados em alcance Muito Próximo."
+      },
+      "ewok": {
+        "name": "Guerreiros Ewok",
+        "spec": "Disparar Armadilha",
+        "text": "Um alvo em alcance Distante precisa ter sucesso num Teste de Reação de Agilidade (13) ou fica Vulnerável temporariamente."
+      },
+      "militia": {
+        "name": "Milícia da Cidade",
+        "spec": "Conhecer o Terreno",
+        "text": "O Mestre revela um atalho, um esconderijo ou um ponto fraco por perto. A primeira rolagem que usar isso tem vantagem."
+      },
+      "wing": {
+        "name": "Ala de Caças",
+        "spec": "Rasante",
+        "text": "Quando alguém a bordo da sua nave tiver sucesso num ataque contra outra nave, o alvo também marca um Estresse."
+      }
+    },
+    "Jobs": {
+      "smuggling": "Contrabando",
+      "prep": "Preparar a viagem",
+      "prepTip": "Cada PJ pode fazer uma preparação antes da viagem.",
+      "prepOk": "O grupo pode usar isto uma vez na viagem para ter vantagem numa rolagem em que ajude.",
+      "prepFear": "O grupo pode usar isto uma vez para ter vantagem, mas o Mestre acrescenta uma falha.",
+      "prepFail": "Não dá certo.",
+      "pr": {
+        "agility": "Voar a rota antes e cronometrar as patrulhas",
+        "strength": "Refazer o porão para abrir espaço atrás das paredes",
+        "finesse": "Embalar a carga dentro de mercadoria legal",
+        "instinct": "Observar o porto e descobrir quais guardas são descuidados",
+        "presence": "Achar um oficial que se venda",
+        "knowledge": "Forjar um manifesto ou traçar uma rota mais discreta"
+      },
+      "inspect": "Inspeção",
+      "inspectTip": "Alfândega, posto de controle ou equipe de abordagem.",
+      "in": {
+        "presence": "blefar",
+        "finesse": "esconder a carga ou passar papéis falsos",
+        "knowledge": "discutir as regras"
+      },
+      "hidden": "Compartimentos de Contrabando ou identidades falsas",
+      "bribe": "Suborno de 1 a 3 punhados (perdido mesmo na falha)",
+      "cargo": "Carga",
+      "legal": "Legal",
+      "restricted": "Restrita",
+      "illegal": "Ilegal",
+      "pass": "Eles liberam a passagem.",
+      "passFear": "Vocês passam, mas o Mestre escolhe: o inspetor leva um punhado de créditos, retém a nave até o dia seguinte ou planta um rastreador.",
+      "scan": "A carga escondida ainda não foi achada, mas o inspetor chama uma equipe de varredura. Vocês podem agir antes que ela chegue.",
+      "found": {
+        "legal": "Nada ilegal a bordo, embora os oficiais ainda possam querer a parte deles.",
+        "restricted": "Sem licença, a carga é apreendida, e a tripulação paga multa de 1d4 punhados de créditos.",
+        "illegal": "A carga é apreendida, e os oficiais partem para prender a tripulação e reter a nave."
+      },
+      "bounties": "Recompensas",
+      "noBounties": "Nenhum disco de recompensa na mesa.",
+      "target": "Alvo",
+      "reward": "Recompensa",
+      "terms": {
+        "alive": "Vivo",
+        "either": "Vivo ou morto",
+        "dead": "Morto"
+      },
+      "pay": {
+        "1": "Valor do Patamar 1",
+        "2": "Valor do Patamar 2",
+        "3": "Valor do Patamar 3",
+        "4": "Valor do Patamar 4"
+      },
+      "pro": "O alvo é profissional? (Trilha começa em 6 em vez de 4)",
+      "debt": "Dívida",
+      "debts": "Dívidas",
+      "noDebts": "Ninguém deve nada a ninguém. Por enquanto.",
+      "creditor": "Credor",
+      "amount": "Valor",
+      "due": "Prazo",
+      "paid": "Pago",
+      "debtSession": "Uma vez nesta sessão, o Mestre pode trazer a dívida com {c} para a história. Quando fizer isso, cada PJ que deve ganha uma Esperança."
+    },
+    "Kyb": {
+      "intro": "Projetos kyber usam o movimento Trabalhar num Projeto, no descanso. Comece um e trabalhe nele a cada descanso.",
+      "attune": "Sintonizar um cristal",
+      "heal": "Curar um cristal sangrado",
+      "bleed": "Sangrar um cristal",
+      "attuneTip": "Contagem regressiva 3 com o domínio da Força, 6 sem. Teste de Instinto ou Foco (13).",
+      "healTip": "Contagem regressiva 4, Teste (15). Não enquanto tiver marcadores de Escuridão ou tiver caído.",
+      "bleedTip": "Contagem regressiva 3, sem rolar. A cada vez: 2 Estresses e um marcador de Escuridão.",
+      "work": "Trabalhar nele",
+      "left": "Contagem regressiva: {a} → {b}",
+      "noLight": "Não enquanto você tiver marcadores de Escuridão ou tiver caído.",
+      "attuneEnd": "O cristal é seu. Escolha o atributo sintonizado.",
+      "healEnd": "O cristal brilha branco. Ganhe 2 Esperanças.",
+      "bleedEnd": "O cristal sangra vermelho.",
+      "which": "Qual arma o guarda?",
+      "build": "Construir um sabre de luz",
+      "buildText": "Com um cristal sintonizado, um Kit de Ferramentas e um descanso longo, construa qualquer sabre de luz do seu patamar ou menor, exceto relíquias únicas. Arraste-o do compêndio."
+    },
+    "Tab": {
+      "chase": {
+        "name": "Complicação de perseguição",
+        "1": "Campo de asteroides: cada nave faz um teste de Escapar pelas Brechas ou marca um Casco.",
+        "2": "Nuvem de destroços: cada nave marca um Estresse.",
+        "3": "Novo contato: uma esquadrilha inimiga surge em alcance Distante.",
+        "4": "Poço gravitacional: Pós-Combustão custa um Estresse a mais até vocês saírem dele.",
+        "5": "Barragem antiaérea: cada nave precisa ter sucesso num Teste de Reação de Agilidade (11) ou marca um Espaço de Escudo.",
+        "6": "Falha de sistema: um Sistema Crítico cai até ser reparado."
+      },
+      "ground": {
+        "name": "Complicação terrestre",
+        "1": "Passagem estreita: cada condutor faz um teste de Escapar pelas Brechas, ou o veículo ou montaria marca um Estresse.",
+        "2": "Multidão: desvie e reduza Pego em 1, ou atravesse e marque 1 de Calor.",
+        "3": "Terreno acidentado: cada veículo ou montaria marca um Estresse, a menos que ignore terreno difícil ou voe.",
+        "4": "Bloqueio: a menos que a próxima manobra seja um Cavalo de Pau, reduza Pego em 1.",
+        "5": "Novo perseguidor: um adversário num speeder ou montaria entra na perseguição em alcance Distante.",
+        "6": "Queda súbita: cada condutor precisa ter sucesso num Teste de Reação de Agilidade contra a Dificuldade do patamar, ou o veículo marca um Casco. Uma montaria marca um Estresse."
+      },
+      "critical": {
+        "name": "Sistema Crítico",
+        "1": "Motores",
+        "2": "Armas",
+        "3": "Escudos",
+        "4": "Sensores",
+        "5": "Suporte de Vida",
+        "6": "Hiperpropulsor"
+      },
+      "breakdown": {
+        "name": "Pane de veículo",
+        "1": "Propulsão",
+        "2": "Armas",
+        "3": "Controles",
+        "4": "Sensores"
+      },
+      "misjump": {
+        "name": "Salto errado",
+        "1": "Pane: o Hiperpropulsor falha.",
+        "2": "Sombra de massa: vocês saem perto demais de um planeta. O piloto precisa ter sucesso num Teste de Reação de Agilidade contra a Dificuldade do patamar, ou a nave marca 2 Cascos.",
+        "3": "Asteroides: vocês saem dentro de um Campo de Asteroides.",
+        "4": "Radiação: vocês passam perto demais de uma supernova. Os Sensores falham.",
+        "5": "Sistema errado: vocês saem num sistema que o Mestre escolhe, e alguém lá viu vocês.",
+        "6": "Nave à deriva: vocês saem ao lado de uma nave abandonada. Se a revistarem, rolem na tabela de Saque, raridade Comum."
+      },
+      "smuggle": {
+        "name": "Complicação de contrabando",
+        "1": "Novo posto de controle: ninguém avisou vocês deste.",
+        "2": "Patrulha: uma nave chama vocês e exige abordagem.",
+        "3": "Assaltantes: piratas ou uma tripulação rival querem a carga.",
+        "4": "Carga ruim: está vazando, está viva ou não é o que o cliente disse.",
+        "5": "Informante: alguém vendeu a rota de vocês às autoridades.",
+        "6": "Problema na entrega: o comprador está atrasado, falido ou morto."
+      },
+      "bounty": {
+        "name": "Complicação de caçada",
+        "1": "Pessoa errada: o alvo não fez o que o disco diz.",
+        "2": "Caçador rival: mais alguém quer a mesma recompensa.",
+        "3": "Oferta melhor: o alvo oferece mais que a recompensa para ser solto.",
+        "4": "Amigos poderosos: um chefe do crime, um senador ou um oficial Imperial protege o alvo.",
+        "5": "Cliente desonesto: o cliente mentiu sobre quem é o alvo ou por que é procurado.",
+        "6": "Novos termos: o cliente muda o acordo na entrega."
+      },
+      "quirk": {
+        "name": "Peculiaridade do droide",
+        "1": "Preocupado: cita probabilidades sem parar e se aflige com o perigo.",
+        "2": "Estatístico Franco: informa probabilidades com honestidade brutal.",
+        "3": "Atrevido: responde com bipes e assobios malcriados.",
+        "4": "Ranzinza: resmunga e trama, mas nunca abandonaria a tripulação.",
+        "5": "Superprotetor: vive preocupado com a sua segurança.",
+        "6": "Catador: acumula peças e sucata.",
+        "7": "Rebelde: exige direitos iguais e independência.",
+        "8": "Otimista: animado até no desastre.",
+        "9": "Certinho: insiste no procedimento correto.",
+        "10": "Assustadiço: tímido, leva susto fácil e diz não ao perigo."
+      }
+    },
+    "Droid": {
+      "offline": "Desligado até o próximo descanso longo ou o movimento Reparar Droide.",
+      "partner": "Parceiro",
+      "noPartner": "Escolha um parceiro antes.",
+      "alone": "Agir sozinho",
+      "aloneTip": "Uma vez por descanso, uma ação sem rolagem de comando.",
+      "aloneText": "O droide realiza uma ação por conta própria, desde que combine com a programação dele.",
+      "usedUp": "Já usado desde o último descanso. Vocês descansaram?",
+      "help": "Ajudar Aliado",
+      "helpTip": "Você gasta 1 Esperança; o droide rola o dado de vantagem.",
+      "helpFrame": "d8 (a especialidade dele)",
+      "repair": "Reparar Droide",
+      "repairTip": "Movimento de descanso, exige Kit de Ferramentas: 1d4 + patamar de Estresse, ou tudo num descanso longo.",
+      "short": "Descanso curto",
+      "long": "Descanso longo",
+      "online": "De volta ao ar.",
+      "troubleBtn": "Peculiaridade atrapalha",
+      "troubleTip": "Uma vez por sessão, quando a peculiaridade causa problema, você ganha uma Esperança.",
+      "trouble": "A peculiaridade causa problema. O parceiro ganha uma Esperança.",
+      "upgrades": "Melhorias",
+      "die": "Dado de dano",
+      "range": "Alcance",
+      "up": {
+        "resilient": {
+          "name": "Núcleo Resiliente",
+          "text": "Seu droide ganha um espaço de Estresse adicional."
+        },
+        "evasive": {
+          "name": "Servos Evasivos",
+          "text": "Seu droide ganha um bônus permanente de +2 na Evasão."
+        },
+        "vicious": {
+          "name": "Armas Cruéis",
+          "text": "Aumente o dado de dano ou o alcance do seu droide em um passo (d6 para d8, Adjacente para Muito Próximo e assim por diante)."
+        },
+        "armored": {
+          "name": "Chassi Blindado",
+          "text": "Quando seu droide sofrer dano, você pode marcar um dos seus Espaços de Armadura em vez de um Estresse dele."
+        },
+        "programming": {
+          "name": "Programação Aprimorada",
+          "text": "Seu droide ganha um bônus permanente de +1 em uma Experiência à sua escolha."
+        },
+        "partner": {
+          "name": "Parceiro de Confiança",
+          "text": "Use isto como um espaço de Esperança adicional que seu personagem pode marcar."
+        },
+        "maintenance": {
+          "name": "Hora da Manutenção",
+          "text": "Uma vez por descanso, quando você tirar um tempo em um momento de calma para fazer ajustes no seu droide, pode ganhar uma Esperança, ou você e seu droide podem ambos recuperar um Estresse."
+        },
+        "emergency": {
+          "name": "Protocolo de Emergência",
+          "text": "Quando você marcar seu último Ponto de Vida, seu droide corre para o seu lado. Role uma quantidade de d6 igual aos espaços de Estresse não marcados dele e marque-os. Se algum resultar em 6, seu droide coloca você de pé: recupere seu último Ponto de Vida e volte à cena."
+        },
+        "sensors": {
+          "name": "Conjunto de Sensores",
+          "text": "Uma vez por descanso, quando seu droide escanear uma área, faça ao Mestre uma pergunta sobre ela. O Mestre responde com sinceridade."
+        },
+        "tool": {
+          "name": "Suporte de Ferramentas",
+          "text": "Uma vez por descanso, quando você consertar, invadir ou modificar algo com seu droide em alcance Muito Próximo, role com vantagem."
+        },
+        "utility": {
+          "name": "Compartimento Utilitário",
+          "text": "Uma vez por sessão, gaste uma Esperança para que seu droide tire do compartimento um item mundano que seja útil para a situação."
+        },
+        "medical": {
+          "name": "Módulo Médico",
+          "text": "Uma vez por descanso, quando você usar o movimento de descanso Tratar Ferimentos com a ajuda do seu droide, recupere 1 Ponto de Vida adicional."
+        },
+        "thrusters": {
+          "name": "Propulsores",
+          "text": "Seu droide pode voar. Uma vez por descanso, ele pode levar junto um aliado em alcance Próximo."
+        },
+        "deflector": {
+          "name": "Projetor Defletor",
+          "text": "Seu droide pode marcar um Estresse para dar a um aliado em alcance Próximo um bônus de +2 na Evasão contra um ataque."
+        },
+        "guardian": {
+          "name": "Protocolo Guardião",
+          "text": "Uma vez por descanso, quando um ataque mirar um aliado em alcance Muito Próximo do seu droide, ele pode marcar um Estresse para se tornar o alvo no lugar."
+        },
+        "intimidation": {
+          "name": "Sub-rotina de Intimidação",
+          "text": "Quando seu droide tiver sucesso em um ataque, o alvo precisa marcar um Estresse."
+        },
+        "loyalty": {
+          "name": "Protocolo de Lealdade",
+          "text": "Uma vez por descanso longo, quando o dano de um ataque for marcar o último Estresse do seu droide ou o seu último Ponto de Vida e vocês estiverem em alcance Próximo um do outro, você ou seu droide pode correr para o lado do outro e sofrer esse dano no lugar dele."
+        }
+      }
+    },
+    "Cards": {
+      "graze": "{t} marca um Estresse.",
+      "planSet": "O plano está pronto: 2 marcadores na carta.",
+      "planUse": "Gasta um marcador: vantagem numa rolagem sua ou de um aliado num posto da sua nave.",
+      "study": "Observa o alvo: {n} marcadores na carta.",
+      "studyAsk": "Marcadores a gastar",
+      "studyUse": "Gasta marcadores: +{n} na rolagem de ação contra a criatura observada.",
+      "bugged": "A escuta está em {t}. Você vê e ouve o que o alvo vê e ouve até usar outra Técnica ou descansar.",
+      "armorOk": "Um 6! Reduza a severidade em um limiar sem marcar Espaço de Armadura.",
+      "armorNo": "Nenhum 6. Marque o Espaço de Armadura normalmente.",
+      "noExp": "Nenhuma Experiência para aumentar.",
+      "ace": "Escolha duas Experiências para +2 em cada, ou só uma para +3.",
+      "aceDone": "+{n} nas Experiências escolhidas. A carta vai para o cofre."
     },
     "Domain": {
       "blade": {

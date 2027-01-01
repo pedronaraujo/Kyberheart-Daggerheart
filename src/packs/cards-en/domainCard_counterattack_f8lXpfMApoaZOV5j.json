@@ -2,7 +2,7 @@
  "_id": "f8lXpfMApoaZOV5j",
  "name": "Counterattack",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/counterattack.webp",
  "folder": "VI57ET7E500c8AA7",
  "sort": 12000,
  "system": {
@@ -41,7 +41,7 @@
      "amount": null
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/counterattack.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

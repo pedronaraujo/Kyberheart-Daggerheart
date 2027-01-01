@@ -2,7 +2,7 @@
  "_id": "PDQa8nCCBjUoLP2R",
  "name": "Advanced Assault Blaster Rifle",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/assault-blaster-rifle.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 1400,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/assault-blaster-rifle.webp",
    "_id": "1Jz27gvI3SIeuunS",
    "baseAction": true,
    "systemPath": "attack",

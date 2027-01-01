@@ -1,0 +1,217 @@
+{
+ "_id": "o89e4wLqxcxikVL6",
+ "name": "Esquife de Carga Bantha-II",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/vehicles/bantha-ii-cargo-skiff.webp",
+ "folder": "hLaEydUBYc4Z74Z9",
+ "sort": 300,
+ "system": {
+  "description": "",
+  "motivesAndTactics": "",
+  "type": "standard",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 9,
+  "notes": "",
+  "damageThresholds": {
+   "major": 7,
+   "severe": 14
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/vehicles/bantha-ii-cargo-skiff.webp",
+   "_id": "SgjFfL3yankkbrzv",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Convés Aberto",
+   "type": "feature",
+   "_id": "THBJ3OeNexP1nMGH",
+   "img": "modules/kyberheart-daggerheart/assets/art/vehicles/bantha-ii-cargo-skiff.webp",
+   "sort": 0,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>Passageiros podem atacar do convés, e atacantes podem mirar diretamente neles. Comporta um grande volume de carga.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "open-deck"
+    }
+   },
+   "_key": "!actors.items!o89e4wLqxcxikVL6.THBJ3OeNexP1nMGH"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Esquife de Carga Bantha-II",
+  "displayName": 30,
+  "actorLink": true,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/vehicles/bantha-ii-cargo-skiff.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/vehicles/bantha-ii-cargo-skiff.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "craft": {
+    "kind": "vehicle",
+    "scale": 0,
+    "speed": "standard",
+    "hyper": "",
+    "seats": "12",
+    "open": true,
+    "shields": {
+     "value": 0,
+     "max": 1
+    },
+    "stations": [
+     {
+      "role": "driver",
+      "fires": false,
+      "crew": ""
+     }
+    ],
+    "weapons": [],
+    "down": {},
+    "upgrades": []
+   },
+   "scale": 0
+  },
+  "core": {
+   "sheetClass": "kyberheart-daggerheart.KyberheartCraftSheet"
+  }
+ },
+ "_key": "!actors!o89e4wLqxcxikVL6",
+ "effects": []
+}

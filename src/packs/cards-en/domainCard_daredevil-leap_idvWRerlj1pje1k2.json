@@ -2,7 +2,7 @@
  "_id": "idvWRerlj1pje1k2",
  "name": "Daredevil Leap",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/daredevil-leap.webp",
  "folder": "ypeZasTWvSeVcVJY",
  "sort": 133000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/daredevil-leap.webp",
     "range": "close",
     "target": {
      "type": "any",

@@ -2,7 +2,7 @@
  "_id": "hjBsT6PTmE8dWg4p",
  "name": "Holopresença",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/holo-presence.webp",
  "folder": "Wb30ImlrhBYo46Uv",
  "sort": 121000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/holo-presence.webp",
     "range": "",
     "target": {
      "type": "any",

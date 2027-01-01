@@ -2,7 +2,7 @@
  "_id": "EGkDAimAyEqyCMAS",
  "name": "Constituição de Ferro",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/iron-constitution.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 181000,
  "system": {
@@ -45,7 +45,7 @@
      "amount": null
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/iron-constitution.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -72,7 +72,7 @@
  "effects": [
   {
    "name": "Constituição de Ferro",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/iron-constitution.webp",
    "transfer": false,
    "_id": "mrY8snzyFybkva3x",
    "type": "base",
@@ -116,7 +116,7 @@
   },
   {
    "name": "Constituição de Ferro",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/iron-constitution.webp",
    "transfer": false,
    "_id": "VdRZeSfcoMwnDMav",
    "type": "base",
@@ -160,7 +160,7 @@
   },
   {
    "name": "Constituição de Ferro",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/iron-constitution.webp",
    "transfer": false,
    "_id": "NugfBhPSdFndv7Rk",
    "type": "base",

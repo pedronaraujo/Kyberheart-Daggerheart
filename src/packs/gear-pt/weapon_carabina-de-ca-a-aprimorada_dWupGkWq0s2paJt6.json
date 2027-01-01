@@ -2,7 +2,7 @@
  "_id": "dWupGkWq0s2paJt6",
  "name": "Carabina de Caça Aprimorada",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/hunting-carbine.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 10100,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/hunting-carbine.webp",
    "_id": "yIMBSOeFfvdgVUrq",
    "baseAction": true,
    "systemPath": "attack",

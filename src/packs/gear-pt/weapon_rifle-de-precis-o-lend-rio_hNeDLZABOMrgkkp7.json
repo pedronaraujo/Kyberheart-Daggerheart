@@ -2,7 +2,7 @@
  "_id": "hNeDLZABOMrgkkp7",
  "name": "Rifle de Precisão Lendário",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/sniper-rifle.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 1900,
  "system": {
@@ -52,7 +52,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/sniper-rifle.webp",
    "_id": "ncH7eDhwCdQLxX2P",
    "baseAction": true,
    "systemPath": "attack",

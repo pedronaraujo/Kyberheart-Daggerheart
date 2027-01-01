@@ -1,0 +1,284 @@
+{
+ "_id": "Ts1O4IQiJ1CSZPlL",
+ "name": "Copa da Lua Florestal",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 400,
+ "system": {
+  "potentialAdversaries": {
+   "FD7GcRVucdb5Yd1z": {
+    "label": "Aldeões",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.sCkXf2EwCDz5KOP0"
+    ]
+   },
+   "qhrq9TRJ8m7VgUJa": {
+    "label": "Patrulha Imperial",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uvucCPhw7GLdsg8Q",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.1iL0TiVhu5DozZrv"
+    ]
+   }
+  },
+  "notes": "<p>Aldeões (Bando de Guerreiros Ewok), Patrulha Imperial (Batedor Stormtrooper, Esquadrão de Stormtroopers)</p>",
+  "difficulty": 11,
+  "tier": 1,
+  "description": "<p>Uma floresta de árvores colossais, onde aldeias se escondem entre os galhos e cada sombra pode estar observando.</p>",
+  "type": "exploration",
+  "impulses": "Esconder os caçadores, proteger a aldeia, engolir os incautos",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 170,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Árvores Imponentes",
+   "type": "feature",
+   "_id": "QdPove4AGLp4CWN8",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
+   "system": {
+    "description": "<p>Escalar as árvores exige um Teste de Agilidade. Uma criatura nos galhos altos pode ficar Escondida.</p><section class=\"secret\" id=\"secret-gj1ydeh3u8IcVA6a\"><p><em>O que vive no alto das copas?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!Ts1O4IQiJ1CSZPlL.QdPove4AGLp4CWN8"
+  },
+  {
+   "name": "Olhos Vigilantes",
+   "type": "feature",
+   "_id": "ilc33XMCk70hlvFK",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
+   "system": {
+    "description": "<p>Um PJ que tenha sucesso em um Teste de Instinto percebe pequenas figuras observando em meio à vegetação.</p><section class=\"secret\" id=\"secret-fSvC2YOCGQwLaJoA\"><p><em>Eles são curiosos ou hostis? O que querem dos PJs?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!Ts1O4IQiJ1CSZPlL.ilc33XMCk70hlvFK"
+  },
+  {
+   "name": "Aldeia nas Árvores",
+   "type": "feature",
+   "_id": "IG0eeSKc1oAtPWYp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
+   "system": {
+    "description": "<p>Se os PJs se aproximarem em paz, um PJ pode fazer um Teste de Presença para conquistar boas-vindas. Em um sucesso, os aldeões oferecem um lugar seguro para um descanso longo e um guia pela floresta.</p><section class=\"secret\" id=\"secret-MBJowcnIWevRFlHr\"><p><em>Que presente ou história conquista a aldeia? O que pedem em troca?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!Ts1O4IQiJ1CSZPlL.IG0eeSKc1oAtPWYp"
+  },
+  {
+   "name": "Armadilha de Laço",
+   "type": "feature",
+   "_id": "GFWRDn9NLxuwY33m",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
+   "system": {
+    "description": "<p>Um PJ dispara uma armadilha escondida. Ele precisa ter sucesso em um Teste de Reação de Agilidade ou ficará Imobilizado, pendurado em uma rede entre os galhos.</p><section class=\"secret\" id=\"secret-BGpmaQwVfF6O3u8Z\"><p><em>Quem armou a armadilha, e em quanto tempo virá verificá-la?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "9RaE705ZmXzmxFQr": {
+      "type": "attack",
+      "_id": "9RaE705ZmXzmxFQr",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Teste de Reação",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [
+       {
+        "_id": "BbVIabsUySaO8bHE",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 11,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Armadilha de Laço",
+     "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
+     "_id": "BbVIabsUySaO8bHE",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "restrained"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!Ts1O4IQiJ1CSZPlL.GFWRDn9NLxuwY33m.BbVIabsUySaO8bHE"
+    }
+   ],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!Ts1O4IQiJ1CSZPlL.GFWRDn9NLxuwY33m"
+  },
+  {
+   "name": "Patrulha de Speeders",
+   "type": "feature",
+   "_id": "XKl3hnWD15xESSe5",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
+   "system": {
+    "description": "<p>Revele dois Batedores Stormtroopers em motos speeder disparando por entre as árvores em alcance Distante.</p><section class=\"secret\" id=\"secret-fjbJUYi4ShvnCPHd\"><p><em>Eles estão caçando os PJs ou outra pessoa?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!Ts1O4IQiJ1CSZPlL.XKl3hnWD15xESSe5"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Copa da Lua Florestal",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/forest-moon-canopy.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!Ts1O4IQiJ1CSZPlL",
+ "effects": []
+}

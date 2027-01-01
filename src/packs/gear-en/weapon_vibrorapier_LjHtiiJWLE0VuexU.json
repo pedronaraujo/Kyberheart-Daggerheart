@@ -2,7 +2,7 @@
  "_id": "LjHtiiJWLE0VuexU",
  "name": "Vibrorapier",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibrorapier.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 12000,
  "system": {
@@ -52,7 +52,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibrorapier.webp",
    "_id": "MphCPgLzHct4NCVU",
    "baseAction": true,
    "systemPath": "attack",

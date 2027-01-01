@@ -2,7 +2,7 @@
  "_id": "BhWDmxpIO5H0Dhu0",
  "name": "Advanced Double-Bladed Lightsaber",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/double-bladed-lightsaber.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 16600,
  "system": {
@@ -60,7 +60,7 @@
      "consumeOnSuccess": false
     },
     "name": "Attune Crystal",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/double-bladed-lightsaber.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -81,7 +81,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/double-bladed-lightsaber.webp",
    "_id": "4789YwZfgT7JTN8N",
    "baseAction": true,
    "systemPath": "attack",

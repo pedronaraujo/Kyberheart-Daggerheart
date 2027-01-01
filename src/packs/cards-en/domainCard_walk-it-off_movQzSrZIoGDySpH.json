@@ -2,7 +2,7 @@
  "_id": "movQzSrZIoGDySpH",
  "name": "Walk It Off",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/walk-it-off.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 182000,
  "system": {
@@ -65,7 +65,7 @@
      "damageMod": "none"
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/walk-it-off.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -112,7 +112,7 @@
     "conditionals": []
    },
    "_id": "OtSp8gVA0aoaawjX",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/walk-it-off.webp",
    "disabled": false,
    "duration": {
     "value": null,

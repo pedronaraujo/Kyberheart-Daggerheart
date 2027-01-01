@@ -2,7 +2,7 @@
  "_id": "ngSk5kUZ0YXaFTrh",
  "name": "Legendary Hydrospanner",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/hydrospanner.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 25200,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/hydrospanner.webp",
    "_id": "P6iq4g7rSOCATg3W",
    "baseAction": true,
    "systemPath": "attack",

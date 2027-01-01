@@ -1,0 +1,379 @@
+{
+ "_id": "BHOEemHVZNZZKzUD",
+ "name": "AT-TE",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+ "folder": "wuZY62djJgM6zOma",
+ "sort": 3400,
+ "system": {
+  "description": "<p>An All Terrain Tactical Enforcer: six legs, a mass-driver cannon on its back, and a squad of troopers riding inside.</p><p><em>Seen in: Attack of the Clones · The Clone Wars · The Bad Batch</em></p>",
+  "motivesAndTactics": "Advance steadily, climb cliffs, shell positions, deliver troops",
+  "type": "bruiser",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 16,
+  "notes": "",
+  "damageThresholds": {
+   "major": 22,
+   "severe": 40
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 10
+   },
+   "stress": {
+    "value": 0,
+    "max": 5
+   }
+  },
+  "experiences": {
+   "C9XEKk2Voubp8fLf": {
+    "name": "Siege Warfare",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Mass-Driver Cannon",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+   "_id": "ew7CLutUhP2VNXF4",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryFar",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 3,
+      "dice": "d12",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 145,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Ground Vehicle",
+   "type": "feature",
+   "_id": "ZEyoyq37AxjkvCTB",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+   "system": {
+    "description": "<p>Personal scale: characters’ weapons harm it normally, and it can’t be knocked back. See Ground Vehicles.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!BHOEemHVZNZZKzUD.ZEyoyq37AxjkvCTB"
+  },
+  {
+   "name": "Cliff Climber",
+   "type": "feature",
+   "_id": "Iadw0tZSeOZUwzRa",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+   "system": {
+    "description": "<p>The AT-TE’s six legs let it climb sheer cliffs and walls.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!BHOEemHVZNZZKzUD.Iadw0tZSeOZUwzRa"
+  },
+  {
+   "name": "Anti-Personnel Turrets",
+   "type": "feature",
+   "_id": "JtLH5fMawmqxm0jg",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+   "system": {
+    "description": "<p><strong>Mark a Stress</strong>. Make an attack against all targets within Close range. Targets the AT-TE succeeds against take <strong>3d6+3</strong> physical damage.</p>",
+    "resource": null,
+    "actions": {
+     "VqYonAv1t5W8kqeR": {
+      "type": "attack",
+      "_id": "VqYonAv1t5W8kqeR",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d6",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!BHOEemHVZNZZKzUD.JtLH5fMawmqxm0jg"
+  },
+  {
+   "name": "Troop Bay",
+   "type": "feature",
+   "_id": "QN5erKgCifX8Lc5b",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+   "system": {
+    "description": "<p>Once per scene, <strong>spend a Fear</strong> to bring <strong>1d4+1</strong> Clone Troopers (or Stormtroopers in the Imperial era) into the scene within Very Close range.</p>",
+    "resource": null,
+    "actions": {
+     "aSSjaUQudKLTWDUt": {
+      "type": "summon",
+      "_id": "aSSjaUQudKLTWDUt",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/at-te.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-en.Actor.hpJdsdh3OILQByeq",
+        "count": "1d4+1"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!BHOEemHVZNZZKzUD.QN5erKgCifX8Lc5b"
+  }
+ ],
+ "prototypeToken": {
+  "name": "AT-TE",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/at-te.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/at-te.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "vehicle": true,
+   "seenIn": "Attack of the Clones · The Clone Wars · The Bad Batch"
+  }
+ },
+ "_key": "!actors!BHOEemHVZNZZKzUD",
+ "effects": []
+}

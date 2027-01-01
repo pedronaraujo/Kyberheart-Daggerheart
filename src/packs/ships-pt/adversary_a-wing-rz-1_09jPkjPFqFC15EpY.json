@@ -1,0 +1,352 @@
+{
+ "_id": "09jPkjPFqFC15EpY",
+ "name": "A-wing RZ-1",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/rz-1-a-wing.webp",
+ "folder": "iRHXX4MrUXNllFf4",
+ "sort": 800,
+ "system": {
+  "description": "<p>Uma cunha de motores e canhões, um dos caças mais rápidos da galáxia, pilotado por pilotos de interceptação da Rebelião e da Nova República.</p><p><em>Visto em: Rebels · Return of the Jedi · The Mandalorian</em></p>",
+  "motivesAndTactics": "Chegar primeiro, fustigar, acabar com os feridos",
+  "type": "skulk",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 13,
+  "notes": "",
+  "damageThresholds": {
+   "major": 6,
+   "severe": 12
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 3
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Canhões Laser",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/rz-1-a-wing.webp",
+   "_id": "joH27qOchtwgmK9l",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "close",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 2
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 161,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Ágil",
+   "type": "feature",
+   "_id": "PNfOaPrcSUrzMOIh",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/rz-1-a-wing.webp",
+   "system": {
+    "description": "<p>Ataques contra o A-wing a partir do alcance Distante ou além têm desvantagem.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!09jPkjPFqFC15EpY.PNfOaPrcSUrzMOIh"
+  },
+  {
+   "name": "Mísseis de Concussão",
+   "type": "feature",
+   "_id": "IrB0I71eeZQnTnmC",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/rz-1-a-wing.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para fazer um ataque contra uma nave em alcance Distante. Em um sucesso, cause <strong>1d10+4</strong> de dano físico.</p>",
+    "resource": null,
+    "actions": {
+     "6JaevMSda6HG2sr1": {
+      "type": "attack",
+      "_id": "6JaevMSda6HG2sr1",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/rz-1-a-wing.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d10",
+         "bonus": 4
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!09jPkjPFqFC15EpY.IrB0I71eeZQnTnmC"
+  },
+  {
+   "name": "Ultrapassar",
+   "type": "feature",
+   "_id": "BSujTf2mZGFulTos",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/rz-1-a-wing.webp",
+   "system": {
+    "description": "<p>Quando uma nave em alcance Distante se afastar do A-wing, <strong>marque um Estresse</strong> para se mover até o alcance Próximo dela.</p>",
+    "resource": null,
+    "actions": {
+     "fdobCiDrbcKaf5mB": {
+      "type": "effect",
+      "_id": "fdobCiDrbcKaf5mB",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/rz-1-a-wing.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!09jPkjPFqFC15EpY.BSujTf2mZGFulTos"
+  }
+ ],
+ "prototypeToken": {
+  "name": "A-wing RZ-1",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/rz-1-a-wing.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/rz-1-a-wing.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 1,
+   "seenIn": "Rebels · Return of the Jedi · The Mandalorian"
+  }
+ },
+ "_key": "!actors!09jPkjPFqFC15EpY",
+ "effects": []
+}

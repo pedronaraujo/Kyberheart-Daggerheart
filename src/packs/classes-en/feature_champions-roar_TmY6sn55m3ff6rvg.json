@@ -2,7 +2,7 @@
  "_id": "TmY6sn55m3ff6rvg",
  "name": "Champion’s Roar",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/champion.webp",
  "folder": "3vIhH3U5uMFOr30n",
  "sort": 102,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Recover",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/champion.webp",
     "range": "close",
     "target": {
      "type": "any",

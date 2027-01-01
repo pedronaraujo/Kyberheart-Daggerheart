@@ -1,0 +1,344 @@
+{
+ "_id": "ezz1MfTm014Ghb6q",
+ "name": "Volcanic Duel",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 1800,
+ "system": {
+  "potentialAdversaries": {
+   "couGFF84wtOyvLkm": {
+    "label": "Duelists",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.gSazOZ0j6IBwS7W1",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.IZhjELOTdLPHItEh"
+    ]
+   },
+   "QzbcKr1C8Y7QxHtX": {
+    "label": "Separatist Remnants",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.CeSOPIwdBxcctblx",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.mSxI3cY38b3lBLyI"
+    ]
+   }
+  },
+  "notes": "<p>Duelists (Sith Lord, Jedi Master), Separatist Remnants (MagnaGuard, B2 Super Battle Droid)</p>",
+  "difficulty": 20,
+  "tier": 4,
+  "description": "<p>A duel on a world of fire and collapsing platforms, between old friends or bitter rivals. For a duel anywhere else, use Duel.</p>",
+  "type": "event",
+  "impulses": "Burn, divide, test resolve",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 175,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Rivers of Fire",
+   "type": "feature",
+   "_id": "3FPex3YNc1LwITRu",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
+   "system": {
+    "description": "<p>A creature that ends its movement at the edge of the lava marks a Stress. A creature that falls in must succeed on an Agility Reaction Roll or take <strong>4d10+10</strong> physical damage.</p><section class=\"secret\" id=\"secret-IK08ZhK395GSmm2n\"><p><em>How close is the edge?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "sxmQGQwvRlze4ImJ": {
+      "type": "attack",
+      "_id": "sxmQGQwvRlze4ImJ",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reaction Roll",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 4,
+         "dice": "d10",
+         "bonus": 10
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 20,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!ezz1MfTm014Ghb6q.3FPex3YNc1LwITRu"
+  },
+  {
+   "name": "Heat Shimmer",
+   "type": "feature",
+   "_id": "XUfRIhlulR1f3RqC",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
+   "system": {
+    "description": "<p>Ranged attacks beyond Close range have disadvantage.</p><section class=\"secret\" id=\"secret-bwJ0zbNrbZmyErCO\"><p><em>What’s hidden in the haze?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!ezz1MfTm014Ghb6q.XUfRIhlulR1f3RqC"
+  },
+  {
+   "name": "High Ground",
+   "type": "feature",
+   "_id": "BubrPZVaGVp2iHnx",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
+   "system": {
+    "description": "<p>A creature on higher ground has advantage on attack rolls against a creature below it.</p><section class=\"secret\" id=\"secret-tb3AUp3BajufCZNi\"><p><em>Who reaches the high ground first?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!ezz1MfTm014Ghb6q.BubrPZVaGVp2iHnx"
+  },
+  {
+   "name": "Collapsing Platforms",
+   "type": "feature",
+   "_id": "Dby9bsNhzxzO57Au",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. Each creature on a breaking platform must succeed on an Agility Reaction Roll or be carried to a point within Far range and mark a Stress.</p><section class=\"secret\" id=\"secret-LtZbD6YCQJNazbfU\"><p><em>Where does the platform drift? Who’s left on it?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "78p6afoCs9ZRUUUM": {
+      "type": "attack",
+      "_id": "78p6afoCs9ZRUUUM",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 20,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!ezz1MfTm014Ghb6q.Dby9bsNhzxzO57Au"
+  },
+  {
+   "name": "Final Words",
+   "type": "feature",
+   "_id": "RQkAlXvAIfeydRif",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
+   "system": {
+    "description": "<p>When a duel here reaches its end, with a PC or major adversary marking their last Hit Point, both sides can speak one last time before the outcome is decided.</p><section class=\"secret\" id=\"secret-GNtkda2Keumzv4vG\"><p><em>What’s left unsaid between them? Can they still turn back?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!ezz1MfTm014Ghb6q.RQkAlXvAIfeydRif"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Volcanic Duel",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/volcanic-duel.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!ezz1MfTm014Ghb6q",
+ "effects": []
+}

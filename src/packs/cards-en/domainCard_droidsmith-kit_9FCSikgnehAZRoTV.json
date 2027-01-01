@@ -2,7 +2,7 @@
  "_id": "9FCSikgnehAZRoTV",
  "name": "Droidsmith Kit",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/droidsmith-kit.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 197000,
  "system": {
@@ -56,7 +56,7 @@
      "damageMod": "none"
     },
     "name": "Use",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/droidsmith-kit.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -94,7 +94,7 @@
      "amount": null
     },
     "name": "Spend 1 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/droidsmith-kit.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -169,7 +169,7 @@
      "damageMod": "none"
     },
     "name": "Focus Roll",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/droidsmith-kit.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

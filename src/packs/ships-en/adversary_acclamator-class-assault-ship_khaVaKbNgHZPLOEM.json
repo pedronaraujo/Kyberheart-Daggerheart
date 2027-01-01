@@ -1,0 +1,248 @@
+{
+ "_id": "khaVaKbNgHZPLOEM",
+ "name": "Acclamator-class Assault Ship",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/acclamator-class-assault-ship.webp",
+ "folder": "HLc2ZJpEq8RAkTBS",
+ "sort": 3000,
+ "system": {
+  "description": "<p>A Republic troop ship that can land on a planet’s surface, carrying a full legion of clones and their gunships.</p><p><em>Seen in: Attack of the Clones · The Clone Wars</em></p>",
+  "motivesAndTactics": "Land the legion, deploy gunships, hold the landing zone",
+  "type": "leader",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 14,
+  "notes": "",
+  "damageThresholds": {
+   "major": 15,
+   "severe": 30
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 9
+   },
+   "stress": {
+    "value": 0,
+    "max": 5
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Turbolasers",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/acclamator-class-assault-ship.webp",
+   "_id": "BlxNFRcOEPkG73bw",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d10",
+      "bonus": 5
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 166,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Deploy Gunships",
+   "type": "feature",
+   "_id": "JXi5nkZntY6sJ53m",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/acclamator-class-assault-ship.webp",
+   "system": {
+    "description": "<p>Once per scene, <strong>spend a Fear</strong> to bring two LAAT/i Gunships into the scene at Far range.</p>",
+    "resource": null,
+    "actions": {
+     "9ctz0hsvhIg5H513": {
+      "type": "summon",
+      "_id": "9ctz0hsvhIg5H513",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/acclamator-class-assault-ship.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-en.Actor.CCQiIWmpdjJp3OIs",
+        "count": "2"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!khaVaKbNgHZPLOEM.JXi5nkZntY6sJ53m"
+  },
+  {
+   "name": "Planetary Landing",
+   "type": "feature",
+   "_id": "9qL3NWQ2EchifF7N",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/acclamator-class-assault-ship.webp",
+   "system": {
+    "description": "<p>The assault ship can land and fight on a planet’s surface, where attacks against it from beyond Far range have disadvantage.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!khaVaKbNgHZPLOEM.9qL3NWQ2EchifF7N"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Acclamator-class Assault Ship",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 4,
+  "height": 4,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/acclamator-class-assault-ship.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/acclamator-class-assault-ship.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 3,
+   "seenIn": "Attack of the Clones · The Clone Wars"
+  }
+ },
+ "_key": "!actors!khaVaKbNgHZPLOEM",
+ "effects": []
+}

@@ -2,7 +2,7 @@
  "_id": "BZWTg8ixuecNktd2",
  "name": "I’ve Got You",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/ive-got-you.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 174000,
  "system": {
@@ -70,7 +70,7 @@
      "useDefault": false
     },
     "name": "Recover",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/ive-got-you.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

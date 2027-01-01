@@ -1,0 +1,337 @@
+{
+ "_id": "4xAAAQM7bqC1DhkJ",
+ "name": "Nave de Desembarque classe Sentinel",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
+ "folder": "TyZy9BZcQUD0f9Vc",
+ "sort": 2100,
+ "system": {
+  "description": "<p>Uma nave Imperial de desembarque fortemente armada, com asas dobráveis, carregando um contingente completo de stormtroopers e seu equipamento.</p><p><em>Visto em: A New Hope · Rebels</em></p>",
+  "motivesAndTactics": "Desembarcar tropas, suprimir a zona de pouso, garantir o terreno",
+  "type": "standard",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 13,
+  "notes": "",
+  "damageThresholds": {
+   "major": 13,
+   "severe": 26
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 8
+   },
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Canhões Laser",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
+   "_id": "yBCxQLcDQfUuRaMe",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 164,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Desembarque de Tropas",
+   "type": "feature",
+   "_id": "QF79GjfxIeru00yO",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Em uma cena que abranja órbita e superfície, um Sargento Stormtrooper e um Esquadrão de Stormtroopers, um Lacaio por PJ, se posicionam em alcance Próximo dos PJs.</p>",
+    "resource": null,
+    "actions": {
+     "HuUCnxmp7Y6CypG9": {
+      "type": "summon",
+      "_id": "HuUCnxmp7Y6CypG9",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.mcyeXdDdHTXGPev2",
+        "count": "1"
+       },
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uvucCPhw7GLdsg8Q",
+        "count": "@partySize"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!4xAAAQM7bqC1DhkJ.QF79GjfxIeru00yO"
+  },
+  {
+   "name": "Mísseis de Concussão",
+   "type": "feature",
+   "_id": "w4ATfZGCTMBTfGcQ",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para fazer um ataque contra uma nave em alcance Distante. Em um sucesso, cause <strong>2d10+3</strong> de dano físico.</p>",
+    "resource": null,
+    "actions": {
+     "N43zdvlcWFGvfREV": {
+      "type": "attack",
+      "_id": "N43zdvlcWFGvfREV",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/sentinel-class-landing-craft.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d10",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!4xAAAQM7bqC1DhkJ.w4ATfZGCTMBTfGcQ"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Nave de Desembarque classe Sentinel",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/sentinel-class-landing-craft.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/sentinel-class-landing-craft.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 2,
+   "seenIn": "A New Hope · Rebels"
+  }
+ },
+ "_key": "!actors!4xAAAQM7bqC1DhkJ",
+ "effects": []
+}

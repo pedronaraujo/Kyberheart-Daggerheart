@@ -2,7 +2,7 @@
  "_id": "8zbohxjF50acm9tb",
  "name": "Improved Battle Rifle",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/battle-rifle.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 4100,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Overheats",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/battle-rifle.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -53,7 +53,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/battle-rifle.webp",
    "_id": "eHY1PONzeSG95htI",
    "baseAction": true,
    "systemPath": "attack",

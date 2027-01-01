@@ -2,7 +2,7 @@
  "_id": "8YD0bQSJvULu1oeT",
  "name": "Rampage",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/rampage.webp",
  "folder": "VI57ET7E500c8AA7",
  "sort": 20000,
  "system": {
@@ -41,7 +41,7 @@
      "amount": null
     },
     "name": "Spend 1 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/rampage.webp",
     "range": "far",
     "baseAction": false,
     "originItem": {

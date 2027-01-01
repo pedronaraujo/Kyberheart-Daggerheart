@@ -2,7 +2,7 @@
  "_id": "50iUscvvoTGCZOBZ",
  "name": "Matriz de Disfarce Holográfico",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/holographic-disguise-matrix.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 1000,
  "system": {
@@ -33,7 +33,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/holographic-disguise-matrix.webp",
     "range": "",
     "target": {
      "type": "any",

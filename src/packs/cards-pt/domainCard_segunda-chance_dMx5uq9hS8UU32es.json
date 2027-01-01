@@ -2,7 +2,7 @@
  "_id": "dMx5uq9hS8UU32es",
  "name": "Segunda Chance",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/second-chance.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 40000,
  "system": {
@@ -65,7 +65,7 @@
      "damageMod": "none"
     },
     "name": "Gastar X Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/second-chance.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

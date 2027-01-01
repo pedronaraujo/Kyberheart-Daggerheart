@@ -2,7 +2,7 @@
  "_id": "u4VdbcWx4Y3qXc9c",
  "name": "Rifle de Precisão",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/sniper-rifle.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 1600,
  "system": {
@@ -52,7 +52,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/sniper-rifle.webp",
    "_id": "uuFQh3Zt8facyGpw",
    "baseAction": true,
    "systemPath": "attack",

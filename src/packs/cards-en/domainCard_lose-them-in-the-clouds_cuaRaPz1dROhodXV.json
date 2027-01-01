@@ -2,7 +2,7 @@
  "_id": "cuaRaPz1dROhodXV",
  "name": "Lose Them in the Clouds",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/lose-them-in-the-clouds.webp",
  "folder": "ypeZasTWvSeVcVJY",
  "sort": 140000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Attack",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/lose-them-in-the-clouds.webp",
     "range": "",
     "target": {
      "type": "any",

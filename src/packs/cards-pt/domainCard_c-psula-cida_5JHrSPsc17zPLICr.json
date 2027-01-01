@@ -2,7 +2,7 @@
  "_id": "5JHrSPsc17zPLICr",
  "name": "Cápsula Ácida",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/acid-round.webp",
  "folder": "GQgm0cYLWac2s6fN",
  "sort": 68000,
  "system": {
@@ -78,7 +78,7 @@
      "damageMod": "none"
     },
     "name": "Teste de Foco",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/acid-round.webp",
     "range": "far",
     "baseAction": false,
     "originItem": {
@@ -121,7 +121,7 @@
      "amount": null
     },
     "name": "Marcar X Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/acid-round.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -148,7 +148,7 @@
  "effects": [
   {
    "name": "Cápsula Ácida",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/acid-round.webp",
    "transfer": false,
    "_id": "CKY0qvu93fE3EguX",
    "type": "base",

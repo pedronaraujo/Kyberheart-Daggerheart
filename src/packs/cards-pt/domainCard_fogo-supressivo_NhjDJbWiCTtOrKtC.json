@@ -2,7 +2,7 @@
  "_id": "NhjDJbWiCTtOrKtC",
  "name": "Fogo Supressivo",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/suppressing-fire.webp",
  "folder": "GQgm0cYLWac2s6fN",
  "sort": 81000,
  "system": {
@@ -65,7 +65,7 @@
      "damageMod": "none"
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/suppressing-fire.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

@@ -2,7 +2,7 @@
  "_id": "78whajmbs3RGRA5x",
  "name": "Linha Vermelha",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/hotshot.webp",
  "folder": "trsxwpjxFSgqZstk",
  "sort": 101,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/hotshot.webp",
     "range": "",
     "target": {
      "type": "any",

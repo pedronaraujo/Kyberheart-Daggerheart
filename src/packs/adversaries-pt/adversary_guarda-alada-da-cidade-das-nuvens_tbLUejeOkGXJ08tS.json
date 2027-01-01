@@ -1,0 +1,336 @@
+{
+ "_id": "tbLUejeOkGXJ08tS",
+ "name": "Guarda Alada da Cidade das Nuvens",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/cloud-city-wing-guard.webp",
+ "folder": "phvZn34harWuKggN",
+ "sort": 6700,
+ "system": {
+  "description": "<p>Um oficial da Guarda Alada da Cidade das Nuvens, de uniforme azul e quepe, que mantém em ordem a colônia mineradora de Bespin para quem quer que ocupe o cargo de Barão Administrador.</p><p><em>Visto em: The Empire Strikes Back</em></p>",
+  "motivesAndTactics": "Manter a ordem, proteger o administrador, seguir ordens",
+  "type": "standard",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 6,
+   "severe": 11
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "qeRC2E9uAT4mnEbM": {
+    "name": "Segurança da Cidade das Nuvens",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Pistola Blaster",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/cloud-city-wing-guard.webp",
+   "_id": "uXZbVgbb7EEb8mQn",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "close",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 2
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 155,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Conhecer a Cidade",
+   "type": "feature",
+   "_id": "lcvaQ8e7WaUIFLvc",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/cloud-city-wing-guard.webp",
+   "system": {
+    "description": "<p>O Guarda tem vantagem em testes para encontrar, perseguir ou interceptar alvos dentro da Cidade das Nuvens ou de uma estação como ela.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!tbLUejeOkGXJ08tS.lcvaQ8e7WaUIFLvc"
+  },
+  {
+   "name": "Selar o Corredor",
+   "type": "feature",
+   "_id": "cVoeDpqTrSp1kPM5",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/cloud-city-wing-guard.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong>. Portas blindadas se fecham com estrondo: cada PJ em alcance Próximo deve ter sucesso em um Teste de Reação de Agilidade (12) ou ficar separado dos aliados até achar outro caminho.</p>",
+    "resource": null,
+    "actions": {
+     "fUywnyxAIFsswWUp": {
+      "type": "attack",
+      "_id": "fUywnyxAIFsswWUp",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/cloud-city-wing-guard.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 12,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!tbLUejeOkGXJ08tS.cVoeDpqTrSp1kPM5"
+  },
+  {
+   "name": "Chamar os Carros das Nuvens",
+   "type": "feature",
+   "_id": "dVLinUpE1bv2Kf9P",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/cloud-city-wing-guard.webp",
+   "system": {
+    "description": "<p>Uma vez por cena, <strong>gaste um Medo</strong>. Mais dois membros da Guarda Alada chegam em alcance Distante, ou um Carro das Nuvens de Casco Duplo entra numa perseguição ou luta sobre a cidade. Membros da Guarda Alada que chegarem assim não podem usar Chamar os Carros das Nuvens.</p>",
+    "resource": null,
+    "actions": {
+     "LLlzyeNI05ZIzgfJ": {
+      "type": "summon",
+      "_id": "LLlzyeNI05ZIzgfJ",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/cloud-city-wing-guard.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-pt.Actor.CjS52TVMkKoCSgYo",
+        "count": "1"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!tbLUejeOkGXJ08tS.dVLinUpE1bv2Kf9P"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Guarda Alada da Cidade das Nuvens",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/cloud-city-wing-guard.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/cloud-city-wing-guard.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Empire Strikes Back"
+  }
+ },
+ "_key": "!actors!tbLUejeOkGXJ08tS",
+ "effects": []
+}

@@ -2,7 +2,7 @@
  "_id": "tnNa3VzuInfRRrKy",
  "name": "Grapple and Bind",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/grapple-and-bind.webp",
  "folder": "VI57ET7E500c8AA7",
  "sort": 5000,
  "system": {
@@ -46,7 +46,7 @@
      "amount": null
     },
     "name": "Hold",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/grapple-and-bind.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -88,7 +88,7 @@
     },
     "effects": [],
     "name": "Extra Damage",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/grapple-and-bind.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -115,7 +115,7 @@
  "effects": [
   {
    "name": "Grapple and Bind",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/grapple-and-bind.webp",
    "transfer": false,
    "_id": "kgzOlx96qEWgRK5B",
    "type": "base",

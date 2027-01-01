@@ -2,7 +2,7 @@
  "_id": "1wNZ4LhPKkpDhXnK",
  "name": "Escudo de Energia Aprimorado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/energy-shield.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 23000,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/energy-shield.webp",
    "_id": "gmhF5LC5BsXoDTan",
    "baseAction": true,
    "systemPath": "attack",

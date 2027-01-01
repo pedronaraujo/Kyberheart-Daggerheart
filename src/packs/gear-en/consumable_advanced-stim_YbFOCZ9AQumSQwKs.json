@@ -2,7 +2,7 @@
  "_id": "YbFOCZ9AQumSQwKs",
  "name": "Advanced Stim",
  "type": "consumable",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/advanced-stim.webp",
  "folder": "E4pVMb7lECYvquS9",
  "sort": 3200,
  "system": {
@@ -33,7 +33,7 @@
      "consumeOnSuccess": false
     },
     "name": "Recover",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/advanced-stim.webp",
     "range": "",
     "target": {
      "type": "self",

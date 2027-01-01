@@ -1,0 +1,544 @@
+{
+ "_id": "0MquUkNjOy7UG4ol",
+ "name": "Trade Federation Commander",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+ "folder": "QN7HJprQxr838mdD",
+ "sort": 4800,
+ "system": {
+  "description": "<p>A Neimoidian officer in rich robes who runs a droid army by hologram from a command ship or bunker and treats every lost droid as a line in a ledger.</p><p><em>Seen in: The Phantom Menace · Attack of the Clones · Revenge of the Sith</em></p>",
+  "motivesAndTactics": "Command from a safe distance, spend droids, protect profits, flee when cornered",
+  "type": "leader",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 14,
+  "notes": "",
+  "damageThresholds": {
+   "major": 12,
+   "severe": 24
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 5
+   }
+  },
+  "experiences": {
+   "Y65FDCSDXMHzvF5y": {
+    "name": "Droid Army Command",
+    "value": 3,
+    "description": ""
+   },
+   "jgAUp0YzDcmFp4hp": {
+    "name": "Self-Preservation",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Blaster Pistol",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+   "_id": "a48rKe7hXeYgcggM",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d6",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 149,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Holographic Command",
+   "type": "feature",
+   "_id": "NRX8i8XA2vtW3IJZ",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+   "system": {
+    "description": "<p>The Commander can direct a battle by hologram. While they aren’t in the scene, they can’t be attacked, but they can still use their actions on allied droids in the scene. The PCs can trace the signal to their command post: a progress countdown (4) that advances on rolls made to find or reach it. When it triggers, the Commander is in the scene.</p>",
+    "resource": null,
+    "actions": {
+     "bni8PgSoaiknzdnI": {
+      "type": "countdown",
+      "_id": "bni8PgSoaiknzdnI",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Holographic Command",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!0MquUkNjOy7UG4ol.NRX8i8XA2vtW3IJZ"
+  },
+  {
+   "name": "Send More Droids",
+   "type": "feature",
+   "_id": "FKuJv6hGu0F5aeHh",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+   "system": {
+    "description": "<p><strong>Spend 2 Fear</strong> to spotlight up to <strong>1d4+2</strong> allied droids in the scene.</p>",
+    "resource": null,
+    "actions": {
+     "NfI1crO5MyBPPLV9": {
+      "type": "effect",
+      "_id": "NfI1crO5MyBPPLV9",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 2 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!0MquUkNjOy7UG4ol.FKuJv6hGu0F5aeHh"
+  },
+  {
+   "name": "Deploy the Destroyers",
+   "type": "feature",
+   "_id": "u5ZNcJp7LE2WfUfM",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+   "system": {
+    "description": "<p><strong>Mark a Stress</strong> to bring <strong>1d4</strong> B1 Battle Droids into the scene at Far range. Once per scene, bring one Droideka instead.</p>",
+    "resource": null,
+    "actions": {
+     "iyOgwWGnhAh1agwc": {
+      "type": "summon",
+      "_id": "iyOgwWGnhAh1agwc",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements: B1 Battle Droid",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-en.Actor.Lsw0cZbCfenfwZzE",
+        "count": "1d4"
+       }
+      ]
+     },
+     "xdMr0GJeyfajdKoy": {
+      "type": "summon",
+      "_id": "xdMr0GJeyfajdKoy",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements: Droideka",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-en.Actor.bwOsjaNDNrvZxxen",
+        "count": "1"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!0MquUkNjOy7UG4ol.u5ZNcJp7LE2WfUfM"
+  },
+  {
+   "name": "Protect Me!",
+   "type": "feature",
+   "_id": "WwQd8sCkOZifOdW4",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+   "system": {
+    "description": "<p>When the Commander is targeted by an attack while an allied droid is within Close range of them, <strong>mark a Stress</strong> to make that droid the target instead.</p>",
+    "resource": null,
+    "actions": {
+     "NZFjGHKflzPEZLxy": {
+      "type": "effect",
+      "_id": "NZFjGHKflzPEZLxy",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!0MquUkNjOy7UG4ol.WwQd8sCkOZifOdW4"
+  },
+  {
+   "name": "Momentum",
+   "type": "feature",
+   "_id": "VzpeHAWiZXXUqdjv",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+   "system": {
+    "description": "<p>When the Commander makes a successful attack against a PC, you gain a Fear.</p>",
+    "resource": null,
+    "actions": {
+     "1BGtQRkeAb4jkpyb": {
+      "type": "healing",
+      "_id": "1BGtQRkeAb4jkpyb",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gain 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/trade-federation-commander.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "fear": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "fear",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!0MquUkNjOy7UG4ol.VzpeHAWiZXXUqdjv"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Trade Federation Commander",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/trade-federation-commander.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/trade-federation-commander.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Phantom Menace · Attack of the Clones · Revenge of the Sith"
+  }
+ },
+ "_key": "!actors!0MquUkNjOy7UG4ol",
+ "effects": []
+}

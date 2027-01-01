@@ -2,7 +2,7 @@
  "_id": "0YNyI20oNCDcrLHH",
  "name": "Fantasma dos Ermos",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/ghost-of-the-wilds.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 166000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/ghost-of-the-wilds.webp",
     "range": "",
     "target": {
      "type": "self",
@@ -73,7 +73,7 @@
  "effects": [
   {
    "name": "Fantasma dos Ermos",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/ghost-of-the-wilds.webp",
    "_id": "Jd8iWNiMltV5CHWQ",
    "type": "base",
    "system": {

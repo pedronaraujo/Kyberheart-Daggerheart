@@ -2,7 +2,7 @@
  "_id": "Zh2pLcEPmrsPf8XQ",
  "name": "Sabre de Luz Shoto Lendário",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/shoto-lightsaber.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 15900,
  "system": {
@@ -23,7 +23,7 @@
      "consumeOnSuccess": false
     },
     "name": "Sintonizar Cristal",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/shoto-lightsaber.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -44,7 +44,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/shoto-lightsaber.webp",
    "_id": "f3MsxRcwVeOLlaFb",
    "baseAction": true,
    "systemPath": "attack",
@@ -148,7 +148,7 @@
  "effects": [
   {
    "name": "Flexível",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/shoto-lightsaber.webp",
    "_id": "K6rrdrPue1AOJRrf",
    "type": "base",
    "system": {

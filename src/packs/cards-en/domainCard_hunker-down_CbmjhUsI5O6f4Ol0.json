@@ -2,7 +2,7 @@
  "_id": "CbmjhUsI5O6f4Ol0",
  "name": "Hunker Down",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/hunker-down.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 157000,
  "system": {
@@ -65,7 +65,7 @@
      "damageMod": "none"
     },
     "name": "Spend 2 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/hunker-down.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

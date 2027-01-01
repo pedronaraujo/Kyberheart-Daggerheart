@@ -2,7 +2,7 @@
  "_id": "bpQogjNaBYsAdALf",
  "name": "Armored Hunter",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/heavy.webp",
  "folder": "nKSgIZ70cKt5y7NH",
  "sort": 120,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Use",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/heavy.webp",
     "range": "",
     "target": {
      "type": "any",

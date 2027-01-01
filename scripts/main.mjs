@@ -4,6 +4,11 @@ import * as Mode from './mode.mjs';
 import * as Sheet from './sheet.mjs';
 import * as Dark from './darkness.mjs';
 import * as Kyber from './kyber.mjs';
+import * as Play from './play.mjs';
+import * as Craft from './craft.mjs';
+import * as Ops from './ops.mjs';
+import * as Cards from './cards.mjs';
+import * as Droid from './droid.mjs';
 import { openAurebesh, showHolo, toAurebesh } from './aurebesh.mjs';
 import FEATURES from './features.mjs';
 
@@ -20,6 +25,7 @@ function settings() {
         name: 'KH.Settings.frame.name', hint: 'KH.Settings.frame.hint', scope: 'client', config: true, type: String, default: 'dark',
         choices: { dark: 'KH.Settings.frame.dark', light: 'KH.Settings.frame.light' }, onChange: refreshSheets
     });
+    Ops.registerOpsSetting();
     reg('cover', { name: 'KH.Settings.cover.name', hint: 'KH.Settings.cover.hint', scope: 'world', config: true, type: String, filePicker: 'image', default: '', onChange: refreshSheets });
 }
 const refreshSheets = () => { for (const a of foundry.applications.instances.values()) if (a.element?.classList.contains('kh')) a.render(); };
@@ -45,13 +51,19 @@ export function start(live = false) {
     config();
     Mode.installFilter();
     Sheet.registerSheet();
+    registerActorSheets();
     try { domainFilters(); } catch (e) { console.warn(`${MOD} | filtros de dominio`, e); }
     Dark.installHooks(on);
     Kyber.installHooks(on);
+    Craft.installHooks(on);
+    Cards.installHooks(on);
+    Play.installCards(on);
     on('createItem', relinkCosts);
     on('renderCompendiumDirectory', Mode.filterDirectory);
     on('getSceneControlButtons', controls => {
-        if (!game.user.isGM || !isKH() || !controls.tokens) return;
+        if (!isKH() || !controls.tokens) return;
+        controls.tokens.tools.khOps = { name: 'khOps', title: 'KH.Ops.title', icon: 'fa-solid fa-satellite', button: true, visible: true, order: 89, onChange: () => Ops.openOps() };
+        if (!game.user.isGM) return;
         controls.tokens.tools.khAurebesh = { name: 'khAurebesh', title: 'KH.Aurebesh.title', icon: 'fa-solid fa-language', button: true, order: 90, onChange: () => openAurebesh() };
     });
     on('renderSettingsConfig', (app, el) => modeSwitch(el instanceof HTMLElement ? el : el[0]));
@@ -60,7 +72,7 @@ export function start(live = false) {
         const t = msg.getFlag(MOD, 'aurebesh');
         if (t && game.user.isGM) el.querySelector('.kh-aurebesh')?.setAttribute('data-tooltip', foundry.utils.escapeHTML(t));
     });
-    game.modules.get(MOD) && (game.modules.get(MOD).api = { openAurebesh, toAurebesh, darkness: Dark, attune: Kyber.attune, hooks });
+    game.modules.get(MOD) && (game.modules.get(MOD).api = { openAurebesh, toAurebesh, openOps: Ops.openOps, ops: Ops, craft: Craft, darkness: Dark, attune: Kyber.attune, hooks });
     document.body.classList.toggle('kh-mode', isKH());
 }
 
@@ -75,6 +87,15 @@ async function relinkCosts(item, options, userId) {
             if (r?.itemId && r.itemId !== item.id && !item.actor.items.has(r.itemId)) up[`system.actions.${id}.damage.resources.${k}.itemId`] = item.id;
     }
     if (!foundry.utils.isEmpty(up)) await item.update(up);
+}
+
+/** Fichas de nave e veiculo, droide, adversario e ambiente. */
+function registerActorSheets() {
+    const DSC = foundry.applications.apps.DocumentSheetConfig, A = CONFIG.Actor.documentClass, N = Droid.createNpcSheets();
+    DSC.registerSheet(A, MOD, N.KyberheartAdversarySheet, { types: ['adversary'], makeDefault: isKH(), label: 'KH.Sheet.adversary' });
+    DSC.registerSheet(A, MOD, N.KyberheartEnvironmentSheet, { types: ['environment'], makeDefault: isKH(), label: 'KH.Sheet.environment' });
+    DSC.registerSheet(A, MOD, Craft.createCraftSheet(), { types: ['adversary'], makeDefault: false, label: 'KH.Sheet.craft' });
+    DSC.registerSheet(A, MOD, Droid.createDroidSheet(), { types: ['companion'], makeDefault: isKH(), label: 'KH.Sheet.droid' });
 }
 
 /** O botao grande Daggerheart / Kyberheart nas configuracoes do modulo. */
@@ -102,8 +123,10 @@ function menuButton(el) {
     if (!game.user.isGM || !isKH() || el.querySelector('.kh-menu')) return;
     const f = document.createElement('fieldset');
     f.className = 'kh-menu';
-    f.innerHTML = `<legend>Kyberheart</legend><button type="button"><i class="fa-solid fa-language"></i> ${L('Aurebesh.title')}</button>`;
-    f.querySelector('button').addEventListener('click', openAurebesh);
+    f.innerHTML = `<legend>Kyberheart</legend><button type="button"><i class="fa-solid fa-language"></i> ${L('Aurebesh.title')}</button><button type="button"><i class="fa-solid fa-satellite"></i> ${L('Ops.title')}</button>`;
+    const [x, y] = f.querySelectorAll('button');
+    x.addEventListener('click', openAurebesh);
+    y.addEventListener('click', () => Ops.openOps());
     (el.querySelector('.menu-sections, .window-content, section') ?? el).append(f);
 }
 
@@ -112,14 +135,15 @@ Hooks.once('i18nInit', () => Mode.applyTerms());
 /** O modulo do Core Book tambem se registra como ficha padrao: no modo Kyberheart, a nossa vem primeiro. */
 function claimDefault() {
     if (!isKH()) return;
-    const C = CONFIG.Actor.sheetClasses.character, mine = Object.keys(C).find(k => k.startsWith(`${MOD}.`));
-    const chosen = game.settings.get('core', 'sheetClasses')?.Actor?.character;
-    if (mine && (!chosen || !C[chosen])) for (const k in C) C[k].default = k === mine;
+    for (const [type, cls] of [['character', 'KyberheartCharacterSheet'], ['adversary', 'KyberheartAdversarySheet'], ['environment', 'KyberheartEnvironmentSheet'], ['companion', 'KyberheartDroidSheet']]) {
+        const C = CONFIG.Actor.sheetClasses[type], mine = `${MOD}.${cls}`, chosen = game.settings.get('core', 'sheetClasses')?.Actor?.[type];
+        if (C?.[mine] && (!chosen || !C[chosen])) for (const k in C) C[k].default = k === mine;
+    }
 }
 Hooks.once('setup', claimDefault);
 Hooks.once('ready', () => {
     claimDefault();
-    game.socket.on(`module.${MOD}`, d => d?.type === 'holo' && showHolo(d));
+    game.socket.on(`module.${MOD}`, d => (d?.type === 'holo' ? showHolo(d) : d?.type === 'op' && Play.onSocketOp(d)));
     console.log(`${MOD} | pronto (${get('mode')})`);
 });
 
@@ -128,7 +152,7 @@ export async function devBoot(base) {
     BASE.url = base;
     const lang = await fetch(path(`lang/${game.i18n.lang.startsWith('pt') ? 'pt-BR' : 'en'}.json`)).then(r => r.json());
     foundry.utils.mergeObject(game.i18n.translations, lang);
-    for (const css of ['styles/kh-sheet.css', 'styles/kh.css']) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = path(css); document.head.append(l); }
+    for (const css of ['styles/kh-sheet.css', 'styles/kh.css', 'styles/kh-play.css']) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = path(css); document.head.append(l); }
     start(true);
     Mode.applyTerms();
     claimDefault();

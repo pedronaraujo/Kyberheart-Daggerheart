@@ -2,7 +2,7 @@
  "_id": "o1sakfSZLM5FczmH",
  "name": "Battle Meditation",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/battle-meditation.webp",
  "folder": "1eShWd6wVmDctBXw",
  "sort": 57000,
  "system": {
@@ -93,7 +93,7 @@
      "useDefault": false
     },
     "name": "Recover",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/battle-meditation.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -120,7 +120,7 @@
  "effects": [
   {
    "name": "Battle Meditation",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/battle-meditation.webp",
    "transfer": false,
    "_id": "sxVHFV1PSL3VRIfB",
    "type": "base",

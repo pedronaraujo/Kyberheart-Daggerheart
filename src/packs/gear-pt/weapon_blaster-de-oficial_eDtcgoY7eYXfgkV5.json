@@ -2,7 +2,7 @@
  "_id": "eDtcgoY7eYXfgkV5",
  "name": "Blaster de Oficial",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/officers-blaster.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 17400,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Imponente",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/officers-blaster.webp",
     "range": "",
     "target": {
      "type": "self",
@@ -58,7 +58,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/officers-blaster.webp",
    "_id": "n4TTdLOWtsE5JSlG",
    "baseAction": true,
    "systemPath": "attack",
@@ -164,7 +164,7 @@
  "effects": [
   {
    "name": "Imponente",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/officers-blaster.webp",
    "_id": "5EevevUhyzNSbZMf",
    "type": "base",
    "system": {

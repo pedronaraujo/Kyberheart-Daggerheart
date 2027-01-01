@@ -2,7 +2,7 @@
  "_id": "PWIfVhMHWfRFNdEW",
  "name": "Far Sight",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/far-sight.webp",
  "folder": "1eShWd6wVmDctBXw",
  "sort": 59000,
  "system": {
@@ -56,7 +56,7 @@
      "damageMod": "none"
     },
     "name": "Focus Roll",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/far-sight.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

@@ -2,7 +2,7 @@
  "_id": "15zh7UeN7xqgOcew",
  "name": "Passada Metralhando",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/strafing-pass.webp",
  "folder": "ypeZasTWvSeVcVJY",
  "sort": 142000,
  "system": {
@@ -46,7 +46,7 @@
      "amount": 1
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/strafing-pass.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -73,7 +73,7 @@
  "effects": [
   {
    "name": "Passada Metralhando",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/strafing-pass.webp",
    "transfer": false,
    "_id": "Kg1OFS3deGqi4Cb6",
    "type": "base",

@@ -2,7 +2,7 @@
  "_id": "YwLIc7u6R14d9Met",
  "name": "Granada Sônica",
  "type": "consumable",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/sonic-grenade.webp",
  "folder": "E4pVMb7lECYvquS9",
  "sort": 3000,
  "system": {
@@ -33,7 +33,7 @@
      "consumeOnSuccess": false
     },
     "name": "Atacar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/sonic-grenade.webp",
     "range": "far",
     "target": {
      "type": "any",

@@ -1,0 +1,380 @@
+{
+ "_id": "xdD6B0vbynctA85H",
+ "name": "Padawan Jedi",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-padawan.webp",
+ "folder": "zKjEMQvNegbDSaws",
+ "sort": 5400,
+ "system": {
+  "description": "<p>Um aprendiz Jedi ainda descobrindo os caminhos da Força: rápido, corajoso e mais imprudente do que seu mestre gostaria.</p><p><em>Visto em: The Clone Wars · Fallen Order</em></p>",
+  "motivesAndTactics": "Provar seu valor, proteger os inocentes, seguir seu mestre, se precipitar",
+  "type": "standard",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 7,
+   "severe": 13
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "bTZGFRCdfob4GIbS": {
+    "name": "Treinamento Jedi",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Sabre de Luz",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-padawan.webp",
+   "_id": "rbOQDzFx0jokRKtR",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "magical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 151,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Defletir",
+   "type": "feature",
+   "_id": "vtUR7pNxgg0J9vhN",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-padawan.webp",
+   "system": {
+    "description": "<p>Quando o Padawan for alvo de um ataque físico à distância, <strong>marque um Estresse</strong> para impor desvantagem ao ataque.</p>",
+    "resource": null,
+    "actions": {
+     "ERW66KZcTfFQGITI": {
+      "type": "effect",
+      "_id": "ERW66KZcTfFQGITI",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-padawan.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!xdD6B0vbynctA85H.vtUR7pNxgg0J9vhN"
+  },
+  {
+   "name": "Empurrão da Força",
+   "type": "feature",
+   "_id": "rfG6enJ2VQ8sDCID",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-padawan.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para empurrar um alvo em alcance Próximo de volta ao alcance Distante. O alvo deve ter sucesso em um Teste de Reação de Força (12) ou ficar Vulnerável até sua próxima ação.</p>",
+    "resource": null,
+    "actions": {
+     "oYvI4UvKhXXdJiDR": {
+      "type": "attack",
+      "_id": "oYvI4UvKhXXdJiDR",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-padawan.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "49VkQF6ijpYkm1B2",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "strength",
+       "difficulty": 12,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Empurrão da Força",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-padawan.webp",
+     "_id": "49VkQF6ijpYkm1B2",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "vulnerable"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!xdD6B0vbynctA85H.rfG6enJ2VQ8sDCID.49VkQF6ijpYkm1B2"
+    }
+   ],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!xdD6B0vbynctA85H.rfG6enJ2VQ8sDCID"
+  },
+  {
+   "name": "Ânsia de se Provar",
+   "type": "feature",
+   "_id": "Ouyb3TieCiMfspNw",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/jedi-padawan.webp",
+   "system": {
+    "description": "<p>Enquanto o mestre do Padawan estiver em alcance Próximo, os ataques do Padawan têm vantagem.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!xdD6B0vbynctA85H.Ouyb3TieCiMfspNw"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Padawan Jedi",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/jedi-padawan.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/jedi-padawan.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Clone Wars · Fallen Order"
+  }
+ },
+ "_key": "!actors!xdD6B0vbynctA85H",
+ "effects": []
+}

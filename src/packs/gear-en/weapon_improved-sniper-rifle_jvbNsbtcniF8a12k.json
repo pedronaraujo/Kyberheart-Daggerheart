@@ -2,7 +2,7 @@
  "_id": "jvbNsbtcniF8a12k",
  "name": "Improved Sniper Rifle",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/sniper-rifle.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 1700,
  "system": {
@@ -52,7 +52,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/sniper-rifle.webp",
    "_id": "KPSI0fOlgQg0S3Yh",
    "baseAction": true,
    "systemPath": "attack",

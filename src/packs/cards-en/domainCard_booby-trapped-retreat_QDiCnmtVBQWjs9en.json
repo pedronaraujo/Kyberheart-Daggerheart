@@ -2,7 +2,7 @@
  "_id": "QDiCnmtVBQWjs9en",
  "name": "Booby-Trapped Retreat",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/booby-trapped-retreat.webp",
  "folder": "5ZsNnxr1bbEddDFG",
  "sort": 99000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Focus Roll",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/booby-trapped-retreat.webp",
     "range": "close",
     "target": {
      "type": "any",
@@ -110,7 +110,7 @@
  "effects": [
   {
    "name": "Booby-Trapped Retreat",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/booby-trapped-retreat.webp",
    "_id": "9hJ5epQarzoglxZQ",
    "type": "base",
    "system": {

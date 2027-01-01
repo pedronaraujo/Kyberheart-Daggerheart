@@ -2,7 +2,7 @@
  "_id": "9W36UVXsU4vrcubQ",
  "name": "Smuggler’s Run",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/smuggler.webp",
  "folder": "tKmqUlv9kG6gFOvp",
  "sort": 102,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Use",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/smuggler.webp",
     "range": "",
     "target": {
      "type": "any",

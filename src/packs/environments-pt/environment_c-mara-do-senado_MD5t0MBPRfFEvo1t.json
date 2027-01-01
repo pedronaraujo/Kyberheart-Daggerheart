@@ -1,0 +1,230 @@
+{
+ "_id": "MD5t0MBPRfFEvo1t",
+ "name": "Câmara do Senado",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 1500,
+ "system": {
+  "potentialAdversaries": {
+   "NQHb19b3bpNNjbQp": {
+    "label": "A Câmara",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.l53mBusYlVxvcksb"
+    ]
+   },
+   "E36mehZ8KZpYJF8W": {
+    "label": "Segurança",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.hpJdsdh3OILQByeq",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.IK3Obv7HR57oLH75"
+    ]
+   },
+   "UVN8HTtK6Tpfvg5o": {
+    "label": "Ameaças Ocultas",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.kkq5ckzbqcdlyhEE"
+    ]
+   }
+  },
+  "notes": "<p>A Câmara (Senador Galáctico, Oficial Imperial como assessor), Segurança (Guarda do Senado, Soldado Clone), Ameaças Ocultas (Assassino)</p>",
+  "difficulty": 17,
+  "tier": 3,
+  "description": "<p>A grande câmara do governo galáctico, onde um único voto pode salvar ou condenar um mundo.</p>",
+  "type": "social",
+  "impulses": "Protelar, manobrar, jogar para as holocâmeras",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 174,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Debate em Plenário",
+   "type": "feature",
+   "_id": "3HFSe0yLtlvNaOWc",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
+   "system": {
+    "description": "<p>Convencer a câmara usa contagens regressivas vinculadas: Vencer a Votação (progresso, 6) e A Votação Fracassa (consequência, 4). Testes de Presença e Conhecimento durante o debate avançam as duas.</p><section class=\"secret\" id=\"secret-Z5NtCJOPAOr2caHV\"><p><em>O que está sendo votado? Quem controla os votos decisivos?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!MD5t0MBPRfFEvo1t.3HFSe0yLtlvNaOWc"
+  },
+  {
+   "name": "Acordos de Bastidores",
+   "type": "feature",
+   "_id": "Q4G18sZTmeeqRlqT",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
+   "system": {
+    "description": "<p>Fora da câmara, um PJ pode fazer um Teste de Presença para fechar um acordo. Em um sucesso, ele ganha vantagem em um teste durante o debate, e agora fica devendo um favor.</p><section class=\"secret\" id=\"secret-RvW4QhO8C0Y12gD1\"><p><em>Qual é o preço desse apoio?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!MD5t0MBPRfFEvo1t.Q4G18sZTmeeqRlqT"
+  },
+  {
+   "name": "Holocâmeras por Toda Parte",
+   "type": "feature",
+   "_id": "NGHQPq0smcap6ozK",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
+   "system": {
+    "description": "<p>Qualquer coisa dramática aqui é transmitida para toda a galáxia, e a reputação pública de um PJ muda conforme o que ele faz. Se a sua mesa usa Calor, tudo o que for feito aqui contra o Perseguidor é feito às claras: marque 2 de Calor em vez de 1.</p><section class=\"secret\" id=\"secret-z8tJCDDdbdeGG29B\"><p><em>Quem está assistindo à transmissão?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!MD5t0MBPRfFEvo1t.NGHQPq0smcap6ozK"
+  },
+  {
+   "name": "Manobra Protelatória",
+   "type": "feature",
+   "_id": "MoMGBYUtNEONW3QG",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
+   "system": {
+    "description": "<p>Um senador rival pede uma análise em comissão, travando a votação enquanto a oposição se reorganiza.</p><section class=\"secret\" id=\"secret-WC0KlSZlU0N2S3w6\"><p><em>Quem se beneficia com o atraso?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!MD5t0MBPRfFEvo1t.MoMGBYUtNEONW3QG"
+  },
+  {
+   "name": "Assassino na Galeria",
+   "type": "feature",
+   "_id": "N2gyh4ZQwyE5bapS",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para revelar um Assassino fazendo mira da galeria.</p><section class=\"secret\" id=\"secret-NJIcVmZoJ0PLZYHr\"><p><em>Quem é o alvo? Quem os contratou?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "W8r5gocldp6ojq6A": {
+      "type": "effect",
+      "_id": "W8r5gocldp6ojq6A",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!MD5t0MBPRfFEvo1t.N2gyh4ZQwyE5bapS"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Câmara do Senado",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/senate-chamber.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!MD5t0MBPRfFEvo1t",
+ "effects": []
+}

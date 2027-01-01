@@ -2,7 +2,7 @@
  "_id": "mLNRL7hi7WZ1V7Zs",
  "name": "Galactic Renown",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/galactic-renown.webp",
  "folder": "Wb30ImlrhBYo46Uv",
  "sort": 124000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend 3 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/galactic-renown.webp",
     "range": "",
     "target": {
      "type": "any",

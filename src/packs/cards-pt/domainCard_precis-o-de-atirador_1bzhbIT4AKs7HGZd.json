@@ -2,7 +2,7 @@
  "_id": "1bzhbIT4AKs7HGZd",
  "name": "Precisão de Atirador",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/marksmans-precision.webp",
  "folder": "GQgm0cYLWac2s6fN",
  "sort": 72000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/marksmans-precision.webp",
     "range": "",
     "target": {
      "type": "any",

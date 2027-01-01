@@ -2,7 +2,7 @@
  "_id": "c3b8IWHrmCkAwmPm",
  "name": "Sinete de Comandante",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/commanders-signet.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 5800,
  "system": {
@@ -33,7 +33,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 4 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/commanders-signet.webp",
     "range": "",
     "target": {
      "type": "any",

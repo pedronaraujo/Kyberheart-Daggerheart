@@ -1,0 +1,288 @@
+{
+ "_id": "9EDgsfLQ0V5dt7eB",
+ "name": "Fragata Nebulon-B EF76",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/ef76-nebulon-b-frigate.webp",
+ "folder": "2ULVw57nFgVbuMvO",
+ "sort": 2100,
+ "system": {
+  "description": "",
+  "motivesAndTactics": "",
+  "type": "standard",
+  "typeData": null,
+  "tier": 4,
+  "difficulty": 8,
+  "notes": "",
+  "damageThresholds": {
+   "major": 25,
+   "severe": 50
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 11
+   },
+   "stress": {
+    "value": 0,
+    "max": 7
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/ef76-nebulon-b-frigate.webp",
+   "_id": "0ILTdagxh6mWGmvh",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Fragata Médica",
+   "type": "feature",
+   "_id": "CaA7IxKno2MOIBRG",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/ef76-nebulon-b-frigate.webp",
+   "sort": 0,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>Durante um descanso longo a bordo, todos recuperam todos os Pontos de Vida.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "medical-frigate"
+    }
+   },
+   "_key": "!actors.items!9EDgsfLQ0V5dt7eB.CaA7IxKno2MOIBRG"
+  },
+  {
+   "name": "Baia de Caças",
+   "type": "feature",
+   "_id": "B7sKVOyg6Tg27GNY",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/ef76-nebulon-b-frigate.webp",
+   "sort": 100,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>Transporta até duas esquadrilhas de caças estelares.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "fighter-bay"
+    }
+   },
+   "_key": "!actors.items!9EDgsfLQ0V5dt7eB.B7sKVOyg6Tg27GNY"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Fragata Nebulon-B EF76",
+  "displayName": 30,
+  "actorLink": true,
+  "width": 4,
+  "height": 4,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/ef76-nebulon-b-frigate.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/ef76-nebulon-b-frigate.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "craft": {
+    "kind": "ship",
+    "scale": 3,
+    "speed": "slow",
+    "hyper": "2",
+    "seats": "",
+    "open": false,
+    "shields": {
+     "value": 0,
+     "max": 4
+    },
+    "stations": [
+     {
+      "role": "pilot",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "gunner",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "gunner",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "navigator",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "engineer",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "comms",
+      "fires": false,
+      "crew": ""
+     }
+    ],
+    "weapons": [
+     {
+      "name": "Bateria de Turbolasers",
+      "key": "turbolaser-battery",
+      "trait": "finesse",
+      "range": "veryFar",
+      "dice": "d12",
+      "bonus": 13,
+      "feats": [
+       "slow"
+      ]
+     },
+     {
+      "name": "Canhões Laser",
+      "key": "laser-cannons",
+      "trait": "agility",
+      "range": "far",
+      "dice": "d8",
+      "bonus": 11,
+      "feats": []
+     }
+    ],
+    "down": {},
+    "upgrades": []
+   },
+   "scale": 3
+  },
+  "core": {
+   "sheetClass": "kyberheart-daggerheart.KyberheartCraftSheet"
+  }
+ },
+ "_key": "!actors!9EDgsfLQ0V5dt7eB",
+ "effects": []
+}

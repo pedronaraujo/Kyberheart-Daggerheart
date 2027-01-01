@@ -2,7 +2,7 @@
  "_id": "VZEkvJ4k6vX5V1zr",
  "name": "Advanced Wrist Flamethrower",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/wrist-flamethrower.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 24700,
  "system": {
@@ -43,7 +43,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/wrist-flamethrower.webp",
    "_id": "ikiYpf3dXRChkCy9",
    "baseAction": true,
    "systemPath": "attack",

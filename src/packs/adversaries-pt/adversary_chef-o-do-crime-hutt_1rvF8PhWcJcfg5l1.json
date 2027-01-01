@@ -1,0 +1,488 @@
+{
+ "_id": "1rvF8PhWcJcfg5l1",
+ "name": "Chefão do Crime Hutt",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/hutt-crime-lord.webp",
+ "folder": "aUOPkRhiPaX6CUGz",
+ "sort": 6500,
+ "system": {
+  "description": "<p>Um chefão do crime enorme e ancestral que dá audiência num trono, cercado de guardas, servos e um fosso com algo faminto lá dentro.</p><p><em>Visto em: Return of the Jedi · The Clone Wars · The Book of Boba Fett</em></p>",
+  "motivesAndTactics": "Barganhar, humilhar, lucrar, punir a deslealdade",
+  "type": "social",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 15,
+  "notes": "",
+  "damageThresholds": {
+   "major": 9,
+   "severe": 19
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 6
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "lR5oKloCog2Im9mW": {
+    "name": "Chefão do Crime",
+    "value": 3,
+    "description": ""
+   },
+   "jm3vxu9UDWCPiEU7": {
+    "name": "Negociação",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Varrida de Cauda",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/hutt-crime-lord.webp",
+   "_id": "d8rW7tzjtHkvFVA0",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": -2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 154,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Massa Colossal",
+   "type": "feature",
+   "_id": "U0HxCS3b5DtnIeiF",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/hutt-crime-lord.webp",
+   "system": {
+    "description": "<p>Quando o Hutt receber dano físico, reduza-o em 3.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Massa Colossal",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/hutt-crime-lord.webp",
+     "_id": "kqXN3QE9an6Bhq1X",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "key": "system.resistance.physical.reduction",
+        "type": "add",
+        "value": 3,
+        "priority": null,
+        "phase": "initial"
+       }
+      ],
+      "duration": {
+       "description": "",
+       "type": ""
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!1rvF8PhWcJcfg5l1.U0HxCS3b5DtnIeiF.kqXN3QE9an6Bhq1X"
+    }
+   ],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!1rvF8PhWcJcfg5l1.U0HxCS3b5DtnIeiF"
+  },
+  {
+   "name": "Todo Mundo Tem um Preço",
+   "type": "feature",
+   "_id": "vGnPDQcE2E72NMos",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/hutt-crime-lord.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para oferecer a um alvo uma barganha perigosa por algo que ele quer ou de que precisa. Se o alvo for um PJ, ele deve fazer um Teste de Reação de Presença (17). Em uma falha, precisa marcar 2 de Estresse ou aceitar o acordo.</p>",
+    "resource": null,
+    "actions": {
+     "Qx4cBogeU1l1WdpX": {
+      "type": "attack",
+      "_id": "Qx4cBogeU1l1WdpX",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/hutt-crime-lord.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "2"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "presence",
+       "difficulty": 17,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!1rvF8PhWcJcfg5l1.vGnPDQcE2E72NMos"
+  },
+  {
+   "name": "Os Melhores Capangas que os Créditos Compram",
+   "type": "feature",
+   "_id": "mibsS5hKBfkxl4FX",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/hutt-crime-lord.webp",
+   "system": {
+    "description": "<p>Uma vez por cena, <strong>marque um Estresse</strong> para trazer <strong>1d4+1</strong> adversários de Patamar 1 para a cena em alcance Distante.</p>",
+    "resource": null,
+    "actions": {
+     "J2Erb7PdsJYoSEsF": {
+      "type": "effect",
+      "_id": "J2Erb7PdsJYoSEsF",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/hutt-crime-lord.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!1rvF8PhWcJcfg5l1.mibsS5hKBfkxl4FX"
+  },
+  {
+   "name": "Alçapão",
+   "type": "feature",
+   "_id": "ovZfosp5UsyIDPZw",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/hutt-crime-lord.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Cada PJ de pé diante do trono deve ter sucesso em um Teste de Reação de Agilidade (15) ou cair no fosso abaixo, separado do grupo.</p>",
+    "resource": null,
+    "actions": {
+     "u4TJecruNPgQfnja": {
+      "type": "attack",
+      "_id": "u4TJecruNPgQfnja",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/hutt-crime-lord.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 15,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!1rvF8PhWcJcfg5l1.ovZfosp5UsyIDPZw"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Chefão do Crime Hutt",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/hutt-crime-lord.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/hutt-crime-lord.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "Return of the Jedi · The Clone Wars · The Book of Boba Fett"
+  }
+ },
+ "_key": "!actors!1rvF8PhWcJcfg5l1",
+ "effects": []
+}

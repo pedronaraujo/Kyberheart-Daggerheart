@@ -2,7 +2,7 @@
  "_id": "ErW1jZeeFktfnmd1",
  "name": "Fúria Selvagem",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/berserker-fury.webp",
  "folder": "VI57ET7E500c8AA7",
  "sort": 11000,
  "system": {
@@ -74,7 +74,7 @@
     ]
    },
    "_id": "1VEHEkbFccdkWJIk",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/berserker-fury.webp",
    "disabled": false,
    "start": null,
    "duration": {

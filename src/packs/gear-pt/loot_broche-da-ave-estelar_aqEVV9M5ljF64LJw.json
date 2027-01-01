@@ -2,7 +2,7 @@
  "_id": "aqEVV9M5ljF64LJw",
  "name": "Broche da Ave Estelar",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/starbird-pin.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 3800,
  "system": {
@@ -33,7 +33,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/starbird-pin.webp",
     "range": "",
     "target": {
      "type": "self",

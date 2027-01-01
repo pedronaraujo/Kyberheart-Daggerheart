@@ -2,7 +2,7 @@
  "_id": "VMPq3oipXeYxJMeE",
  "name": "Adaptar e Superar",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/adapt-and-overcome.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 34000,
  "system": {
@@ -49,7 +49,7 @@
     "conditionals": []
    },
    "_id": "MLajp1l67JyBMpZ1",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/adapt-and-overcome.webp",
    "disabled": false,
    "duration": {
     "value": null,

@@ -1,0 +1,358 @@
+{
+ "_id": "mSxI3cY38b3lBLyI",
+ "name": "MagnaGuard",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/magnaguard.webp",
+ "folder": "QN7HJprQxr838mdD",
+ "sort": 4600,
+ "system": {
+  "description": "<p>An elite Separatist bodyguard droid with a cloak, a lightsaber-resistant electrostaff, and relentless combat programming.</p><p><em>Seen in: Revenge of the Sith · The Clone Wars</em></p>",
+  "motivesAndTactics": "Guard the general, duel Jedi, keep fighting",
+  "type": "standard",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 14,
+  "notes": "",
+  "damageThresholds": {
+   "major": 10,
+   "severe": 20
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 6
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "ZaVQWNFcvMfcfrih": {
+    "name": "Bodyguard",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Electrostaff",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/magnaguard.webp",
+   "_id": "eYONpvM00H9wKnYR",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryClose",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 2,
+      "dice": "d10",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 149,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Saber-Resistant Staff",
+   "type": "feature",
+   "_id": "VEHDOXb8WyBAzzeM",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/magnaguard.webp",
+   "system": {
+    "description": "<p>When the MagnaGuard takes Force damage from a melee attack, reduce it by 3.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Saber-Resistant Staff",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/magnaguard.webp",
+     "_id": "OT3IZFgDdOqZHZfU",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "key": "system.resistance.magical.reduction",
+        "type": "add",
+        "value": 3,
+        "priority": null,
+        "phase": "initial"
+       }
+      ],
+      "duration": {
+       "description": "",
+       "type": ""
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!mSxI3cY38b3lBLyI.VEHDOXb8WyBAzzeM.OT3IZFgDdOqZHZfU"
+    }
+   ],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!mSxI3cY38b3lBLyI.VEHDOXb8WyBAzzeM"
+  },
+  {
+   "name": "Guard Protocol",
+   "type": "feature",
+   "_id": "EUkfW1HOkXQ5lLH5",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/magnaguard.webp",
+   "system": {
+    "description": "<p>When an allied Leader within Very Close range is targeted by an attack, <strong>mark a Stress</strong> to become the target instead.</p>",
+    "resource": null,
+    "actions": {
+     "ph7MeTQH2VKYSi1d": {
+      "type": "effect",
+      "_id": "ph7MeTQH2VKYSi1d",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/magnaguard.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!mSxI3cY38b3lBLyI.EUkfW1HOkXQ5lLH5"
+  },
+  {
+   "name": "Headless Fury",
+   "type": "feature",
+   "_id": "45BhFadmtNH1OBmU",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/magnaguard.webp",
+   "system": {
+    "description": "<p>The first time the MagnaGuard would mark its last Hit Point, <strong>spend a Fear</strong>. It keeps fighting with 1 Hit Point unmarked, but its attacks have disadvantage.</p>",
+    "resource": null,
+    "actions": {
+     "6zus6XDNjc80e517": {
+      "type": "effect",
+      "_id": "6zus6XDNjc80e517",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/magnaguard.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!mSxI3cY38b3lBLyI.45BhFadmtNH1OBmU"
+  }
+ ],
+ "prototypeToken": {
+  "name": "MagnaGuard",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/magnaguard.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/magnaguard.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "droid": true,
+   "seenIn": "Revenge of the Sith · The Clone Wars"
+  }
+ },
+ "_key": "!actors!mSxI3cY38b3lBLyI",
+ "effects": []
+}

@@ -2,7 +2,7 @@
  "_id": "ZmwM52jOeKKIXtcq",
  "name": "Manobra Característica",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/signature-maneuver.webp",
  "folder": "ypeZasTWvSeVcVJY",
  "sort": 136000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Recuperar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/signature-maneuver.webp",
     "range": "",
     "target": {
      "type": "self",

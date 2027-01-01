@@ -2,7 +2,7 @@
  "_id": "zRt0kWbwzIZksOP3",
  "name": "Vibroadaga Avançada",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibrodagger.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 9000,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibrodagger.webp",
    "_id": "zXufnInnUwurnwQT",
    "baseAction": true,
    "systemPath": "attack",

@@ -1,0 +1,502 @@
+{
+ "_id": "dnfwxPUmLUua7m4k",
+ "name": "Fleet Battle",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
+ "folder": "yCYOskAWLaP2LDRE",
+ "sort": 2200,
+ "system": {
+  "potentialAdversaries": {
+   "iyftpoEDbsJAvolj": {
+    "label": "Imperial Fleet",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.oHAQTRcH9F2HFXhy",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.lKhUxdBHvZHX2Mdv",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.upx4qPjd4c08qZek",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.4Tj6PzlQpeilGi87"
+    ]
+   },
+   "qO4pEpsyLHCJmZPM": {
+    "label": "Separatist Fleet",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.YaPnHSq3MbuTjWY3",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.Y6UudfKetVBz9g26",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.ctw4upDf7xLk34BZ",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.7Zfovf6MMIg4Jw44"
+    ]
+   }
+  },
+  "notes": "<p>Imperial Fleet (Imperial-class Star Destroyer, TIE Fighter Flight, TIE Interceptor, TIE Advanced x1 Ace), Separatist Fleet (Providence-class Destroyer, Munificent-class Frigate, Vulture Droid Flight, Droid Tri-Fighter)</p>",
+  "difficulty": 17,
+  "tier": 3,
+  "description": "<p>Capital ships trade broadsides across a battlefield of burning hulls while fighters swarm between them, as above Endor.</p>",
+  "type": "event",
+  "impulses": "Crossfire, overwhelm, swallow small ships",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 176,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Crossfire",
+   "type": "feature",
+   "_id": "86teKxdf0yyxPIuh",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
+   "system": {
+    "description": "<p>A ship that moves between two capital ships within Far range of each other must make an Agility Reaction Roll. On a failure, it takes <strong>3d8+3</strong> physical damage; on a success, it takes half damage.</p><section class=\"secret\" id=\"secret-Znk9iL0HpVJjP24Y\"><p><em>Whose guns are these? Is anyone firing on their own side?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "0Vb5jf7hX8Lm2FRv": {
+      "type": "attack",
+      "_id": "0Vb5jf7hX8Lm2FRv",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reaction Roll",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 17,
+       "damageMod": "half"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!dnfwxPUmLUua7m4k.86teKxdf0yyxPIuh"
+  },
+  {
+   "name": "Target the Flagship",
+   "type": "feature",
+   "_id": "BB0JY5GUGHvlZjAx",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
+   "system": {
+    "description": "<p>Start a progress countdown (8). Attacks and missions against the enemy flagship’s bridge, shield generators, or engines advance it. At 0, the flagship is crippled; all enemy Minions retreat and the rest of the fleet falls into disarray.</p><section class=\"secret\" id=\"secret-ELe109IS7x3eFXis\"><p><em>What’s the flagship’s weak point? Who has to get close enough to hit it?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "B7VXdIPlEWS8I3RN": {
+      "type": "countdown",
+      "_id": "B7VXdIPlEWS8I3RN",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Target the Flagship",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "8",
+         "current": 8,
+         "start": 8
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!dnfwxPUmLUua7m4k.BB0JY5GUGHvlZjAx"
+  },
+  {
+   "name": "Fighter Screen",
+   "type": "feature",
+   "_id": "g6rlD0ceXDIKVgHQ",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong> to bring a TIE Fighter Flight or Vulture Droid Flight (one Minion per PC) into the scene within Close range of a PC’s ship.</p><section class=\"secret\" id=\"secret-tAbkgtjHCkMb9pPg\"><p><em>Where did they launch from? Who’s flying lead?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "LEzVQ0QFR9rYMum3": {
+      "type": "summon",
+      "_id": "LEzVQ0QFR9rYMum3",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-en.Actor.upx4qPjd4c08qZek",
+        "count": "@partySize"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!dnfwxPUmLUua7m4k.g6rlD0ceXDIKVgHQ"
+  },
+  {
+   "name": "Capital Ship Breaks Apart",
+   "type": "feature",
+   "_id": "f088pHSYwpAlcMmH",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
+   "system": {
+    "description": "<p>A stricken capital ship, enemy or allied, breaks apart. Each ship within Close range of it must make an Agility Reaction Roll. On a failure, it takes <strong>3d10+1</strong> physical damage; on a success, it takes half damage.</p><section class=\"secret\" id=\"secret-G3BLyN4jUKjLhCu5\"><p><em>Whose ship was it? Who’s still aboard?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "vu6DiOGaTaOHNcTE": {
+      "type": "attack",
+      "_id": "vu6DiOGaTaOHNcTE",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reaction Roll",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d10",
+         "bonus": 1
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 17,
+       "damageMod": "half"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!dnfwxPUmLUua7m4k.f088pHSYwpAlcMmH"
+  },
+  {
+   "name": "Out of Hyperspace",
+   "type": "feature",
+   "_id": "cgpaVMeabHLYtH93",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
+   "system": {
+    "description": "<p><strong>Spend 2 Fear</strong> to bring an Imperial-class Star Destroyer or a Providence-class Destroyer into the scene at Very Far range.</p><section class=\"secret\" id=\"secret-V8ovWLiKf7N7n1oi\"><p><em>Who called it in? What does its arrival cut off?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "E52byBrHpzvVD6qR": {
+      "type": "summon",
+      "_id": "E52byBrHpzvVD6qR",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements: Imperial-class Star Destroyer",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-en.Actor.oHAQTRcH9F2HFXhy",
+        "count": "1"
+       }
+      ]
+     },
+     "YYAfLA4LVtUz60KC": {
+      "type": "summon",
+      "_id": "YYAfLA4LVtUz60KC",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements: Providence-class Destroyer",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-en.Actor.YaPnHSq3MbuTjWY3",
+        "count": "1"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!dnfwxPUmLUua7m4k.cgpaVMeabHLYtH93"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Fleet Battle",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/fleet-battle.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!dnfwxPUmLUua7m4k",
+ "effects": []
+}

@@ -1,0 +1,387 @@
+{
+ "_id": "CFcKO3u6u6cpaojb",
+ "name": "Superweapon Core",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 1700,
+ "system": {
+  "potentialAdversaries": {
+   "EJpkdFS3XyhbhLtw": {
+    "label": "Station Defenders",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.W2688yepxDUHrHfz",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.l53mBusYlVxvcksb",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.HyCv0rG1tSoQXRBT"
+    ]
+   },
+   "WAbBVfU8CAd0oOxi": {
+    "label": "Dark Side",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.IZhjELOTdLPHItEh"
+    ]
+   }
+  },
+  "notes": "<p>Station Defenders (Imperial Navy Trooper, Stormtrooper, Imperial Royal Guard as elite troopers, Imperial Officer), Dark Side (Sith Lord)</p>",
+  "difficulty": 20,
+  "tier": 4,
+  "description": "<p>The heart of a planet-killing battle station, humming with enough power to end a world.</p>",
+  "type": "event",
+  "impulses": "Charge, fire, end worlds",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 175,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Firing Sequence",
+   "type": "feature",
+   "_id": "eazs5z6FGekQSGJB",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+   "system": {
+    "description": "<p>When the PCs arrive, start a consequence countdown (8). It advances whenever a PC fails a roll or rolls with Fear. At 0, the weapon fires.</p><section class=\"secret\" id=\"secret-d2Ee9APfFqGy0Guo\"><p><em>What’s the target? Who will die if it fires?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "0diL6RR1wvLkCehr": {
+      "type": "countdown",
+      "_id": "0diL6RR1wvLkCehr",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Firing Sequence",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "8",
+         "current": 8,
+         "start": 8
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!CFcKO3u6u6cpaojb.eazs5z6FGekQSGJB"
+  },
+  {
+   "name": "Structural Weakness",
+   "type": "feature",
+   "_id": "4hY0Kl8KAssQplbW",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+   "system": {
+    "description": "<p>A PC who succeeds on a Knowledge Roll finds the station’s weak point. Start a progress countdown (5); successful attacks against the weak point advance it. At 0, the core begins to collapse.</p><section class=\"secret\" id=\"secret-9bd60neOmxu98ptU\"><p><em>How long will the PCs have to escape?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "ePC19o9NOC9AkoED": {
+      "type": "countdown",
+      "_id": "ePC19o9NOC9AkoED",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Structural Weakness",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "5",
+         "current": 5,
+         "start": 5
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!CFcKO3u6u6cpaojb.4hY0Kl8KAssQplbW"
+  },
+  {
+   "name": "Reactor Shaft",
+   "type": "feature",
+   "_id": "wYxaqIsNPABEiYIq",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+   "system": {
+    "description": "<p>A creature knocked toward the edge of the shaft must succeed on an Agility Reaction Roll or fall.</p><section class=\"secret\" id=\"secret-f4MgEENArG107grT\"><p><em>What’s at the bottom?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "vnsSDMfs9cuUYhRM": {
+      "type": "attack",
+      "_id": "vnsSDMfs9cuUYhRM",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reaction Roll",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 20,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!CFcKO3u6u6cpaojb.wYxaqIsNPABEiYIq"
+  },
+  {
+   "name": "Power Surge",
+   "type": "feature",
+   "_id": "uboaTxB6dQlTFnBy",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. Each creature within Close range of the core must make an Agility Reaction Roll. On a failure, they take <strong>4d8+3</strong> physical damage; on a success, they take half damage.</p><section class=\"secret\" id=\"secret-zkhwpYLhAzEUxqO7\"><p><em>What does the surge knock offline?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "aEb61fcrmRtGb2T2": {
+      "type": "attack",
+      "_id": "aEb61fcrmRtGb2T2",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 4,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 20,
+       "damageMod": "half"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!CFcKO3u6u6cpaojb.uboaTxB6dQlTFnBy"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Superweapon Core",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-core.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!CFcKO3u6u6cpaojb",
+ "effects": []
+}

@@ -2,7 +2,7 @@
  "_id": "Zi8BqrVXOauxxogD",
  "name": "O Bem que Há em Você",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/the-good-in-them.webp",
  "folder": "1eShWd6wVmDctBXw",
  "sort": 60000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 3 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/the-good-in-them.webp",
     "range": "far",
     "target": {
      "type": "any",

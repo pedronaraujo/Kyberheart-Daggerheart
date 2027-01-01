@@ -2,7 +2,7 @@
  "_id": "oT4614qon7tv2wKu",
  "name": "Kit de Interrogatório",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/interrogation-kit.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 162000,
  "system": {
@@ -56,7 +56,7 @@
      "damageMod": "none"
     },
     "name": "Sonda Mental",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/interrogation-kit.webp",
     "range": "far",
     "baseAction": false,
     "originItem": {
@@ -99,7 +99,7 @@
      "amount": 2
     },
     "name": "Conexão Criptografada",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/interrogation-kit.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -126,7 +126,7 @@
  "effects": [
   {
    "name": "Conexão Criptografada",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/interrogation-kit.webp",
    "transfer": false,
    "_id": "2rOZLaYeEpSmd0B8",
    "type": "base",

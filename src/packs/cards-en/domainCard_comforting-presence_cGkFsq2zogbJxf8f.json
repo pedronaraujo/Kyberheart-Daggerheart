@@ -2,7 +2,7 @@
  "_id": "cGkFsq2zogbJxf8f",
  "name": "Comforting Presence",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/comforting-presence.webp",
  "folder": "25eECqp8MYccr7Bb",
  "sort": 30000,
  "system": {
@@ -70,7 +70,7 @@
      "useDefault": false
     },
     "name": "Clear 1 HP (target)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/comforting-presence.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -137,7 +137,7 @@
      "useDefault": false
     },
     "name": "Clear 2 HP (you)",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/comforting-presence.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

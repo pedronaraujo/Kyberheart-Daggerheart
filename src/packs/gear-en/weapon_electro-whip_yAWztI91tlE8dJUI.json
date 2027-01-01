@@ -2,7 +2,7 @@
  "_id": "yAWztI91tlE8dJUI",
  "name": "Electro-Whip",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/electro-whip.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 21700,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/electro-whip.webp",
    "_id": "HRj9XSPksCJicGID",
    "baseAction": true,
    "systemPath": "attack",

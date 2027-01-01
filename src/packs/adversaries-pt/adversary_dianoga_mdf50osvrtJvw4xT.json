@@ -1,0 +1,396 @@
+{
+ "_id": "mdf50osvrtJvw4xT",
+ "name": "Dianoga",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dianoga.webp",
+ "folder": "phvZn34harWuKggN",
+ "sort": 7300,
+ "system": {
+  "description": "<p>Um carniceiro caolho e cheio de tentáculos que espreita em esgotos, pântanos e compactadores de lixo.</p><p><em>Visto em: A New Hope</em></p>",
+  "motivesAndTactics": "Arrastar para o fundo, esconder-se, espreitar, apertar",
+  "type": "skulk",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 6,
+   "severe": 11
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Tentáculos",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dianoga.webp",
+   "_id": "bJigpXhG2BMjelyG",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryClose",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 156,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Submerso",
+   "type": "feature",
+   "_id": "BDuldJ3I1kuaa5ed",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dianoga.webp",
+   "system": {
+    "description": "<p>Enquanto estiver na água ou na lama, a Dianoga fica Escondida até fazer um ataque, e tem vantagem em ataques enquanto estiver Escondida.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!mdf50osvrtJvw4xT.BDuldJ3I1kuaa5ed"
+  },
+  {
+   "name": "Sete Tentáculos",
+   "type": "feature",
+   "_id": "Lk5PrsbvaqVmecDI",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dianoga.webp",
+   "system": {
+    "description": "<p>A Dianoga pode segurar dois alvos ao mesmo tempo. Quando receber dano Maior ou superior, perde um tentáculo e solta um deles.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!mdf50osvrtJvw4xT.Lk5PrsbvaqVmecDI"
+  },
+  {
+   "name": "Arrastar para o Fundo",
+   "type": "feature",
+   "_id": "agzLkFsS1Op588Nm",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dianoga.webp",
+   "system": {
+    "description": "<p>Faça um ataque contra um alvo em alcance Muito Próximo. Em um sucesso, o alvo é puxado para o alcance Adjacente e fica Imobilizado até se soltar com um Teste de Força (12) bem-sucedido. Enquanto estiver Imobilizado dessa forma, o alvo marca um Estresse cada vez que a Dianoga receber o holofote.</p>",
+    "resource": null,
+    "actions": {
+     "dlbGjkxNUhfIoeE6": {
+      "type": "attack",
+      "_id": "dlbGjkxNUhfIoeE6",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Atacar",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dianoga.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "fsFVzJkvTmmTqQpf",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Arrastar para o Fundo",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dianoga.webp",
+     "_id": "fsFVzJkvTmmTqQpf",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "restrained"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!mdf50osvrtJvw4xT.agzLkFsS1Op588Nm.fsFVzJkvTmmTqQpf"
+    }
+   ],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!mdf50osvrtJvw4xT.agzLkFsS1Op588Nm"
+  },
+  {
+   "name": "Algo o Espantou",
+   "type": "feature",
+   "_id": "OihHHPyzIccSmgMj",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dianoga.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. A Dianoga solta todos que está segurando e escapa. Diga o que vem por aí, como as paredes começando a se fechar, e inicie uma contagem regressiva de consequência (3).</p>",
+    "resource": null,
+    "actions": {
+     "qEOX4ZEUeUefDPaZ": {
+      "type": "countdown",
+      "_id": "qEOX4ZEUeUefDPaZ",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dianoga.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Algo o Espantou",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/adversaries/dianoga.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "3",
+         "current": 3,
+         "start": 3
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!mdf50osvrtJvw4xT.OihHHPyzIccSmgMj"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Dianoga",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/dianoga.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/dianoga.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "A New Hope"
+  }
+ },
+ "_key": "!actors!mdf50osvrtJvw4xT",
+ "effects": []
+}

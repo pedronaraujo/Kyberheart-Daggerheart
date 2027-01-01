@@ -2,7 +2,7 @@
  "_id": "YlUbhVO1bF86PaXJ",
  "name": "Legendary Wrist Blaster",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/wrist-blaster.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 20800,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/wrist-blaster.webp",
    "_id": "9xB3gHei6OX7Pir0",
    "baseAction": true,
    "systemPath": "attack",

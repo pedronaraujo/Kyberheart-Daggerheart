@@ -2,7 +2,7 @@
  "_id": "Tdjc4nbbwnOYuhh9",
  "name": "Arco Lendário",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/bow.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 10700,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/bow.webp",
    "_id": "sbYRW7xctOqtbZy9",
    "baseAction": true,
    "systemPath": "attack",

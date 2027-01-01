@@ -1,0 +1,555 @@
+{
+ "_id": "JkbD1IyUjjfnwEHB",
+ "name": "Gungan Warrior Band",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gungan-warrior-band.webp",
+ "folder": "phvZn34harWuKggN",
+ "sort": 6900,
+ "system": {
+  "description": "<p>A company of the Gungan Grand Army behind personal energy shields, armed with spears, atlatls, and glowing boomas of Naboo plasma.</p><p><em>Seen in: The Phantom Menace · The Clone Wars</em></p>",
+  "motivesAndTactics": "Hold the line, hurl boomas, shelter under the shield, charge on kaadu",
+  "type": "horde",
+  "typeData": {
+   "type": "horde",
+   "hordeHP": 2,
+   "hordeDamage": "1d4+1"
+  },
+  "tier": 1,
+  "difficulty": 11,
+  "notes": "",
+  "damageThresholds": {
+   "major": 6,
+   "severe": 11
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "u11uYd4ivfcccnEs": {
+    "name": "Gungan Grand Army",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Spears and Atlatls",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gungan-warrior-band.webp",
+   "_id": "m4FzAa6vmEnN4eJz",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "close",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 2
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 155,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Horde (1d4+1)",
+   "type": "feature",
+   "_id": "GmorotY20AaOj0KL",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gungan-warrior-band.webp",
+   "system": {
+    "description": "<p>When the Band has marked half or more of its HP, its standard attack deals <strong>1d4+1</strong> physical damage instead.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Horde (1d4+1)",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gungan-warrior-band.webp",
+     "_id": "Us1nqAoW8Qi61XKQ",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "type": "standardAttack",
+        "value": {
+         "name": "",
+         "damageTypes": [],
+         "attackRange": null,
+         "trait": null,
+         "damageFormula": "@system.typeData.hordeDamage",
+         "img": null
+        },
+        "priority": 0,
+        "phase": "initial"
+       }
+      ],
+      "duration": {
+       "description": "",
+       "type": ""
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": [
+       {
+        "type": "dataCompare",
+        "key": "system.resources.hitPoints.value",
+        "comparator": "greaterEquals",
+        "value": "@system.resources.hitPoints.max / 2"
+       }
+      ]
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!JkbD1IyUjjfnwEHB.GmorotY20AaOj0KL.Us1nqAoW8Qi61XKQ"
+    }
+   ],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!JkbD1IyUjjfnwEHB.GmorotY20AaOj0KL"
+  },
+  {
+   "name": "Booma Volley",
+   "type": "feature",
+   "_id": "RcPgjtFSvjuHoqQD",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gungan-warrior-band.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. Make an attack against all targets within Very Close range of a point within Far range. Targets the Band succeeds against take <strong>1d10+3</strong> physical damage. Droids and vehicles it succeeds against also mark a Stress.</p>",
+    "resource": null,
+    "actions": {
+     "a5ddZrfq1VpXZtuK": {
+      "type": "attack",
+      "_id": "a5ddZrfq1VpXZtuK",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gungan-warrior-band.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d10",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!JkbD1IyUjjfnwEHB.RcPgjtFSvjuHoqQD"
+  },
+  {
+   "name": "Fambaa Shield",
+   "type": "feature",
+   "_id": "u2RMWRqIQaWj9cjH",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gungan-warrior-band.webp",
+   "system": {
+    "description": "<p><strong>Mark a Stress</strong> to start a Countdown (3). Until it triggers, attacks from beyond Close range can’t target the Band or allies within Very Close range of it. Creatures, droids, and walkers can still march through the shield.</p>",
+    "resource": null,
+    "actions": {
+     "4AHiDlCXkRO8wsAX": {
+      "type": "countdown",
+      "_id": "4AHiDlCXkRO8wsAX",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gungan-warrior-band.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Fambaa Shield",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gungan-warrior-band.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "3",
+         "current": 3,
+         "start": 3
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!JkbD1IyUjjfnwEHB.u2RMWRqIQaWj9cjH"
+  },
+  {
+   "name": "Kaadu Charge",
+   "type": "feature",
+   "_id": "kYtQwHmO10RqFms9",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gungan-warrior-band.webp",
+   "system": {
+    "description": "<p>When a target within Close range of the Band moves away from it, <strong>mark a Stress</strong>. The Band’s riders follow and make a standard attack against that target.</p>",
+    "resource": null,
+    "actions": {
+     "ftcoHFzQdnXl1XbX": {
+      "type": "attack",
+      "_id": "ftcoHFzQdnXl1XbX",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/gungan-warrior-band.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d8",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!JkbD1IyUjjfnwEHB.kYtQwHmO10RqFms9"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Gungan Warrior Band",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/gungan-warrior-band.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/gungan-warrior-band.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Phantom Menace · The Clone Wars"
+  }
+ },
+ "_key": "!actors!JkbD1IyUjjfnwEHB",
+ "effects": []
+}

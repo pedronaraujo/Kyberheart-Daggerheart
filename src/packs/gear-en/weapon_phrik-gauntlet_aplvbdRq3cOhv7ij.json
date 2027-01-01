@@ -2,7 +2,7 @@
  "_id": "aplvbdRq3cOhv7ij",
  "name": "Phrik Gauntlet",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/phrik-gauntlet.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 25800,
  "system": {
@@ -57,7 +57,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/phrik-gauntlet.webp",
    "_id": "p0IeqkqBb0X27Z05",
    "baseAction": true,
    "systemPath": "attack",

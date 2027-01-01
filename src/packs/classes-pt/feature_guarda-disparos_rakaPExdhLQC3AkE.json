@@ -2,7 +2,7 @@
  "_id": "rakaPExdhLQC3AkE",
  "name": "Guarda-Disparos",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/bastion.webp",
  "folder": "bz0oSGd0dKs4gfa7",
  "sort": 101,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/bastion.webp",
     "range": "veryClose",
     "target": {
      "type": "any",

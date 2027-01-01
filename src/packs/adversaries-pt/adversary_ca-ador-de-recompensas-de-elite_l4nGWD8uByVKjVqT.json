@@ -1,0 +1,631 @@
+{
+ "_id": "l4nGWD8uByVKjVqT",
+ "name": "Caçador de Recompensas de Elite",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/elite-bounty-hunter.webp",
+ "folder": "aUOPkRhiPaX6CUGz",
+ "sort": 6600,
+ "system": {
+  "description": "<p>Um caçador lendário com olhos cibernéticos, um casaco cheio de munição especial e um histórico de nunca falhar num contrato.</p>",
+  "motivesAndTactics": "Adaptar-se, caçar, resistir mais que o alvo, capturar o alvo vivo (se o pagamento for melhor)",
+  "type": "solo",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 17,
+  "notes": "",
+  "damageThresholds": {
+   "major": 20,
+   "severe": 36
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 10
+   },
+   "stress": {
+    "value": 0,
+    "max": 5
+   }
+  },
+  "experiences": {
+   "bDuqq4Pyk5K4nacQ": {
+    "name": "Rastreador",
+    "value": 3,
+    "description": ""
+   },
+   "8eI8hIRhjz00wXvm": {
+    "name": "Táticas",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Rifle Blaster Modificado",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/elite-bounty-hunter.webp",
+   "_id": "6n8JNajDlxbO6zob",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 5,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 3,
+      "dice": "d10",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 154,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Implacável (3)",
+   "type": "feature",
+   "_id": "bycHTVZlMvYRRNt2",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/elite-bounty-hunter.webp",
+   "system": {
+    "description": "<p>O Caçador pode receber o holofote até três vezes por turno do Mestre. Gaste Medo normalmente para colocar o holofote nele.</p>",
+    "resource": null,
+    "actions": {
+     "OIHwVCNmIRZby3uj": {
+      "type": "effect",
+      "_id": "OIHwVCNmIRZby3uj",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "2",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mais um Holofote",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/elite-bounty-hunter.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!l4nGWD8uByVKjVqT.bycHTVZlMvYRRNt2"
+  },
+  {
+   "name": "Rastreador Cibernético",
+   "type": "feature",
+   "_id": "NMRb0qo0OJBt0Uk5",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/elite-bounty-hunter.webp",
+   "system": {
+    "description": "<p>Uma criatura que o Caçador tenha visto ou escaneado não pode ficar Escondida dele pelo resto da sessão.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!l4nGWD8uByVKjVqT.NMRb0qo0OJBt0Uk5"
+  },
+  {
+   "name": "Munição Especial",
+   "type": "feature",
+   "_id": "kVuWM7T4O72lYlHk",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/elite-bounty-hunter.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> e faça um ataque contra um alvo em alcance Distante. Em um sucesso, cause <strong>3d8+4</strong> de dano físico e escolha um: o alvo fica Imobilizado (ele se solta com um Teste de Força (17) bem-sucedido), marca 2 de Estresse ou é nocauteado se este ataque o derrotar.</p>",
+    "resource": null,
+    "actions": {
+     "YZ2Sb4SOh24bOeqa": {
+      "type": "attack",
+      "_id": "YZ2Sb4SOh24bOeqa",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/elite-bounty-hunter.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "UrFk6sbNihqoRx9Z",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d8",
+         "bonus": 4
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "2"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Munição Especial",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/elite-bounty-hunter.webp",
+     "_id": "UrFk6sbNihqoRx9Z",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "restrained"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!l4nGWD8uByVKjVqT.kVuWM7T4O72lYlHk.UrFk6sbNihqoRx9Z"
+    }
+   ],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!l4nGWD8uByVKjVqT.kVuWM7T4O72lYlHk"
+  },
+  {
+   "name": "Preparado para Tudo",
+   "type": "feature",
+   "_id": "iNFOkJufsDUlT2s1",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/elite-bounty-hunter.webp",
+   "system": {
+    "description": "<p>Na primeira vez em cada cena em que o Caçador for receber uma condição, <strong>marque um Estresse</strong> para ignorá-la.</p>",
+    "resource": null,
+    "actions": {
+     "zMUdhrBb5vjLJWJf": {
+      "type": "effect",
+      "_id": "zMUdhrBb5vjLJWJf",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/elite-bounty-hunter.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!l4nGWD8uByVKjVqT.iNFOkJufsDUlT2s1"
+  },
+  {
+   "name": "Ajuda Contratada",
+   "type": "feature",
+   "_id": "7y37nzDmGRckdaE5",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/elite-bounty-hunter.webp",
+   "system": {
+    "description": "<p>Uma vez por cena, <strong>gaste um Medo</strong> para trazer <strong>1d4</strong> Caçadores de Recompensas para a cena em alcance Distante.</p>",
+    "resource": null,
+    "actions": {
+     "f27FL7Ce6d2zO1or": {
+      "type": "summon",
+      "_id": "f27FL7Ce6d2zO1or",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/elite-bounty-hunter.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.7ZAafK2Bf031dVbQ",
+        "count": "1d4"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!l4nGWD8uByVKjVqT.7y37nzDmGRckdaE5"
+  },
+  {
+   "name": "Ímpeto",
+   "type": "feature",
+   "_id": "9Va0McZYoCP4zLlc",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/elite-bounty-hunter.webp",
+   "system": {
+    "description": "<p>Quando o Caçador fizer um ataque bem-sucedido contra um PJ, você ganha um Medo.</p>",
+    "resource": null,
+    "actions": {
+     "QUS4nvzsAOX29Ip6": {
+      "type": "healing",
+      "_id": "QUS4nvzsAOX29Ip6",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Ganhar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/elite-bounty-hunter.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "fear": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "fear",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 500,
+   "_key": "!actors.items!l4nGWD8uByVKjVqT.9Va0McZYoCP4zLlc"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Caçador de Recompensas de Elite",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/elite-bounty-hunter.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/elite-bounty-hunter.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {}
+ },
+ "_key": "!actors!l4nGWD8uByVKjVqT",
+ "effects": []
+}

@@ -1,0 +1,368 @@
+{
+ "_id": "vAfWaw3lk5kjBRiW",
+ "name": "Rebel Fleet Trooper",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-fleet-trooper.webp",
+ "folder": "BdaQGX3cPmjjx1pS",
+ "sort": 1700,
+ "system": {
+  "description": "<p>A Rebel shipboard soldier in a blue-gray uniform and white helmet, trained to repel boarders in tight corridors.</p><p><em>Seen in: A New Hope · Legion</em></p>",
+  "motivesAndTactics": "Guard the corridor, blast boarders at close range, seal the hatch",
+  "type": "standard",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 11,
+  "notes": "",
+  "damageThresholds": {
+   "major": 6,
+   "severe": 11
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 2
+   }
+  },
+  "experiences": {
+   "Bq2Vyr6kow7clCjc": {
+    "name": "Shipboard Defense",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Scatter Blaster",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-fleet-trooper.webp",
+   "_id": "2XhuP3jmn03Jv8HN",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "close",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 2
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 141,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Point-Blank Spread",
+   "type": "feature",
+   "_id": "qdHYl36SJZ4hvGVQ",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-fleet-trooper.webp",
+   "system": {
+    "description": "<p>When the Fleet Trooper succeeds on a standard attack against a target within Very Close range, the attack deals an extra <strong>1d4</strong> damage.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!vAfWaw3lk5kjBRiW.qdHYl36SJZ4hvGVQ"
+  },
+  {
+   "name": "Hold the Corridor",
+   "type": "feature",
+   "_id": "ajceS76ce1GEx12X",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-fleet-trooper.webp",
+   "system": {
+    "description": "<p><strong>Mark a Stress</strong>. Until the Fleet Trooper is next spotlighted, any PC who moves past them within Very Close range must succeed on an Agility Reaction Roll (12) or take <strong>1d8+2</strong> physical damage and stop moving.</p>",
+    "resource": null,
+    "actions": {
+     "XHS4UyHLTiLa0dgB": {
+      "type": "attack",
+      "_id": "XHS4UyHLTiLa0dgB",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-fleet-trooper.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d8",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 12,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!vAfWaw3lk5kjBRiW.ajceS76ce1GEx12X"
+  },
+  {
+   "name": "Seal the Blast Door",
+   "type": "feature",
+   "_id": "PyV0w3vgCBYNSixJ",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-fleet-trooper.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. The Fleet Trooper closes a blast door within Close range. Opening it takes a Finesse or Strength Roll (14), or a Countdown (3) of attacks against it.</p>",
+    "resource": null,
+    "actions": {
+     "KwySdCsCRdv4xl1g": {
+      "type": "countdown",
+      "_id": "KwySdCsCRdv4xl1g",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-fleet-trooper.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Seal the Blast Door",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rebel-fleet-trooper.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "3",
+         "current": 3,
+         "start": 3
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!vAfWaw3lk5kjBRiW.PyV0w3vgCBYNSixJ"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Rebel Fleet Trooper",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/rebel-fleet-trooper.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/rebel-fleet-trooper.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "A New Hope · Legion"
+  }
+ },
+ "_key": "!actors!vAfWaw3lk5kjBRiW",
+ "effects": []
+}

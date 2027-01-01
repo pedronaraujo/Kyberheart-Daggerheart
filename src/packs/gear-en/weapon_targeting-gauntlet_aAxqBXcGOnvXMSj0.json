@@ -2,7 +2,7 @@
  "_id": "aAxqBXcGOnvXMSj0",
  "name": "Targeting Gauntlet",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/targeting-gauntlet.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 25900,
  "system": {
@@ -57,7 +57,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/targeting-gauntlet.webp",
    "_id": "slwtm3t5XZKFTNO8",
    "baseAction": true,
    "systemPath": "attack",

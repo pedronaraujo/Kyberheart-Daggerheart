@@ -2,7 +2,7 @@
  "_id": "RMfpbU39RilfhPwH",
  "name": "Cobrar a Dívida",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/collect-the-debt.webp",
  "folder": "5ZsNnxr1bbEddDFG",
  "sort": 103000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 3 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/collect-the-debt.webp",
     "range": "far",
     "target": {
      "type": "any",

@@ -1,0 +1,146 @@
+{
+ "_id": "nhoOEJuTweNIkmXE",
+ "name": "Droide Médico",
+ "type": "companion",
+ "img": "modules/kyberheart-daggerheart/assets/art/droids/medical.webp",
+ "folder": "AytS8gXMjeBf8N3t",
+ "sort": 500,
+ "system": {
+  "partner": null,
+  "evasion": 10,
+  "resources": {
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "0T3Edjb5fogOgRMw": {
+    "name": "Medicina de Campo",
+    "value": 2,
+    "description": "",
+    "core": true
+   },
+   "qEQaPdaM42xDVDYp": {
+    "name": "Triagem",
+    "value": 2,
+    "description": "",
+    "core": true
+   }
+  },
+  "attack": {
+   "name": "Aguilhão de Choque",
+   "img": "modules/kyberheart-daggerheart/assets/art/droids/medical.webp",
+   "_id": "GHb8OsEWvGcNlcvR",
+   "systemPath": "attack",
+   "chatDisplay": false,
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "prof",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": null
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   }
+  }
+ },
+ "items": [],
+ "prototypeToken": {
+  "name": "Médico",
+  "displayName": 30,
+  "actorLink": true,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/droids/medical.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/droids/medical.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "droidc": {
+    "frame": "medical",
+    "frameName": "Médico",
+    "feature": "Protocolos Médicos",
+    "text": "Uma vez por descanso, ele pode recuperar um Ponto de Vida de um aliado em alcance Muito Próximo.",
+    "upgrades": [],
+    "quirk": ""
+   }
+  },
+  "core": {
+   "sheetClass": "kyberheart-daggerheart.KyberheartDroidSheet"
+  }
+ },
+ "_key": "!actors!nhoOEJuTweNIkmXE",
+ "effects": []
+}

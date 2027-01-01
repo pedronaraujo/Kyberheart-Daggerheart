@@ -1,0 +1,542 @@
+{
+ "_id": "yVCdUFdsRRiIrnSG",
+ "name": "Rancor",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
+ "folder": "phvZn34harWuKggN",
+ "sort": 8000,
+ "system": {
+  "description": "<p>Uma enorme fera reptiliana cheia de presas, mantida em fossos por chefões do crime e caçada em Dathomir.</p><p><em>Visto em: Return of the Jedi · The Book of Boba Fett</em></p>",
+  "motivesAndTactics": "Esmagar, devorar, causar destruição, atravessar obstáculos",
+  "type": "solo",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 17,
+  "notes": "",
+  "damageThresholds": {
+   "major": 22,
+   "severe": 40
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 10
+   },
+   "stress": {
+    "value": 0,
+    "max": 5
+   }
+  },
+  "experiences": {
+   "9bBQsinG1WveVtjE": {
+    "name": "Fera de Arena",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Garras",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
+   "_id": "D4TDcyneMqpRrR5i",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryClose",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 3,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 3,
+      "dice": "d12",
+      "bonus": 5
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 158,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Implacável (3)",
+   "type": "feature",
+   "_id": "d6jx38q6ZSaNksV4",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
+   "system": {
+    "description": "<p>O Rancor pode receber o holofote até três vezes por turno do Mestre. Gaste Medo normalmente para colocar o holofote nele.</p>",
+    "resource": null,
+    "actions": {
+     "ffYlX9eEkf1yPkgM": {
+      "type": "effect",
+      "_id": "ffYlX9eEkf1yPkgM",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "2",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mais um Holofote",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!yVCdUFdsRRiIrnSG.d6jx38q6ZSaNksV4"
+  },
+  {
+   "name": "Couro Grosso",
+   "type": "feature",
+   "_id": "r9zxfYWWrsnPdmXn",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
+   "system": {
+    "description": "<p>Quando o Rancor receber dano físico, reduza-o em 3.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Couro Grosso",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
+     "_id": "jNfXcYlS6JsgfSfS",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "key": "system.resistance.physical.reduction",
+        "type": "add",
+        "value": 3,
+        "priority": null,
+        "phase": "initial"
+       }
+      ],
+      "duration": {
+       "description": "",
+       "type": ""
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!yVCdUFdsRRiIrnSG.r9zxfYWWrsnPdmXn.jNfXcYlS6JsgfSfS"
+    }
+   ],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!yVCdUFdsRRiIrnSG.r9zxfYWWrsnPdmXn"
+  },
+  {
+   "name": "Agarrar e Devorar",
+   "type": "feature",
+   "_id": "k1BGtjMdge1Sr5EO",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
+   "system": {
+    "description": "<p>Faça um ataque contra um alvo em alcance Muito Próximo. Em um sucesso, o alvo fica Imobilizado na mão dele. Na próxima vez que o Rancor receber o holofote em um turno do Mestre posterior, ele morde o alvo: o alvo marca 3 Pontos de Vida e o Rancor o larga, a menos que o alvo se solte com um Teste de Força (17) bem-sucedido, trave algo nas mandíbulas dele com um Teste de Finesse (17) bem-sucedido ou o Rancor receba dano Severo antes.</p>",
+    "resource": null,
+    "actions": {
+     "JeMsszJjdn5zxD83": {
+      "type": "attack",
+      "_id": "JeMsszJjdn5zxD83",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Atacar",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": 1
+      },
+      "effects": [
+       {
+        "_id": "O0eGh32idEWWPxSC",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Agarrar e Devorar",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
+     "_id": "O0eGh32idEWWPxSC",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "restrained"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!yVCdUFdsRRiIrnSG.k1BGtjMdge1Sr5EO.O0eGh32idEWWPxSC"
+    }
+   ],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!yVCdUFdsRRiIrnSG.k1BGtjMdge1Sr5EO"
+  },
+  {
+   "name": "Fúria Desenfreada",
+   "type": "feature",
+   "_id": "ujV2cseIbyl26O4Q",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para fazer um ataque contra todos os alvos em alcance Muito Próximo. Os alvos em que o Rancor tiver sucesso recebem <strong>3d10+4</strong> de dano físico e são arremessados para o alcance Próximo.</p>",
+    "resource": null,
+    "actions": {
+     "rI5hFYpKQ2tUHzX5": {
+      "type": "attack",
+      "_id": "rI5hFYpKQ2tUHzX5",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d10",
+         "bonus": 4
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!yVCdUFdsRRiIrnSG.ujV2cseIbyl26O4Q"
+  },
+  {
+   "name": "Portão do Fosso",
+   "type": "feature",
+   "_id": "POUFWT9VrBKLnUbY",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/rancor.webp",
+   "system": {
+    "description": "<p>Um objeto pesado, como o portão de um fosso, derrubado sobre o Rancor causa dano Severo.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!yVCdUFdsRRiIrnSG.POUFWT9VrBKLnUbY"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Rancor",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/rancor.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/rancor.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "Return of the Jedi · The Book of Boba Fett"
+  }
+ },
+ "_key": "!actors!yVCdUFdsRRiIrnSG",
+ "effects": []
+}

@@ -2,7 +2,7 @@
  "_id": "qhvedRNdTo5BcoUy",
  "name": "Hoje Não",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/not-today.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 187000,
  "system": {
@@ -56,7 +56,7 @@
      "damageMod": "none"
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/not-today.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

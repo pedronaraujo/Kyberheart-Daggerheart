@@ -2,7 +2,7 @@
  "_id": "BM0EhMgeKBBjx1Ti",
  "name": "Hold the Floor",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/hold-the-floor.webp",
  "folder": "Wb30ImlrhBYo46Uv",
  "sort": 120000,
  "system": {
@@ -61,7 +61,7 @@
      "damageMod": "none"
     },
     "name": "Focus Roll",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/hold-the-floor.webp",
     "range": "far",
     "areas": [
      {
@@ -131,7 +131,7 @@
     },
     "effects": [],
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/hold-the-floor.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -158,7 +158,7 @@
  "effects": [
   {
    "name": "Hold the Floor",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/hold-the-floor.webp",
    "transfer": false,
    "_id": "df4968BUtrKz1rJ7",
    "type": "base",

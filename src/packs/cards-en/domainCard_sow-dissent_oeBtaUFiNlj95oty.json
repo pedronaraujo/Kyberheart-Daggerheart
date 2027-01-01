@@ -2,7 +2,7 @@
  "_id": "oeBtaUFiNlj95oty",
  "name": "Sow Dissent",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/sow-dissent.webp",
  "folder": "Wb30ImlrhBYo46Uv",
  "sort": 113000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Focus Roll",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/sow-dissent.webp",
     "range": "close",
     "target": {
      "type": "any",

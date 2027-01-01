@@ -2,7 +2,7 @@
  "_id": "zkqItbfACLKZIpAJ",
  "name": "Disparo Atordoante",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/stun-bolt.webp",
  "folder": "5ZsNnxr1bbEddDFG",
  "sort": 88000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/stun-bolt.webp",
     "range": "close",
     "target": {
      "type": "any",

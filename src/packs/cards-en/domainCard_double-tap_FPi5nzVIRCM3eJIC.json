@@ -2,7 +2,7 @@
  "_id": "FPi5nzVIRCM3eJIC",
  "name": "Double Tap",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/double-tap.webp",
  "folder": "GQgm0cYLWac2s6fN",
  "sort": 82000,
  "system": {
@@ -56,7 +56,7 @@
      "damageMod": "none"
     },
     "name": "Focus Roll",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/double-tap.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

@@ -1,0 +1,328 @@
+{
+ "_id": "zPsqOfsNbsrJbKf1",
+ "name": "Guarnição Militar",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 700,
+ "system": {
+  "potentialAdversaries": {
+   "IH9YPOQ77OpK7WBN": {
+    "label": "Guarnição Imperial",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.IuyWoR95IcvpOAlA",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.mcyeXdDdHTXGPev2",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.javfmq22mXgxlOzc",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.l53mBusYlVxvcksb",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.HyCv0rG1tSoQXRBT",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.V8nZcUuQjOVa81px"
+    ]
+   },
+   "XQfHaPoHlnhizfFa": {
+    "label": "Exército Droide",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.0MquUkNjOy7UG4ol",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.CeSOPIwdBxcctblx",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.ZRs7dfOIf4ktRfRQ",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.Lsw0cZbCfenfwZzE",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.bwOsjaNDNrvZxxen"
+    ]
+   }
+  },
+  "notes": "<p>Guarnição Imperial (Stormtrooper, Sargento Stormtrooper, Comandante Stormtrooper, Stormtrooper Pesado, Oficial Imperial, AT-ST), Exército Droide (Droide de Batalha B1, Superdroide de Batalha B2, Droideka, Droide de Comando OOM, Comandante da Federação do Comércio)</p>",
+  "difficulty": 14,
+  "tier": 2,
+  "description": "<p>Uma base fortificada de corredores cinzentos, postos de segurança e soldados em patrulha constante, seja uma guarnição imperial, um posto avançado separatista ou uma base de linha de frente da República.</p>",
+  "type": "exploration",
+  "impulses": "Patrulhar, confinar, reportar tudo",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 171,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Rotas de Patrulha",
+   "type": "feature",
+   "_id": "NKts5WIxhmqpdjr8",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
+   "system": {
+    "description": "<p>Atravessar a guarnição sem ser visto exige um Teste de Agilidade ou Finesse. Em uma falha, uma patrulha percebe que há algo errado.</p><section class=\"secret\" id=\"secret-uGGdIhALzmhXfY4Z\"><p><em>Onde as patrulhas se cruzam? Quem está fazendo corpo mole em serviço?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!zPsqOfsNbsrJbKf1.NKts5WIxhmqpdjr8"
+  },
+  {
+   "name": "Terminais de Segurança",
+   "type": "feature",
+   "_id": "AQmofzpjxj3jpJLk",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
+   "system": {
+    "description": "<p>Um PJ pode invadir um terminal com um Teste de Conhecimento. Em um sucesso, escolha uma opção, ou duas em um sucesso crítico: abrir uma porta selada, deixar as câmeras de segurança em loop ou baixar a planta da base e os arquivos de pessoal.</p><section class=\"secret\" id=\"secret-64HTWNs4YH4Auhze\"><p><em>O que mais há no terminal que os PJs não estavam procurando?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!zPsqOfsNbsrJbKf1.AQmofzpjxj3jpJLk"
+  },
+  {
+   "name": "Portas Blindadas",
+   "type": "feature",
+   "_id": "c9xz2sXvrvbHxYFB",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
+   "system": {
+    "description": "<p>Feche uma porta blindada com estrondo, dividindo o grupo ou cortando a saída deles.</p><section class=\"secret\" id=\"secret-WQiAtn6Qb8cdBErt\"><p><em>Quem está do outro lado? Quanto tempo até que ela possa ser forçada?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!zPsqOfsNbsrJbKf1.c9xz2sXvrvbHxYFB"
+  },
+  {
+   "name": "Torretas Automatizadas",
+   "type": "feature",
+   "_id": "fgeoVDWVZd51o5Ze",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Cada PJ em uma área aberta precisa ter sucesso em um Teste de Reação de Agilidade ou sofrer <strong>2d8+3</strong> de dano físico.</p><section class=\"secret\" id=\"secret-7W5uH3xavZwzDs4c\"><p><em>Onde fica o painel de controle? As torretas podem ser viradas contra os soldados?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "d6eWD14q6QWMfL8i": {
+      "type": "attack",
+      "_id": "d6eWD14q6QWMfL8i",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 14,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!zPsqOfsNbsrJbKf1.fgeoVDWVZd51o5Ze"
+  },
+  {
+   "name": "Protocolo de Confinamento",
+   "type": "feature",
+   "_id": "VNMM1k16DVg18LZh",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Inicie uma contagem regressiva de consequência (4). Cada vez que ela avançar, um Esquadrão de Stormtroopers ou um grupo de Droides de Batalha B1 (um Lacaio por PJ) entra na cena. Em 0, todas as saídas são seladas.</p><section class=\"secret\" id=\"secret-yTvoHsMYOjbaf7hr\"><p><em>Que rota de fuga ainda não foi selada?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "59QcIbxD7Woirsw2": {
+      "type": "countdown",
+      "_id": "59QcIbxD7Woirsw2",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Protocolo de Confinamento",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!zPsqOfsNbsrJbKf1.VNMM1k16DVg18LZh"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Guarnição Militar",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/military-garrison.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!zPsqOfsNbsrJbKf1",
+ "effects": []
+}

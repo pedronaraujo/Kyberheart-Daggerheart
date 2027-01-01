@@ -1,0 +1,296 @@
+{
+ "_id": "0Tjz9PB4F1asto7b",
+ "name": "Speeder Chase",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 800,
+ "system": {
+  "potentialAdversaries": {
+   "HzNrfC834cW28yPg": {
+    "label": "Pursuers",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.olEfzCzzot9YkYav",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.1iL0TiVhu5DozZrv",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.7ZAafK2Bf031dVbQ"
+    ]
+   }
+  },
+  "notes": "<p>Pursuers (Scout Trooper, STAP Battle Droid, Bounty Hunter)</p>",
+  "difficulty": 14,
+  "tier": 2,
+  "description": "<p>A breakneck pursuit on speeder bikes or landspeeders through forest, canyon, or city traffic.</p>",
+  "type": "traversal",
+  "impulses": "Close the gap, cut them off, punish hesitation",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 171,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "The Chase Is On",
+   "type": "feature",
+   "_id": "rDVSIfTVZhvuNlIU",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
+   "system": {
+    "description": "<p>Start linked countdowns: Escape (progress, 6) and Caught (consequence, 4). Rolls to drive, dodge, or fight back advance both.</p><section class=\"secret\" id=\"secret-SPlSkssggFLi4xDz\"><p><em>Where are the PCs trying to reach? What happens if they’re caught?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!0Tjz9PB4F1asto7b.rDVSIfTVZhvuNlIU"
+  },
+  {
+   "name": "Narrow Gap",
+   "type": "feature",
+   "_id": "chezRN55i1Ap4LOp",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
+   "system": {
+    "description": "<p>A PC who threads a tight opening with an Agility Roll made with disadvantage advances the Escape countdown by 2 more on a success.</p><section class=\"secret\" id=\"secret-tNhqsYyFUTZxU0WS\"><p><em>What lies on the other side? Who’s crazy enough to follow?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!0Tjz9PB4F1asto7b.chezRN55i1Ap4LOp"
+  },
+  {
+   "name": "Run Them Off the Road",
+   "type": "feature",
+   "_id": "a9DoqAfhZH3ykh2n",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
+   "system": {
+    "description": "<p>A PC within Very Close range of a pursuer can make a Strength or Agility Roll to ram them. On a success, the pursuer crashes out of the chase.</p><section class=\"secret\" id=\"secret-kmvtDgjSk9qFit2t\"><p><em>What do they crash into? Do they get back up?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!0Tjz9PB4F1asto7b.a9DoqAfhZH3ykh2n"
+  },
+  {
+   "name": "Obstacle Field",
+   "type": "feature",
+   "_id": "f5XgXAMAaVILQVa3",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
+   "system": {
+    "description": "<p>Each driver must succeed on an Agility Reaction Roll or take <strong>2d6+3</strong> physical damage.</p><section class=\"secret\" id=\"secret-AKvTTESokuWLCmDb\"><p><em>What did they hit? Is the vehicle still running?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "3kQzJ8oucxAriDCk": {
+      "type": "attack",
+      "_id": "3kQzJ8oucxAriDCk",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reaction Roll",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d6",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 14,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!0Tjz9PB4F1asto7b.f5XgXAMAaVILQVa3"
+  },
+  {
+   "name": "More Riders",
+   "type": "feature",
+   "_id": "wJtmSVNiyMIxDSK5",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong> to bring two more Scout Troopers or STAP Battle Droids into the chase at Far range.</p><section class=\"secret\" id=\"secret-EOnlgQfOxs7ohcdU\"><p><em>Who called them? Are they faster than the PCs?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "Be7qgHfJok9LErhq": {
+      "type": "summon",
+      "_id": "Be7qgHfJok9LErhq",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-en.Actor.1iL0TiVhu5DozZrv",
+        "count": "2"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!0Tjz9PB4F1asto7b.wJtmSVNiyMIxDSK5"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Speeder Chase",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/speeder-chase.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!0Tjz9PB4F1asto7b",
+ "effects": []
+}

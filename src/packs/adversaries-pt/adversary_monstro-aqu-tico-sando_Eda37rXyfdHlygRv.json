@@ -1,0 +1,390 @@
+{
+ "_id": "Eda37rXyfdHlygRv",
+ "name": "Monstro Aquático Sando",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sando-aqua-monster.webp",
+ "folder": "phvZn34harWuKggN",
+ "sort": 8100,
+ "system": {
+  "description": "<p>Um predador colossal das profundezas do núcleo de Naboo que engole os caçadores que perseguem presas menores.</p><p><em>Visto em: The Phantom Menace</em></p>",
+  "motivesAndTactics": "Caçar os caçadores, abalroar, engolir, sumir nas profundezas",
+  "type": "solo",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 17,
+  "notes": "",
+  "damageThresholds": {
+   "major": 23,
+   "severe": 42
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 10
+   },
+   "stress": {
+    "value": 0,
+    "max": 5
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Mandíbulas",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sando-aqua-monster.webp",
+   "_id": "Srd272fuI1KPVk4z",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "close",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 4,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 3,
+      "dice": "d12",
+      "bonus": 5
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 158,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Implacável (3)",
+   "type": "feature",
+   "_id": "ejpXhcb2HTe3l0Jg",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sando-aqua-monster.webp",
+   "system": {
+    "description": "<p>O Monstro Aquático Sando pode receber o holofote até três vezes por turno do Mestre. Gaste Medo normalmente para colocar o holofote nele.</p>",
+    "resource": null,
+    "actions": {
+     "MPA3ZUkAZDLUPeuz": {
+      "type": "effect",
+      "_id": "MPA3ZUkAZDLUPeuz",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "2",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mais um Holofote",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sando-aqua-monster.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!Eda37rXyfdHlygRv.ejpXhcb2HTe3l0Jg"
+  },
+  {
+   "name": "Saído da Escuridão",
+   "type": "feature",
+   "_id": "rLp5DANNJLTO2s9A",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sando-aqua-monster.webp",
+   "system": {
+    "description": "<p>Em águas profundas, o monstro fica Escondido até fazer um ataque.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!Eda37rXyfdHlygRv.rLp5DANNJLTO2s9A"
+  },
+  {
+   "name": "Um Peixe Maior",
+   "type": "feature",
+   "_id": "z0WACVxelW27KguU",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sando-aqua-monster.webp",
+   "system": {
+    "description": "<p>Quando outra criatura Imobilizar um alvo em alcance Distante, o monstro pode se mover até o alcance Próximo e atacar a criatura que o está segurando.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!Eda37rXyfdHlygRv.z0WACVxelW27KguU"
+  },
+  {
+   "name": "Tragar",
+   "type": "feature",
+   "_id": "Kpv3qpduvb8mzgSx",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sando-aqua-monster.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para atacar todos os alvos em alcance Próximo à frente dele. Os alvos em que tiver sucesso recebem <strong>3d12+5</strong> de dano físico e são engolidos. Na primeira vez que ele receber o holofote em cada turno do Mestre posterior, eles marcam 2 de Estresse. Eles escapam causando dano Maior ou superior nele.</p>",
+    "resource": null,
+    "actions": {
+     "JWnu76JcfoznfVkI": {
+      "type": "attack",
+      "_id": "JWnu76JcfoznfVkI",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/sando-aqua-monster.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d12",
+         "bonus": 5
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "2"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!Eda37rXyfdHlygRv.Kpv3qpduvb8mzgSx"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Monstro Aquático Sando",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/sando-aqua-monster.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/sando-aqua-monster.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Phantom Menace"
+  }
+ },
+ "_key": "!actors!Eda37rXyfdHlygRv",
+ "effects": []
+}

@@ -2,7 +2,7 @@
  "_id": "QDiCnmtVBQWjs9en",
  "name": "Retirada Minada",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/booby-trapped-retreat.webp",
  "folder": "5ZsNnxr1bbEddDFG",
  "sort": 99000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Teste de Foco",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/booby-trapped-retreat.webp",
     "range": "close",
     "target": {
      "type": "any",
@@ -110,7 +110,7 @@
  "effects": [
   {
    "name": "Retirada Minada",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/booby-trapped-retreat.webp",
    "_id": "9hJ5epQarzoglxZQ",
    "type": "base",
    "system": {

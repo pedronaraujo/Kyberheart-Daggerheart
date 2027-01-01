@@ -1,0 +1,390 @@
+{
+ "_id": "ItkFXMtSwgc5OanO",
+ "name": "Probe Droid",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
+ "folder": "uFs5EwQFHECPku7F",
+ "sort": 900,
+ "system": {
+  "description": "<p>A black, floating droid bristling with antennae and sensors, sent to find what the Empire is looking for.</p><p><em>Seen in: The Empire Strikes Back</em></p>",
+  "motivesAndTactics": "Scan, report, hover out of reach, leave nothing behind",
+  "type": "support",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 11,
+  "notes": "",
+  "damageThresholds": {
+   "major": 4,
+   "severe": 8
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 3
+   },
+   "stress": {
+    "value": 0,
+    "max": 2
+   }
+  },
+  "experiences": {
+   "6sT2WVVQlyQmKVQg": {
+    "name": "Scanning",
+    "value": 3,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Blaster",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
+   "_id": "OnqfIhTrFJ0dLWRv",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": 1
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 139,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Hovering Sensors",
+   "type": "feature",
+   "_id": "y6Y02YxBr74VXQEr",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
+   "system": {
+    "description": "<p>The Probe Droid can fly, and PCs within Far range of it can’t become Hidden from it.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!ItkFXMtSwgc5OanO.y6Y02YxBr74VXQEr"
+  },
+  {
+   "name": "Transmit",
+   "type": "feature",
+   "_id": "1p5gxsTEpsFiS8GC",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
+   "system": {
+    "description": "<p><strong>Mark a Stress</strong> to send a report on the PCs’ location. Start a consequence countdown (4); at 0, a Stormtrooper Squad, one Minion per PC, arrives at Far range.</p>",
+    "resource": null,
+    "actions": {
+     "pJumQ48CSTW1c9Zq": {
+      "type": "countdown",
+      "_id": "pJumQ48CSTW1c9Zq",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Transmit",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     },
+     "XUGJxkWHj5vbBRo6": {
+      "type": "summon",
+      "_id": "XUGJxkWHj5vbBRo6",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-en.Actor.uvucCPhw7GLdsg8Q",
+        "count": "@partySize"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!ItkFXMtSwgc5OanO.1p5gxsTEpsFiS8GC"
+  },
+  {
+   "name": "Self-Destruct",
+   "type": "feature",
+   "_id": "d3cu5Ff7EP6Am7eK",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
+   "system": {
+    "description": "<p>When the Probe Droid would mark its last Hit Point, it explodes instead. Each creature within Very Close range must succeed on an Agility Reaction Roll (12) or take <strong>1d8+2</strong> physical damage, and nothing of the droid can be salvaged.</p>",
+    "resource": null,
+    "actions": {
+     "TowIjKqfHQ6JskTC": {
+      "type": "attack",
+      "_id": "TowIjKqfHQ6JskTC",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reaction Roll",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/probe-droid.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d8",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 12,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!ItkFXMtSwgc5OanO.d3cu5Ff7EP6Am7eK"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Probe Droid",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/probe-droid.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/probe-droid.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "droid": true,
+   "seenIn": "The Empire Strikes Back"
+  }
+ },
+ "_key": "!actors!ItkFXMtSwgc5OanO",
+ "effects": []
+}

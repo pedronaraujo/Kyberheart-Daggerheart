@@ -2,7 +2,7 @@
  "_id": "ekNZ90t0UycBYNwE",
  "name": "Advanced Force Pike",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/force-pike.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 6600,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/force-pike.webp",
    "_id": "q8JF2CdrBubTsYqC",
    "baseAction": true,
    "systemPath": "attack",

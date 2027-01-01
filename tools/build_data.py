@@ -189,6 +189,10 @@ def over(key,img):
     U_=UI[LANG]; P=lambda e,p:p if LANG=='pt' else e
     self_={'type':'self','amount':None}
     def H(n,k,f='1',**kw): return action(f'{key}:o{n}',kw.pop('name'),'healing',img,target=self_,res={k:part(dv(mult='flat',formula=f),k)},**kw)
+    CX={'Graze':('Target Marks a Stress','Alvo Marca um Estresse'),'Flight Plan':('Place or Spend Token','Colocar ou Gastar Marcador'),'Study the Target':('Place or Spend Tokens','Colocar ou Gastar Marcadores'),'Fire Team':('Tag Team: d20 Hope Die (on/off)','Rolagem em Dupla: Dado de Esperança d20 (liga/desliga)'),'Bugged':('Listen Through the Bug','Ouvir pela Escuta'),'Battle-Tested Armor':('Roll to Save the Slot','Rolar para Poupar o Espaço'),'Ace of Aces':('Raise Experiences','Aumentar Experiências')}
+    if key[:2]=='c:' or key.startswith('card'):
+        n=key.split(':')[-1]
+        if n in CX: return [action(f'{key}:o0',P(*CX[n]),'effect',img,target=self_ if n in('Flight Plan','Study the Target','Fire Team','Battle-Tested Armor','Ace of Aces') else None)]
     if key=='feat:Droid:Self-Repair Protocols': return [H(0,'hitPoints',name=P('Clear 1 HP','Limpar 1 PV'),uses=(1,'shortRest')),H(1,'armor',name=P('Clear 1 Armor Slot','Limpar 1 Espaço de Armadura'),uses=(1,'shortRest')),action(f'{key}:o2',P('Hit by Ion','Atingido por Íon'),'effect',img,cost=[cost('stress')],target=self_,kind='reaction')]
     if key=='feat:Trandoshan:Regeneration': return [H(0,'hitPoints',name=P('Regenerate','Regenerar'),uses=(1,'shortRest'))]
     if key=='feat:Ithorian:Two Stomachs': return [H(0,'stress',name=P('Clear Stress','Limpar Estresse'),uses=(1,'shortRest'))]
@@ -398,14 +402,15 @@ def gear():
     for i,x in enumerate(G['loot']): simple('loot','loot:'+x['name'],x,L,i,'loot')
     for i,x in enumerate(G['consumables']): simple('consumable','cons:'+x['name'],x,CO,i,'consumable')
     for i,x in enumerate(G['utility']+[{'name':'Syntherope (50 feet)','effect':''},{'name':'Basic Supplies','effect':''}]): simple('loot','util:'+x['name'],x,UT,i,'loot')
+exec(open('tools/build_actors.py').read())
 shutil.rmtree('src/packs',ignore_errors=True)
 for LANG in ('en','pt'):
     PK={};WID={};AID={};IID={};REPORT.clear();NOAUTO.clear()
-    gear();cards();heritage();classes()
+    NFE.clear(); gear();cards();heritage();classes();adversaries();environments();crafts();droids()
     for p,docs in PK.items():
         ids=[d['_id'] for d in docs]; assert len(ids)==len(set(ids)),(p,[x for x,c in collections.Counter(ids).items() if c>1])
         o=f'src/packs/{p}-{LANG}'; os.makedirs(o)
         for d in docs: json.dump(d,open(f"{o}/{d.get('type','x')}_{slug(strip(d['name']))[:40]}_{d['_id']}.json",'w'),ensure_ascii=False,indent=1)
-    if LANG=='en': print({p:len(d) for p,d in PK.items()},dict(REPORT)); print('sem acao:',[k.split(':',1)[1] for k in NOAUTO if k.startswith('card')])
+    if LANG=='en': print('caracteristicas de adversario',dict(NFE)); print({p:len(d) for p,d in PK.items()},dict(REPORT)); print('sem acao:',[k.split(':',1)[1] for k in NOAUTO if k.startswith('card')])
 json.dump({'weapon':{k:{'name':n,'text':G['features']['weapon'][n]} for k,n in CUSTOM['weapon'].items()},'armor':{k:{'name':n,'text':G['features']['armor'][n]} for k,n in CUSTOM['armor'].items()}},open('data/itemFeatures.json','w'),ensure_ascii=False,indent=1)
 json.dump(sorted(MISS),open('data/_faltando_pt.json','w'),ensure_ascii=False,indent=0); print('textos sem traducao:',len(MISS),sum(map(len,MISS)))

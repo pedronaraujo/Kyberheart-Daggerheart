@@ -2,7 +2,7 @@
  "_id": "eAu9oBR5KqgR933z",
  "name": "Granada de Fragmentação",
  "type": "consumable",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/fragmentation-grenade.webp",
  "folder": "E4pVMb7lECYvquS9",
  "sort": 2200,
  "system": {
@@ -33,7 +33,7 @@
      "consumeOnSuccess": false
     },
     "name": "Atacar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/fragmentation-grenade.webp",
     "range": "far",
     "target": {
      "type": "any",

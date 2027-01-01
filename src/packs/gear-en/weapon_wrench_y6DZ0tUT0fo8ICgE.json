@@ -2,7 +2,7 @@
  "_id": "y6DZ0tUT0fo8ICgE",
  "name": "Wrench",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/wrench.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 18900,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/wrench.webp",
    "_id": "Z2AMvbFmgToWdVKs",
    "baseAction": true,
    "systemPath": "attack",

@@ -1,0 +1,385 @@
+{
+ "_id": "5LuLe8UQSJFNqNQw",
+ "name": "Smuggler",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/smuggler.webp",
+ "folder": "aUOPkRhiPaX6CUGz",
+ "sort": 6300,
+ "system": {
+  "description": "<p>A freighter captain or deckhand who prefers talking to shooting.</p>",
+  "motivesAndTactics": "Bluff, protect the cargo, shoot first, slip away",
+  "type": "standard",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 12,
+  "notes": "",
+  "damageThresholds": {
+   "major": 7,
+   "severe": 13
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 4
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "5Q4dR1UiWA8tMEQO": {
+    "name": "Smuggling Routes",
+    "value": 2,
+    "description": ""
+   },
+   "4zw3mPYVtMmbN5Pu": {
+    "name": "Fast Talk",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Heavy Blaster Pistol",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/smuggler.webp",
+   "_id": "QSuMqMgilQjRqDK4",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 2
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 154,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Shoot First",
+   "type": "feature",
+   "_id": "8jOfwtuOeNhQS6bw",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/smuggler.webp",
+   "system": {
+    "description": "<p>When a PC moves into Close range of the Smuggler, <strong>mark a Stress</strong> to make a standard attack against them before they act.</p>",
+    "resource": null,
+    "actions": {
+     "ELp6U4uuPqblU1jF": {
+      "type": "attack",
+      "_id": "ELp6U4uuPqblU1jF",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/smuggler.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d8",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!5LuLe8UQSJFNqNQw.8jOfwtuOeNhQS6bw"
+  },
+  {
+   "name": "Duck and Run",
+   "type": "feature",
+   "_id": "1CldlX7Ctpj1Gcw2",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/smuggler.webp",
+   "system": {
+    "description": "<p><strong>Mark a Stress</strong> to dive behind cover. The Smuggler moves anywhere within Close range and becomes Hidden until their next attack.</p>",
+    "resource": null,
+    "actions": {
+     "tR8o8IPNxw17yUxH": {
+      "type": "effect",
+      "_id": "tR8o8IPNxw17yUxH",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mark 1 Stress",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/smuggler.webp",
+      "range": "close",
+      "target": {
+       "type": "self",
+       "amount": null
+      },
+      "effects": [
+       {
+        "_id": "asCIPQO3Ca5dxzce",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Duck and Run",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/smuggler.webp",
+     "_id": "asCIPQO3Ca5dxzce",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "hidden"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!5LuLe8UQSJFNqNQw.1CldlX7Ctpj1Gcw2.asCIPQO3Ca5dxzce"
+    }
+   ],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!5LuLe8UQSJFNqNQw.1CldlX7Ctpj1Gcw2"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Smuggler",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/smuggler.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/smuggler.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {}
+ },
+ "_key": "!actors!5LuLe8UQSJFNqNQw",
+ "effects": []
+}

@@ -2,7 +2,7 @@
  "_id": "QMZSv60xeDhdRKaP",
  "name": "Force Lightning",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/force-lightning.webp",
  "folder": "1eShWd6wVmDctBXw",
  "sort": 51000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/force-lightning.webp",
     "range": "close",
     "target": {
      "type": "any",

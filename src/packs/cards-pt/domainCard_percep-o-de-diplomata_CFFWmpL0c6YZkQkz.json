@@ -2,7 +2,7 @@
  "_id": "CFFWmpL0c6YZkQkz",
  "name": "Percepção de Diplomata",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/diplomats-insight.webp",
  "folder": "Wb30ImlrhBYo46Uv",
  "sort": 122000,
  "system": {
@@ -32,7 +32,7 @@
      "amount": null
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/diplomats-insight.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

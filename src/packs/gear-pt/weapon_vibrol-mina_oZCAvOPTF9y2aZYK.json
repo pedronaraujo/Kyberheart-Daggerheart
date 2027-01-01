@@ -2,7 +2,7 @@
  "_id": "oZCAvOPTF9y2aZYK",
  "name": "Vibrolâmina",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibroblade.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 2400,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibroblade.webp",
    "_id": "vlUkb9cHtfMrEsgT",
    "baseAction": true,
    "systemPath": "attack",

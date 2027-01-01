@@ -2,7 +2,7 @@
  "_id": "yrk33qPXF9GNPrvM",
  "name": "Spy Kit",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/spy-kit.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 151000,
  "system": {
@@ -37,7 +37,7 @@
      "amount": null
     },
     "name": "Holo-Mask",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/spy-kit.webp",
     "range": "self",
     "baseAction": false,
     "originItem": {
@@ -80,7 +80,7 @@
      "amount": 1
     },
     "name": "Tactical Uplink",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/spy-kit.webp",
     "range": "close",
     "baseAction": false,
     "originItem": {
@@ -133,7 +133,7 @@
      "damageMod": "none"
     },
     "name": "Holo-Decoy",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/spy-kit.webp",
     "range": "close",
     "baseAction": false,
     "originItem": {
@@ -160,7 +160,7 @@
  "effects": [
   {
    "name": "Tactical Uplink",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/spy-kit.webp",
    "transfer": false,
    "_id": "AxIZEuWdBW2JdLQF",
    "type": "base",
@@ -196,7 +196,7 @@
   },
   {
    "name": "Holo-Mask",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/spy-kit.webp",
    "transfer": false,
    "_id": "JYv2cBZXB4AUe0Np",
    "type": "base",

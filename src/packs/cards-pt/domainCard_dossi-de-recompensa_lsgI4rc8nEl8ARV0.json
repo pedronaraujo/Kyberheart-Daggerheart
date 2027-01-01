@@ -2,7 +2,7 @@
  "_id": "lsgI4rc8nEl8ARV0",
  "name": "Dossiê de Recompensa",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/bounty-dossier.webp",
  "folder": "5ZsNnxr1bbEddDFG",
  "sort": 93000,
  "system": {
@@ -65,7 +65,7 @@
      "damageMod": "none"
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/bounty-dossier.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -103,7 +103,7 @@
      "amount": null
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/bounty-dossier.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

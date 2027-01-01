@@ -2,7 +2,7 @@
  "_id": "Vqd091LPVTUihjyq",
  "name": "Kit de Artilharia",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/ordnance-kit.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 194000,
  "system": {
@@ -80,7 +80,7 @@
      "damageMod": "none"
     },
     "name": "Cabo de Reboque",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/ordnance-kit.webp",
     "range": "far",
     "baseAction": false,
     "originItem": {
@@ -133,7 +133,7 @@
      "damageMod": "half"
     },
     "name": "Míssil de Concussão",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/ordnance-kit.webp",
     "range": "veryFar",
     "baseAction": false,
     "originItem": {
@@ -224,7 +224,7 @@
     },
     "name": "Explosão",
     "range": "",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp"
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/ordnance-kit.webp"
    }
   },
   "attribution": {
@@ -244,7 +244,7 @@
  "effects": [
   {
    "name": "Teste de Foco",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/ordnance-kit.webp",
    "transfer": false,
    "_id": "HgJUCe8gwPS4s5id",
    "type": "base",

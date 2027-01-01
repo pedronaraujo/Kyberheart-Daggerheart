@@ -1,0 +1,327 @@
+{
+ "_id": "OtcbeY0uUzrKD5os",
+ "name": "Lucrehulk-class Battleship",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
+ "folder": "HLc2ZJpEq8RAkTBS",
+ "sort": 3400,
+ "system": {
+  "description": "<p>A ring-shaped Trade Federation freighter turned battleship. Some serve as droid control ships, broadcasting orders to whole armies.</p><p><em>Seen in: The Phantom Menace · The Clone Wars</em></p>",
+  "motivesAndTactics": "Blockade, launch swarms, coordinate the droid army",
+  "type": "solo",
+  "typeData": null,
+  "tier": 3,
+  "difficulty": 17,
+  "notes": "",
+  "damageThresholds": {
+   "major": 24,
+   "severe": 42
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 12
+   },
+   "stress": {
+    "value": 0,
+    "max": 6
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Quad Laser Batteries",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
+   "_id": "coXZky1zYxNdGWbb",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 3,
+      "dice": "d10",
+      "bonus": 5
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 167,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Relentless (2)",
+   "type": "feature",
+   "_id": "602rzrY7iY5Rgjie",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
+   "system": {
+    "description": "<p>The battleship can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight it.</p>",
+    "resource": null,
+    "actions": {
+     "TvbA6JiF82VBmZ80": {
+      "type": "effect",
+      "_id": "TvbA6JiF82VBmZ80",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spotlight Again",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!OtcbeY0uUzrKD5os.602rzrY7iY5Rgjie"
+  },
+  {
+   "name": "Droid Control Signal",
+   "type": "feature",
+   "_id": "ifYVIK1467ghlqIR",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
+   "system": {
+    "description": "<p>If the battleship is a droid control ship, destroying it shuts down every Separatist droid adversary in the system at once.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!OtcbeY0uUzrKD5os.ifYVIK1467ghlqIR"
+  },
+  {
+   "name": "Launch Vultures",
+   "type": "feature",
+   "_id": "3UnDklcoxFGevGIx",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong> to bring three Vulture Droid Flights into the scene at Far range.</p>",
+    "resource": null,
+    "actions": {
+     "UsQoI4CDTZq4OqKc": {
+      "type": "summon",
+      "_id": "UsQoI4CDTZq4OqKc",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-en.Actor.ctw4upDf7xLk34BZ",
+        "count": "@partySize*3"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!OtcbeY0uUzrKD5os.3UnDklcoxFGevGIx"
+  },
+  {
+   "name": "Hangar Weak Point",
+   "type": "feature",
+   "_id": "v0xEESTtgwvVpbgp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/lucrehulk-class-battleship.webp",
+   "system": {
+    "description": "<p>A ship inside the battleship’s hangar ignores the scale penalty against it, and its attacks against the reactor deal Severe damage on any success.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!OtcbeY0uUzrKD5os.v0xEESTtgwvVpbgp"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Lucrehulk-class Battleship",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 4,
+  "height": 4,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/lucrehulk-class-battleship.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/lucrehulk-class-battleship.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 3,
+   "seenIn": "The Phantom Menace · The Clone Wars"
+  }
+ },
+ "_key": "!actors!OtcbeY0uUzrKD5os",
+ "effects": []
+}

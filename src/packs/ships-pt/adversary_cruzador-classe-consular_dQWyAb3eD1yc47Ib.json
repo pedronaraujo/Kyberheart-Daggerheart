@@ -1,0 +1,288 @@
+{
+ "_id": "dQWyAb3eD1yc47Ib",
+ "name": "Cruzador classe Consular",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/consular-class-cruiser.webp",
+ "folder": "2ULVw57nFgVbuMvO",
+ "sort": 2200,
+ "system": {
+  "description": "",
+  "motivesAndTactics": "",
+  "type": "standard",
+  "typeData": null,
+  "tier": 4,
+  "difficulty": 9,
+  "notes": "",
+  "damageThresholds": {
+   "major": 23,
+   "severe": 46
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 10
+   },
+   "stress": {
+    "value": 0,
+    "max": 6
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/consular-class-cruiser.webp",
+   "_id": "NZULk89xWCfKqXgJ",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Cruzador Diplomático",
+   "type": "feature",
+   "_id": "NoSnBarnIUKcVEBW",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/consular-class-cruiser.webp",
+   "sort": 0,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>Esta é a versão das Guerras Clônicas, reequipada, de uma nave diplomática que normalmente não carregava armas. Testes de Contatar têm vantagem, e a maioria dos capitães não atira primeiro.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "diplomatic-cruiser"
+    }
+   },
+   "_key": "!actors.items!dQWyAb3eD1yc47Ib.NoSnBarnIUKcVEBW"
+  },
+  {
+   "name": "Cápsula Salão",
+   "type": "feature",
+   "_id": "0KpwR7ljJVbMX5Xn",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/consular-class-cruiser.webp",
+   "sort": 100,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>A cápsula salão destacável é lançada como uma nave de fuga na escala de Cargueiro com até doze pessoas a bordo.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "salon-pod"
+    }
+   },
+   "_key": "!actors.items!dQWyAb3eD1yc47Ib.0KpwR7ljJVbMX5Xn"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Cruzador classe Consular",
+  "displayName": 30,
+  "actorLink": true,
+  "width": 4,
+  "height": 4,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/consular-class-cruiser.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/consular-class-cruiser.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "craft": {
+    "kind": "ship",
+    "scale": 3,
+    "speed": "fast",
+    "hyper": "2",
+    "seats": "",
+    "open": false,
+    "shields": {
+     "value": 0,
+     "max": 3
+    },
+    "stations": [
+     {
+      "role": "pilot",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "gunner",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "gunner",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "navigator",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "engineer",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "comms",
+      "fires": false,
+      "crew": ""
+     }
+    ],
+    "weapons": [
+     {
+      "name": "Canhões Laser",
+      "key": "laser-cannons",
+      "trait": "agility",
+      "range": "far",
+      "dice": "d8",
+      "bonus": 11,
+      "feats": []
+     },
+     {
+      "name": "Lasers de Defesa de Ponto",
+      "key": "point-defense-lasers",
+      "trait": "agility",
+      "range": "close",
+      "dice": "d8",
+      "bonus": 11,
+      "feats": [
+       "screen"
+      ]
+     }
+    ],
+    "down": {},
+    "upgrades": []
+   },
+   "scale": 3
+  },
+  "core": {
+   "sheetClass": "kyberheart-daggerheart.KyberheartCraftSheet"
+  }
+ },
+ "_key": "!actors!dQWyAb3eD1yc47Ib",
+ "effects": []
+}

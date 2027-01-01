@@ -2,7 +2,7 @@
  "_id": "4cU1FHNRJkARjobT",
  "name": "Vibromachete Avançado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibro-machete.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 11400,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibro-machete.webp",
    "_id": "gCpeFEI72t8Nlwvv",
    "baseAction": true,
    "systemPath": "attack",

@@ -2,7 +2,7 @@
  "_id": "djrYK3IUfqi5nKLf",
  "name": "Golpe Saltado",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/leaping-strike.webp",
  "folder": "VI57ET7E500c8AA7",
  "sort": 8000,
  "system": {
@@ -74,7 +74,7 @@
     ]
    },
    "_id": "GskudsTQsnhTJof6",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/leaping-strike.webp",
    "disabled": false,
    "start": null,
    "duration": {

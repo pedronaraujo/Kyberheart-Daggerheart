@@ -2,7 +2,7 @@
   "id": "kyberheart-daggerheart",
   "title": "Kyberheart",
   "description": "Transforma a mesa de Daggerheart em Kyberheart: classes, heranças, cartas, equipamentos, lado sombrio, fichas próprias e tradutor de Aurebesh. Obra de fã não oficial e não comercial.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "authors": [
     {
       "name": "Pedro Tostes",
@@ -30,7 +30,8 @@
   ],
   "styles": [
     "styles/kh-sheet.css",
-    "styles/kh.css"
+    "styles/kh.css",
+    "styles/kh-play.css"
   ],
   "languages": [
     {
@@ -133,6 +134,116 @@
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "adversaries-en",
+      "label": "Kyberheart: Adversaries",
+      "path": "packs/adversaries-en",
+      "type": "Actor",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ships-en",
+      "label": "Kyberheart: Starships",
+      "path": "packs/ships-en",
+      "type": "Actor",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "environments-en",
+      "label": "Kyberheart: Environments",
+      "path": "packs/environments-en",
+      "type": "Actor",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "vehicles-en",
+      "label": "Kyberheart: Vehicles & Mounts",
+      "path": "packs/vehicles-en",
+      "type": "Actor",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "droids-en",
+      "label": "Kyberheart: Droids",
+      "path": "packs/droids-en",
+      "type": "Actor",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "adversaries-pt",
+      "label": "Kyberheart: Adversários",
+      "path": "packs/adversaries-pt",
+      "type": "Actor",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ships-pt",
+      "label": "Kyberheart: Naves",
+      "path": "packs/ships-pt",
+      "type": "Actor",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "environments-pt",
+      "label": "Kyberheart: Ambientes",
+      "path": "packs/environments-pt",
+      "type": "Actor",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "vehicles-pt",
+      "label": "Kyberheart: Veículos e Montarias",
+      "path": "packs/vehicles-pt",
+      "type": "Actor",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "droids-pt",
+      "label": "Kyberheart: Droides",
+      "path": "packs/droids-pt",
+      "type": "Actor",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
@@ -144,7 +255,12 @@
         "cards-en",
         "classes-en",
         "heritage-en",
-        "gear-en"
+        "gear-en",
+        "adversaries-en",
+        "ships-en",
+        "environments-en",
+        "vehicles-en",
+        "droids-en"
       ]
     },
     {
@@ -155,12 +271,17 @@
         "cards-pt",
         "classes-pt",
         "heritage-pt",
-        "gear-pt"
+        "gear-pt",
+        "adversaries-pt",
+        "ships-pt",
+        "environments-pt",
+        "vehicles-pt",
+        "droids-pt"
       ]
     }
   ],
   "url": "https://github.com/pedronaraujo/kyberheart-daggerheart",
   "manifest": "https://github.com/pedronaraujo/kyberheart-daggerheart/releases/latest/download/module.json",
-  "download": "https://github.com/pedronaraujo/kyberheart-daggerheart/releases/download/v0.1.0/module.zip",
+  "download": "https://github.com/pedronaraujo/kyberheart-daggerheart/releases/download/v0.2.0/module.zip",
   "license": "LICENSE"
 }

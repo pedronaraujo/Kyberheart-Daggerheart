@@ -1,0 +1,268 @@
+{
+ "_id": "GeCTMN0aljKL5u0W",
+ "name": "Posto de Segurança",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 300,
+ "system": {
+  "potentialAdversaries": {
+   "qd99AccITcawlxDd": {
+    "label": "Tropas Imperiais",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.l53mBusYlVxvcksb",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.1iL0TiVhu5DozZrv",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.HyCv0rG1tSoQXRBT",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.ItkFXMtSwgc5OanO"
+    ]
+   },
+   "rK2aqvzNOymEd7e4": {
+    "label": "Exército Droide",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.ZRs7dfOIf4ktRfRQ",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.Lsw0cZbCfenfwZzE"
+    ]
+   },
+   "lyimNo5wxMSs1Dvt": {
+    "label": "Segurança da República",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.hpJdsdh3OILQByeq",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.IK3Obv7HR57oLH75"
+    ]
+   },
+   "RHPCFEIhZMZTeOJ6": {
+    "label": "A Fila",
+    "adversaries": []
+   }
+  },
+  "notes": "<p>Tropas Imperiais (Stormtrooper, Batedor Stormtrooper, Oficial Imperial, Droide Sonda), Exército Droide (Droide de Batalha B1, Droide de Comando OOM), Segurança da República (Soldado Clone, Guarda do Senado), A Fila (Turba Enfurecida)</p>",
+  "difficulty": 11,
+  "tier": 1,
+  "description": "<p>Uma barricada de soldados e escâneres entre os PJs e o lugar aonde precisam ir, seja ela imperial, separatista, da República ou da guarda particular de um cartel.</p>",
+  "type": "event",
+  "impulses": "Controlar, intimidar, capturar os procurados",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 170,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Escanear e Revistar",
+   "type": "feature",
+   "_id": "29f1yIjHqaUqUOq8",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
+   "system": {
+    "description": "<p>Fazer a tripulação passar exige um Teste de Ação em Grupo. O líder faz um teste de Presença para blefar ou mostrar credenciais, ou de Finesse para usar credenciais falsas, enquanto os outros fazem Testes de Reação para manter o disfarce. Em um sucesso com Medo, o Mestre escolhe um PJ para ser separado para uma segunda inspeção. Em uma falha, os escâneres encontram algo, e a tripulação precisa sair dessa na conversa, fugir ou lutar.</p><section class=\"secret\" id=\"secret-uhqy7uNaKd0v2dzv\"><p><em>O que os guardas estão procurando hoje? O que os PJs têm que não deveriam ter?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!GeCTMN0aljKL5u0W.29f1yIjHqaUqUOq8"
+  },
+  {
+   "name": "Fila Lotada",
+   "type": "feature",
+   "_id": "QRuMOYjf3txQp37Q",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
+   "system": {
+    "description": "<p>Os PJs têm vantagem em testes para se misturar à multidão, mas qualquer violência aqui fere inocentes.</p><section class=\"secret\" id=\"secret-ulooDaFa37WNHd6f\"><p><em>Quem na fila precisa de ajuda? Quem denunciaria os PJs por uma recompensa?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!GeCTMN0aljKL5u0W.QRuMOYjf3txQp37Q"
+  },
+  {
+   "name": "Dar o Alarme",
+   "type": "feature",
+   "_id": "iMh1dgKtSIZPWTyJ",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Inicie uma contagem regressiva de consequência (3); em 0, a barricada se fecha e o posto de segurança entra em Alerta Máximo: todo adversário aqui recebe um bônus de +1 na Dificuldade até os PJs escaparem.</p><section class=\"secret\" id=\"secret-xSvsss3p1xCU9vQ4\"><p><em>Para onde os PJs podem correr? Quem soou o alarme?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "flADA6kbC4eCBATR": {
+      "type": "countdown",
+      "_id": "flADA6kbC4eCBATR",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Dar o Alarme",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "3",
+         "current": 3,
+         "start": 3
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!GeCTMN0aljKL5u0W.iMh1dgKtSIZPWTyJ"
+  },
+  {
+   "name": "Boletim de Procurados",
+   "type": "feature",
+   "_id": "H6EP70zOXacgR8kE",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
+   "system": {
+    "description": "<p>Quando um PJ com recompensa ou ficha conhecida se aproximar, você pode <strong>gastar um Medo</strong> para que o oficial o reconheça. Se a sua mesa usa Calor e este posto de segurança serve ao Perseguidor, um grupo Procurado (Calor 3+) é reconhecido sem gastar Medo.</p><section class=\"secret\" id=\"secret-nipFWnUGkW13fiaK\"><p><em>Que crime aparece no boletim? A imagem é mesmo precisa?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "y7owg3zzqkKIYD6a": {
+      "type": "effect",
+      "_id": "y7owg3zzqkKIYD6a",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!GeCTMN0aljKL5u0W.H6EP70zOXacgR8kE"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Posto de Segurança",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/security-checkpoint.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!GeCTMN0aljKL5u0W",
+ "effects": []
+}

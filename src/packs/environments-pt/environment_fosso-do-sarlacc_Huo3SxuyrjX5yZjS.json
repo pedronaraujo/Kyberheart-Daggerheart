@@ -1,0 +1,413 @@
+{
+ "_id": "Huo3SxuyrjX5yZjS",
+ "name": "Fosso do Sarlacc",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 1600,
+ "system": {
+  "potentialAdversaries": {
+   "t16JhJW7I9Et7dsc": {
+    "label": "O Fosso",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uWHriQnzf7rmfGEV"
+    ]
+   },
+   "6hHatf9O1UQ55qyn": {
+    "label": "A Barcaça",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.l4nGWD8uByVKjVqT",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.1rvF8PhWcJcfg5l1"
+    ]
+   },
+   "Z0rJF9LAOXrzjT8S": {
+    "label": "Os Esquifes",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.z1s6q4bvjFsHSj0G",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.bXfaQPfk60ZcFtEA",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.ZKA3XZ7Edzswj0mw"
+    ]
+   }
+  },
+  "notes": "<p>O Fosso (Sarlacc), A Barcaça (Chefão do Crime Hutt, Caçador de Recompensas de Elite), Os Esquifes (Esquife de Carga, Guarda Gamorreano, Saqueadores Piratas)</p>",
+  "difficulty": 17,
+  "tier": 3,
+  "description": "<p>Os prisioneiros de um chefão do crime são levados para cima de um fosso de areia solta, onde um sarlacc espera lá no fundo para ser alimentado. Para um fosso sem execução, use apenas Beira do Abismo e Algo se Agita.</p>",
+  "type": "event",
+  "impulses": "Fazer da morte um espetáculo, arrastar os descuidados para baixo, nunca soltar",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 174,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "A Sentença",
+   "type": "feature",
+   "_id": "4bwPxWgmvOc9ujh1",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
+   "system": {
+    "description": "<p>Quando a execução começar, inicie uma contagem regressiva de consequência (4) que se reinicia. Ela avança sempre que um PJ falhar em um teste ou rolar com Medo. Em 0, os guardas forçam o próximo prisioneiro para fora da prancha (veja Beira do Abismo). A contagem termina quando não restar nenhum guarda para segurar os prisioneiros.</p><section class=\"secret\" id=\"secret-dvgNHvxPrFelEMmL\"><p><em>Quem vai primeiro? O que o chefão do crime quer ouvir antes do fim?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "OE65jJBr83a27hGq": {
+      "type": "countdown",
+      "_id": "OE65jJBr83a27hGq",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "A Sentença",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!Huo3SxuyrjX5yZjS.4bwPxWgmvOc9ujh1"
+  },
+  {
+   "name": "Beira do Abismo",
+   "type": "feature",
+   "_id": "DptKSdyEgnQox03U",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
+   "system": {
+    "description": "<p>Uma criatura que seja derrubada, arremessada ou forçada sobre o fosso precisa ter sucesso em um Teste de Reação de Agilidade para se agarrar a algo. Em uma falha, ela cai ilesa na areia em alcance Próximo da bocarra do sarlacc. Sair escalando exige um Teste de Agilidade ou Força, com vantagem se alguém no topo estender a mão ou jogar uma corda.</p><section class=\"secret\" id=\"secret-cnXvdHrWt45kqUXb\"><p><em>Em que eles se agarram? Quem está perto o bastante para alcançá-los?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "fNTPDBGxjWb7Vcfr": {
+      "type": "attack",
+      "_id": "fNTPDBGxjWb7Vcfr",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Teste de Reação",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 17,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!Huo3SxuyrjX5yZjS.DptKSdyEgnQox03U"
+  },
+  {
+   "name": "Ajuda de Dentro",
+   "type": "feature",
+   "_id": "BeVG5x5l7sY3MS62",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
+   "system": {
+    "description": "<p>Uma vez por cena, um PJ pode <strong>gastar uma Esperança</strong> para revelar uma ajuda que providenciou antes de ser capturado: um amigo entre os guardas, uma algema frouxa ou um droide carregando as armas deles.</p><section class=\"secret\" id=\"secret-mQGRj1L1PCQjNcDx\"><p><em>Há quanto tempo a ajuda está a postos? O que ela arriscou para chegar até aqui?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!Huo3SxuyrjX5yZjS.BeVG5x5l7sY3MS62"
+  },
+  {
+   "name": "Canhão de Convés",
+   "type": "feature",
+   "_id": "J2ONHKitmDbS4L4K",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para disparar o canhão da barcaça em um ponto em alcance Distante dela. Cada criatura em alcance Muito Próximo desse ponto precisa fazer um Teste de Reação de Agilidade. Em uma falha, sofre <strong>3d8+3</strong> de dano físico e é jogada pela beirada se estiver sobre o fosso (veja Beira do Abismo); em um sucesso, sofre metade do dano.</p><section class=\"secret\" id=\"secret-52uSUpHv8Wtfi2sG\"><p><em>O artilheiro se importa com quem mais está ali? O que acontece se um PJ virar o canhão contra a barcaça?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "cxe5r6sPRwBPGSFW": {
+      "type": "attack",
+      "_id": "cxe5r6sPRwBPGSFW",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 3,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 17,
+       "damageMod": "half"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!Huo3SxuyrjX5yZjS.J2ONHKitmDbS4L4K"
+  },
+  {
+   "name": "Algo se Agita",
+   "type": "feature",
+   "_id": "dxuse4fqKoBOvTSS",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> quando uma criatura estiver na areia. Tentáculos rompem a superfície: traga um Sarlacc para a cena no fundo do fosso e passe o holofote para ele.</p><section class=\"secret\" id=\"secret-KgDUa4LjoYuS5Odx\"><p><em>Há quanto tempo ele não é alimentado? E se ele nunca quis ser alimentado desse jeito?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "RggjMmbYvY454oEK": {
+      "type": "summon",
+      "_id": "RggjMmbYvY454oEK",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uWHriQnzf7rmfGEV",
+        "count": "1"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!Huo3SxuyrjX5yZjS.dxuse4fqKoBOvTSS"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Fosso do Sarlacc",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/sarlacc-pit.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!Huo3SxuyrjX5yZjS",
+ "effects": []
+}

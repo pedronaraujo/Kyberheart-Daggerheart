@@ -2,7 +2,7 @@
  "_id": "y4s2KwA4rCWHssqv",
  "name": "Personal Shield",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/personal-shield.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 184000,
  "system": {
@@ -46,7 +46,7 @@
      "amount": null
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/personal-shield.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -73,7 +73,7 @@
  "effects": [
   {
    "name": "Personal Shield",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/personal-shield.webp",
    "transfer": false,
    "_id": "6tYh61uQN7BB43hd",
    "type": "base",

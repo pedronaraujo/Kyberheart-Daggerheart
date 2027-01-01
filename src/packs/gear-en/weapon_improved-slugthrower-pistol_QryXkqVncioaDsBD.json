@@ -2,7 +2,7 @@
  "_id": "QryXkqVncioaDsBD",
  "name": "Improved Slugthrower Pistol",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/slugthrower-pistol.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 13700,
  "system": {
@@ -43,7 +43,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/slugthrower-pistol.webp",
    "_id": "BAX52aicwmH33MXc",
    "baseAction": true,
    "systemPath": "attack",

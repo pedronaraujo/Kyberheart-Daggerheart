@@ -2,7 +2,7 @@
  "_id": "wr9yhfhehSmPz2P2",
  "name": "Improved Heavy Blaster Pistol",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/heavy-blaster-pistol.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 7700,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/heavy-blaster-pistol.webp",
    "_id": "OiLh1nFgDtoVEuYq",
    "baseAction": true,
    "systemPath": "attack",

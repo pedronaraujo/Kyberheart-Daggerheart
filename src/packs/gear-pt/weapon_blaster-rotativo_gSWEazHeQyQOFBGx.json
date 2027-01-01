@@ -2,7 +2,7 @@
  "_id": "gSWEazHeQyQOFBGx",
  "name": "Blaster Rotativo",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/rotary-blaster.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 18300,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Varredura de Fogo",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/rotary-blaster.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -53,7 +53,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/rotary-blaster.webp",
    "_id": "LFtG3cGwfGZV3hK9",
    "baseAction": true,
    "systemPath": "attack",

@@ -2,7 +2,7 @@
  "_id": "hhP7G7PjSEi5w7d9",
  "name": "Advanced Stun Baton",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/stun-baton.webp",
  "folder": "AbRJsvdgnAUBwDFQ",
  "sort": 21500,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/stun-baton.webp",
    "_id": "dyFpMSkMi1z16FG8",
    "baseAction": true,
    "systemPath": "attack",

@@ -2,7 +2,7 @@
  "_id": "rrSI0UhYGSbEC4Ua",
  "name": "Scavenger",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/scavenger.webp",
  "folder": "5ZsNnxr1bbEddDFG",
  "sort": 95000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Recover",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/scavenger.webp",
     "range": "",
     "target": {
      "type": "self",

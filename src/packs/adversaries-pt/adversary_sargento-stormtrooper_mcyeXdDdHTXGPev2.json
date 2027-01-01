@@ -1,0 +1,385 @@
+{
+ "_id": "mcyeXdDdHTXGPev2",
+ "name": "Sargento Stormtrooper",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-sergeant.webp",
+ "folder": "uFs5EwQFHECPku7F",
+ "sort": 300,
+ "system": {
+  "description": "<p>Um líder de esquadrão identificado por uma ombreira branca, berrando ordens pelo comunicador.</p><p><em>Visto em: A New Hope · Rebels</em></p>",
+  "motivesAndTactics": "Coordenar o esquadrão, manter a linha, pedir reforços",
+  "type": "leader",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 13,
+  "notes": "",
+  "damageThresholds": {
+   "major": 7,
+   "severe": 13
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 6
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {
+   "6YZRh5PfS1rDxj9q": {
+    "name": "Comandante",
+    "value": 2,
+    "description": ""
+   },
+   "G3fj7XOJjpr9arai": {
+    "name": "Treinamento Imperial",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Rifle Blaster E-11",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-sergeant.webp",
+   "_id": "zZBJs92yocl4C7f2",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 2,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 3
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 137,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Em Formação!",
+   "type": "feature",
+   "_id": "w7RBvqdtX9mswVHK",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-sergeant.webp",
+   "system": {
+    "description": "<p><strong>Gaste 2 Medos</strong> para dar o holofote ao Sargento e a até <strong>2d4</strong> aliados em alcance Distante.</p>",
+    "resource": null,
+    "actions": {
+     "IEFy1VMgEQbaIUXE": {
+      "type": "effect",
+      "_id": "IEFy1VMgEQbaIUXE",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 2 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-sergeant.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!mcyeXdDdHTXGPev2.w7RBvqdtX9mswVHK"
+  },
+  {
+   "name": "Pedir Reforços",
+   "type": "feature",
+   "_id": "1KGxiDNMQbIdSdL2",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-sergeant.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para trazer à cena um Esquadrão de Stormtroopers, um Lacaio por PJ, em alcance Distante.</p>",
+    "resource": null,
+    "actions": {
+     "NJyvgQYk0vUeedMi": {
+      "type": "summon",
+      "_id": "NJyvgQYk0vUeedMi",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-sergeant.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uvucCPhw7GLdsg8Q",
+        "count": "@partySize"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!mcyeXdDdHTXGPev2.1KGxiDNMQbIdSdL2"
+  },
+  {
+   "name": "Ímpeto",
+   "type": "feature",
+   "_id": "9NSEbiUm2XkM4HtM",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-sergeant.webp",
+   "system": {
+    "description": "<p>Quando o Sargento tiver sucesso em um ataque contra um PJ, você ganha um Medo.</p>",
+    "resource": null,
+    "actions": {
+     "eaS1fWEd1s0BrD9p": {
+      "type": "healing",
+      "_id": "eaS1fWEd1s0BrD9p",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Ganhar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/stormtrooper-sergeant.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "fear": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "fear",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!mcyeXdDdHTXGPev2.9NSEbiUm2XkM4HtM"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Sargento Stormtrooper",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/stormtrooper-sergeant.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/stormtrooper-sergeant.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "A New Hope · Rebels"
+  }
+ },
+ "_key": "!actors!mcyeXdDdHTXGPev2",
+ "effects": []
+}

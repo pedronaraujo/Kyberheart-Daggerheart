@@ -1,0 +1,599 @@
+{
+ "_id": "N64ROEe06ouXOQoA",
+ "name": "Superdestróier Estelar classe Executor",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
+ "folder": "HLc2ZJpEq8RAkTBS",
+ "sort": 3700,
+ "system": {
+  "description": "<p>Uma nave capitânia de dezenove quilômetros de comprimento que comanda frotas inteiras: a expressão máxima do poder do Império.</p><p><em>Visto em: The Empire Strikes Back · Return of the Jedi</em></p>",
+  "motivesAndTactics": "Aniquilar, comandar a frota, esmagar a rebelião",
+  "type": "solo",
+  "typeData": null,
+  "tier": 4,
+  "difficulty": 20,
+  "notes": "",
+  "damageThresholds": {
+   "major": 38,
+   "severe": 68
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 12
+   },
+   "stress": {
+    "value": 0,
+    "max": 8
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Baterias de Turbolasers",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
+   "_id": "A5SuEUSOYAYYQc5E",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryFar",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 7,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 4,
+      "dice": "d12",
+      "bonus": 15
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 167,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Implacável (3)",
+   "type": "feature",
+   "_id": "B47EfnRRsBvLYBYf",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
+   "system": {
+    "description": "<p>O superdestróier pode receber o holofote até três vezes por turno do Mestre. Gaste Medo normalmente para colocar o holofote nele.</p>",
+    "resource": null,
+    "actions": {
+     "lhM0yBjwC2YS1gL1": {
+      "type": "effect",
+      "_id": "lhM0yBjwC2YS1gL1",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "2",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Mais um Holofote",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!N64ROEe06ouXOQoA.B47EfnRRsBvLYBYf"
+  },
+  {
+   "name": "Escudos da Ponte",
+   "type": "feature",
+   "_id": "jFPHqg7pjdtUnZXp",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
+   "system": {
+    "description": "<p>Ataques de naves de escala de Caça têm a gravidade reduzida em um limiar adicional até que os PJs destruam os domos geradores de escudo: uma contagem regressiva de progresso (4) que avança a cada ataque bem-sucedido contra eles.</p>",
+    "resource": null,
+    "actions": {
+     "eoZ1LfoXe077ICMe": {
+      "type": "countdown",
+      "_id": "eoZ1LfoXe077ICMe",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Iniciar Contagem",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Escudos da Ponte",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!N64ROEe06ouXOQoA.jFPHqg7pjdtUnZXp"
+  },
+  {
+   "name": "Baias de Lançamento",
+   "type": "feature",
+   "_id": "fnkhwdqBLgxj7Zyf",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para liberar três Esquadrilhas de Caças TIE em alcance Distante.</p>",
+    "resource": null,
+    "actions": {
+     "5EsujFAEgHoocT8a": {
+      "type": "effect",
+      "_id": "5EsujFAEgHoocT8a",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!N64ROEe06ouXOQoA.fnkhwdqBLgxj7Zyf"
+  },
+  {
+   "name": "Salva de Bordo",
+   "type": "feature",
+   "_id": "kGYNQAcgShQXBUEx",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para fazer um ataque padrão contra todas as naves inimigas em alcance Distante.</p>",
+    "resource": null,
+    "actions": {
+     "tl3AdtyE8VY85dn5": {
+      "type": "attack",
+      "_id": "tl3AdtyE8VY85dn5",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 4,
+         "dice": "d12",
+         "bonus": 15
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!N64ROEe06ouXOQoA.kGYNQAcgShQXBUEx"
+  },
+  {
+   "name": "Comando da Frota",
+   "type": "feature",
+   "_id": "tGKdhTFgtDPhg970",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
+   "system": {
+    "description": "<p><strong>Gaste 2 de Medo</strong> para colocar o holofote em até <strong>2d4</strong> naves aliadas em alcance Muito Distante.</p>",
+    "resource": null,
+    "actions": {
+     "QBb41VvVwmed3Vvf": {
+      "type": "effect",
+      "_id": "QBb41VvVwmed3Vvf",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 2 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
+      "range": "veryFar",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!N64ROEe06ouXOQoA.tGKdhTFgtDPhg970"
+  },
+  {
+   "name": "Ímpeto",
+   "type": "feature",
+   "_id": "sTTtTcbK3nuVkN6G",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
+   "system": {
+    "description": "<p>Quando o superdestróier fizer um ataque bem-sucedido contra a nave de um PJ, você ganha um Medo.</p>",
+    "resource": null,
+    "actions": {
+     "D8IvwzvFMoVKbfvI": {
+      "type": "healing",
+      "_id": "D8IvwzvFMoVKbfvI",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Ganhar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/executor-class-star-dreadnought.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "fear": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "fear",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 500,
+   "_key": "!actors.items!N64ROEe06ouXOQoA.sTTtTcbK3nuVkN6G"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Superdestróier Estelar classe Executor",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 4,
+  "height": 4,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/executor-class-star-dreadnought.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/executor-class-star-dreadnought.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 3,
+   "seenIn": "The Empire Strikes Back · Return of the Jedi"
+  }
+ },
+ "_key": "!actors!N64ROEe06ouXOQoA",
+ "effects": []
+}

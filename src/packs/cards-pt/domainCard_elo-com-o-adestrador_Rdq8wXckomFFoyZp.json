@@ -2,7 +2,7 @@
  "_id": "Rdq8wXckomFFoyZp",
  "name": "Elo com o Adestrador",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/handler-link.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 200000,
  "system": {
@@ -65,7 +65,7 @@
      "damageMod": "none"
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/handler-link.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

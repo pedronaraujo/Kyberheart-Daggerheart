@@ -1,0 +1,373 @@
+{
+ "_id": "ZKA3XZ7Edzswj0mw",
+ "name": "Esquife de Carga",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/cargo-skiff.webp",
+ "folder": "aUOPkRhiPaX6CUGz",
+ "sort": 6100,
+ "system": {
+  "description": "<p>Um esquife de carga Bantha-II: uma barcaça repulsora aberta que leva os guardas de um chefão do crime por sobre as dunas, com uma prancha para quem desagradar o chefe.</p><p><em>Visto em: Return of the Jedi · The Book of Boba Fett</em></p>",
+  "motivesAndTactics": "Transportar os guardas, cercar os prisioneiros, passar rente",
+  "type": "support",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 11,
+  "notes": "",
+  "damageThresholds": {
+   "major": 7,
+   "severe": 14
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 5
+   },
+   "stress": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Blasters dos Guardas",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/cargo-skiff.webp",
+   "_id": "95RYgngNxRx8AaO5",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d8",
+      "bonus": 2
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 153,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Veículo Terrestre",
+   "type": "feature",
+   "_id": "EawWLPYriEO1ejeD",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/cargo-skiff.webp",
+   "system": {
+    "description": "<p>Escala pessoal: as armas dos personagens o ferem normalmente, e ele não pode ser empurrado para trás. Veja Veículos Terrestres.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!ZKA3XZ7Edzswj0mw.EawWLPYriEO1ejeD"
+  },
+  {
+   "name": "Convés Aberto",
+   "type": "feature",
+   "_id": "pFeDtQifMI3zaFGA",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/cargo-skiff.webp",
+   "system": {
+    "description": "<p>O esquife é um veículo Aberto (veja Condutores e Passageiros); até doze criaturas podem viajar no convés.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!ZKA3XZ7Edzswj0mw.pFeDtQifMI3zaFGA"
+  },
+  {
+   "name": "Transportar os Guardas",
+   "type": "feature",
+   "_id": "f2gnvKSE7bj6NQUi",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/cargo-skiff.webp",
+   "system": {
+    "description": "<p>Uma vez por cena, <strong>gaste um Medo</strong> para trazer uma Horda de Saqueadores Piratas para a cena a bordo do esquife.</p>",
+    "resource": null,
+    "actions": {
+     "VrZzI4ZrQLeilE6G": {
+      "type": "summon",
+      "_id": "VrZzI4ZrQLeilE6G",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/cargo-skiff.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.bXfaQPfk60ZcFtEA",
+        "count": "1"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!ZKA3XZ7Edzswj0mw.f2gnvKSE7bj6NQUi"
+  },
+  {
+   "name": "Abalroar",
+   "type": "feature",
+   "_id": "W7UTv8c4OFUP1tct",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/cargo-skiff.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong>. Faça um ataque contra um veículo ou criatura em alcance Muito Próximo. Em um sucesso, cause <strong>1d10+3</strong> de dano físico e arremesse o alvo para o alcance Próximo.</p>",
+    "resource": null,
+    "actions": {
+     "xTeux8dEMAKJXCN1": {
+      "type": "attack",
+      "_id": "xTeux8dEMAKJXCN1",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/cargo-skiff.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d10",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": "attack",
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!ZKA3XZ7Edzswj0mw.W7UTv8c4OFUP1tct"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Esquife de Carga",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/cargo-skiff.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/cargo-skiff.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "vehicle": true,
+   "seenIn": "Return of the Jedi · The Book of Boba Fett"
+  }
+ },
+ "_key": "!actors!ZKA3XZ7Edzswj0mw",
+ "effects": []
+}

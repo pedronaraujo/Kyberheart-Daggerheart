@@ -2,7 +2,7 @@
  "_id": "glhJ6MNOc4Nlme3V",
  "name": "Eletrobastão Lendário",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/electrostaff.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 11100,
  "system": {
@@ -57,7 +57,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/electrostaff.webp",
    "_id": "aM8vfZpp6XBHodMb",
    "baseAction": true,
    "systemPath": "attack",

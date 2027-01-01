@@ -2,7 +2,7 @@
  "_id": "RwDbh88c9SHmiAdF",
  "name": "Rede de Escudos",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/shield-network.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 188000,
  "system": {
@@ -46,7 +46,7 @@
      "amount": 2
     },
     "name": "Gastar 5 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/shield-network.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -73,7 +73,7 @@
  "effects": [
   {
    "name": "Rede de Escudos",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/shield-network.webp",
    "transfer": false,
    "_id": "5KfpNligBWM3WVny",
    "type": "base",

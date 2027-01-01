@@ -2,7 +2,7 @@
  "_id": "x9cet5sYBgRJhcry",
  "name": "Dead Aim",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/dead-aim.webp",
  "folder": "GQgm0cYLWac2s6fN",
  "sort": 77000,
  "system": {
@@ -54,7 +54,7 @@
     ]
    },
    "_id": "R9QKtE2FNGeUKjup",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/dead-aim.webp",
    "disabled": true,
    "duration": {
     "value": null,
@@ -103,7 +103,7 @@
     ]
    },
    "_id": "IrIkeOzkQUOZH62J",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/dead-aim.webp",
    "disabled": true,
    "duration": {
     "value": null,

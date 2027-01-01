@@ -1,0 +1,289 @@
+{
+ "_id": "SFMUhOl0WQYh0dsK",
+ "name": "Assalto",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 1200,
+ "system": {
+  "potentialAdversaries": {
+   "AferKOlG7lAJHAg0": {
+    "label": "Segurança",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uvucCPhw7GLdsg8Q",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.l53mBusYlVxvcksb",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.ItkFXMtSwgc5OanO"
+    ]
+   },
+   "pQ5EO4NBnSz2srqZ": {
+    "label": "Guardas Particulares",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.tbLUejeOkGXJ08tS",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.z1s6q4bvjFsHSj0G"
+    ]
+   },
+   "tIUTMZQs1itpYYAv": {
+    "label": "Capangas Contratados",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.7ZAafK2Bf031dVbQ",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.kkq5ckzbqcdlyhEE"
+    ]
+   }
+  },
+  "notes": "<p>Segurança (Oficial Imperial, Esquadrão de Stormtroopers, Droide Sonda), Guardas Particulares (Guarda Gamorreano, Guarda Alada da Cidade das Nuvens), Capangas Contratados (Assassino, Caçador de Recompensas)</p>",
+  "difficulty": 14,
+  "tier": 2,
+  "description": "<p>Um serviço em equipe para entrar em um lugar vigiado, pegar o que está lá dentro e sair: um cofre, um núcleo de dados, um prisioneiro ou uma nave.</p>",
+  "type": "event",
+  "impulses": "Fazê-los planejar, dividi-los, aumentar os riscos, bater as portas",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 173,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "O Plano",
+   "type": "feature",
+   "_id": "hfnG5dut8ciqnsHr",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
+   "system": {
+    "description": "<p>Antes do serviço, cada jogador descreve um obstáculo que espera encontrar e como seu PJ se prepara para ele, como estudar o local, comprar códigos de acesso ou subornar um guarda, e então faz um teste de ação. Em um sucesso, consegue a informação ou ferramenta que queria. Em um sucesso com Medo, ela vem com um porém: os códigos funcionam, mas só até a próxima troca de turno.</p><section class=\"secret\" id=\"secret-QiJpwbggytiyp8qe\"><p><em>Quem é o contato lá dentro? O que todos presumem que vai dar errado?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!SFMUhOl0WQYh0dsK.hfnG5dut8ciqnsHr"
+  },
+  {
+   "name": "O Serviço",
+   "type": "feature",
+   "_id": "Mqm9Pheg6gpDnPzP",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
+   "system": {
+    "description": "<p>Nomeie o alvo e inicie contagens regressivas vinculadas: Golpe (progresso, 12) e Descoberta (consequência, 10). Testes feitos para executar o serviço avançam as duas. Se Golpe chegar a 0 primeiro, use Fuga. Se Descoberta chegar a 0 primeiro, ganhe <strong>1d4</strong> de Medo e use Alarme.</p><section class=\"secret\" id=\"secret-9gwcjHwvluFYigeL\"><p><em>Qual é o alvo, e a quem pertence? O que acontece com a tripulação se for pega?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!SFMUhOl0WQYh0dsK.Mqm9Pheg6gpDnPzP"
+  },
+  {
+   "name": "Eu Já Previa Isso",
+   "type": "feature",
+   "_id": "pUZ94NblH2al6sUg",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
+   "system": {
+    "description": "<p>Uma vez por sessão, um PJ pode <strong>gastar uma Esperança</strong> para revelar como se preparou para exatamente este momento: uma senha, uma rota escondida, um uniforme roubado ou um consumível comum guardado na bota.</p><section class=\"secret\" id=\"secret-zQFmU4u8ROUDIpZE\"><p><em>Como eles souberam? A quem ficaram devendo por isso?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!SFMUhOl0WQYh0dsK.pUZ94NblH2al6sUg"
+  },
+  {
+   "name": "Fuga",
+   "type": "feature",
+   "_id": "UWUB3YBDaJHJaoot",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
+   "system": {
+    "description": "<p>Quando Golpe chegar a 0, a tripulação está com o prêmio e precisa escapar com um Teste de Ação em Grupo. Em uma falha, cada PJ sofre <strong>2d12</strong> de dano físico direto e marca um Estresse enquanto abre caminho lutando.</p><section class=\"secret\" id=\"secret-kV5hX04wbEjG7eNd\"><p><em>O que dá errado na saída? A nave de fuga ainda está esperando?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "YRfggzQxltYUCVRk": {
+      "type": "attack",
+      "_id": "YRfggzQxltYUCVRk",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Usar",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d12",
+         "bonus": null
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": true
+       },
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": null,
+       "difficulty": null,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!SFMUhOl0WQYh0dsK.UWUB3YBDaJHJaoot"
+  },
+  {
+   "name": "Alarme",
+   "type": "feature",
+   "_id": "doCnRugJRu0ACcii",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
+   "system": {
+    "description": "<p>Quando Descoberta chegar a 0, a tripulação é avistada e o local entra em Alerta Máximo. Traga um adversário de patamar 2 por PJ e passe o holofote para um deles imediatamente. Enquanto o local estiver em Alerta Máximo, todo adversário aqui recebe um bônus de +1 na Dificuldade. Se a sua mesa usa Calor, marque 1 de Calor.</p><section class=\"secret\" id=\"secret-a1AxwCNFzo7RfxbN\"><p><em>Quem deu o alarme? O que os guardas sabem sobre este lugar que a tripulação não sabe?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!SFMUhOl0WQYh0dsK.doCnRugJRu0ACcii"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Assalto",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/heist.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!SFMUhOl0WQYh0dsK",
+ "effects": []
+}

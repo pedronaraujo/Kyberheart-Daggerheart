@@ -2,7 +2,7 @@
  "_id": "C0YNJvVUqfSHbrGx",
  "name": "Imposing",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/imposing.webp",
  "folder": "8xT4ReqrysmgqFQ1",
  "sort": 171000,
  "system": {
@@ -32,7 +32,7 @@
      "amount": null
     },
     "name": "Use",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/imposing.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -102,7 +102,7 @@
     ]
    },
    "_id": "t5eRi3FzbQXbmYgy",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shield.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/imposing.webp",
    "disabled": false,
    "start": null,
    "duration": {

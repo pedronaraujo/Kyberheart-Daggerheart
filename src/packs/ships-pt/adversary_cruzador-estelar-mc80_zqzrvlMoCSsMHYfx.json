@@ -1,0 +1,434 @@
+{
+ "_id": "zqzrvlMoCSsMHYfx",
+ "name": "Cruzador Estelar MC80",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+ "folder": "HLc2ZJpEq8RAkTBS",
+ "sort": 3800,
+ "system": {
+  "description": "<p>Um cruzador estelar Mon Calamari, de formas orgânicas e coberto de escudos redundantes: o coração de uma frota da Rebelião ou da Nova República.</p><p><em>Visto em: Return of the Jedi · Rogue One</em></p>",
+  "motivesAndTactics": "Comandar a frota, resistir, virar a batalha",
+  "type": "leader",
+  "typeData": null,
+  "tier": 4,
+  "difficulty": 18,
+  "notes": "",
+  "damageThresholds": {
+   "major": 33,
+   "severe": 64
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 12
+   },
+   "stress": {
+    "value": 0,
+    "max": 7
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Baterias de Turbolasers",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+   "_id": "bpNYFp40CasXy19z",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "veryFar",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 5,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 4,
+      "dice": "d10",
+      "bonus": 10
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 168,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Escudos Redundantes",
+   "type": "feature",
+   "_id": "zAMvTqPkL8ohp0FI",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+   "system": {
+    "description": "<p>Duas vezes por cena, quando o cruzador for marcar Pontos de Vida, reduza a gravidade em um limiar.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!zqzrvlMoCSsMHYfx.zAMvTqPkL8ohp0FI"
+  },
+  {
+   "name": "Comando da Frota",
+   "type": "feature",
+   "_id": "XtX5TGP0TpPGXeAn",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+   "system": {
+    "description": "<p><strong>Gaste 2 de Medo</strong> para colocar o holofote no cruzador e em até três naves aliadas em alcance Muito Distante.</p>",
+    "resource": null,
+    "actions": {
+     "MbnMSd7jCpzGlNOl": {
+      "type": "effect",
+      "_id": "MbnMSd7jCpzGlNOl",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 2 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+      "range": "veryFar",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!zqzrvlMoCSsMHYfx.XtX5TGP0TpPGXeAn"
+  },
+  {
+   "name": "Lançar Caças",
+   "type": "feature",
+   "_id": "ABRxZvaljHyFbui1",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+   "system": {
+    "description": "<p>Uma vez por cena, <strong>gaste um Medo</strong> para trazer dois X-wings T-65B ou dois A-wings RZ-1 para a cena em alcance Distante.</p>",
+    "resource": null,
+    "actions": {
+     "iDHxYHJW0e2LzJnu": {
+      "type": "summon",
+      "_id": "iDHxYHJW0e2LzJnu",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços: X-wing T-65B",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-pt.Actor.VeRjQAMnQrKwUUBL",
+        "count": "2"
+       }
+      ]
+     },
+     "POrvressIz5bMG9N": {
+      "type": "summon",
+      "_id": "POrvressIz5bMG9N",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "1",
+       "recovery": "scene",
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços: A-wing RZ-1",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-pt.Actor.09jPkjPFqFC15EpY",
+        "count": "2"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!zqzrvlMoCSsMHYfx.ABRxZvaljHyFbui1"
+  },
+  {
+   "name": "Ímpeto",
+   "type": "feature",
+   "_id": "yHnZmsOhc3EfDJXS",
+   "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+   "system": {
+    "description": "<p>Quando o cruzador fizer um ataque bem-sucedido contra a nave de um PJ, você ganha um Medo.</p>",
+    "resource": null,
+    "actions": {
+     "ckUFJh5T5FjfB1ty": {
+      "type": "healing",
+      "_id": "ckUFJh5T5FjfB1ty",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Ganhar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/ships/mc80-star-cruiser.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "fear": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "fear",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!zqzrvlMoCSsMHYfx.yHnZmsOhc3EfDJXS"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Cruzador Estelar MC80",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 4,
+  "height": 4,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/ships/mc80-star-cruiser.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/ships/mc80-star-cruiser.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "scale": 3,
+   "seenIn": "Return of the Jedi · Rogue One"
+  }
+ },
+ "_key": "!actors!zqzrvlMoCSsMHYfx",
+ "effects": []
+}

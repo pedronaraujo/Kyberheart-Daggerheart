@@ -1,0 +1,400 @@
+{
+ "_id": "v1fZzTCqBcCzEoRk",
+ "name": "Oficial Neimoidiano",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/adversaries/neimoidian-officer.webp",
+ "folder": "QN7HJprQxr838mdD",
+ "sort": 4300,
+ "system": {
+  "description": "<p>Um oficial de convés da Federação do Comércio que repassa ordens aos droides, mantém as reservas energizadas e é o primeiro a pedir termos.</p><p><em>Visto em: The Phantom Menace · Revenge of the Sith</em></p>",
+  "motivesAndTactics": "Repassar ordens, despertar as reservas, esconder-se atrás dos droides, barganhar",
+  "type": "support",
+  "typeData": null,
+  "tier": 1,
+  "difficulty": 11,
+  "notes": "",
+  "damageThresholds": {
+   "major": 4,
+   "severe": 8
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 3
+   },
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {
+   "ypstbKUDg8WpBhbu": {
+    "name": "Protocolo da Federação do Comércio",
+    "value": 3,
+    "description": ""
+   },
+   "bdPBFGo6uxu1KzsQ": {
+    "name": "Negociação",
+    "value": 2,
+    "description": ""
+   }
+  },
+  "attack": {
+   "name": "Pistola Blaster",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/neimoidian-officer.webp",
+   "_id": "lFe0eEeMe3pYPXDW",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "far",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": -1,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d6",
+      "bonus": 1
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 148,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Repassar Ordens",
+   "type": "feature",
+   "_id": "O13oKWCu5OQZLcnq",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/neimoidian-officer.webp",
+   "system": {
+    "description": "<p><strong>Marque um Estresse</strong> para colocar o holofote em um droide aliado em alcance Distante. O próximo teste de ataque desse droide tem vantagem.</p>",
+    "resource": null,
+    "actions": {
+     "wUNGQJLZ0lqjqwfl": {
+      "type": "effect",
+      "_id": "wUNGQJLZ0lqjqwfl",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/neimoidian-officer.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!v1fZzTCqBcCzEoRk.O13oKWCu5OQZLcnq"
+  },
+  {
+   "name": "Ativar as Reservas",
+   "type": "feature",
+   "_id": "D9vd5aCU4fLnAf1U",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/neimoidian-officer.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Até <strong>1d4</strong> Droides de Batalha B1 derrotados em alcance Distante são reativados, cada um com 1 Ponto de Vida.</p>",
+    "resource": null,
+    "actions": {
+     "zkQABudxjVd0Y32e": {
+      "type": "effect",
+      "_id": "zkQABudxjVd0Y32e",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/neimoidian-officer.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!v1fZzTCqBcCzEoRk.D9vd5aCU4fLnAf1U"
+  },
+  {
+   "name": "Pedir Termos",
+   "type": "feature",
+   "_id": "a5SxgVwm6aSGPqse",
+   "img": "modules/kyberheart-daggerheart/assets/art/adversaries/neimoidian-officer.webp",
+   "system": {
+    "description": "<p>Quando o Oficial for marcar seu último Ponto de Vida, <strong>marque um Estresse</strong> para se render em vez disso. Cada droide aliado em alcance Distante dele fica temporariamente Imobilizado enquanto aguarda novas ordens.</p>",
+    "resource": null,
+    "actions": {
+     "NofAzdhnSwnfbR8U": {
+      "type": "effect",
+      "_id": "NofAzdhnSwnfbR8U",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "reaction",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "stress",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Marcar 1 Estresse",
+      "img": "modules/kyberheart-daggerheart/assets/art/adversaries/neimoidian-officer.webp",
+      "range": "far",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [
+       {
+        "_id": "ri7zTInb5hL6YKyN",
+        "onSave": false
+       }
+      ],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "reaction",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [
+    {
+     "name": "Pedir Termos",
+     "img": "modules/kyberheart-daggerheart/assets/art/adversaries/neimoidian-officer.webp",
+     "_id": "ri7zTInb5hL6YKyN",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "duration": {
+       "description": "",
+       "type": "temporary"
+      },
+      "rangeDependence": null,
+      "stacking": null,
+      "targetDispositions": [],
+      "conditionals": []
+     },
+     "disabled": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "tint": "#ffffff",
+     "transfer": false,
+     "statuses": [
+      "restrained"
+     ],
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "compendiumSource": null
+     },
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_key": "!actors.items.effects!v1fZzTCqBcCzEoRk.a5SxgVwm6aSGPqse.ri7zTInb5hL6YKyN"
+    }
+   ],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!v1fZzTCqBcCzEoRk.a5SxgVwm6aSGPqse"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Oficial Neimoidiano",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/adversaries/neimoidian-officer.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/adversaries/neimoidian-officer.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "seenIn": "The Phantom Menace · Revenge of the Sith"
+  }
+ },
+ "_key": "!actors!v1fZzTCqBcCzEoRk",
+ "effects": []
+}

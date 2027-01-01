@@ -2,7 +2,7 @@
  "_id": "Ax6IUEhoP6VVCgHK",
  "name": "Fórmula de Bomba de Fumaça",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/smoke-bomb-formula.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 2300,
  "system": {
@@ -33,7 +33,7 @@
      "consumeOnSuccess": false
     },
     "name": "Marcar 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/smoke-bomb-formula.webp",
     "range": "",
     "target": {
      "type": "any",

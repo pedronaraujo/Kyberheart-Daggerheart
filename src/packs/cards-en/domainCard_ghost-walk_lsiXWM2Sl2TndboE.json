@@ -2,7 +2,7 @@
  "_id": "lsiXWM2Sl2TndboE",
  "name": "Ghost Walk",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/ghost-walk.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 155000,
  "system": {
@@ -41,7 +41,7 @@
      "amount": null
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/ghost-walk.webp",
     "range": "close",
     "baseAction": false,
     "originItem": {

@@ -2,7 +2,7 @@
  "_id": "YCeR8IB60XTEsZy6",
  "name": "Grenade Launcher",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/grenade-launcher.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 4400,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Splash",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/grenade-launcher.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -53,7 +53,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/grenade-launcher.webp",
    "_id": "p4gNW59Dr8A9ih3g",
    "baseAction": true,
    "systemPath": "attack",

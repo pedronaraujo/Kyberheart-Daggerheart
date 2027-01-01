@@ -2,7 +2,7 @@
  "_id": "VIIV3BPk2sent9Cx",
  "name": "Ion Grenade",
  "type": "consumable",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/ion-grenade.webp",
  "folder": "E4pVMb7lECYvquS9",
  "sort": 2000,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Mark 1 Stress",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/ion-grenade.webp",
     "range": "far",
     "target": {
      "type": "any",

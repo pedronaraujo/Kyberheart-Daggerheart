@@ -2,7 +2,7 @@
  "_id": "rePvQuoRKWRonB3u",
  "name": "Legendary Sonic Blaster",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/sonic-blaster.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 13500,
  "system": {
@@ -52,7 +52,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/sonic-blaster.webp",
    "_id": "B1DkCeSAJrXggsj6",
    "baseAction": true,
    "systemPath": "attack",

@@ -1,0 +1,384 @@
+{
+ "_id": "Ezp28uxpe9edRjjm",
+ "name": "Superweapon Assault",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
+ "folder": "yCYOskAWLaP2LDRE",
+ "sort": 2400,
+ "system": {
+  "potentialAdversaries": {
+   "rLWb5Yx8ovk56rMR": {
+    "label": "Imperial Defense",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.N64ROEe06ouXOQoA",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.oHAQTRcH9F2HFXhy",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.lKhUxdBHvZHX2Mdv",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.upx4qPjd4c08qZek",
+     "Compendium.kyberheart-daggerheart.ships-en.Actor.4Tj6PzlQpeilGi87"
+    ]
+   }
+  },
+  "notes": "<p>Imperial Defense (TIE Fighter Flight, TIE Interceptor, TIE Advanced x1 Ace, Imperial-class Star Destroyer, Executor-class Star Dreadnought)</p>",
+  "difficulty": 20,
+  "tier": 4,
+  "description": "<p>A desperate attack on a battle station that can destroy planets, like the battles of Yavin and Endor.</p>",
+  "type": "event",
+  "impulses": "Annihilate, recharge, spring the trap",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 177,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Superlaser Recharging",
+   "type": "feature",
+   "_id": "w8d9i2Wb34MgsEfC",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
+   "system": {
+    "description": "<p>Start a consequence countdown (4) that advances once each GM turn. At 0, the superlaser fires, destroying an allied capital ship or its target world, and the countdown resets.</p><section class=\"secret\" id=\"secret-GOytSZqRymKDgeSi\"><p><em>What’s the next target? How many are aboard?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "1BMudZYWYm7OrwKT": {
+      "type": "countdown",
+      "_id": "1BMudZYWYm7OrwKT",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Superlaser Recharging",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "4",
+         "current": 4,
+         "start": 4
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!Ezp28uxpe9edRjjm.w8d9i2Wb34MgsEfC"
+  },
+  {
+   "name": "Station Shield",
+   "type": "feature",
+   "_id": "DMIhwaGnSa54R0eR",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
+   "system": {
+    "description": "<p>While the station’s shield is up, ships can’t reach the surface. A ground team must bring down the shield generator first.</p><section class=\"secret\" id=\"secret-gouYWlS1jwNfEk3X\"><p><em>Who’s on the ground team, and how much time do they need?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!Ezp28uxpe9edRjjm.DMIhwaGnSa54R0eR"
+  },
+  {
+   "name": "Surface Turrets",
+   "type": "feature",
+   "_id": "l5TalDlwC27L9NtR",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
+   "system": {
+    "description": "<p>When a ship moves within Close range of the station’s surface, it must make an Agility Reaction Roll. On a failure, it takes <strong>4d8+3</strong> physical damage; on a success, it takes half damage.</p><section class=\"secret\" id=\"secret-EhmFWJeENNIjnQ3a\"><p><em>How thick is the fire? Who’s still flying?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "whReMXNnKrJREx1h": {
+      "type": "attack",
+      "_id": "whReMXNnKrJREx1h",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reaction Roll",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 4,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 20,
+       "damageMod": "half"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!Ezp28uxpe9edRjjm.l5TalDlwC27L9NtR"
+  },
+  {
+   "name": "Into the Superstructure",
+   "type": "feature",
+   "_id": "Qolc5pNxrRFPxoZx",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
+   "system": {
+    "description": "<p>Reaching the reactor or exhaust port uses a progress countdown (6), advanced by successful maneuvers and attacks. At 0, one PC can make the final shot: an attack roll (20). On a success, the station begins to explode.</p><section class=\"secret\" id=\"secret-rZboheuDohJ3AsW1\"><p><em>Who takes the shot? What do they trust: the targeting computer, or themselves?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "XmHcXJBhGJENb6Jb": {
+      "type": "countdown",
+      "_id": "XmHcXJBhGJENb6Jb",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Into the Superstructure",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "6",
+         "current": 6,
+         "start": 6
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!Ezp28uxpe9edRjjm.Qolc5pNxrRFPxoZx"
+  },
+  {
+   "name": "The Trap Springs",
+   "type": "feature",
+   "_id": "KHlB7whIa4hy5me1",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
+   "system": {
+    "description": "<p><strong>Spend 2 Fear</strong>. An Imperial fleet arrives at Far range: an Executor-class Star Dreadnought and an Imperial-class Star Destroyer.</p><section class=\"secret\" id=\"secret-ztqXkluiPmyAULEy\"><p><em>How long can the fleet hold on? Who will stay behind so others can make the run?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "3KEQUytuN5dWTRNK": {
+      "type": "summon",
+      "_id": "3KEQUytuN5dWTRNK",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 2,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reinforcements",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-en.Actor.N64ROEe06ouXOQoA",
+        "count": "1"
+       },
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.ships-en.Actor.oHAQTRcH9F2HFXhy",
+        "count": "1"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400,
+   "_key": "!actors.items!Ezp28uxpe9edRjjm.KHlB7whIa4hy5me1"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Superweapon Assault",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/superweapon-assault.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!Ezp28uxpe9edRjjm",
+ "effects": []
+}

@@ -2,7 +2,7 @@
  "_id": "GmcZBwnApWoly2AF",
  "name": "Legendary Vibrocutlass",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibrocutlass.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 12700,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibrocutlass.webp",
    "_id": "GueIQAETo3FAEInr",
    "baseAction": true,
    "systemPath": "attack",

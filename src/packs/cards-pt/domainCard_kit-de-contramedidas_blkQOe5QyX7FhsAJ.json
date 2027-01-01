@@ -2,7 +2,7 @@
  "_id": "blkQOe5QyX7FhsAJ",
  "name": "Kit de Contramedidas",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/countermeasures-kit.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 158000,
  "system": {
@@ -41,7 +41,7 @@
      "amount": null
     },
     "name": "Pulso Defletor",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/countermeasures-kit.webp",
     "range": "veryClose",
     "baseAction": false,
     "originItem": {
@@ -70,7 +70,7 @@
      "amount": null
     },
     "name": "Grampo Magnético",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/countermeasures-kit.webp",
     "range": "far",
     "baseAction": false,
     "originItem": {
@@ -145,7 +145,7 @@
      "damageMod": "none"
     },
     "name": "Fio Laser de Armadilha",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/countermeasures-kit.webp",
     "range": "",
     "areas": [
      {

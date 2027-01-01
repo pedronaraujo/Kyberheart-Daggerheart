@@ -1,0 +1,316 @@
+{
+ "_id": "wWuhnAWjySS1Xrux",
+ "name": "Campo de Asteroides",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
+ "folder": "yCYOskAWLaP2LDRE",
+ "sort": 1900,
+ "system": {
+  "potentialAdversaries": {
+   "EMKFdyaMvhsgbQBl": {
+    "label": "Patrulha Imperial",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.upx4qPjd4c08qZek",
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.4Tj6PzlQpeilGi87"
+    ]
+   },
+   "d9l3z25JBpz70CCc": {
+    "label": "Patrulha Separatista",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.ctw4upDf7xLk34BZ"
+    ]
+   },
+   "DPLj4qmyF5b13mzl": {
+    "label": "Piratas",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.p0mtGrfroJt09WHa",
+     "Compendium.kyberheart-daggerheart.ships-pt.Actor.TLT9lfB1S22ayM6C"
+    ]
+   },
+   "sVBIzzf0TUrIkYQn": {
+    "label": "Pragas de Casco",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.e1r0SArmtrjPGHy0"
+    ]
+   }
+  },
+  "notes": "<p>Patrulha Imperial (Esquadrilha de Caças TIE, Interceptor TIE), Patrulha Separatista (Esquadrilha de Droides Abutre), Piratas (Cargueiro Leve YT-1300, Caçadora Firespray), Pragas de Casco (Enxame de Mynocks)</p>",
+  "difficulty": 11,
+  "tier": 1,
+  "description": "<p>Um cinturão rodopiante de rochas e destroços.</p>",
+  "type": "traversal",
+  "impulses": "Punir os imprudentes, esconder os espertos, colidir",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 176,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Rochas Rodopiantes",
+   "type": "feature",
+   "_id": "aKF5fDlDHmJle4m7",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
+   "system": {
+    "description": "<p>Uma nave que se mover além do alcance Muito Próximo pelo campo precisa ter sucesso em um Teste de Reação de Agilidade ou marcar um Estresse.</p><section class=\"secret\" id=\"secret-1jp2ePlps6L2f4nq\"><p><em>Quem está pilotando, e quão boas são as chances?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "juJMrB9dGvVqOO2f": {
+      "type": "attack",
+      "_id": "juJMrB9dGvVqOO2f",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Teste de Reação",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 11,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!wWuhnAWjySS1Xrux.aKF5fDlDHmJle4m7"
+  },
+  {
+   "name": "Cobertura",
+   "type": "feature",
+   "_id": "QNvlBjP3lnOnBEpJ",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
+   "system": {
+    "description": "<p>Uma nave que voar perto das rochas maiores pode ficar Escondida.</p><section class=\"secret\" id=\"secret-Mbc0cYHAXpvu7OFn\"><p><em>Qual rocha é grande o bastante para esconder uma nave? É mesmo uma rocha?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!wWuhnAWjySS1Xrux.QNvlBjP3lnOnBEpJ"
+  },
+  {
+   "name": "Rota de Colisão",
+   "type": "feature",
+   "_id": "c538XGlpntckkGyK",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong> para lançar um asteroide enorme rodopiando pelo meio da luta. Cada nave em alcance Próximo dele precisa ter sucesso em um Teste de Reação de Agilidade ou sofrer <strong>1d8+3</strong> de dano físico.</p><section class=\"secret\" id=\"secret-D03Q2HleGi7cLUJ0\"><p><em>O que a soltou? Os PJs conseguem atrair um perseguidor para cima dela?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "uu0krvNqCjbggfWg": {
+      "type": "attack",
+      "_id": "uu0krvNqCjbggfWg",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 1,
+         "dice": "d8",
+         "bonus": 3
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 11,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!wWuhnAWjySS1Xrux.c538XGlpntckkGyK"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Campo de Asteroides",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/asteroid-field.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!wWuhnAWjySS1Xrux",
+ "effects": []
+}

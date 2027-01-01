@@ -2,7 +2,7 @@
  "_id": "hY8XLP4KIfT968Kl",
  "name": "Blaster de Dispersão Lendário",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/scatterblaster.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 5500,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/scatterblaster.webp",
    "_id": "XunIRAwcbT9mmEN3",
    "baseAction": true,
    "systemPath": "attack",

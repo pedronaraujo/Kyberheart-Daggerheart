@@ -2,7 +2,7 @@
  "_id": "UaMWhwyJ17FYnyzw",
  "name": "Double-Cross",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/double-cross.webp",
  "folder": "Wb30ImlrhBYo46Uv",
  "sort": 114000,
  "system": {
@@ -80,7 +80,7 @@
      "damageMod": "none"
     },
     "name": "Focus Roll",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/double-cross.webp",
     "range": "melee",
     "baseAction": false,
     "originItem": {
@@ -107,7 +107,7 @@
  "effects": [
   {
    "name": "Double-Cross",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/influence.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/double-cross.webp",
    "transfer": false,
    "_id": "x9Rcab18cEgWDfVC",
    "type": "base",

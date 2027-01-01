@@ -2,7 +2,7 @@
  "_id": "dhvzY1uiXnwbn9Sg",
  "name": "Granada de Gosma",
  "type": "consumable",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/glop-grenade.webp",
  "folder": "E4pVMb7lECYvquS9",
  "sort": 1700,
  "system": {
@@ -33,7 +33,7 @@
      "consumeOnSuccess": false
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/glop-grenade.webp",
     "range": "far",
     "target": {
      "type": "any",
@@ -90,7 +90,7 @@
  "effects": [
   {
    "name": "Granada de Gosma",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/glop-grenade.webp",
    "_id": "q12oakZuBfL5gdpf",
    "type": "base",
    "system": {

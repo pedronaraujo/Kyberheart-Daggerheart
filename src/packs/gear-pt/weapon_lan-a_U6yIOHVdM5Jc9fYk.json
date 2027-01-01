@@ -2,7 +2,7 @@
  "_id": "U6yIOHVdM5Jc9fYk",
  "name": "Lança",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/spear.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 9200,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/spear.webp",
    "_id": "mA9Xv7WOBg0iaYHz",
    "baseAction": true,
    "systemPath": "attack",

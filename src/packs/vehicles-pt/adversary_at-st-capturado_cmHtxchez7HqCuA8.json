@@ -1,0 +1,268 @@
+{
+ "_id": "cmHtxchez7HqCuA8",
+ "name": "AT-ST (capturado)",
+ "type": "adversary",
+ "img": "modules/kyberheart-daggerheart/assets/art/vehicles/at-st-captured.webp",
+ "folder": "hLaEydUBYc4Z74Z9",
+ "sort": 700,
+ "system": {
+  "description": "",
+  "motivesAndTactics": "",
+  "type": "standard",
+  "typeData": null,
+  "tier": 2,
+  "difficulty": 8,
+  "notes": "",
+  "damageThresholds": {
+   "major": 14,
+   "severe": 28
+  },
+  "resources": {
+   "hitPoints": {
+    "value": 0,
+    "max": 9
+   },
+   "stress": {
+    "value": 0,
+    "max": 4
+   }
+  },
+  "experiences": {},
+  "attack": {
+   "name": "Atacar",
+   "img": "modules/kyberheart-daggerheart/assets/art/vehicles/at-st-captured.webp",
+   "_id": "ArPBYGbN3pslb0c4",
+   "baseAction": false,
+   "systemPath": "attack",
+   "type": "attack",
+   "range": "melee",
+   "target": {
+    "type": "any",
+    "amount": 1
+   },
+   "roll": {
+    "type": "attack",
+    "trait": null,
+    "difficulty": null,
+    "bonus": 0,
+    "advState": "neutral",
+    "diceRolling": {
+     "multiplier": "prof",
+     "flatMultiplier": 1,
+     "dice": "d6",
+     "compare": null,
+     "treshold": null
+    },
+    "useDefault": false
+   },
+   "damage": {
+    "main": {
+     "value": {
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "multiplier": "flat",
+      "flatMultiplier": 1,
+      "dice": "d10",
+      "bonus": 4
+     },
+     "applyTo": "hitPoints",
+     "base": false,
+     "resultBased": false,
+     "valueAlt": null,
+     "fullRestore": false,
+     "itemId": null,
+     "type": [
+      "physical"
+     ],
+     "includeBase": false,
+     "direct": false
+    },
+    "resources": {}
+   },
+   "description": "",
+   "chatDisplay": false,
+   "actionType": "action",
+   "originItem": {
+    "type": "itemCollection"
+   },
+   "triggers": [],
+   "areas": [],
+   "cost": [],
+   "uses": {
+    "value": null,
+    "max": null,
+    "recovery": null,
+    "consumeOnSuccess": false
+   },
+   "effects": [],
+   "save": {
+    "trait": null,
+    "difficulty": null,
+    "damageMod": "none"
+   }
+  },
+  "criticalThreshold": 20,
+  "size": "custom",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": null,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Caminhante",
+   "type": "feature",
+   "_id": "HxLzMf302UwYKemH",
+   "img": "modules/kyberheart-daggerheart/assets/art/vehicles/at-st-captured.webp",
+   "sort": 0,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>Ignora terreno difícil e não pode ser empurrado para trás.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "walker"
+    }
+   },
+   "_key": "!actors.items!cmHtxchez7HqCuA8.HxLzMf302UwYKemH"
+  },
+  {
+   "name": "Roubado",
+   "type": "feature",
+   "_id": "E3VbRfbC2FbGnxnA",
+   "img": "modules/kyberheart-daggerheart/assets/art/vehicles/at-st-captured.webp",
+   "sort": 100,
+   "folder": null,
+   "effects": [],
+   "system": {
+    "description": "<p>As forças imperiais o tratam como aliado até que ele atire nelas.</p>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "flags": {
+    "kyberheart-daggerheart": {
+     "key": "stolen"
+    }
+   },
+   "_key": "!actors.items!cmHtxchez7HqCuA8.E3VbRfbC2FbGnxnA"
+  }
+ ],
+ "prototypeToken": {
+  "name": "AT-ST (capturado)",
+  "displayName": 30,
+  "actorLink": true,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/tokens/vehicles/at-st-captured.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/tokens/vehicles/at-st-captured.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {
+  "kyberheart-daggerheart": {
+   "craft": {
+    "kind": "vehicle",
+    "scale": 0,
+    "speed": "standard",
+    "hyper": "",
+    "seats": "2",
+    "open": false,
+    "shields": {
+     "value": 0,
+     "max": 2
+    },
+    "stations": [
+     {
+      "role": "driver",
+      "fires": false,
+      "crew": ""
+     },
+     {
+      "role": "gunner",
+      "fires": false,
+      "crew": ""
+     }
+    ],
+    "weapons": [
+     {
+      "name": "Canhões Laser",
+      "key": "laser-cannons",
+      "trait": "agility",
+      "range": "far",
+      "dice": "d8",
+      "bonus": 5,
+      "feats": []
+     },
+     {
+      "name": "Lançador de Granadas de Concussão",
+      "key": "concussion-grenade-launcher",
+      "trait": "finesse",
+      "range": "far",
+      "dice": "d8",
+      "bonus": 5,
+      "feats": [
+       "splash"
+      ]
+     }
+    ],
+    "down": {},
+    "upgrades": []
+   },
+   "scale": 0
+  },
+  "core": {
+   "sheetClass": "kyberheart-daggerheart.KyberheartCraftSheet"
+  }
+ },
+ "_key": "!actors!cmHtxchez7HqCuA8",
+ "effects": []
+}

@@ -2,7 +2,7 @@
  "_id": "kaUn7X2E3OLtxwr7",
  "name": "Trench Run",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/trench-run.webp",
  "folder": "ypeZasTWvSeVcVJY",
  "sort": 145000,
  "system": {
@@ -36,7 +36,7 @@
      "consumeOnSuccess": false
     },
     "name": "Spend 3 Hope",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/navigation.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/trench-run.webp",
     "range": "",
     "target": {
      "type": "any",

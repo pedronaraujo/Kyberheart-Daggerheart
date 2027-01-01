@@ -2,7 +2,7 @@
  "_id": "PuGX14DERzB8dbhl",
  "name": "Blaster de Dispersão",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/scatterblaster.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 5200,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/scatterblaster.webp",
    "_id": "W2qrJc1ijsHD4TOg",
    "baseAction": true,
    "systemPath": "attack",

@@ -2,7 +2,7 @@
  "_id": "NGzpme1SOjrzSlX2",
  "name": "Bloqueador de Sensores",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/sensor-jammer.webp",
  "folder": "FIv0H5acXdU65r4o",
  "sort": 2300,
  "system": {
@@ -24,7 +24,7 @@
      "consumeOnSuccess": false
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/sensor-jammer.webp",
     "range": "",
     "target": {
      "type": "any",

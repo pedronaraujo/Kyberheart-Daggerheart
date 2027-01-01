@@ -2,7 +2,7 @@
  "_id": "dUSaW4PpH4NjkIvy",
  "name": "Droide Câmera",
  "type": "loot",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/cam-droid.webp",
  "folder": "awy7gvyLmGR3ceLP",
  "sort": 6900,
  "system": {
@@ -24,7 +24,7 @@
      "consumeOnSuccess": false
     },
     "name": "Usar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/loot.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/cam-droid.webp",
     "range": "",
     "target": {
      "type": "any",

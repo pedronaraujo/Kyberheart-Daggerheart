@@ -15,10 +15,8 @@ export async function gain(actor, reason = '') {
     if (fallen(actor)) return say(actor, L('Dark.gain', { n }), reason);
     const roll = await new Roll('1d12').evaluate();
     const fell = roll.total <= n;
-    await roll.toMessage({
-        speaker: ChatMessage.getSpeaker({ actor }),
-        flavor: card(actor, L('Dark.rollTitle', { n }), (reason ? `<em>${reason}</em><br>` : '') + L(fell ? 'Dark.fell' : 'Dark.held', { name: foundry.utils.escapeHTML(actor.name), r: roll.total, n }), fell)
-    });
+    if (game.dice3d) await game.dice3d.showForRoll(roll, game.user, true);
+    await say(actor, L('Dark.rollTitle', { n }), (reason ? `<em>${reason}</em><br>` : '') + L(fell ? 'Dark.fell' : 'Dark.held', { name: foundry.utils.escapeHTML(actor.name), r: roll.total, n }), fell);
     if (fell) await fall(actor, true);
 }
 

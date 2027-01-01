@@ -2,7 +2,7 @@
  "_id": "jz9bGAtWxzpCbSum",
  "name": "Estrangulamento da Força",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/force-choke.webp",
  "folder": "1eShWd6wVmDctBXw",
  "sort": 45000,
  "system": {
@@ -27,7 +27,7 @@
      "consumeOnSuccess": false
     },
     "name": "Teste de Foco",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/force-choke.webp",
     "range": "close",
     "target": {
      "type": "any",
@@ -110,7 +110,7 @@
  "effects": [
   {
    "name": "Estrangulamento da Força",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/force-choke.webp",
    "_id": "hVrTtgHiaTkSDth7",
    "type": "base",
    "system": {

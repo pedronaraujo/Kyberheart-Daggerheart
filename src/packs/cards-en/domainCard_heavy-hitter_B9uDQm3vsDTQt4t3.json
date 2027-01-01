@@ -2,7 +2,7 @@
  "_id": "B9uDQm3vsDTQt4t3",
  "name": "Heavy Hitter",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/heavy-hitter.webp",
  "folder": "VI57ET7E500c8AA7",
  "sort": 4000,
  "system": {
@@ -69,7 +69,7 @@
     "targetDispositions": []
    },
    "_id": "0HhVm1h0c7CcgnSr",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/heavy-hitter.webp",
    "disabled": false,
    "start": {
     "time": 0,

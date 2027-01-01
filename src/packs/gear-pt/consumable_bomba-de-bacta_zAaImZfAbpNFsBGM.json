@@ -2,7 +2,7 @@
  "_id": "zAaImZfAbpNFsBGM",
  "name": "Bomba de Bacta",
  "type": "consumable",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/bacta-bomb.webp",
  "folder": "E4pVMb7lECYvquS9",
  "sort": 3100,
  "system": {
@@ -33,7 +33,7 @@
      "consumeOnSuccess": false
     },
     "name": "Recuperar",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/consumable.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/bacta-bomb.webp",
     "range": "close",
     "target": {
      "type": "any",

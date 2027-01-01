@@ -2,7 +2,7 @@
  "_id": "zKs2YU137OIan1t4",
  "name": "Dedos Leves",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/light-fingers.webp",
  "folder": "gYwgGf3muIEhcgDt",
  "sort": 150000,
  "system": {
@@ -63,7 +63,7 @@
     "conditionals": []
    },
    "_id": "jCac5UUrYWN0QWpm",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/cards/light-fingers.webp",
    "disabled": false,
    "duration": {
     "value": null,

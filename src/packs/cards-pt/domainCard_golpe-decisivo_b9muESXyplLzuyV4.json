@@ -2,7 +2,7 @@
  "_id": "b9muESXyplLzuyV4",
  "name": "Golpe Decisivo",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/decisive-strike.webp",
  "folder": "VI57ET7E500c8AA7",
  "sort": 17000,
  "system": {
@@ -84,7 +84,7 @@
      "damageMod": "none"
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/decisive-strike.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

@@ -2,7 +2,7 @@
  "_id": "SDzMqbABg58UjScB",
  "name": "Fogo de Resposta",
  "type": "feature",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/subclasses/bastion.webp",
  "folder": "bz0oSGd0dKs4gfa7",
  "sort": 102,
  "system": {
@@ -41,7 +41,7 @@
      "consumeOnSuccess": false
     },
     "name": "Gastar 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/force.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/subclasses/bastion.webp",
     "range": "close",
     "target": {
      "type": "any",

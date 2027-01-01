@@ -2,7 +2,7 @@
  "_id": "D4uybqcWZg7PtxQK",
  "name": "Vibrofaca Aprimorada",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibroknife.webp",
  "folder": "cPgmmcW9HcRE0iyE",
  "sort": 19400,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibroknife.webp",
    "_id": "mBX6JkczdFI6M0GO",
    "baseAction": true,
    "systemPath": "attack",

@@ -1,0 +1,316 @@
+{
+ "_id": "wNbcI0g0Wa7hr5eY",
+ "name": "Corredor de Abordagem",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 500,
+ "system": {
+  "potentialAdversaries": {
+   "eFfaqcimhc4Zvbbg": {
+    "label": "Invasores Imperiais",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.mcyeXdDdHTXGPev2",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uvucCPhw7GLdsg8Q",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.HyCv0rG1tSoQXRBT"
+    ]
+   },
+   "vgYj9VdzORLUaOUY": {
+    "label": "Invasores Droides",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.CeSOPIwdBxcctblx",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.Lsw0cZbCfenfwZzE"
+    ]
+   },
+   "NJxx9rLSsLjLd2pJ": {
+    "label": "Defensores",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uEbPcfff0G9GPsOr",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.rULBAtbtLoKghp2T",
+     "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.vAfWaw3lk5kjBRiW"
+    ]
+   }
+  },
+  "notes": "<p>Invasores Imperiais (Stormtrooper, Esquadrão de Stormtroopers, Sargento Stormtrooper), Invasores Droides (Droide de Batalha B1, Superdroide de Batalha B2), Defensores (Soldado da Frota Rebelde, Esquadrão de Soldados Rebeldes, Esquadrão de Soldados Clones)</p>",
+  "difficulty": 11,
+  "tier": 1,
+  "description": "<p>Um tubo de atracação apertado ou um corredor de nave onde invasores e defensores lutam escotilha por escotilha.</p>",
+  "type": "event",
+  "impulses": "Sufocar, emboscar, invadir",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 170,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Apertado",
+   "type": "feature",
+   "_id": "GqiTURF8S6sUW4sQ",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
+   "system": {
+    "description": "<p>Ataques à distância não podem mirar em nada além do alcance Próximo.</p><section class=\"secret\" id=\"secret-5DgXKjOqmN1lsyZm\"><p><em>O que está bloqueando o corredor? Quem tem a melhor cobertura?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!wNbcI0g0Wa7hr5eY.GqiTURF8S6sUW4sQ"
+  },
+  {
+   "name": "Ponto de Invasão",
+   "type": "feature",
+   "_id": "aFPrND6zXCWWAmcR",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
+   "system": {
+    "description": "<p>Os invasores cortam ou explodem uma escotilha. <strong>Gaste um Medo</strong> para trazer um Esquadrão de Stormtroopers ou um grupo de Droides de Batalha B1 (um Lacaio por PJ) pela brecha em alcance Próximo.</p><section class=\"secret\" id=\"secret-tnkdqvHpqjdm16NW\"><p><em>Por onde eles entraram? A escotilha pode ser selada de novo?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "JMJgADsS0Sla89J9": {
+      "type": "summon",
+      "_id": "JMJgADsS0Sla89J9",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços: Esquadrão de Stormtroopers",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.uvucCPhw7GLdsg8Q",
+        "count": "@partySize"
+       }
+      ]
+     },
+     "zUkfZpOYTvEMBWvu": {
+      "type": "summon",
+      "_id": "zUkfZpOYTvEMBWvu",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reforços: Droide de Batalha B1",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "summon": [
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.Lsw0cZbCfenfwZzE",
+        "count": "@partySize"
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!wNbcI0g0Wa7hr5eY.aFPrND6zXCWWAmcR"
+  },
+  {
+   "name": "Ruptura no Casco",
+   "type": "feature",
+   "_id": "MaP80SagCPTHmjgQ",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
+   "system": {
+    "description": "<p><strong>Gaste um Medo</strong>. Uma seção sofre descompressão: cada personagem em alcance Próximo da brecha precisa ter sucesso em um Teste de Reação de Força ou será puxado na direção dela e marcará um Estresse. A seção fica no vácuo até ser selada (veja Vácuo).</p><section class=\"secret\" id=\"secret-d7WMJurMwcjUkGwQ\"><p><em>O que é sugado para o espaço? Quem alcança o controle do anteparo de emergência?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "uoW5ULELNylNP8Ea": {
+      "type": "attack",
+      "_id": "uoW5ULELNylNP8Ea",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Gastar 1 Medo",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
+      "range": "close",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "strength",
+       "difficulty": 11,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!wNbcI0g0Wa7hr5eY.MaP80SagCPTHmjgQ"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Corredor de Abordagem",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/boarding-corridor.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!wNbcI0g0Wa7hr5eY",
+ "effects": []
+}

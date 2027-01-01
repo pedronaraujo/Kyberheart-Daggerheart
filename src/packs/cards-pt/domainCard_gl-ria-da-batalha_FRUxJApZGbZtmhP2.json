@@ -2,7 +2,7 @@
  "_id": "FRUxJApZGbZtmhP2",
  "name": "Glória da Batalha",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/glory-of-battle.webp",
  "folder": "VI57ET7E500c8AA7",
  "sort": 18000,
  "system": {
@@ -70,7 +70,7 @@
      "useDefault": false
     },
     "name": "Recuperar: 1 Estresse",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/glory-of-battle.webp",
     "range": "",
     "baseAction": false,
     "originItem": {
@@ -137,7 +137,7 @@
      "useDefault": false
     },
     "name": "Recuperar: 1 Esperança",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/glory-of-battle.webp",
     "range": "",
     "baseAction": false,
     "originItem": {

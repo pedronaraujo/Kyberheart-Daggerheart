@@ -2,7 +2,7 @@
  "_id": "tZHW2Hqe6DTKmzU5",
  "name": "Kit de Repulsores",
  "type": "domainCard",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/cards/repulsor-kit.webp",
  "folder": "dErD4vcCLQrJGqEm",
  "sort": 195000,
  "system": {
@@ -56,7 +56,7 @@
      "damageMod": "none"
     },
     "name": "Repulsor de Levitação",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/repulsor-kit.webp",
     "range": "close",
     "baseAction": false,
     "originItem": {
@@ -118,7 +118,7 @@
      "damageMod": "none"
     },
     "name": "Limpeza de Memória",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/repulsor-kit.webp",
     "range": "melee",
     "baseAction": false,
     "originItem": {
@@ -182,7 +182,7 @@
     },
     "effects": [],
     "name": "Campo de Choque",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/cards/repulsor-kit.webp",
     "range": "",
     "areas": [
      {

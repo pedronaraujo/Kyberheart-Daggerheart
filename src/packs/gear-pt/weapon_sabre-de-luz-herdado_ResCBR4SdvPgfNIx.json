@@ -2,7 +2,7 @@
  "_id": "ResCBR4SdvPgfNIx",
  "name": "Sabre de Luz Herdado",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/heirloom-lightsaber.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 18600,
  "system": {
@@ -89,7 +89,7 @@
      "consumeOnSuccess": false
     },
     "name": "Sintonizar Cristal",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/heirloom-lightsaber.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -110,7 +110,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/lightsaber.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/heirloom-lightsaber.webp",
    "_id": "xhyo0FEx2td2cazA",
    "baseAction": true,
    "systemPath": "attack",

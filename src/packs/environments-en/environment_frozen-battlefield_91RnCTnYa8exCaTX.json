@@ -1,0 +1,375 @@
+{
+ "_id": "91RnCTnYa8exCaTX",
+ "name": "Frozen Battlefield",
+ "type": "environment",
+ "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
+ "folder": "378FjpiueNAuVaFA",
+ "sort": 1000,
+ "system": {
+  "potentialAdversaries": {
+   "aC56xxsoDN3YQV3L": {
+    "label": "Imperial Assault",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.feJ2I4ZKR5Gi09gi",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.ItkFXMtSwgc5OanO",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.Yup2fEz87gPqGTiZ",
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.V8nZcUuQjOVa81px"
+    ]
+   },
+   "guqRcyMkybDkNcRM": {
+    "label": "Beasts",
+    "adversaries": [
+     "Compendium.kyberheart-daggerheart.adversaries-en.Actor.Tf6W9WWAk85LiOY1"
+    ]
+   }
+  },
+  "notes": "<p>Imperial Assault (Snowtrooper, Probe Droid, AT-ST, AT-AT as the advancing threat), Beasts (Wampa)</p>",
+  "difficulty": 14,
+  "tier": 2,
+  "description": "<p>An ice world’s trenches and shield generators, with enemy walkers advancing through the snow.</p>",
+  "type": "event",
+  "impulses": "Freeze, entrench, overwhelm",
+  "attribution": {
+   "source": "Kyberheart",
+   "page": 172,
+   "campaignFrame": "",
+   "artist": "",
+   "srd": false
+  }
+ },
+ "items": [
+  {
+   "name": "Bitter Cold",
+   "type": "feature",
+   "_id": "x0trihs938ySAxxW",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
+   "system": {
+    "description": "<p>Each PC who spends a scene outside without cold-weather gear must succeed on a Strength Reaction Roll or mark a Stress.</p><section class=\"secret\" id=\"secret-rRmjKpHDgms6ClsK\"><p><em>Who brought the wrong coat?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "ZXy4RTux2ReXXrjL": {
+      "type": "attack",
+      "_id": "ZXy4RTux2ReXXrjL",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Reaction Roll",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
+      "range": "",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": null,
+       "resources": {
+        "stress": {
+         "value": {
+          "custom": {
+           "enabled": true,
+           "formula": "1"
+          },
+          "multiplier": "flat",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "bonus": null
+         },
+         "applyTo": "stress",
+         "base": false,
+         "resultBased": false,
+         "valueAlt": null,
+         "fullRestore": false,
+         "itemId": null
+        }
+       }
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "strength",
+       "difficulty": 14,
+       "damageMod": "none"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "_key": "!actors.items!91RnCTnYa8exCaTX.x0trihs938ySAxxW"
+  },
+  {
+   "name": "Trench Line",
+   "type": "feature",
+   "_id": "Tr31IJ2bM24CnluF",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
+   "system": {
+    "description": "<p>Attacks against a creature in the trenches from beyond Close range have disadvantage.</p><section class=\"secret\" id=\"secret-8bqblUmXakDMhu1V\"><p><em>Where does the trench line break?</em></p></section>",
+    "resource": null,
+    "actions": {},
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "passive",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100,
+   "_key": "!actors.items!91RnCTnYa8exCaTX.Tr31IJ2bM24CnluF"
+  },
+  {
+   "name": "Walkers Advance",
+   "type": "feature",
+   "_id": "AwDWD4Jj3d1RdU3C",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. Start a consequence countdown (5); at 0, the walkers reach the shield generator and destroy it.</p><section class=\"secret\" id=\"secret-pVMGDGkgnVQs3kOo\"><p><em>What can stop a walker? Who has the cables, the explosives, or the nerve?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "LpZwG1GeUZAE2YYi": {
+      "type": "countdown",
+      "_id": "LpZwG1GeUZAE2YYi",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Start Countdown",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
+      "range": "",
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "countdown": [
+       {
+        "name": "Walkers Advance",
+        "type": "encounter",
+        "hidden": false,
+        "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
+        "progress": {
+         "looping": "noLooping",
+         "type": "custom",
+         "startFormula": "5",
+         "current": 5,
+         "start": 5
+        },
+        "ownership": {}
+       }
+      ]
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200,
+   "_key": "!actors.items!91RnCTnYa8exCaTX.AwDWD4Jj3d1RdU3C"
+  },
+  {
+   "name": "Artillery Strike",
+   "type": "feature",
+   "_id": "huXnLPQHmPksIYib",
+   "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
+   "system": {
+    "description": "<p><strong>Spend a Fear</strong>. Each creature within Very Close range of a point within Far range must make an Agility Reaction Roll. On a failure, they take <strong>2d10+2</strong> physical damage; on a success, they take half damage.</p><section class=\"secret\" id=\"secret-RT1n0xaSuPikVC53\"><p><em>Who’s buried in the snow?</em></p></section>",
+    "resource": null,
+    "actions": {
+     "YqAcYpCm497OQ8Pg": {
+      "type": "attack",
+      "_id": "YqAcYpCm497OQ8Pg",
+      "systemPath": "actions",
+      "description": "",
+      "chatDisplay": true,
+      "actionType": "action",
+      "cost": [
+       {
+        "scalable": false,
+        "key": "fear",
+        "value": 1,
+        "step": null,
+        "itemId": null,
+        "consumeOnSuccess": false
+       }
+      ],
+      "uses": {
+       "value": null,
+       "max": "",
+       "recovery": null,
+       "consumeOnSuccess": false
+      },
+      "name": "Spend 1 Fear",
+      "img": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
+      "range": "veryClose",
+      "target": {
+       "type": "any",
+       "amount": null
+      },
+      "effects": [],
+      "baseAction": false,
+      "originItem": {
+       "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": [],
+      "damage": {
+       "main": {
+        "value": {
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "multiplier": "flat",
+         "flatMultiplier": 2,
+         "dice": "d10",
+         "bonus": 2
+        },
+        "applyTo": "hitPoints",
+        "base": false,
+        "resultBased": false,
+        "valueAlt": null,
+        "fullRestore": false,
+        "itemId": null,
+        "type": [
+         "physical"
+        ],
+        "includeBase": false,
+        "direct": false
+       },
+       "resources": {}
+      },
+      "roll": {
+       "type": null,
+       "trait": null,
+       "difficulty": null,
+       "bonus": null,
+       "advState": "neutral",
+       "diceRolling": {
+        "multiplier": "prof",
+        "flatMultiplier": 1,
+        "dice": "d6",
+        "compare": null,
+        "treshold": null
+       },
+       "useDefault": false
+      },
+      "save": {
+       "trait": "agility",
+       "difficulty": 14,
+       "damageMod": "half"
+      }
+     }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "featureForm": "action",
+    "granter": null,
+    "actorResources": []
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300,
+   "_key": "!actors.items!91RnCTnYa8exCaTX.huXnLPQHmPksIYib"
+  }
+ ],
+ "prototypeToken": {
+  "name": "Frozen Battlefield",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "scaleX": 1,
+   "scaleY": 1,
+   "tint": "#ffffff",
+   "alphaThreshold": 0.75
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "resources.hitPoints"
+  },
+  "bar2": {
+   "attribute": "resources.stress"
+  },
+  "ring": {
+   "enabled": true,
+   "colors": {
+    "ring": "#c8a24a",
+    "background": "#05070d"
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": "modules/kyberheart-daggerheart/assets/art/environments/frozen-battlefield.webp"
+   }
+  },
+  "appendNumber": false,
+  "prependAdjective": false,
+  "lockRotation": false,
+  "rotation": 0,
+  "alpha": 1
+ },
+ "flags": {},
+ "_key": "!actors!91RnCTnYa8exCaTX",
+ "effects": []
+}

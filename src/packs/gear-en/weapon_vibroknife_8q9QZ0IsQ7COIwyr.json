@@ -2,7 +2,7 @@
  "_id": "8q9QZ0IsQ7COIwyr",
  "name": "Vibroknife",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/vibroknife.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 19300,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/melee.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/vibroknife.webp",
    "_id": "jmMqB3bEBoYvNxlH",
    "baseAction": true,
    "systemPath": "attack",

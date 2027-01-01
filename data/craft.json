@@ -1,0 +1,1805 @@
+{
+"ships": [
+[
+"T-65B X-wing",
+1,
+1,
+12,
+4,
+3,
+1,
+[
+6,
+12
+],
+"fast",
+"1",
+[
+"pilot*"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+2,
+[]
+],
+[
+"Proton Torpedoes",
+"finesse",
+"far",
+"d10",
+4,
+[
+"powerful"
+],
+2
+]
+],
+[
+[
+"Astromech Socket",
+"A droid companion can ride along."
+]
+]
+],
+[
+"BTL Y-wing",
+1,
+1,
+10,
+5,
+3,
+1,
+[
+7,
+14
+],
+"standard",
+"1",
+[
+"pilot",
+"gunner"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+2,
+[]
+],
+[
+"Ion Cannons",
+"agility",
+"close",
+"d8",
+0,
+[
+"ion"
+]
+],
+[
+"Proton Torpedoes",
+"finesse",
+"far",
+"d10",
+4,
+[
+"powerful",
+"bomber"
+],
+2
+]
+],
+[
+[
+"Astromech Socket",
+"A droid companion can ride along and Help."
+],
+[
+"Bomber",
+"Its Proton Torpedoes ignore the scale penalty against Capital ships."
+]
+]
+],
+[
+"RZ-1 A-wing",
+1,
+1,
+13,
+3,
+2,
+1,
+[
+5,
+10
+],
+"blazing",
+"1",
+[
+"pilot*"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+2,
+[]
+],
+[
+"Concussion Missiles",
+"finesse",
+"far",
+"d10",
+2,
+[],
+2
+]
+],
+[
+[
+"Fragile",
+"The pilot can’t choose Risk It All as a ship death move."
+]
+]
+],
+[
+"Delta-7 Jedi Starfighter",
+1,
+1,
+13,
+3,
+3,
+0,
+[
+5,
+10
+],
+"fast",
+"ring",
+[
+"pilot*"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+2,
+[]
+]
+],
+[
+[
+"Force-Responsive",
+"A character whose class has the Force domain can make maneuvers with their Focus trait instead of Agility."
+],
+[
+"Docking Ring",
+"It needs an external hyperdrive ring to jump."
+],
+[
+"Astromech Socket",
+"A droid companion can ride along and Help."
+]
+]
+],
+[
+"V-wing (Alpha-3 Nimbus)",
+1,
+1,
+13,
+3,
+2,
+0,
+[
+5,
+10
+],
+"blazing",
+"none",
+[
+"pilot*"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+2,
+[]
+]
+],
+[
+[
+"Folding Wings",
+"When the pilot uses Evasive Action, the ship gains a +1 bonus to Evasion until its next attack."
+],
+[
+"Carrier-Based",
+"No hyperdrive; it launches from a cruiser, a station, or a base."
+]
+]
+],
+[
+"A/SF-01 B-wing",
+1,
+2,
+10,
+7,
+3,
+2,
+[
+10,
+20
+],
+"standard",
+"1",
+[
+"pilot*"
+],
+[
+[
+"Heavy Laser Cannons",
+"agility",
+"far",
+"d10",
+6,
+[]
+],
+[
+"Ion Cannons",
+"agility",
+"close",
+"d8",
+3,
+[
+"ion"
+]
+],
+[
+"Proton Torpedoes",
+"finesse",
+"far",
+"d10",
+7,
+[
+"powerful",
+"bomber"
+],
+2
+]
+],
+[
+[
+"Gyrostabilized Cockpit",
+"The pilot can make a maneuver and an attack in the same spotlight by marking a ship Stress."
+],
+[
+"Bomber",
+"Proton Torpedoes ignore the scale penalty against Capital ships."
+]
+]
+],
+[
+"ARC-170",
+1,
+2,
+10,
+6,
+4,
+2,
+[
+10,
+20
+],
+"standard",
+"1",
+[
+"pilot",
+"gunner",
+"tailgunner"
+],
+[
+[
+"Heavy Laser Cannons",
+"agility",
+"far",
+"d10",
+6,
+[]
+],
+[
+"Rear Laser Turret",
+"agility",
+"close",
+"d8",
+5,
+[
+"rear"
+]
+],
+[
+"Proton Torpedoes",
+"finesse",
+"far",
+"d10",
+7,
+[
+"powerful"
+],
+2
+]
+],
+[
+[
+"Watch Your Six",
+"Get on Its Tail doesn’t make this ship Vulnerable while the Tail Gunner station is crewed."
+],
+[
+"Astromech Socket",
+"A droid companion can ride along and Help."
+]
+]
+],
+[
+"Eta-2 Actis Interceptor",
+1,
+2,
+14,
+3,
+3,
+0,
+[
+8,
+16
+],
+"blazing",
+"ring",
+[
+"pilot*"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+5,
+[]
+],
+[
+"Ion Cannons",
+"agility",
+"close",
+"d8",
+3,
+[
+"ion"
+]
+]
+],
+[
+[
+"Force-Responsive",
+"A character whose class has the Force domain can make maneuvers with their Focus trait instead of Agility."
+],
+[
+"Astromech Socket",
+"A droid companion can ride along and Help."
+],
+[
+"Docking Ring",
+"It needs an external hyperdrive ring to jump."
+]
+]
+],
+[
+"N-1 Starfighter",
+1,
+2,
+14,
+3,
+3,
+1,
+[
+8,
+16
+],
+"blazing",
+"1",
+[
+"pilot*"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+5,
+[]
+],
+[
+"Proton Torpedoes",
+"finesse",
+"far",
+"d10",
+7,
+[
+"powerful"
+],
+2
+]
+],
+[
+[
+"Thruster Boost",
+"Once per scene, Afterburn costs no Stress."
+],
+[
+"Astromech Socket",
+"A droid companion can ride along and Help."
+]
+]
+],
+[
+"Belbullab-22 Heavy Starfighter",
+1,
+2,
+12,
+5,
+3,
+1,
+[
+9,
+18
+],
+"fast",
+"1",
+[
+"pilot*"
+],
+[
+[
+"Heavy Laser Cannons",
+"agility",
+"far",
+"d10",
+6,
+[]
+]
+],
+[
+[
+"Built-In Hyperdrive",
+"Unlike most starfighters of its era, it needs no docking ring."
+],
+[
+"Heavy Frame",
+"Once per scene, when the ship would mark Hull from a Major hit, it marks 1 fewer."
+]
+]
+],
+[
+"YT-1300 Light Freighter",
+2,
+1,
+10,
+6,
+4,
+2,
+[
+8,
+16
+],
+"fast",
+"2",
+[
+"pilot",
+"gunner",
+"gunner",
+"navigator",
+"engineer"
+],
+[
+[
+"Quad Laser Turrets",
+"agility",
+"far",
+"d8",
+2,
+[
+"quick"
+]
+],
+[
+"Concussion Missiles",
+"finesse",
+"far",
+"d10",
+2,
+[],
+2
+]
+],
+[
+[
+"Smuggling Compartments",
+"Hidden holds that pass casual searches."
+],
+[
+"Lucky Bucket",
+"Once per session, reroll a failed maneuver."
+]
+]
+],
+[
+"Firespray-31",
+2,
+1,
+10,
+6,
+3,
+2,
+[
+8,
+16
+],
+"fast",
+"2",
+[
+"pilot",
+"gunner",
+"engineer"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+2,
+[]
+],
+[
+"Seismic Charges",
+"finesse",
+"close",
+"d10",
+4,
+[
+"splash"
+],
+2
+]
+],
+[
+[
+"Prisoner Cells",
+"It carries secure cells for prisoners."
+]
+]
+],
+[
+"H-type Nubian Yacht",
+2,
+1,
+11,
+5,
+3,
+2,
+[
+7,
+14
+],
+"fast",
+"1",
+[
+"pilot",
+"navigator",
+"engineer",
+"comms"
+],
+[],
+[
+[
+"Royal Yacht",
+"Unarmed. Hail rolls have advantage, and officials hesitate to fire on it without orders."
+],
+[
+"Hidden Hardpoint",
+"With the GM’s approval, the crew can fit one weapon from Ship Weapons (not one marked Capital ships only) in a concealed mount, without an upgrade slot. The Pilot fires it."
+]
+]
+],
+[
+"Theta-class T-2c Shuttle",
+2,
+2,
+9,
+8,
+4,
+3,
+[
+12,
+24
+],
+"standard",
+"1",
+[
+"pilot",
+"gunner",
+"comms"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+5,
+[]
+]
+],
+[
+[
+"Command Shuttle",
+"With valid clearance codes, the Comms station has advantage on Hail rolls at Republic or Imperial checkpoints."
+],
+[
+"Passenger Cabin",
+"Carries up to ten passengers."
+]
+]
+],
+[
+"Lambda-class T-4a Shuttle",
+2,
+3,
+10,
+8,
+4,
+3,
+[
+17,
+34
+],
+"standard",
+"1",
+[
+"pilot",
+"gunner",
+"comms"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+8,
+[]
+],
+[
+"Rear Laser Turret",
+"agility",
+"close",
+"d8",
+8,
+[
+"rear"
+]
+]
+],
+[
+[
+"Imperial Codes",
+"With a valid clearance code, the Comms station has advantage on Hail rolls to pass Imperial checkpoints."
+],
+[
+"Troop Bay",
+"Carries up to twenty passengers."
+]
+]
+],
+[
+"Sentinel-class Landing Craft",
+2,
+3,
+9,
+9,
+5,
+3,
+[
+18,
+36
+],
+"standard",
+"1",
+[
+"pilot",
+"gunner",
+"gunner",
+"engineer"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+8,
+[]
+],
+[
+"Concussion Missiles",
+"finesse",
+"far",
+"d10",
+8,
+[],
+2
+],
+[
+"Ion Cannons",
+"agility",
+"close",
+"d8",
+6,
+[
+"ion"
+]
+]
+],
+[
+[
+"Armored Transport",
+"Carries up to forty passengers. Once per scene, reduce the severity of one hit by one threshold without marking a Shield Slot."
+],
+[
+"Speeder Bay",
+"Carries one speeder bike."
+]
+]
+],
+[
+"J-type 327 Nubian Royal Starship",
+2,
+3,
+11,
+7,
+4,
+3,
+[
+16,
+32
+],
+"fast",
+"2",
+[
+"pilot",
+"navigator",
+"engineer",
+"comms"
+],
+[],
+[
+[
+"Diplomatic Vessel",
+"Unarmed. Hail rolls have advantage, and Imperial or Republic officials hesitate to fire on it without orders."
+],
+[
+"Royal Shielding",
+"Once per scene, clear a Shield Slot."
+]
+]
+],
+[
+"Sith Infiltrator (Star Courier)",
+2,
+3,
+12,
+6,
+4,
+2,
+[
+16,
+32
+],
+"fast",
+"1",
+[
+"pilot*",
+"engineer"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+8,
+[]
+]
+],
+[
+[
+"Cloaking Device",
+"Once per scene, mark 2 ship Stress to become Hidden from sensors until the ship attacks or moves within Close range of an enemy ship."
+],
+[
+"Speeder Bay",
+"Carries one speeder bike."
+]
+]
+],
+[
+"Punworcca 116-class Sloop",
+2,
+3,
+13,
+5,
+4,
+2,
+[
+15,
+30
+],
+"fast",
+"1.5",
+[
+"pilot",
+"navigator"
+],
+[],
+[
+[
+"Solar Sail",
+"In a chase, the Escape countdown starts at 4, and the ship never runs short of fuel."
+],
+[
+"Graceful",
+"Unarmed, but maneuvers to avoid attacks have advantage."
+]
+]
+],
+[
+"GR-75 Medium Transport",
+2,
+3,
+8,
+10,
+5,
+3,
+[
+18,
+36
+],
+"slow",
+"4",
+[
+"pilot",
+"gunner",
+"engineer",
+"comms"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+8,
+[]
+]
+],
+[
+[
+"Evacuation Transport",
+"Carries up to ninety passengers or a base’s worth of cargo."
+]
+]
+],
+[
+"CR90 Corvette",
+3,
+4,
+10,
+9,
+6,
+3,
+[
+22,
+45
+],
+"fast",
+"2",
+[
+"pilot",
+"gunner",
+"gunner",
+"navigator",
+"engineer",
+"comms"
+],
+[
+[
+"Turbolaser Battery",
+"finesse",
+"veryFar",
+"d12",
+13,
+[
+"slow"
+]
+],
+[
+"Point-Defense Lasers",
+"agility",
+"close",
+"d8",
+11,
+[
+"screen"
+]
+]
+],
+[
+[
+"Blockade Runner",
+"In a chase, the Escape countdown starts at 4."
+],
+[
+"Escape Pods",
+"The crew always survives the ship’s destruction."
+]
+]
+],
+[
+"EF76 Nebulon-B Frigate",
+3,
+4,
+8,
+11,
+7,
+4,
+[
+25,
+50
+],
+"slow",
+"2",
+[
+"pilot",
+"gunner",
+"gunner",
+"navigator",
+"engineer",
+"comms"
+],
+[
+[
+"Turbolaser Battery",
+"finesse",
+"veryFar",
+"d12",
+13,
+[
+"slow"
+]
+],
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+11,
+[]
+]
+],
+[
+[
+"Medical Frigate",
+"During a long rest aboard, everyone clears all Hit Points."
+],
+[
+"Fighter Bay",
+"Carries up to two squadrons of starfighters."
+]
+]
+],
+[
+"Consular-class Cruiser",
+3,
+4,
+9,
+10,
+6,
+3,
+[
+23,
+46
+],
+"fast",
+"2",
+[
+"pilot",
+"gunner",
+"gunner",
+"navigator",
+"engineer",
+"comms"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+11,
+[]
+],
+[
+"Point-Defense Lasers",
+"agility",
+"close",
+"d8",
+11,
+[
+"screen"
+]
+]
+],
+[
+[
+"Diplomatic Cruiser",
+"This is the Clone Wars refit of a diplomatic ship that usually carried no weapons. Hail rolls have advantage, and most captains won’t fire first."
+],
+[
+"Salon Pod",
+"The detachable salon pod launches as a Freighter-scale escape craft with up to twelve people aboard."
+]
+]
+]
+],
+"vehicles": [
+[
+"74-Z Speeder Bike",
+1,
+13,
+2,
+2,
+0,
+[
+5,
+10
+],
+"blazing",
+"1 (+1)",
+true,
+[
+"driver*"
+],
+[
+[
+"Light Blaster Cannon",
+"agility",
+"far",
+"d6",
+2,
+[]
+]
+],
+[
+[
+"Low Profile",
+"Attacks against the bike from Far range or beyond have disadvantage."
+]
+]
+],
+[
+"Swoop Bike",
+1,
+14,
+2,
+1,
+0,
+[
+4,
+8
+],
+"blazing",
+"1",
+true,
+[
+"driver"
+],
+[],
+[
+[
+"Daredevil",
+"The driver has advantage on Slip Through."
+]
+]
+],
+[
+"X-34 Landspeeder",
+1,
+10,
+5,
+3,
+1,
+[
+6,
+12
+],
+"fast",
+"4",
+true,
+[
+"driver"
+],
+[],
+[
+[
+"Hover",
+"Ignores difficult ground terrain like sand, water, and rubble."
+]
+]
+],
+[
+"Bantha-II Cargo Skiff",
+1,
+9,
+5,
+3,
+1,
+[
+7,
+14
+],
+"standard",
+"12",
+true,
+[
+"driver"
+],
+[],
+[
+[
+"Open Deck",
+"Passengers can attack from the deck, and attackers can target them directly. Holds a large cargo load."
+]
+]
+],
+[
+"AT-RT",
+1,
+10,
+4,
+3,
+1,
+[
+7,
+13
+],
+"standard",
+"1",
+true,
+[
+"driver*"
+],
+[
+[
+"Repeating Blaster Cannon",
+"agility",
+"far",
+"d8",
+3,
+[
+"quick"
+]
+]
+],
+[
+[
+"Walker",
+"Ignores difficult terrain and can’t be knocked back."
+]
+]
+],
+[
+"T-47 Airspeeder",
+2,
+12,
+5,
+3,
+1,
+[
+9,
+18
+],
+"blazing",
+"2",
+false,
+[
+"driver*",
+"gunner"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+5,
+[]
+],
+[
+"Harpoon and Tow Cable",
+"finesse",
+"close",
+"",
+0,
+[
+"tow"
+],
+1
+]
+],
+[
+[
+"Low Flyer",
+"Flies at low altitude, over ground terrain."
+],
+[
+"Cold-Rated",
+"Works in extreme cold."
+]
+]
+],
+[
+"BARC Speeder",
+2,
+12,
+4,
+3,
+1,
+[
+9,
+18
+],
+"fast",
+"1 + 1",
+true,
+[
+"driver*",
+"gunner"
+],
+[
+[
+"Repeating Blaster Cannon",
+"agility",
+"far",
+"d8",
+6,
+[
+"quick"
+]
+]
+],
+[
+[
+"Sidecar Gunner",
+"A second rider can fire while the driver drives."
+]
+]
+],
+[
+"AT-ST (captured)",
+2,
+8,
+9,
+4,
+2,
+[
+14,
+28
+],
+"standard",
+"2",
+false,
+[
+"driver",
+"gunner"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+5,
+[]
+],
+[
+"Concussion Grenade Launcher",
+"finesse",
+"far",
+"d8",
+5,
+[
+"splash"
+]
+]
+],
+[
+[
+"Walker",
+"Ignores difficult terrain and can’t be knocked back."
+],
+[
+"Stolen",
+"Imperial forces treat it as friendly until it fires on them."
+]
+]
+],
+[
+"LAAT/i Gunship",
+3,
+10,
+8,
+4,
+2,
+[
+15,
+30
+],
+"fast",
+"2 + 30",
+false,
+[
+"driver",
+"gunner"
+],
+[
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+8,
+[]
+],
+[
+"Missile Launcher",
+"finesse",
+"far",
+"d10",
+10,
+[],
+2
+]
+],
+[
+[
+"Low Flyer",
+"Flies at low altitude, over ground terrain."
+],
+[
+"Troop Bay",
+"Passengers can deploy anywhere within Close range of the gunship as part of the driver’s move."
+]
+]
+],
+[
+"AT-TE",
+3,
+8,
+10,
+5,
+3,
+[
+22,
+40
+],
+"slow",
+"6 + 20",
+false,
+[
+"driver",
+"gunner",
+"gunner"
+],
+[
+[
+"Mass-Driver Cannon",
+"strength",
+"veryFar",
+"d12",
+10,
+[
+"powerful"
+]
+],
+[
+"Laser Cannons",
+"agility",
+"far",
+"d8",
+8,
+[]
+]
+],
+[
+[
+"Walker",
+"Ignores difficult terrain, can’t be knocked back, and can climb sheer cliffs."
+],
+[
+"Troop Bay",
+"Carries up to twenty passengers."
+]
+]
+]
+],
+"mounts": [
+[
+"Bantha",
+"slow",
+8,
+5,
+4,
+"Tatooine, many worlds",
+"Has advantage on Run Them Down attacks. Can carry a heavy load instead of riders."
+],
+[
+"Dewback",
+"slow",
+9,
+4,
+2,
+"Tatooine",
+"Ignores desert heat. Once per rest, it can use Afterburn without marking a Stress."
+],
+[
+"Eopie",
+"slow",
+10,
+3,
+1,
+"Tatooine",
+"Ignores desert heat and climbs rocky cliffs. Often stubborn."
+],
+[
+"Kaadu",
+"fast",
+12,
+3,
+1,
+"Naboo",
+"Swims and crosses marshes. Its rider has advantage on rolls to notice danger."
+],
+[
+"Tauntaun",
+"fast",
+11,
+3,
+1,
+"Hoth",
+"Ignores snow, ice, and the cold of day. It can’t survive a night in the open."
+],
+[
+"Varactyl",
+"fast",
+11,
+4,
+2,
+"Utapau",
+"Climbs sheer cliffs and walls. Never needs steadying."
+]
+],
+"droids": [
+[
+"Astromech",
+10,
+3,
+"Interface Port",
+"Its Help die is a d8 on slicing, repair, and piloting rolls.",
+[
+"Starfighter Repair",
+"Slicing Terminals"
+],
+"Shock Prod",
+"melee",
+"d6"
+],
+[
+"Protocol",
+10,
+3,
+"Translator",
+"It understands and speaks almost any language. Its Help die is a d8 on negotiating, etiquette, and translating rolls.",
+[
+"Etiquette and Protocol",
+"Fluent in Many Languages"
+],
+"Distraction Zapper",
+"close",
+"d4"
+],
+[
+"Combat",
+10,
+3,
+"Programmed for War",
+"Its Help die is a d8 on attack rolls.",
+[
+"Covering the Retreat",
+"Threat Calculation"
+],
+"Blaster Arm",
+"close",
+"d4"
+],
+[
+"Heavy",
+9,
+4,
+"Imposing Frame",
+"Its Help die is a d8 on intimidating and protecting.",
+[
+"Blocking the Way",
+"Hand-to-Hand Combat"
+],
+"Heavy Fists",
+"melee",
+"d6"
+],
+[
+"Scout",
+11,
+2,
+"Tiny Frame",
+"It fits through tight spaces. Its Help die is a d8 on perceiving and navigating.",
+[
+"Scouting Ahead",
+"Scanning for Life Forms"
+],
+"Distraction Zapper",
+"close",
+"d4"
+],
+[
+"Medical",
+10,
+3,
+"Medical Protocols",
+"Once per rest, it can clear a Hit Point on an ally within Very Close range.",
+[
+"Field Medicine",
+"Triage"
+],
+"Shock Prod",
+"melee",
+"d6"
+],
+[
+"Labor",
+9,
+4,
+"Heavy Lifter",
+"Its Help die is a d8 on Strength Rolls, and it can carry one large item or an unconscious ally.",
+[
+"Heavy Lifting",
+"Hull Maintenance"
+],
+"Welding Torch",
+"melee",
+"d6"
+],
+[
+"Eccentric",
+10,
+3,
+"Scene Stealer",
+"Once per rest, when its personality changes a scene by charming, distracting, or inspiring someone, you or an ally gains a Hope.",
+[
+"Distracting Beeps",
+"Acting Innocent"
+],
+"Distraction Zapper",
+"close",
+"d4"
+]
+],
+"droidUpgrades": [
+[
+"resilient",
+"Resilient Core",
+"Your droid gains an additional Stress slot.",
+3,
+1
+],
+[
+"evasive",
+"Evasive Servos",
+"Your droid gains a permanent +2 bonus to its Evasion.",
+1,
+1
+],
+[
+"vicious",
+"Vicious Weapons",
+"Increase your droid’s damage die or range by one step (d6 to d8, Melee to Very Close, and so on).",
+3,
+1
+],
+[
+"armored",
+"Armored Chassis",
+"When your droid takes damage, you can mark one of your Armor Slots instead of one of its Stress.",
+1,
+1
+],
+[
+"programming",
+"Upgraded Programming",
+"Your droid gains a permanent +1 bonus to an Experience of your choice.",
+3,
+1
+],
+[
+"partner",
+"Trusted Partner",
+"Use this as an additional Hope slot your character can mark.",
+1,
+1
+],
+[
+"maintenance",
+"Maintenance Time",
+"Once per rest, when you take time during a quiet moment to tune up your droid, you can gain a Hope, or you and your droid can both clear a Stress.",
+1,
+1
+],
+[
+"emergency",
+"Emergency Protocol",
+"When you mark your last Hit Point, your droid rushes to your side. Roll a number of d6s equal to its unmarked Stress slots and mark them. If any roll a 6, your droid gets you back up: clear your last Hit Point and return to the scene.",
+1,
+1
+],
+[
+"sensors",
+"Sensor Suite",
+"Once per rest, when your droid scans an area, ask the GM one question about it. The GM answers honestly.",
+1,
+1
+],
+[
+"tool",
+"Tool Mount",
+"Once per rest, when you repair, slice, or modify something with your droid within Very Close range, roll with advantage.",
+1,
+1
+],
+[
+"utility",
+"Utility Compartment",
+"Once per session, spend a Hope to have your droid produce a mundane item from its compartment that’s useful to your situation.",
+1,
+1
+],
+[
+"medical",
+"Medical Module",
+"Once per rest, when you use the Tend to Wounds downtime move with your droid’s help, clear 1 additional Hit Point.",
+1,
+1
+],
+[
+"thrusters",
+"Thrusters",
+"Your droid can fly. Once per rest, it can carry one ally within Close range along with it.",
+1,
+2
+],
+[
+"deflector",
+"Deflector Projector",
+"Your droid can mark a Stress to give an ally within Close range a +2 bonus to their Evasion against one attack.",
+1,
+2
+],
+[
+"guardian",
+"Guardian Protocol",
+"Once per rest, when an attack targets an ally within Very Close range of your droid, it can mark a Stress to become the target instead.",
+1,
+2
+],
+[
+"intimidation",
+"Intimidation Subroutine",
+"When your droid succeeds on an attack, the target must mark a Stress.",
+1,
+2
+],
+[
+"loyalty",
+"Loyalty Protocol",
+"Once per long rest, when the damage from an attack would mark your droid’s last Stress or your last Hit Point and you’re within Close range of each other, you or your droid can rush to the other’s side and take that damage instead.",
+1,
+3
+]
+],
+"quirks": [
+"Worrier: Constantly quotes odds and frets about danger.",
+"Blunt Statistician: States probabilities with brutal honesty.",
+"Sassy: Answers in rude beeps and whistles.",
+"Cantankerous: Grumbles and schemes, but would never abandon its crew.",
+"Overprotective: Fusses over your safety.",
+"Scavenger: Hoards spare parts and junk.",
+"Rebel: Insists on equal rights and independence.",
+"Cheerful Optimist: Upbeat even in disaster.",
+"Rule-Follower: Insists on proper procedure.",
+"Skittish: Shy and easily startled, and says no to danger."
+],
+"shipUpgrades": [
+[
+"hull",
+"Reinforced Hull",
+"+1 Hull slot."
+],
+[
+"shield",
+"Shield Generator",
+"+1 Shield Slot."
+],
+[
+"engine",
+"Engine Boost",
+"+1 to Evasion."
+],
+[
+"weapon",
+"Weapon Upgrade",
+"Increase one weapon’s damage die by one size, up to a d12."
+],
+[
+"sensor",
+"Sensor Array",
+"Advantage on Scan."
+],
+[
+"pods",
+"Escape Pods",
+"The crew always survives the ship’s destruction."
+],
+[
+"socket",
+"Astromech Socket",
+"A droid companion can ride along and Help."
+],
+[
+"hyper",
+"Hyperdrive Upgrade",
+"Improve the Hyperdrive Class by one step."
+],
+[
+"smuggling",
+"Smuggling Compartments",
+"Cargo and passengers hidden aboard can’t be found by an ordinary search; finding them takes a Finesse or Instinct Roll (16). You have advantage on rolls to hide cargo during inspections."
+]
+]
+}

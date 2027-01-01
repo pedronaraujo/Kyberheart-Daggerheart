@@ -2,7 +2,7 @@
  "_id": "JbJcR6wc6bRS62Nb",
  "name": "Legendary Whipcord Launcher",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/whipcord-launcher.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 24400,
  "system": {
@@ -32,7 +32,7 @@
      "consumeOnSuccess": false
     },
     "name": "Snaring",
-    "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+    "img": "modules/kyberheart-daggerheart/assets/art/items/whipcord-launcher.webp",
     "range": "",
     "target": {
      "type": "any",
@@ -58,7 +58,7 @@
   "burden": "oneHanded",
   "attack": {
    "name": "Attack",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/whipcord-launcher.webp",
    "_id": "kH8xcsX0o5qgQ2D1",
    "baseAction": true,
    "systemPath": "attack",
@@ -164,7 +164,7 @@
  "effects": [
   {
    "name": "Snaring",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/whipcord-launcher.webp",
    "_id": "IUswYD5qZ99xsGdk",
    "type": "base",
    "system": {

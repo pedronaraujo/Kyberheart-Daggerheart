@@ -2,7 +2,7 @@
  "_id": "2O5pRwNR1mhptK4X",
  "name": "Rifle Blaster Pesado Lendário",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/heavy-blaster-rifle.webp",
  "folder": "6aU57ZWQownh0spP",
  "sort": 3100,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/heavy-blaster-rifle.webp",
    "_id": "cUsu7TPeD0YKw9Yu",
    "baseAction": true,
    "systemPath": "attack",

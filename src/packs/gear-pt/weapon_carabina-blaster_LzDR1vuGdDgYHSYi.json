@@ -2,7 +2,7 @@
  "_id": "LzDR1vuGdDgYHSYi",
  "name": "Carabina Blaster",
  "type": "weapon",
- "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+ "img": "modules/kyberheart-daggerheart/assets/art/items/blaster-carbine.webp",
  "folder": "Nl2bOCopA2jO6IZm",
  "sort": 800,
  "system": {
@@ -14,7 +14,7 @@
   "burden": "twoHanded",
   "attack": {
    "name": "Atacar",
-   "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blaster.webp",
+   "img": "modules/kyberheart-daggerheart/assets/art/items/blaster-carbine.webp",
    "_id": "uOfYGpELoRxgK3q9",
    "baseAction": true,
    "systemPath": "attack",
