@@ -221,12 +221,12 @@
         "count": "1"
        },
        {
-        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.Lsw0cZbCfenfwZzE",
-        "count": "@partySize"
-       },
-       {
         "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.lriJF2FU4L5hxdTt",
         "count": "1"
+       },
+       {
+        "actorUUID": "Compendium.kyberheart-daggerheart.adversaries-pt.Actor.Lsw0cZbCfenfwZzE",
+        "count": "@partySize"
        }
       ]
      }

@@ -49,6 +49,12 @@ export const CARDS = {
 export const patchBonus = list => (list.some(a => inHand(a, 'quick-turnaround')) ? 2 : 0);
 
 export function installHooks(on) {
+    // reforcos "um por PJ": sem grupo ativo no mundo, o sistema contaria zero
+    on('daggerheart.preUseAction', action => {
+        if (action.type !== 'summon' || (game.actors.party?.system.partyMembers.length ?? 0) > 0) return;
+        const n = Math.max(1, game.actors.filter(a => a.type === 'character' && a.hasPlayerOwner).length);
+        for (const s of action.summon) if (/@partySize/.test(s.count)) s.count = s.count.replaceAll('@partySize', String(n));
+    });
     on('daggerheart.preUseAction', action => {
         const i = action.item, f = i?.type === 'domainCard' && CARDS[slugOf(i)];
         if (!f || !isKH() || !i.actor) return;

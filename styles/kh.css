@@ -36,3 +36,5 @@
 .kh-dark button{width:28px;height:26px;min-height:0;padding:0;border:1px solid #b8323d80;border-radius:0;background:#0a0203;color:#ffb0aa}
 .kh-dark button:hover,.kh-dark button.on{background:#c8202c;color:#fff}.kh-dark.fallen{background:linear-gradient(90deg,#5a0a12,#1b0508cc 70%,#0000)}
 .kh-menu button{width:100%}
+
+.kh-covers .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.kh-covers .grid button{height:104px;padding:0 0 6px;align-items:flex-end;justify-content:center;background-size:cover;background-position:center;border:2px solid #33415a;border-radius:0;color:#fff;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}.kh-covers .grid button:hover{border-color:#d9a441}.kh-covers .grid button.on{border:3px solid #f3c56d}.kh-covers .grid b{font:700 15px "KH Label",sans-serif;text-shadow:0 1px 4px #000}

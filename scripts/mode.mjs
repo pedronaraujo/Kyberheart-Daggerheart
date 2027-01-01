@@ -31,7 +31,7 @@ export function filterDirectory(app, html) {
     for (const li of el.querySelectorAll('[data-pack]')) {
         const pack = game.packs.get(li.dataset.pack);
         if (!pack) continue;
-        const hide = OURS(pack.collection) ? hiddenPack(pack) : !game.user.isGM && hiddenPack(pack) && pack.metadata.type === 'Item';
+        const hide = OURS(pack.collection) ? hiddenPack(pack) : !game.user.isGM && hiddenPack(pack) && (pack.metadata.type === 'Item' || /^daggerheart/.test(pack.metadata.packageName));
         li.classList.toggle('kh-hidden', hide);
     }
     for (const f of [...el.querySelectorAll('.directory-item.folder')].reverse()) {

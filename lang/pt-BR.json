@@ -973,6 +973,33 @@
       "ace": "Escolha duas Experiências para +2 em cada, ou só uma para +3.",
       "aceDone": "+{n} nas Experiências escolhidas. A carta vai para o cofre."
     },
+    "Art": {
+      "title": "Artes dos Criadores",
+      "text": "Escolha os dois cartazes dos criadores do Kyberheart: The Eleven Classes e The Eighteen Ancestries. Dá para marcar os dois de uma vez. O módulo recorta cada arte e guarda só no seu servidor.",
+      "go": "Importar",
+      "wait": "Recortando e salvando as artes. Não feche esta janela.",
+      "done": "{n} artes importadas. Recarregando…",
+      "fail": "Não foi possível salvar as artes no servidor.",
+      "unknown": "{f} não é um dos dois cartazes."
+    },
+    "Cover": {
+      "title": "Fundo da ficha",
+      "setting": "Fundo da ficha de personagem",
+      "hint": "O seu padrão. Cada personagem pode ter o seu: abra o menu ⋮ da ficha e escolha Fundo da ficha.",
+      "default": "Meu padrão",
+      "custom": "Imagem própria",
+      "file": "Outra imagem",
+      "close": "Fechar",
+      "outpost": "Posto sob os anéis",
+      "hyperspace": "Hiperespaço",
+      "desert": "Deserto",
+      "undercity": "Cidade baixa",
+      "ice": "Mundo gelado",
+      "forest": "Floresta e ruínas",
+      "crystal": "Caverna de cristais",
+      "lava": "Mundo vulcânico",
+      "fleet": "Frota em órbita"
+    },
     "Domain": {
       "blade": {
         "label": "Lâmina",
