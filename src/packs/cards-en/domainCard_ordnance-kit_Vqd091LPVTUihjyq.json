@@ -79,7 +79,7 @@
      "difficulty": null,
      "damageMod": "none"
     },
-    "name": "Focus Roll",
+    "name": "Tow Cable",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
     "range": "far",
     "baseAction": false,
@@ -132,7 +132,7 @@
      "difficulty": 13,
      "damageMod": "half"
     },
-    "name": "Focus Roll",
+    "name": "Concussion Missile",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
     "range": "veryFar",
     "baseAction": false,
@@ -222,7 +222,7 @@
      "difficulty": 13,
      "damageMod": "half"
     },
-    "name": "Attack",
+    "name": "Explosion",
     "range": "",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp"
    }

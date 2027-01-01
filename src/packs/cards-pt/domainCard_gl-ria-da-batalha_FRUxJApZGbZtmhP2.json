@@ -69,7 +69,7 @@
      },
      "useDefault": false
     },
-    "name": "Recuperar",
+    "name": "Recuperar: 1 Estresse",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
     "range": "",
     "baseAction": false,
@@ -136,7 +136,7 @@
      },
      "useDefault": false
     },
-    "name": "Recuperar",
+    "name": "Recuperar: 1 Esperança",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
     "range": "",
     "baseAction": false,

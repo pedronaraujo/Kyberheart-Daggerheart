@@ -136,7 +136,7 @@
      },
      "useDefault": false
     },
-    "name": "Marcar 1 Estresse",
+    "name": "Marcar 1 Estresse: 1 PV",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
     "range": "melee",
     "baseAction": false,
@@ -212,7 +212,7 @@
      },
      "useDefault": false
     },
-    "name": "Marcar 1 Estresse",
+    "name": "Marcar 1 Estresse: 2 PV",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
     "range": "melee",
     "baseAction": false,
@@ -288,7 +288,7 @@
      },
      "useDefault": false
     },
-    "name": "Marcar 1 Estresse",
+    "name": "Marcar 1 Estresse: 1 Estresse",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
     "range": "",
     "baseAction": false,
@@ -364,7 +364,7 @@
      },
      "useDefault": false
     },
-    "name": "Marcar 1 Estresse",
+    "name": "Marcar 1 Estresse: 2 Estresse",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
     "range": "melee",
     "baseAction": false,

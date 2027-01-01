@@ -36,7 +36,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Use",
+    "name": "Disguise",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
     "range": "close",
     "baseAction": false,
@@ -79,7 +79,7 @@
       "hidden": null
      }
     ],
-    "name": "Use",
+    "name": "Countdown",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
     "range": "",
     "baseAction": false,

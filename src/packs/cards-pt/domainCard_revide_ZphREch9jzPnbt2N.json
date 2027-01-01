@@ -53,7 +53,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Marcar 1 Estresse",
+    "name": "Marcar 1 Estresse: 1 marcador",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
     "range": "",
     "baseAction": false,
@@ -104,7 +104,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Marcar 1 Estresse",
+    "name": "Marcar 1 Estresse: 2 marcadores",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
     "range": "",
     "baseAction": false,
@@ -155,7 +155,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Marcar 1 Estresse",
+    "name": "Marcar 1 Estresse: 3 marcadores",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
     "range": "",
     "baseAction": false,
@@ -206,7 +206,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Marcar 1 Estresse",
+    "name": "Marcar 1 Estresse: 4 marcadores",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
     "range": "",
     "baseAction": false,

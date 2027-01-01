@@ -45,7 +45,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Marcar 1 Estresse",
+    "name": "Imobilizar",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
     "range": "",
     "baseAction": false,
@@ -87,7 +87,7 @@
      "amount": null
     },
     "effects": [],
-    "name": "Marcar 1 Estresse",
+    "name": "Dano Extra",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
     "range": "",
     "baseAction": false,

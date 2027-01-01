@@ -40,7 +40,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Spend 1 Hope",
+    "name": "Plant Beacon",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
     "range": "",
     "baseAction": false,
@@ -78,7 +78,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Spend 1 Hope",
+    "name": "Return to Beacon",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
     "range": "",
     "baseAction": false,

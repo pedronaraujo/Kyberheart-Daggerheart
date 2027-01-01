@@ -69,7 +69,7 @@
      },
      "useDefault": false
     },
-    "name": "Recover",
+    "name": "Clear 1 HP (target)",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
     "range": "",
     "baseAction": false,
@@ -136,7 +136,7 @@
      },
      "useDefault": false
     },
-    "name": "Recover",
+    "name": "Clear 2 HP (you)",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
     "range": "",
     "baseAction": false,

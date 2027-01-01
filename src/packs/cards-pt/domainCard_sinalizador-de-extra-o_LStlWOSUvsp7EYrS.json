@@ -40,7 +40,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Gastar 1 Esperança",
+    "name": "Plantar Sinalizador",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
     "range": "",
     "baseAction": false,
@@ -78,7 +78,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Gastar 1 Esperança",
+    "name": "Voltar ao Sinalizador",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
     "range": "",
     "baseAction": false,

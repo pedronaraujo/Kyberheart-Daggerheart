@@ -60,7 +60,7 @@
      "difficulty": null,
      "damageMod": "none"
     },
-    "name": "Teste de Foco",
+    "name": "Puxar",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
     "range": "close",
     "baseAction": false,
@@ -137,7 +137,7 @@
      "difficulty": null,
      "damageMod": "none"
     },
-    "name": "Teste de Foco",
+    "name": "Apertar",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
     "range": "close",
     "baseAction": false,
@@ -217,7 +217,7 @@
      "difficulty": null,
      "damageMod": "none"
     },
-    "name": "Teste de Foco",
+    "name": "Chicotear",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
     "range": "",
     "areas": [

@@ -48,6 +48,7 @@ export function start(live = false) {
     try { domainFilters(); } catch (e) { console.warn(`${MOD} | filtros de dominio`, e); }
     Dark.installHooks(on);
     Kyber.installHooks(on);
+    on('createItem', relinkCosts);
     on('renderCompendiumDirectory', Mode.filterDirectory);
     on('getSceneControlButtons', controls => {
         if (!game.user.isGM || !isKH() || !controls.tokens) return;
@@ -61,6 +62,19 @@ export function start(live = false) {
     });
     game.modules.get(MOD) && (game.modules.get(MOD).api = { openAurebesh, toAurebesh, darkness: Dark, attune: Kyber.attune, hooks });
     document.body.classList.toggle('kh-mode', isKH());
+}
+
+/** Custos em marcadores guardam o id do proprio item; quando a copia nasce com id novo, o vinculo e refeito. */
+async function relinkCosts(item, options, userId) {
+    if (userId !== game.user.id || !item.actor) return;
+    const src = item._source.system?.actions ?? {}, up = {};
+    for (const [id, a] of Object.entries(src)) {
+        if (a.cost?.some(c => c.itemId && c.itemId !== item.id && !item.actor.items.has(c.itemId)))
+            up[`system.actions.${id}.cost`] = a.cost.map(c => (c.itemId && !item.actor.items.has(c.itemId) ? { ...c, itemId: item.id } : c));
+        for (const [k, r] of Object.entries(a.damage?.resources ?? {}))
+            if (r?.itemId && r.itemId !== item.id && !item.actor.items.has(r.itemId)) up[`system.actions.${id}.damage.resources.${k}.itemId`] = item.id;
+    }
+    if (!foundry.utils.isEmpty(up)) await item.update(up);
 }
 
 /** O botao grande Daggerheart / Kyberheart nas configuracoes do modulo. */

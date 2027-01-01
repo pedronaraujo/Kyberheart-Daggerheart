@@ -40,7 +40,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Spend 1 Hope",
+    "name": "Deploy",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
     "range": "",
     "baseAction": false,
@@ -124,7 +124,7 @@
      "difficulty": null,
      "damageMod": "none"
     },
-    "name": "Spend 1 Hope",
+    "name": "Self-Destruct",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
     "range": "veryFar",
     "baseAction": false,

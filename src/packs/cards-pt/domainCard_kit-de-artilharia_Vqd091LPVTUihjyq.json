@@ -79,7 +79,7 @@
      "difficulty": null,
      "damageMod": "none"
     },
-    "name": "Teste de Foco",
+    "name": "Cabo de Reboque",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
     "range": "far",
     "baseAction": false,
@@ -132,7 +132,7 @@
      "difficulty": 13,
      "damageMod": "half"
     },
-    "name": "Teste de Foco",
+    "name": "Míssil de Concussão",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
     "range": "veryFar",
     "baseAction": false,
@@ -222,7 +222,7 @@
      "difficulty": 13,
      "damageMod": "half"
     },
-    "name": "Atacar",
+    "name": "Explosão",
     "range": "",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp"
    }

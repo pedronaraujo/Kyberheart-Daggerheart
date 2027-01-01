@@ -69,7 +69,7 @@
      },
      "useDefault": false
     },
-    "name": "Recuperar",
+    "name": "Limpar 1 PV (alvo)",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
     "range": "",
     "baseAction": false,
@@ -136,7 +136,7 @@
      },
      "useDefault": false
     },
-    "name": "Recuperar",
+    "name": "Limpar 2 PV (você)",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
     "range": "",
     "baseAction": false,

@@ -215,7 +215,31 @@ def autom(key,name,ps,img):
     return A,E,res
 # ---------- documentos
 PK={}
-def put(pack,doc):
+RNM={'Comforting Presence':[('Clear 1 HP (target)','Limpar 1 PV (alvo)'),('Clear 2 HP (you)','Limpar 2 PV (você)')],'Exfil Beacon':[('Plant Beacon','Plantar Sinalizador'),('Return to Beacon','Voltar ao Sinalizador')],
+ 'Grapple and Bind':[('Hold','Imobilizar'),('Extra Damage','Dano Extra')],'Ordnance Kit':[('Tow Cable','Cabo de Reboque'),('Concussion Missile','Míssil de Concussão'),('Explosion','Explosão')],
+ 'Probe Droid':[('Deploy','Enviar'),('Self-Destruct','Autodestruir')],'Snare Line':[('Pull','Puxar'),('Constrict','Apertar'),('Lash','Chicotear')],'Team Disguise':[('Disguise','Disfarçar'),('Countdown','Contagem')]}
+def distinct(key,doc):
+    """botoes de um mesmo item nunca repetem o nome"""
+    A=list(((doc.get('system') or {}).get('actions') or {}).values()); q=0 if LANG=='en' else 1
+    if len({a['name'] for a in A})==len(A): return
+    if key in RNM and len(RNM[key])==len(A):
+        for a,n in zip(A,RNM[key]): a['name']=n[q]
+        return
+    R={'hitPoints':('HP','PV'),'stress':('Stress','Estresse'),'hope':('Hope','Esperança'),'armor':('Armor Slot','Espaço de Armadura')}
+    C=collections.Counter(a['name'] for a in A)
+    for a in A:
+        if C[a['name']]<2: continue
+        ex=[]
+        for c in a['cost']:
+            if c['key']=='resource' and a['type']!='healing': ex.append(f"{c['value']} "+(('token','marcador') if c['value']==1 else ('tokens','marcadores'))[q])
+        for k,v in ((a.get('damage') or {}).get('resources') or {}).items():
+            f=v['value']['custom']['formula'] if v['value']['custom']['enabled'] else str(v['value'].get('bonus') or 1)
+            f=f.replace('@scale*','×') if '@' in f else f
+            ex.append((('target marks ','alvo marca ')[q] if a['type']=='damage' else '')+(f'{f} ' if f.isdigit() else '')+R.get(k,(k,k))[q])
+        if ex: a['name']+=': '+', '.join(ex)
+    if len({a['name'] for a in A})!=len(A): print('NOMES REPETIDOS',LANG,doc['name'],[a['name'] for a in A])
+def put(pack,doc,key=None):
+    distinct(key or doc['name'],doc)
     doc.setdefault('effects',[]); doc.setdefault('flags',{}); doc['_key']=f"!items!{doc['_id']}"
     for e in doc['effects']: e['_key']=f"!items.effects!{doc['_id']}.{e['_id']}"
     PK.setdefault(pack,[]).append(doc); return doc
@@ -240,7 +264,7 @@ def cards():
     for i,c in enumerate(sorted(S['cards'],key=lambda c:(c['domain'],c['level'],c['name']))):
         d=c['domain']; f=folder('cards',d,DPT[d] if LANG=='pt' else d.capitalize(),color=DC[d]); k='card:'+c['name']; img=art('cards',c['name'],d)
         A,E,res=autom(k,c['name'],c['html'],img)
-        put('cards',{'_id':rid(k),'name':tr(c['name']),'type':'domainCard','img':img,'folder':f,'sort':i*1000,'system':{'description':f"<p><em>{html.escape(tr(c['flavor']),quote=False)}</em></p>"+trh(c['html']),'domain':'kh-'+d,'recallCost':c['recall'],'level':c['level'],'type':{'ability':'ability','technique':'spell','kit':'grimoire'}[c['type']],'actions':A,'attribution':attr(c['page']),'gmNotes':'','resource':res,'inVault':False,'vaultActive':False,'loadoutIgnore':False,'domainTouched':None},'effects':E,'flags':{MOD:{'card':slug(c['name']),**({'darkness':True} if dark(c['html']) else {})}}})
+        put('cards',{'_id':rid(k),'name':tr(c['name']),'type':'domainCard','img':img,'folder':f,'sort':i*1000,'system':{'description':f"<p><em>{html.escape(tr(c['flavor']),quote=False)}</em></p>"+trh(c['html']),'domain':'kh-'+d,'recallCost':c['recall'],'level':c['level'],'type':{'ability':'ability','technique':'spell','kit':'grimoire'}[c['type']],'actions':A,'attribution':attr(c['page']),'gmNotes':'','resource':res,'inVault':False,'vaultActive':False,'loadoutIgnore':False,'domainTouched':None},'effects':E,'flags':{MOD:{'card':slug(c['name']),**({'darkness':True} if dark(c['html']) else {})}}},key=c['name'])
 def heritage():
     for kind,typ,L in (('ancestries','ancestry',S['ancestries']),('communities','community',S['communities'])):
         fa=folder('heritage',kind,{'en':kind.capitalize(),'pt':'Ancestralidades' if kind=='ancestries' else 'Comunidades'}[LANG]); ff=folder('heritage',kind+'-f',{'en':'Features','pt':'Características'}[LANG],fa)

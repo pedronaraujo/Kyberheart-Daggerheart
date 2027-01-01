@@ -78,7 +78,7 @@
      },
      "useDefault": false
     },
-    "name": "Spend 2 Hope",
+    "name": "Spend 2 Hope: 1 HP",
     "img": "modules/kyberheart-daggerheart/assets/art/cards/patch-job.webp",
     "range": "",
     "baseAction": false,
@@ -154,7 +154,7 @@
      },
      "useDefault": false
     },
-    "name": "Spend 2 Hope",
+    "name": "Spend 2 Hope: 1 Stress",
     "img": "modules/kyberheart-daggerheart/assets/art/cards/patch-job.webp",
     "range": "",
     "baseAction": false,
@@ -238,7 +238,7 @@
      },
      "useDefault": false
     },
-    "name": "Spend 2 Hope",
+    "name": "Spend 2 Hope: 2 HP",
     "img": "modules/kyberheart-daggerheart/assets/art/cards/patch-job.webp",
     "range": "",
     "baseAction": false,
@@ -322,7 +322,7 @@
      },
      "useDefault": false
     },
-    "name": "Spend 2 Hope",
+    "name": "Spend 2 Hope: 2 Stress",
     "img": "modules/kyberheart-daggerheart/assets/art/cards/patch-job.webp",
     "range": "",
     "baseAction": false,

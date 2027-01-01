@@ -136,7 +136,7 @@
      },
      "useDefault": false
     },
-    "name": "Mark 1 Stress",
+    "name": "Mark 1 Stress: 1 HP",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
     "range": "melee",
     "baseAction": false,
@@ -212,7 +212,7 @@
      },
      "useDefault": false
     },
-    "name": "Mark 1 Stress",
+    "name": "Mark 1 Stress: 2 HP",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
     "range": "melee",
     "baseAction": false,
@@ -288,7 +288,7 @@
      },
      "useDefault": false
     },
-    "name": "Mark 1 Stress",
+    "name": "Mark 1 Stress: 1 Stress",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
     "range": "",
     "baseAction": false,
@@ -364,7 +364,7 @@
      },
      "useDefault": false
     },
-    "name": "Mark 1 Stress",
+    "name": "Mark 1 Stress: 2 Stress",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/tech.webp",
     "range": "melee",
     "baseAction": false,

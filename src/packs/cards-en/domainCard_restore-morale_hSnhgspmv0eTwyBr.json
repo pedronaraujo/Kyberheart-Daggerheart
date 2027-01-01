@@ -78,7 +78,7 @@
      },
      "useDefault": false
     },
-    "name": "Recover",
+    "name": "Recover: HP",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
     "range": "",
     "baseAction": false,
@@ -154,7 +154,7 @@
      },
      "useDefault": false
     },
-    "name": "Recover",
+    "name": "Recover: Stress",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
     "range": "",
     "baseAction": false,

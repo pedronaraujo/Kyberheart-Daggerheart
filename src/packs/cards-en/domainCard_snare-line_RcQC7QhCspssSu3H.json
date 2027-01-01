@@ -60,7 +60,7 @@
      "difficulty": null,
      "damageMod": "none"
     },
-    "name": "Focus Roll",
+    "name": "Pull",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
     "range": "close",
     "baseAction": false,
@@ -137,7 +137,7 @@
      "difficulty": null,
      "damageMod": "none"
     },
-    "name": "Focus Roll",
+    "name": "Constrict",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
     "range": "close",
     "baseAction": false,
@@ -217,7 +217,7 @@
      "difficulty": null,
      "damageMod": "none"
     },
-    "name": "Focus Roll",
+    "name": "Lash",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/hunt.webp",
     "range": "",
     "areas": [

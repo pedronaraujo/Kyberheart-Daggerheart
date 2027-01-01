@@ -36,7 +36,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Usar",
+    "name": "Disfarçar",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
     "range": "close",
     "baseAction": false,
@@ -79,7 +79,7 @@
       "hidden": null
      }
     ],
-    "name": "Usar",
+    "name": "Contagem",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/shadow.webp",
     "range": "",
     "baseAction": false,

@@ -78,7 +78,7 @@
      },
      "useDefault": false
     },
-    "name": "Spend 1 Hope",
+    "name": "Spend 1 Hope: 1 HP",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
     "range": "",
     "baseAction": false,
@@ -154,7 +154,7 @@
      },
      "useDefault": false
     },
-    "name": "Spend 1 Hope",
+    "name": "Spend 1 Hope: 1 Armor Slot",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
     "range": "",
     "baseAction": false,
@@ -215,7 +215,7 @@
      "amount": null
     },
     "effects": [],
-    "name": "Spend 1 Hope",
+    "name": "Spend 1 Hope: target marks 1 HP",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
     "range": "",
     "baseAction": false,

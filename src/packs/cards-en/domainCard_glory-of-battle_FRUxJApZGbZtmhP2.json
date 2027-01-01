@@ -69,7 +69,7 @@
      },
      "useDefault": false
     },
-    "name": "Recover",
+    "name": "Recover: 1 Stress",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
     "range": "",
     "baseAction": false,
@@ -136,7 +136,7 @@
      },
      "useDefault": false
     },
-    "name": "Recover",
+    "name": "Recover: 1 Hope",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
     "range": "",
     "baseAction": false,

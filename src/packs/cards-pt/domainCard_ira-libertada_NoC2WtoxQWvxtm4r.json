@@ -78,7 +78,7 @@
      },
      "useDefault": false
     },
-    "name": "Gastar 1 Esperança",
+    "name": "Gastar 1 Esperança: 1 PV",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
     "range": "",
     "baseAction": false,
@@ -154,7 +154,7 @@
      },
      "useDefault": false
     },
-    "name": "Gastar 1 Esperança",
+    "name": "Gastar 1 Esperança: 1 Espaço de Armadura",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
     "range": "",
     "baseAction": false,
@@ -215,7 +215,7 @@
      "amount": null
     },
     "effects": [],
-    "name": "Gastar 1 Esperança",
+    "name": "Gastar 1 Esperança: alvo marca 1 PV",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/blade.webp",
     "range": "",
     "baseAction": false,

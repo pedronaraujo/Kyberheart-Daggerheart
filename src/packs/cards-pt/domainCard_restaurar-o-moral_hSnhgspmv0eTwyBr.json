@@ -78,7 +78,7 @@
      },
      "useDefault": false
     },
-    "name": "Recuperar",
+    "name": "Recuperar: PV",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
     "range": "",
     "baseAction": false,
@@ -154,7 +154,7 @@
      },
      "useDefault": false
     },
-    "name": "Recuperar",
+    "name": "Recuperar: Estresse",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/command.webp",
     "range": "",
     "baseAction": false,

@@ -53,7 +53,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Mark 1 Stress",
+    "name": "Mark 1 Stress: 1 token",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
     "range": "",
     "baseAction": false,
@@ -104,7 +104,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Mark 1 Stress",
+    "name": "Mark 1 Stress: 2 tokens",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
     "range": "",
     "baseAction": false,
@@ -155,7 +155,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Mark 1 Stress",
+    "name": "Mark 1 Stress: 3 tokens",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
     "range": "",
     "baseAction": false,
@@ -206,7 +206,7 @@
      "type": "any",
      "amount": null
     },
-    "name": "Mark 1 Stress",
+    "name": "Mark 1 Stress: 4 tokens",
     "img": "modules/kyberheart-daggerheart/assets/art/placeholder/gunplay.webp",
     "range": "",
     "baseAction": false,
