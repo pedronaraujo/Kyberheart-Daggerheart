@@ -41,6 +41,7 @@ def action(key,name,typ,img,**k):
     if typ=='effect': a.pop('roll'); 
     return a
 def effect(key,name,img,changes=None,statuses=None,dur='',transfer=False,desc='',parent=None):
+    name=plural(name)
     return {'name':name,'img':img,'_id':rid('effect:'+key),'type':'base','system':{'changes':changes or [],'duration':{'description':'','type':dur},'rangeDependence':None,'stacking':None,'targetDispositions':[],'conditionals':[]},
       'disabled':False,'duration':{'value':None,'units':'seconds','expiry':None,'expired':False},'description':desc,'tint':'#ffffff','transfer':transfer,'statuses':statuses or [],'sort':0,'flags':{},'_stats':{'compendiumSource':None},'start':None,'showIcon':1,'folder':None}
 ch=lambda k,v,t='add':{'key':k,'type':t,'value':v,'priority':None,'phase':'initial'}
@@ -421,6 +422,13 @@ for LANG in ('en','pt'):
     for p,docs in PK.items():
         ids=[d['_id'] for d in docs]; assert len(ids)==len(set(ids)),(p,[x for x,c in collections.Counter(ids).items() if c>1])
         o=f'src/packs/{p}-{LANG}'; os.makedirs(o)
+        def fixn(o):
+            if isinstance(o,dict):
+                if isinstance(o.get('name'),str): o['name']=plural(o['name'])
+                for v in o.values(): fixn(v)
+            elif isinstance(o,list):
+                for v in o: fixn(v)
+        for d in docs: fixn(d)
         for d in docs: json.dump(d,open(f"{o}/{d.get('type','x')}_{slug(strip(d['name']))[:40]}_{d['_id']}.json",'w'),ensure_ascii=False,indent=1)
     if LANG=='en': print('caracteristicas de adversario',dict(NFE)); print({p:len(d) for p,d in PK.items()},dict(REPORT)); print('sem acao:',[k.split(':',1)[1] for k in NOAUTO if k.startswith('card')])
 json.dump({'weapon':{k:{'name':n,'text':G['features']['weapon'][n]} for k,n in CUSTOM['weapon'].items()},'armor':{k:{'name':n,'text':G['features']['armor'][n]} for k,n in CUSTOM['armor'].items()}},open('data/itemFeatures.json','w'),ensure_ascii=False,indent=1)
