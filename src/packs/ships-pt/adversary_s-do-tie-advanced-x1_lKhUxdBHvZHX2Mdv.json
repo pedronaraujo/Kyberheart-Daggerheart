@@ -270,7 +270,7 @@
        "recovery": null,
        "consumeOnSuccess": false
       },
-      "name": "Gastar 2 Medo",
+      "name": "Gastar 2 de Medo",
       "img": "modules/kyberheart-daggerheart/assets/art/ships/tie-advanced-x1-ace.webp",
       "range": "far",
       "target": {

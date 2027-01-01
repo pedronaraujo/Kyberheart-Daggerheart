@@ -152,7 +152,7 @@
        "recovery": null,
        "consumeOnSuccess": false
       },
-      "name": "Gastar 2 Medo",
+      "name": "Gastar 2 de Medo",
       "img": "modules/kyberheart-daggerheart/assets/art/adversaries/clone-commander.webp",
       "range": "far",
       "target": {

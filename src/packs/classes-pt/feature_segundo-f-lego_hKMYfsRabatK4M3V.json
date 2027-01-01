@@ -40,7 +40,7 @@
      "recovery": null,
      "consumeOnSuccess": false
     },
-    "name": "Gastar 3 Esperança (Estresse)",
+    "name": "Gastar 3 Esperanças (Estresse)",
     "img": "modules/kyberheart-daggerheart/assets/art/classes/soldier.webp",
     "range": "",
     "target": {
@@ -116,7 +116,7 @@
      "recovery": null,
      "consumeOnSuccess": false
     },
-    "name": "Gastar 3 Esperança (PV)",
+    "name": "Gastar 3 Esperanças (PV)",
     "img": "modules/kyberheart-daggerheart/assets/art/classes/soldier.webp",
     "range": "",
     "target": {

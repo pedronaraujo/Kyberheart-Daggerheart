@@ -35,7 +35,7 @@
      "recovery": "longRest",
      "consumeOnSuccess": false
     },
-    "name": "Marcar 2 Estresse",
+    "name": "Marcar 2 Estresses",
     "img": "modules/kyberheart-daggerheart/assets/art/cards/overclock.webp",
     "range": "",
     "target": {

@@ -9,7 +9,7 @@
       },
       "frame": {
         "name": "Moldura da ficha",
-        "hint": "Cada jogador escolhe a sua.",
+        "hint": "Só vale no visual Padrão do Foundry. Os outros visuais já definem isso.",
         "dark": "Escura",
         "light": "Clara"
       },
@@ -981,7 +981,10 @@
       "wait": "Recortando e salvando as artes. Não feche esta janela.",
       "done": "{n} artes importadas. Recarregando…",
       "fail": "Não foi possível salvar as artes no servidor.",
-      "unknown": "{f} não é um dos dois cartazes."
+      "unknown": "{f} não é um dos dois cartazes.",
+      "remind": "As artes dos criadores para classes e ancestralidades ainda não foram importadas neste mundo. Está com os dois cartazes à mão para importar agora? Também dá para fazer depois, nas configurações do módulo.",
+      "now": "Importar agora",
+      "later": "Depois"
     },
     "Cover": {
       "title": "Fundo da ficha",
@@ -999,7 +1002,8 @@
       "forest": "Floresta e ruínas",
       "crystal": "Caverna de cristais",
       "lava": "Mundo vulcânico",
-      "fleet": "Frota em órbita"
+      "fleet": "Frota em órbita",
+      "theme": "Combinar com o visual"
     },
     "Create": {
       "kh-ship": "Nave",
@@ -1033,6 +1037,21 @@
       "ammoTip": "Tiros até precisar de um descanso para recarregar. 0 quer dizer ilimitado.",
       "weapon": "Nova arma",
       "feature": "Nova característica"
+    },
+    "Theme": {
+      "name": "Visual do Kyberheart",
+      "hint": "Muda toda a interface do Foundry só para você: janelas, chat, caixas de texto, botões e ícones.",
+      "foundry": "Padrão do Foundry",
+      "dark": "Kyberheart Escuro",
+      "light": "Kyberheart Claro",
+      "jedi": "Jedi",
+      "sith": "Sith",
+      "scoundrel": "Patife",
+      "wookiee": "Wookiee",
+      "rebel": "Rebelde",
+      "imperial": "Imperial",
+      "hunter": "Caçador de Recompensas",
+      "droid": "Droide"
     },
     "Domain": {
       "blade": {

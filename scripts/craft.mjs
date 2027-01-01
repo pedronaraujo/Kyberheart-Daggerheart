@@ -3,6 +3,7 @@ import { MOD, L, path, isKH, get } from './const.mjs';
 import { TRAITS, esc, traitName, tierDC, focusTrait, say, show, gm, setEvasive, pickPC, target, roll, outcome, payHope, d, ask, confirm, registerAct, partyTier, fear } from './play.mjs';
 import { patchBonus } from './cards.mjs';
 import { onCraftRoll } from './ops.mjs';
+import { isLight } from './theme.mjs';
 import { isForceUser } from './darkness.mjs';
 
 export const craftOf = a => a?.getFlag?.(MOD, 'craft');
@@ -431,7 +432,7 @@ export function createCraftSheet() {
         async _onRender(ctx, opts) {
             await super._onRender?.(ctx, opts);
             const el = this.element, a = this.document;
-            el.classList.toggle('kh-light', get('frame') === 'light');
+            el.classList.toggle('kh-light', isLight());
             const q0 = s => el.querySelectorAll(s), q = (s, ev, f) => el.querySelectorAll(s).forEach(n => n.addEventListener(ev, e => f(n, e)));
             const c = () => craftOf(a);
             // quem ocupa um posto age mesmo sem ser dono da nave; o sistema trava o formulario inteiro

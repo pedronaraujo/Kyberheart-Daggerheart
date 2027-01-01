@@ -11,6 +11,7 @@ import * as Cards from './cards.mjs';
 import * as Art from './artpack.mjs';
 import { registerCoverSetting } from './covers.mjs';
 import { installGuide } from './guide.mjs';
+import { registerTheme, installTheme, applyTheme } from './theme.mjs';
 import { installCreate } from './create.mjs';
 import * as Droid from './droid.mjs';
 import { openAurebesh, showHolo, toAurebesh } from './aurebesh.mjs';
@@ -25,6 +26,7 @@ function settings() {
         name: 'KH.Settings.mode.name', hint: 'KH.Settings.mode.hint', scope: 'world', config: true, type: String, default: 'kyberheart', requiresReload: true,
         choices: { daggerheart: 'KH.Settings.mode.daggerheart', kyberheart: 'KH.Settings.mode.kyberheart' }
     });
+    registerTheme(refreshSheets);
     reg('frame', {
         name: 'KH.Settings.frame.name', hint: 'KH.Settings.frame.hint', scope: 'client', config: true, type: String, default: 'dark',
         choices: { dark: 'KH.Settings.frame.dark', light: 'KH.Settings.frame.light' }, onChange: refreshSheets
@@ -34,7 +36,7 @@ function settings() {
     Art.registerArtSetting();
     reg('cover', { name: 'KH.Settings.cover.name', hint: 'KH.Settings.cover.hint', scope: 'world', config: true, type: String, filePicker: 'image', default: '', onChange: refreshSheets });
 }
-const refreshSheets = () => { for (const a of foundry.applications.instances.values()) if (a.element?.classList.contains('kh')) a.render(); };
+const refreshSheets = () => { for (const a of foundry.applications.instances.values()) if (['kh', 'kh-craft', 'kh-npc', 'kh-ops'].some(c => a.element?.classList.contains(c))) a.render(); };
 
 function config() {
     for (const [id, color] of Object.entries(DOMAINS)) CONFIG.DH.DOMAIN.domains[`kh-${id}`] = {
@@ -61,6 +63,8 @@ export function start(live = false) {
     registerActorSheets();
     installGuide();
     installCreate(on);
+    installTheme(on);
+    applyTheme();
     try { domainFilters(); } catch (e) { console.warn(`${MOD} | filtros de dominio`, e); }
     Dark.installHooks(on);
     Kyber.installHooks(on);
@@ -152,7 +156,9 @@ function claimDefault() {
 }
 Hooks.once('setup', claimDefault);
 Hooks.once('ready', () => {
+    applyTheme();
     claimDefault();
+    Art.remind();
     Art.patchIndexes();
     game.socket.on(`module.${MOD}`, d => (d?.type === 'holo' ? showHolo(d) : d?.type === 'op' && Play.onSocketOp(d)));
     console.log(`${MOD} | pronto (${get('mode')})`);
@@ -163,7 +169,8 @@ export async function devBoot(base) {
     BASE.url = base;
     const lang = await fetch(path(`lang/${game.i18n.lang.startsWith('pt') ? 'pt-BR' : 'en'}.json`)).then(r => r.json());
     foundry.utils.mergeObject(game.i18n.translations, lang);
-    for (const css of ['styles/kh-sheet.css', 'styles/kh.css', 'styles/kh-play.css']) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = path(css); document.head.append(l); }
+    if (game.i18n.lang.startsWith('pt')) foundry.utils.mergeObject(game.i18n.translations, await fetch(path('lang/system-pt-BR.json')).then(r => r.json()));
+    for (const css of ['styles/kh-sheet.css', 'styles/kh.css', 'styles/kh-play.css', 'styles/kh-theme.css']) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = path(css); document.head.append(l); }
     start(true);
     Mode.applyTerms();
     claimDefault();

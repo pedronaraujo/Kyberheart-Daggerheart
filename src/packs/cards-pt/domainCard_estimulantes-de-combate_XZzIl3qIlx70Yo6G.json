@@ -45,7 +45,7 @@
      "type": "self",
      "amount": null
     },
-    "name": "Marcar 3 Estresse",
+    "name": "Marcar 3 Estresses",
     "img": "modules/kyberheart-daggerheart/assets/art/cards/combat-stims.webp",
     "range": "self",
     "baseAction": false,

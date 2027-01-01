@@ -1,5 +1,6 @@
 /** Companheiros droides: a ficha de companheiro do sistema com modelo, melhorias, peculiaridade e manutencao. */
 import { MOD, L, path, get } from './const.mjs';
+import { isLight } from './theme.mjs';
 import { esc, d, say, ask, confirm, pickPC, payHope } from './play.mjs';
 
 const UPG = { resilient: 3, evasive: 1, vicious: 3, armored: 1, programming: 3, partner: 1, maintenance: 1, emergency: 1, sensors: 1, tool: 1, utility: 1, medical: 1, thrusters: 1, deflector: 1, guardian: 1, intimidation: 1, loyalty: 1 };
@@ -82,7 +83,7 @@ export function createDroidSheet() {
 /** Pele comum das fichas de adversario, ambiente e droide. */
 export function skin(app) {
     const el = app.element, a = app.document, img = a.img && !a.img.startsWith('systems/') ? a.img : path('assets/art/ui/sheet-cover.webp');
-    el.classList.toggle('kh-light', get('frame') === 'light');
+    el.classList.toggle('kh-light', isLight());
     el.style.setProperty('--kh-art', `url("${/^(https?:|data:|blob:)/.test(img) ? img : foundry.utils.getRoute(img)}")`);
 }
 export function createNpcSheets() {

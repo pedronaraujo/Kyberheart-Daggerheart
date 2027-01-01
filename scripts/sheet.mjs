@@ -1,5 +1,6 @@
 /** Ficha de personagem do Kyberheart: a ficha do sistema com pele, retrato, capa e lado sombrio. */
 import { MOD, DOMAINS, path, get, isKH, L } from './const.mjs';
+import { isLight } from './theme.mjs';
 import { coverOf, pickCover } from './covers.mjs';
 import { darknessBar } from './darkness.mjs';
 
@@ -23,7 +24,7 @@ export function createSheet() {
 
 export function decorate(app) {
     const el = app.element, actor = app.document;
-    el.classList.toggle('kh-light', get('frame') === 'light');
+    el.classList.toggle('kh-light', isLight());
     const doms = (actor.system.class?.value?.system?.domains ?? []).map(d => d.replace(/^kh-/, '')).filter(d => DOMAINS[d]);
     el.style.setProperty('--kh-c1', DOMAINS[doms[0]] ?? '#1f6fc0');
     el.style.setProperty('--kh-c2', DOMAINS[doms[1] ?? doms[0]] ?? '#946400');

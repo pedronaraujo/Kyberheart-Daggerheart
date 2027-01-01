@@ -6,7 +6,7 @@ F=json.load(open('data/itemFeatures.json')); PT=json.load(open('data/pt.json')) 
 T={
 'Settings.mode.name':('Game at this table','Jogo desta mesa'),'Settings.mode.hint':('In Kyberheart, players only see Kyberheart ancestries, classes, cards, and gear. Nothing is deleted: switch back any time.','Em Kyberheart, os jogadores só veem ancestralidades, classes, cartas e equipamentos do Kyberheart. Nada é apagado: você pode voltar quando quiser.'),
 'Settings.mode.daggerheart':('Daggerheart','Daggerheart'),'Settings.mode.kyberheart':('Kyberheart','Kyberheart'),
-'Settings.frame.name':('Sheet frame','Moldura da ficha'),'Settings.frame.hint':('Each player chooses their own.','Cada jogador escolhe a sua.'),'Settings.frame.dark':('Dark','Escura'),'Settings.frame.light':('Light','Clara'),
+'Settings.frame.name':('Sheet frame','Moldura da ficha'),'Settings.frame.hint':('Only with the Foundry default look. The other looks set this by themselves.','Só vale no visual Padrão do Foundry. Os outros visuais já definem isso.'),'Settings.frame.dark':('Dark','Escura'),'Settings.frame.light':('Light','Clara'),
 'Settings.cover.name':('Sheet background','Fundo das fichas'),'Settings.cover.hint':('Default background image for Kyberheart sheets. Leave empty for the spaceport.','Imagem de fundo padrão das fichas de Kyberheart. Deixe vazio para usar o espaçoporto.'),
 'Sheet.character':('Kyberheart Sheet','Ficha Kyberheart'),
 'Aurebesh.title':('Aurebesh Translator','Tradutor de Aurebesh'),'Aurebesh.input':('Write normally','Escreva normalmente'),'Aurebesh.placeholder':('Landing Bay 7. Authorized personnel only.','Doca 7. Somente pessoal autorizado.'),

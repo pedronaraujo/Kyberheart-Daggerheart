@@ -35,7 +35,7 @@
      "recovery": null,
      "consumeOnSuccess": false
     },
-    "name": "Marcar 2 Estresse",
+    "name": "Marcar 2 Estresses",
     "img": "modules/kyberheart-daggerheart/assets/art/cards/size-matters-not.webp",
     "range": "far",
     "target": {

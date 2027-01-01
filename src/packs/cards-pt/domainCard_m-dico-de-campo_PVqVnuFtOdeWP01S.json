@@ -364,7 +364,7 @@
      },
      "useDefault": false
     },
-    "name": "Marcar 1 Estresse: 2 Estresse",
+    "name": "Marcar 1 Estresse: 2 Estresses",
     "img": "modules/kyberheart-daggerheart/assets/art/cards/field-medic.webp",
     "range": "melee",
     "baseAction": false,

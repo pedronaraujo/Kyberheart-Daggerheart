@@ -9,7 +9,7 @@
       },
       "frame": {
         "name": "Sheet frame",
-        "hint": "Each player chooses their own.",
+        "hint": "Only with the Foundry default look. The other looks set this by themselves.",
         "dark": "Dark",
         "light": "Light"
       },
@@ -981,7 +981,10 @@
       "wait": "Cutting out and saving the pictures. Keep this window open.",
       "done": "{n} pictures imported. Reloading…",
       "fail": "The pictures couldn’t be saved on the server.",
-      "unknown": "{f} isn’t one of the two posters."
+      "unknown": "{f} isn’t one of the two posters.",
+      "remind": "The creators’ art for classes and ancestries hasn’t been imported in this world yet. Have the two posters at hand and import them now? You can also do it later in the module settings.",
+      "now": "Import now",
+      "later": "Later"
     },
     "Cover": {
       "title": "Sheet background",
@@ -999,7 +1002,8 @@
       "forest": "Forest and ruins",
       "crystal": "Crystal cave",
       "lava": "Volcanic world",
-      "fleet": "Fleet in orbit"
+      "fleet": "Fleet in orbit",
+      "theme": "Match the look"
     },
     "Create": {
       "kh-ship": "Starship",
@@ -1033,6 +1037,21 @@
       "ammoTip": "Shots before it needs a rest to reload. 0 means unlimited.",
       "weapon": "New weapon",
       "feature": "New feature"
+    },
+    "Theme": {
+      "name": "Kyberheart look",
+      "hint": "Changes the whole Foundry interface for you only: windows, chat, text boxes, buttons, and icons.",
+      "foundry": "Foundry default",
+      "dark": "Kyberheart Dark",
+      "light": "Kyberheart Light",
+      "jedi": "Jedi",
+      "sith": "Sith",
+      "scoundrel": "Scoundrel",
+      "wookiee": "Wookiee",
+      "rebel": "Rebel",
+      "imperial": "Imperial",
+      "hunter": "Bounty Hunter",
+      "droid": "Droid"
     },
     "Domain": {
       "blade": {
