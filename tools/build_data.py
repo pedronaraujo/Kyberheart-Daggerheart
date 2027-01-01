@@ -29,7 +29,9 @@ def part(v,to='hitPoints',types=None):
     if types is not None: d.update({'type':types,'includeBase':False,'direct':False})
     return d
 def roll(t=None,trait=None,diff=None): return {'type':t,'trait':trait,'difficulty':diff,'bonus':None,'advState':'neutral','diceRolling':{'multiplier':'prof','flatMultiplier':1,'dice':'d6','compare':None,'treshold':None},'useDefault':False}
+def plural(s): return re.sub(r'\b([2-9]|\d\d) Medo\b',r'\1 de Medo',re.sub(r'\b([2-9]|\d\d) (Esperança|Estresse)\b',r'\1 \2s',s)) if LANG=='pt' else s
 def action(key,name,typ,img,**k):
+    name=plural(name)
     a={'type':typ,'_id':k.get('id') or rid('action:'+key),'systemPath':'actions','description':'','chatDisplay':True,'actionType':k.get('kind','action'),'cost':k.get('cost') or [],
        'uses':{'value':None,'max':str(k['uses'][0]) if k.get('uses') else '','recovery':k['uses'][1] if k.get('uses') else None,'consumeOnSuccess':False},
        'name':name,'img':img,'range':k.get('range',''),'target':k.get('target') or {'type':'any','amount':None},'effects':k.get('effects') or [],'baseAction':False,'originItem':{'type':'itemCollection'},'triggers':[],'areas':[]}

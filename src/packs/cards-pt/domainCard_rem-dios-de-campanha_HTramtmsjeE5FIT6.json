@@ -35,7 +35,7 @@
      "recovery": "longRest",
      "consumeOnSuccess": false
     },
-    "name": "Gastar 2 Esperança",
+    "name": "Gastar 2 Esperanças",
     "img": "modules/kyberheart-daggerheart/assets/art/cards/field-remedies.webp",
     "range": "close",
     "target": {

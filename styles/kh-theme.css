@@ -3,10 +3,10 @@ body.kh-ui{
   --font-sans:"KH Body",ui-sans-serif,sans-serif;--font-body:"KH Body",sans-serif;--font-h1:"KH Title",serif;--font-h2:"KH Title",serif;--font-h3:"KH Label",sans-serif;--font-h4:"KH Label",sans-serif;--font-h5:"KH Label",sans-serif;--font-h6:"KH Label",sans-serif;
   --dh-font-title:"KH Title";--dh-font-subtitle:"KH Label";--dh-font-body:"KH Body";
   --color-scrollbar:var(--k-ac);--color-warm-1:var(--k-ac);--color-warm-2:var(--k-ac);--color-warm-3:var(--k-a2);--color-shadow-primary:var(--k-ac);--color-shadow-highlight:var(--k-ac);
-  --k-cut:12px;--k-tex:none;font-family:"KH Body",sans-serif;scrollbar-color:var(--k-ac) transparent;accent-color:var(--k-ac);
+  --k-act:var(--k-blade);--k-cut:12px;--k-tex:none;font-family:"KH Body",sans-serif;scrollbar-color:var(--k-ac) transparent;accent-color:var(--k-ac);
   background:linear-gradient(rgb(var(--k-bgr)/.35),rgb(var(--k-bgr)/.85)),var(--k-art) 50%/cover fixed}
 body.kh-ui,body.kh-ui .themed,body.kh-ui .application,body.kh-ui .themed .application,body.kh-ui #tooltip,body.kh-ui #context-menu{
-  --color-text-emphatic:var(--k-ink);--color-text-primary:var(--k-ink);--color-text-secondary:var(--k-ink);--color-text-subtle:var(--k-dim);--color-text-accent:var(--k-ac);--color-text-selection:var(--k-on);--color-text-selection-bg:var(--k-ac);
+  --color-text-emphatic:var(--k-ink);--color-text-primary:var(--k-ink);--color-text-secondary:var(--k-ink);--color-text-subtle:var(--k-dim);--color-text-accent:var(--k-act);--color-text-selection:var(--k-on);--color-text-selection-bg:var(--k-ac);
   --color-header-background:transparent;--color-border:var(--k-ln);--color-tabs-border:var(--k-ln);--color-fieldset-border:var(--k-ln);--color-form-hint:var(--k-dim);--color-form-hint-hover:var(--k-ink);--color-form-label:var(--k-ink);--color-form-label-hover:var(--k-ac);--color-data-border:var(--k-ln);--color-data-background:var(--k-pn2);--color-select-option-bg:var(--k-pn);
   --table-background-color:var(--k-pn);--table-header-bg-color:var(--k-a2);--table-header-border-color:var(--k-ln);--table-header-text-color:#fff;--table-row-color-even:rgb(var(--k-acr)/.08);--table-row-color-highlight:rgb(var(--k-acr)/.25);
   --content-link-background:rgb(var(--k-acr)/.14);--content-link-border-color:var(--k-ac);--content-link-icon-color:var(--k-ac);--content-link-text-color:var(--k-ink);
@@ -30,7 +30,7 @@ body.kh-ui .application:not(.kh,.kh-craft,.kh-npc,.kh-ops,.faded-ui){
 body.kh-t-jedi .application:not(.kh,.kh-craft,.kh-npc,.kh-ops,.faded-ui){border-radius:14px}
 body.kh-ui .application:not(.kh,.kh-craft,.kh-npc)>.window-header{background:linear-gradient(90deg,rgb(var(--k-acr)/.3),transparent 70%);border:0;position:relative;color:var(--k-ink);min-height:38px}
 body.kh-ui .application:not(.kh,.kh-craft,.kh-npc)>.window-header::after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:3px;border-radius:3px;pointer-events:none;background:linear-gradient(90deg,var(--k-dim) 0 26px,var(--k-ink) 26px 30px,var(--k-blade) 30px,var(--k-blade) 62%,transparent);filter:drop-shadow(0 0 5px var(--k-blade))}
-body.kh-ui .window-header .window-title{font:400 18px/1.2 "KH Title",serif;letter-spacing:.02em}
+body.kh-ui .application.application .window-header .window-title{color:var(--k-ink);text-shadow:none;font:400 18px/1.2 "KH Title",serif;letter-spacing:.02em}
 body.kh-ui .window-header .window-icon{color:var(--k-ac)}
 body.kh-ui .application:not(.kh,.kh-craft,.kh-npc,.kh-ops)>.window-content{background:none;color:var(--k-ink)}
 body.kh-t-imperial .window-header .window-title,body.kh-t-droid .window-header .window-title,body.kh-t-hunter .window-header .window-title{font:700 16px/1.2 "KH Label",sans-serif;text-transform:uppercase;letter-spacing:.06em}
@@ -87,7 +87,7 @@ body.kh-ui #sidebar .directory-item a{color:var(--k-ink)}body.kh-ui #sidebar .di
 body.kh-ui .chat-message{--chat-message-background:var(--k-pn);--chat-message-border-color:var(--k-ln);position:relative;background:linear-gradient(90deg,rgb(var(--k-acr)/.12),transparent 40%),var(--k-tex),var(--k-pn);color:var(--k-ink);border:1px solid var(--k-ln);border-left:4px solid var(--k-ac);border-radius:0;font-family:"KH Body",sans-serif;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px))}
 body.kh-t-jedi .chat-message{clip-path:none;border-radius:12px}body.kh-t-sith .chat-message{clip-path:polygon(0 0,calc(100% - 26px) 0,100% 14px,100% 100%,26px 100%,0 calc(100% - 14px))}body:is(.kh-t-imperial,.kh-t-droid) .chat-message{clip-path:none}
 body.kh-ui .chat-message.whisper{border-left-color:var(--k-a2)}body.kh-ui .chat-message.blind{border-left-color:#a05ad0}
-body.kh-ui .chat-message .message-header{color:var(--k-ink)}body.kh-ui .chat-message .message-header h4{font:700 16px "KH Label",sans-serif;color:var(--k-ac)}body.kh-ui .chat-message .message-metadata,body.kh-ui .chat-message .subtitle{color:var(--k-dim)}
+body.kh-ui .chat-message .message-header{color:var(--k-ink)}body.kh-ui .chat-message .message-header h4{font:700 16px "KH Label",sans-serif;color:var(--k-act)}body.kh-ui .chat-message .message-metadata,body.kh-ui .chat-message .subtitle{color:var(--k-dim)}
 body.kh-ui .chat-message .message-header .portrait img{border-radius:0;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
 body.kh-ui .chat-message .message-content{color:var(--k-ink)}
 body.kh-ui .chat-message :is(.dice-formula,.dice-total,.dice-tooltip .wrapper){background:var(--k-pn2);color:var(--k-ink);border:1px solid var(--k-ln);border-radius:0;text-shadow:none}body.kh-ui .chat-message .dice-total{font:700 24px "KH Label",sans-serif;color:var(--k-ac)}
@@ -115,5 +115,5 @@ body.kh-ui .application.kh-craft.kh-craft,body.kh-ui .application.kh-ops.kh-ops{
 body.kh-ui .application.sheet.daggerheart.actor.kh-npc.kh-npc{--n:var(--k-bg);--ni:var(--k-ink);--ng:var(--k-ac);border-color:color-mix(in srgb,var(--k-ac) 55%,#000)}
 body.kh-ui .kh-card h3{background:var(--k-bg);color:var(--k-ac);border-left-color:var(--k-blade)}
 /* a janela de operacoes tem fundo proprio */
-body.kh-ui .application.kh-ops{background:var(--k-bg)}body.kh-ui .kh-ops .window-content{background:linear-gradient(rgb(var(--k-bgr)/.86),var(--k-bg)),var(--k-art) 50%/cover}
+body.kh-ui .application.kh-ops{background:var(--k-bg);border-color:color-mix(in srgb,var(--k-ac) 55%,#000)}body.kh-ui .application.kh-craft{border-color:color-mix(in srgb,var(--k-ac) 55%,#000)}body.kh-ui.kh-ui-light{--k-act:var(--k-ac)}body.kh-ui .kh-ops .window-content{background:linear-gradient(rgb(var(--k-bgr)/.86),var(--k-bg)),var(--k-art) 50%/cover}
 body.kh-ui .kh-ops :is(.track,.job,table){background:rgb(var(--k-pnr)/.95)}

@@ -40,7 +40,7 @@
      "recovery": null,
      "consumeOnSuccess": false
     },
-    "name": "Gastar 3 Esperança (PV)",
+    "name": "Gastar 3 Esperanças (PV)",
     "img": "modules/kyberheart-daggerheart/assets/art/classes/technician.webp",
     "range": "melee",
     "target": {
@@ -116,7 +116,7 @@
      "recovery": null,
      "consumeOnSuccess": false
     },
-    "name": "Gastar 3 Esperança (Armadura)",
+    "name": "Gastar 3 Esperanças (Armadura)",
     "img": "modules/kyberheart-daggerheart/assets/art/classes/technician.webp",
     "range": "melee",
     "target": {
